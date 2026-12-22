@@ -20,7 +20,7 @@ const Label = ({ sc, f, dur }) => {
   return (
     <div style={{ position: "absolute", top: 175, left: 0, right: 0, textAlign: "center", fontFamily: FONT, color: "#fff", opacity: out * Math.min(1, s), transform: `translateY(${(1 - s) * 50}px)`, direction: "rtl", textShadow: "0 4px 40px rgba(0,0,0,.85)" }}>
       {sc.name && <div style={{ fontSize: 50, fontWeight: 500, color: "#FFD27A" }}>{sc.name}</div>}
-      <div style={{ fontSize: last ? 230 : String(n).length > 10 ? 116 : long ? 138 : 200, fontWeight: 800, lineHeight: 1.22, letterSpacing: 0 }}>
+      <div style={{ fontSize: last ? 230 : String(n).length > 10 ? 116 : String(n).length > 10 ? 116 : long ? 138 : 200, fontWeight: 800, lineHeight: 1.22, letterSpacing: 0 }}>
         <span dir={sc.big ? "ltr" : "rtl"}>{sc.approx ? "~" : ""}{n}{sc.plus ? "+" : ""}</span>
       </div>
       <div style={{ fontSize: 60, fontWeight: 500, lineHeight: 1.25 }}>{sc.unit}</div>

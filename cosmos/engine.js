@@ -46,8 +46,11 @@ function earth(t) {
   const tilt = new THREE.Group();
   tilt.rotation.set(0.42, 0, 0.12);
   tilt.add(ball);
+  const pin = new THREE.Object3D(), pu = ((44.4 + 180) * Math.PI) / 180, pv = ((90 - 33.3) * Math.PI) / 180;
+  pin.position.set(-Math.cos(pu) * Math.sin(pv), Math.cos(pv), Math.sin(pu) * Math.sin(pv));
+  ball.add(pin);
   g.add(tilt, shell([0.28, 0.58, 1], 3.2, 1.5, 1.09));
-  return { obj: g, update: (s) => { ball.rotation.y = -2.55 + s * 0.045; ball.material.uniforms.shift.value = s * 0.0012; } };
+  return { obj: g, pin, update: (s) => { ball.rotation.y = -2.55 + s * 0.045; ball.material.uniforms.shift.value = s * 0.0012; } };
 }
 
 function jupiter(t) {
@@ -55,14 +58,14 @@ function jupiter(t) {
   const ball = new THREE.Mesh(sphere, new THREE.ShaderMaterial({
     vertexShader: VS, uniforms: { map: { value: t.jupiter }, L: { value: LIGHT } },
     fragmentShader: `varying vec2 vUv; varying vec3 vN; varying vec3 vP; varying vec3 vW; uniform sampler2D map; uniform vec3 L;
-    void main(){ float d=dot(vW,L); float lit=smoothstep(-.1,.75,d); float f=max(dot(normalize(vN),normalize(-vP)),0.); vec3 c=texture2D(map,vUv).rgb; c=pow(c,vec3(1.12))*1.2;
+    void main(){ float d=dot(vW,L); float lit=smoothstep(-.1,.75,d); float f=max(dot(normalize(vN),normalize(-vP)),0.); vec3 c=texture2D(map,vUv).rgb; c=pow(c,vec3(1.4))*1.0;
     vec3 col=c*(lit*1.1+.01)*mix(.62,1.,pow(f,.5)); col+=vec3(1.,.72,.45)*pow(1.-f,3.5)*lit*.55; gl_FragColor=vec4(col,1.); }`,
   }));
   const tilt = new THREE.Group();
   tilt.rotation.set(0.16, 0, 0.14);
   tilt.add(ball);
   g.add(tilt, shell([1, 0.66, 0.38], 4, 0.55, 1.05));
-  return { obj: g, update: (s) => { ball.rotation.y = -0.35 + s * 0.09; } };
+  return { obj: g, update: (s) => { ball.rotation.y = -0.95 + s * 0.09; } };
 }
 
 function star(t, o) {
@@ -129,12 +132,12 @@ function points(n, fn, k, maxS, gain) {
 
 function backdrop(t) {
   const r = seeded(5), g = new THREE.Group();
-  const neb = new THREE.Mesh(new THREE.SphereGeometry(900, 48, 32), new THREE.MeshBasicMaterial({ map: t.nebula, side: THREE.BackSide, depthWrite: false }));
+  const neb = new THREE.Mesh(new THREE.SphereGeometry(900, 48, 32), new THREE.MeshBasicMaterial({ color: 0x9a9aaa, map: t.nebula, side: THREE.BackSide, depthWrite: false }));
   neb.renderOrder = -10;
   const st = points(6500, () => {
     const z = r() * 2 - 1, a = r() * 6.2832, q = Math.sqrt(1 - z * z), b = r() ** 6, h = r();
-    return { p: [q * Math.cos(a) * 800, z * 800, q * Math.sin(a) * 800], s: 1.5 + b * 7, c: h < 0.25 ? [1, 0.8, 0.6] : h < 0.6 ? [0.7, 0.82, 1] : [1, 1, 1] };
-  }, 800, 12, 0.95);
+    return { p: [q * Math.cos(a) * 800, z * 800, q * Math.sin(a) * 800], s: 2.4 + b * 9, c: h < 0.25 ? [1, 0.8, 0.6] : h < 0.6 ? [0.7, 0.82, 1] : [1, 1, 1] };
+  }, 800, 14, 1.7);
   st.renderOrder = -9;
   g.add(neb, st);
   g.rotation.set(0.5, 1.1, 0.3);
@@ -168,7 +171,7 @@ function milky(t) {
   const ha = Math.log(0.54) * 3.1 + Math.PI;
   here.position.set(Math.cos(ha) * 0.54, 0, -Math.sin(ha) * 0.54);
   spin.add(here);
-  return { obj: g, here, update: (s) => { spin.rotation.y = 0.6 + s * 0.05; } };
+  return { obj: g, here, update: (s, cam) => { spin.rotation.y = 0.6 + s * 0.05; const k = 0.06 + 0.94 * clamp(Math.log(cam.position.length() / 0.06) / Math.log(60)) ** 2; plane.material.color.setScalar(k); cloud.material.uniforms.gain.value = 0.9 * k; } };
 }
 
 function deep(t) {
@@ -204,13 +207,14 @@ export function createEngine(canvas, t) {
   renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
   THREE.ColorManagement.enabled = false;
   const cam = new THREE.PerspectiveCamera(35, W / H, 0.01, 2000);
+  cam.setViewOffset(W, H, 0, -40, W, H);
   const make = {
     earth: () => earth(t), jupiter: () => jupiter(t),
     sun: () => star(t, { deep: [0.85, 0.2, 0.01], mid: [1, 0.55, 0.06], hot: [1, 0.95, 0.62], cells: 0.2, gain: 1.25, bias: 0.12, glow: 1.15 }),
     betel: () => star(t, { deep: [0.36, 0.02, 0.01], mid: [0.95, 0.2, 0.05], hot: [1, 0.68, 0.28], cells: 0.75, gain: 1.35, bias: 0.38, glow: 0.95 }),
     hole: () => hole(t),
   };
-  const ratio = { jupiter: 1 / 11, sun: 1 / 10, betel: 1 / 700, hole: 1 / 200 };
+  const ratio = { jupiter: 1 / 11, sun: 1 / 10, betel: 1 / 700, hole: 1 / 242 };
   const order = ["earth", "jupiter", "sun", "betel", "hole"];
   const worlds = {};
   const world = (id) => {
@@ -221,6 +225,7 @@ export function createEngine(canvas, t) {
       const main = make[id]();
       sc.add(main.obj);
       w.bodies.push(main);
+      w.pin = main.pin;
       if (ratio[id]) {
         const pv = make[order[order.indexOf(id) - 1]](), rp = ratio[id];
         const side = id === "sun" || id === "hole" ? 1 : -1;
@@ -285,7 +290,7 @@ export function createEngine(canvas, t) {
         shoot(w, d, yaw, s);
         w.here.getWorldPosition(v);
         const m = project(v.clone());
-        return { mark: { ...m, r: 24, o: clamp((t - T) / 0.35) * clamp((dur - t) / 0.25) }, flash: Math.exp(-t * 5), shake: Math.exp(-Math.max(0, t - T * 0.5) * 5) * (t > T * 0.5 ? 1 : 0) };
+        return { mark: { ...m, r: 24, o: clamp((t - T) / 0.35) * clamp((dur - t) / 0.25) }, flash: 0.7 * Math.exp(-t * 9), shake: Math.exp(-Math.max(0, t - T * 0.5) * 5) * (t > T * 0.5 ? 1 : 0) };
       }
       if (id === "universe") {
         const T2 = Math.min(3, dur * 0.85), e2 = quart(clamp(t / T2));
@@ -298,8 +303,10 @@ export function createEngine(canvas, t) {
         return { flash: clamp((t / D - 0.6) / 0.4) ** 2, shake: (t / D) * 0.8 };
       }
       const q = 1 - (1 - clamp((t - D) / (dur - D))) ** 4;
-      shoot(world("earth"), mix(22, F, q), 0.1 * (1 - q), s);
-      return { flash: Math.exp(-(t - D) * 4.5), shake: 0 };
+      const he = world("earth");
+      shoot(he, mix(22, F, q), 0.1 * (1 - q), t - D + 2);
+      he.pin.getWorldPosition(v);
+      return { mark: { ...project(v.clone()), r: 22, o: clamp((t - D - 0.7) / 0.35) }, flash: Math.exp(-(t - D) * 4.5), shake: 0 };
     },
   };
 }
