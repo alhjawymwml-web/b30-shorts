@@ -1,0 +1,14 @@
+{
+  "status": "draft: waiting for the owner's approval; no 3D scenes built yet",
+  "title": "شنو أكو بقاع البحر؟ 🌊 #shorts",
+  "scenes": [
+    {"id": "surface", "text": "شكد غميج البحر؟", "say": "إنزل وياي لأغمج نقطة بالبحر"},
+    {"id": "light", "big": 200, "unit": "متر", "say": "بعد ميتين متر، الضوه يبدي يختفي", "source": "https://oceanservice.noaa.gov/facts/light_travel.html"},
+    {"id": "diver", "big": 332, "unit": "متر", "say": "هنا أعمق غوصة سكوبا سواها إنسان", "source": "https://neal.fun/deep-sea/", "note": "weak source: confirm with Guinness World Records before rendering"},
+    {"id": "dark", "big": 1000, "unit": "متر", "say": "وبعد ألف متر، ظلام تام", "source": "https://oceanexplorer.noaa.gov/facts/deep-ocean.html"},
+    {"id": "whale", "big": 2992, "unit": "متر", "say": "وهذا الحوت وصل تقريباً ثلاث آلاف متر", "source": "https://www.guinnessworldrecords.com/world-records/70515-deepest-dive-by-a-mammal"},
+    {"id": "titanic", "big": 3800, "unit": "متر", "say": "والتايتنك نايمة هنا", "source": "https://www.wikipedia.org/wiki/Titanic_wreck"},
+    {"id": "everest", "big": 10935, "unit": "متر", "say": "وهذا القاع. لو تحط بيه جبل إيفرست، يغرگ كله", "source": "https://www.ncei.noaa.gov/node/239"},
+    {"id": "unseen", "text": "أقل من 0.001%", "say": "وكل اللي شافه الإنسان من القاع العميق، أقل من واحد بالمية ألف", "source": "https://www.eurekalert.org/news-releases/1082535"}
+  ]
+}
