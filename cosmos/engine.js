@@ -179,7 +179,7 @@ function deep(t) {
   for (let i = 0; i < n; i++) {
     const z = -70 + r() * 145, reach = (78 - z) * 0.36 + 2;
     let x, y;
-    do { x = (r() * 2 - 1) * reach * 0.62; y = (r() * 2 - 1) * reach; } while (z > -4 && Math.hypot(x, y) < 1.7 + Math.max(0, z) * 0.05);
+    do { x = (r() * 2 - 1) * reach * 0.62; y = (r() * 2 - 1) * reach; } while (z > -4 && Math.hypot(x, y) < Math.min(1.7 + Math.max(0, z) * 0.05, reach * 0.6));
     o.position.set(x, y, z);
     o.rotation.set(r() * 6.3, r() * 6.3, r() * 6.3);
     o.scale.setScalar(0.7 + r() ** 2 * 2.3);
