@@ -1,41 +1,19 @@
-run 2 event push exit 0
+run 3 event push exit 0
 
-added 243 packages in 21s
-Bundling 6%
-Bundling 21%
-Bundling 32%
-Bundling 43%
-Bundling 52%
-Bundling 65%
-Bundling 71%
-Bundling 76%
-Bundling 81%
-Bundling 87%
-Bundling 92%
-Bundling 98%
-Bundling 100%
-Getting composition
-Rendered 0/1
-Rendered 0/1
-Rendered 1/1
-Bundling 6%
-Bundling 32%
-Bundling 37%
-Bundling 65%
-Bundling 71%
-Bundling 76%
-Bundling 81%
-Bundling 87%
-Bundling 92%
-Bundling 98%
-Bundling 100%
-Getting composition
-Rendered 0/1
-Rendered 0/1
-Rendered 1/1
-total 364
-drwxr-xr-x  2 runner runner   4096 Dec 22 02:03 .
-drwxr-xr-x 10 runner runner   4096 Dec 22 02:02 ..
--rw-r--r--  1 runner runner 100579 Dec 22 02:02 avatar.png
--rw-r--r--  1 runner runner 259192 Dec 22 02:03 banner.png
-BRAND_OK
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Warning: Asset loading is unfinished
+Warning: Asset loading is unfinished
+AVATAR_OK
+
+Blender quit
