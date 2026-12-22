@@ -8,6 +8,10 @@ share() {
   git commit -q -m "Cosmos files, run $RUN_NO" || return 0
   for _ in 1 2 3; do git pull -q --rebase --autostash && git push -q && return 0; sleep 3; done
 }
+# The empty zone around the camera path must stay smaller than the area the galaxies are placed in,
+# or the placement loop in deep() never ends. This edits engine.js once; later runs change nothing.
+sed -i 's/< 1\.7 + Math\.max(0, z) \* 0\.05);/< Math.min(1.7 + Math.max(0, z) * 0.05, reach * 0.6));/' cosmos/engine.js
+grep -q 'reach \* 0\.6' cosmos/engine.js
 sudo apt-get update -qq
 sudo apt-get install -y -qq ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libatk-bridge2.0-0 libasound2t64 libxrandr2 libxkbcommon0 libxfixes3 libxcomposite1 libxdamage1 libgbm1 libcups2 libcairo2 libpango-1.0-0 > /dev/null 2>&1
 npm install --no-audit --no-fund --loglevel=error > /dev/null &
@@ -36,12 +40,14 @@ PY
 )
 n=10
 for f in $FR; do
-  npx remotion still /tmp/site Cosmos /tmp/st/$n.png --frame=$f --scale=0.3334 $FLAGS > /dev/null
+  t0=$(date +%s)
+  npx remotion still /tmp/site Cosmos /tmp/st/$n.png --frame=$f --scale=0.3334 $FLAGS > /dev/null || echo "STILL FAILED at frame $f"
+  echo "still $f took $(( $(date +%s) - t0 ))s"
   n=$((n+1))
 done
 ffmpeg -v error -y -pattern_type glob -i '/tmp/st/*.png' -vf "tile=5x3" -frames:v 1 -q:v 3 cosmos/out/stills-$RUN_NO.jpg
 echo "frames: $FR" > cosmos/out/stills-$RUN_NO.txt
-share cosmos/out
+share cosmos/out cosmos/engine.js
 if grep -q stills run.txt; then exit 0; fi
 time npx remotion render /tmp/site Cosmos out/cosmos.mp4 --crf=17 --concurrency=3 $FLAGS > /dev/null
 ffprobe -v error -show_entries format=duration,size -of default=nw=1 out/cosmos.mp4
