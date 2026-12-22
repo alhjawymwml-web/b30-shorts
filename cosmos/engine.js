@@ -1,6 +1,6 @@
 import * as THREE from "three";
 
-const W = 1080, H = 1920, F = 7.2;
+const W = 1080, H = 1920, F = 8;
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const mix = (a, b, t) => a + (b - a) * t;
 const quart = (x) => (x < 0.5 ? 8 * x ** 4 : 1 - (-2 * x + 2) ** 4 / 2);
@@ -266,7 +266,7 @@ export function createEngine(canvas, t) {
       target.set(0, 0, 0);
       if (id === "earth") {
         const q = 1 - (1 - clamp(t / dur)) ** 3;
-        shoot(world(id), mix(4.1, F * 0.92, q), yaw, s);
+        shoot(world(id), mix(4.6, F * 0.92, q), yaw, s);
         return { flash: 0, shake: 0 };
       }
       if (order.includes(id)) {
@@ -298,7 +298,7 @@ export function createEngine(canvas, t) {
         return { flash: clamp((t / D - 0.6) / 0.4) ** 2, shake: (t / D) * 0.8 };
       }
       const q = 1 - (1 - clamp((t - D) / (dur - D))) ** 4;
-      shoot(world("earth"), mix(22, 6.2, q), 0.1 * (1 - q), s);
+      shoot(world("earth"), mix(22, F, q), 0.1 * (1 - q), s);
       return { flash: Math.exp(-(t - D) * 4.5), shake: 0 };
     },
   };

@@ -10,7 +10,7 @@ const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" };
 const Label = ({ sc, f, dur }) => {
   const last = sc.id === "home";
   const T = Math.min(1.9 * FPS, 0.62 * dur);
-  const from = sc.id === "earth" ? 6 : last ? 34 : T * 0.45;
+  const from = sc.id === "earth" ? -14 : last ? 34 : T * 0.45;
   const s = spring({ frame: f - from, fps: FPS, config: { damping: 15, stiffness: 120 } });
   const out = last ? 1 : interpolate(f, [dur - 6, dur], [1, 0], cl);
   if (f < from || (!sc.big && !sc.text)) return null;
@@ -20,7 +20,7 @@ const Label = ({ sc, f, dur }) => {
   return (
     <div style={{ position: "absolute", top: 175, left: 0, right: 0, textAlign: "center", fontFamily: FONT, color: "#fff", opacity: out * Math.min(1, s), transform: `translateY(${(1 - s) * 50}px)`, direction: "rtl", textShadow: "0 4px 40px rgba(0,0,0,.85)" }}>
       {sc.name && <div style={{ fontSize: 50, fontWeight: 500, color: "#FFD27A" }}>{sc.name}</div>}
-      <div style={{ fontSize: last ? 230 : long ? 138 : 200, fontWeight: 800, lineHeight: 1.22, letterSpacing: 0 }}>
+      <div style={{ fontSize: last ? 230 : String(n).length > 10 ? 116 : long ? 138 : 200, fontWeight: 800, lineHeight: 1.22, letterSpacing: 0 }}>
         <span dir={sc.big ? "ltr" : "rtl"}>{sc.approx ? "~" : ""}{n}{sc.plus ? "+" : ""}</span>
       </div>
       <div style={{ fontSize: 60, fontWeight: 500, lineHeight: 1.25 }}>{sc.unit}</div>
@@ -43,7 +43,7 @@ const Captions = ({ scenes }) => {
   if (!g || frame > end) return null;
   const s = spring({ frame: frame - g[0][1] + 3, fps: FPS, config: { damping: 14, stiffness: 190 } });
   return (
-    <div style={{ position: "absolute", top: 1420, left: 0, right: 0, display: "flex", justifyContent: "center", direction: "rtl", gap: 22, fontFamily: FONT, fontWeight: 800, fontSize: g.length > 3 ? 66 : 78, transform: `scale(${0.85 + 0.15 * s})`, opacity: s, textShadow: "0 0 26px rgba(0,0,0,.95), 0 4px 10px rgba(0,0,0,.9)" }}>
+    <div style={{ position: "absolute", top: 1470, left: 0, right: 0, display: "flex", justifyContent: "center", direction: "rtl", gap: 22, fontFamily: FONT, fontWeight: 800, fontSize: g.length > 3 ? 66 : 78, transform: `scale(${0.85 + 0.15 * s})`, opacity: s, textShadow: "0 0 26px rgba(0,0,0,.95), 0 4px 10px rgba(0,0,0,.9)" }}>
       {g.map(([w, a], k) => <span key={k} style={{ color: frame >= a - 1 && frame < (g[k + 1] ? g[k + 1][1] - 1 : 1e9) ? "#FFC24A" : "#fff" }}>{w}</span>)}
     </div>
   );
@@ -90,7 +90,7 @@ const Cosmos = ({ scenes }) => {
           <div style={{ position: "absolute", transform: "translateX(-50%)", whiteSpace: "nowrap", fontFamily: FONT, fontWeight: 800, fontSize: 40, color: "#FFC24A", textShadow: "0 2px 14px #000, 0 0 6px #000", direction: "rtl" }}>{sc.prev || ""}</div>
         </div>
       </div>
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,10,.55) 0%, rgba(0,0,10,0) 30%, rgba(0,0,10,0) 66%, rgba(0,0,10,.6) 100%)" }} />
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,10,.72) 0%, rgba(0,0,10,0) 34%, rgba(0,0,10,0) 66%, rgba(0,0,10,.6) 100%)" }} />
       <div ref={flash} style={{ position: "absolute", inset: 0, backgroundColor: "#FFF4E0", opacity: 0 }} />
       <Label sc={sc} f={f} dur={dur} />
       <Captions scenes={scenes} />
