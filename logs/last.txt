@@ -1,19 +1,11 @@
-run 3 event push exit 0
-
-Running kernel seems to be up-to-date.
-
-Restarting services...
-
-Service restarts being deferred:
- systemctl restart hosted-compute-agent.service
-
-No containers need to be restarted.
-
-No user sessions are running outdated binaries.
-
-No VM guests are running outdated hypervisor (qemu) binaries on this host.
-Warning: Asset loading is unfinished
-Warning: Asset loading is unfinished
-AVATAR_OK
-
-Blender quit
+run 4 event push exit 1
+seconds 32.9 starts [0, 127, 219, 319, 465, 612, 730, 829]
+[31mTimeoutError: waiting for the page to render the React component failed: timeout 183000ms exceeded[39m
+[31m    at new WaitTask (/home/runner/work/b30-shorts/b30-shorts/node_modules/@remotion/renderer/dist/browser/DOMWorld.js:146:34)[39m
+[31m    at DOMWorld.waitForFunction (/home/runner/work/b30-shorts/b30-shorts/node_modules/@remotion/renderer/dist/browser/DOMWorld.js:95:16)[39m
+[31m    at /home/runner/work/b30-shorts/b30-shorts/node_modules/@remotion/renderer/dist/seek-to-frame.js:42:54[39m
+[31m    at new Promise (<anonymous>)[39m
+[31m    at waitForReady (/home/runner/work/b30-shorts/b30-shorts/node_modules/@remotion/renderer/dist/seek-to-frame.js:41:30)[39m
+[31m    at seekToFrame (/home/runner/work/b30-shorts/b30-shorts/node_modules/@remotion/renderer/dist/seek-to-frame.js:129:36)[39m
+[31m    at innerRenderStill (/home/runner/work/b30-shorts/b30-shorts/node_modules/@remotion/renderer/dist/render-still.js:216:43)[39m
+[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
