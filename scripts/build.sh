@@ -1,5 +1,17 @@
 #!/bin/bash
 set -e
+if [ "$EVENT" = "push" ] && grep -q '^avatar3d' run.txt; then
+  sudo apt-get update -qq
+  sudo apt-get install -y -qq libxi6 libxxf86vm1 libxkbcommon0 libsm6 libgl1 libegl1 libxrender1 libxfixes3 > /dev/null
+  curl -fsSL https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz | tar xJ -C /tmp
+  mkdir -p brand
+  if ! /tmp/blender-4.2.3-linux-x64/blender -b --python-exit-code 1 -P scripts/avatar3d.py > /tmp/blender.log 2>&1; then
+    tail -n 60 /tmp/blender.log
+    exit 1
+  fi
+  tail -n 5 /tmp/blender.log
+  exit 0
+fi
 if [ "$EVENT" = "push" ] && grep -q '^brand' run.txt; then
   npm install --no-audit --no-fund --loglevel=error
   mkdir -p brand
