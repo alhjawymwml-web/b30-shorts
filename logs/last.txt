@@ -1,11 +1,25 @@
-run 4 event push exit 1
+run 5 event push exit 0
 seconds 32.9 starts [0, 127, 219, 319, 465, 612, 730, 829]
-[31mTimeoutError: waiting for the page to render the React component failed: timeout 183000ms exceeded[39m
-[31m    at new WaitTask (/home/runner/work/b30-shorts/b30-shorts/node_modules/@remotion/renderer/dist/browser/DOMWorld.js:146:34)[39m
-[31m    at DOMWorld.waitForFunction (/home/runner/work/b30-shorts/b30-shorts/node_modules/@remotion/renderer/dist/browser/DOMWorld.js:95:16)[39m
-[31m    at /home/runner/work/b30-shorts/b30-shorts/node_modules/@remotion/renderer/dist/seek-to-frame.js:42:54[39m
-[31m    at new Promise (<anonymous>)[39m
-[31m    at waitForReady (/home/runner/work/b30-shorts/b30-shorts/node_modules/@remotion/renderer/dist/seek-to-frame.js:41:30)[39m
-[31m    at seekToFrame (/home/runner/work/b30-shorts/b30-shorts/node_modules/@remotion/renderer/dist/seek-to-frame.js:129:36)[39m
-[31m    at innerRenderStill (/home/runner/work/b30-shorts/b30-shorts/node_modules/@remotion/renderer/dist/render-still.js:216:43)[39m
-[31m    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)[39m
+still 2 took 6s
+still 154 took 2s
+still 205 took 3s
+still 249 took 2s
+still 304 took 2s
+still 362 took 2s
+still 443 took 2s
+still 509 took 3s
+still 589 took 3s
+still 647 took 3s
+still 712 took 2s
+still 759 took 2s
+still 814 took 2s
+still 876 took 3s
+still 962 took 2s
+
+real	8m31.645s
+user	3m20.789s
+sys	0m1.378s
+duration=32.875000
+size=44072597
+https://github.com/alhjawymwml-web/b30-shorts/releases/tag/cosmos-test5
+COSMOS_OK
