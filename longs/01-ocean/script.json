@@ -1,0 +1,117 @@
+{
+  "status": "draft 1: the owner has not read it yet; voice not chosen; nothing rendered",
+  "title": "ماذا لو نزلت لقاع البحر بدون غواصة؟",
+  "format": "16:9, second person, Iraqi Arabic, story first and facts inside the story",
+  "scenes": [
+    {"id": "hook", "depth": 0, "visual": "surface at dusk, camera sinks under the viewer's feet", "say": [
+      "تخيل تنزل للبحر، بدون غواصة.",
+      "لا بدلة، ولا أوكسجين، ولا أحد وياك.",
+      "وتحت رجلك، تقريباً أحد عشر كيلومتر من الظلام.",
+      "بهالرحلة، راح تفقد الألوان، وبعدها الضوه، وبعدها آخر شي يربطك بالبشر.",
+      "وبالقاع، أكو شي محد متوقعه."
+    ]},
+    {"id": "rule", "depth": 0, "visual": "the viewer's hand gets a thin gold outline", "say": [
+      "بالحقيقة، جسمك ما يتحمل هالرحلة.",
+      "فراح أنطيك قدرة وحدة بس: جسمك ما ينكسر، ونفسك ما يخلص.",
+      "بس انتبه. راح تحس بكلشي.",
+      "جاهز؟ إنزل."
+    ]},
+    {"id": "m10", "depth": 10, "visual": "red colours fade to grey; lungs shown as a glowing shape that halves", "say": [
+      "عشر أمتار.",
+      "الضغط عليك صار ضعف اللي متعود عليه.",
+      "ولو جنت حابس نفسك، الهوا اللي برئتك انضغط للنص.",
+      "شوف إيدك. اللون الأحمر بدا يختفي.",
+      "لو انجرحت هنا، دمك ما تشوفه أحمر. تشوفه غامج، يميل للأخضر."
+    ]},
+    {"id": "m30", "depth": 30, "visual": "the viewer stops floating and begins to fall", "say": [
+      "ثلاثين متر.",
+      "رئتك صارت بقد ربعها.",
+      "وهنا يصير شي غريب. البحر يبطل يدفعك ليفوگ.",
+      "يبدي يسحبك.",
+      "إنت هسه ما دتسبح. إنت دتوگع."
+    ]},
+    {"id": "m253", "depth": 253, "visual": "a lone free diver on a rope, light nearly gone", "say": [
+      "ميتين وثلاثة وخمسين متر.",
+      "لهنا وصل إنسان بنفس واحد. اسمه هربرت نيتش.",
+      "نزل بالألفين واثنعش، ووصل. بس الرجعة جانت الكارثة.",
+      "دخل بغيبوبة أيام.",
+      "كل البشر اللي نزلوا بنفس واحد، وگفوا فوگاك. من هنا وجاي، إنت وحدك."
+    ]},
+    {"id": "m1000", "depth": 1000, "visual": "total black; then one blue spark, then hundreds", "say": [
+      "ألف متر.",
+      "غمض عينك. وهسه افتحها.",
+      "ماكو فرق.",
+      "ضوه الشمس ما وصل لهنا ولا مرة.",
+      "بس لحظة. شنو هذا الضوه؟",
+      "هذا مو شمس. هذا حيوان.",
+      "أغلب الكائنات هنا تصنع ضوهها بنفسها. وحدة حتى تلگي شريك، ووحدة حتى تصيد.",
+      "وإنت ما تعرف، هذا الضوه يا نوع منهم."
+    ]},
+    {"id": "m2992", "depth": 2992, "visual": "a huge shape passes behind the viewer; only the eye is lit", "say": [
+      "ثلاث آلاف متر تقريباً.",
+      "المي حواليك تحرك. شي جبير مر من وراك.",
+      "لا تخاف. هذا حوت منقاري.",
+      "يتنفس هوا مثلك، وينزل لهنا حابس نفسه حتى ياكل.",
+      "وهو آخر واحد يشبهك راح تشوفه."
+    ]},
+    {"id": "m3800", "depth": 3800, "visual": "rusted bow comes out of the dark (reuse the ocean engine)", "say": [
+      "ثلاث آلاف وثمنمية متر.",
+      "رجلك لمست شي. حديد.",
+      "ترفع راسك، وتشوف مقدمة سفينة. بارتفاع بناية.",
+      "هاي التايتنك.",
+      "من سنة ألف وتسعمية واثنعش، وهي نايمة بهالظلام.",
+      "وإنت بعدك، ما وصلت حتى لنص الطريق."
+    ]},
+    {"id": "m6000", "depth": 6000, "visual": "flat plain ends at a cliff edge; white flakes fall slowly", "say": [
+      "ستة آلاف متر.",
+      "أكو ثلج دينزل عليك. بس هذا مو ثلج.",
+      "هاي بقايا كل شي مات فوگاك. تنزل أسابيع لحد ما توصل.",
+      "والكائنات هنا عايشة عليها.",
+      "گدامك حافة. وبعدها فراغ.",
+      "هذا الخندق. وإنت لازم تنط."
+    ]},
+    {"id": "m8336", "depth": 8336, "visual": "a small pale fish, soft light, calm music", "say": [
+      "ثمن آلاف وثلثمية متر.",
+      "سمچة صغيرة، لونها فاتح، وجسمها رخو مثل الجلي.",
+      "هاي أعمق سمچة صورها الإنسان لحد اليوم.",
+      "الضغط هنا يسحگ غواصة عادية. وهي تسبح بهدوء.",
+      "لأن سرها مو بالقوة. سرها إنها ما تقاوم."
+    ]},
+    {"id": "bottom", "depth": 10935, "visual": "feet touch the floor, silt cloud rises in slow motion, silence", "say": [
+      "عشر آلاف وتسعمية وخمسة وثلاثين متر.",
+      "وگفت. هذا القاع.",
+      "الضغط عليك أكثر من ألف مرة من اللي فوگ.",
+      "لو تحط جبل إيفرست هنا، يغرگ كله، ويبقى فوگاه مي.",
+      "بسنة ألف وتسعمية وستين، نزلوا اثنين لهنا بكرة حديد. الطريق أخذ منهم خمس ساعات تقريباً.",
+      "وبنص الطريق، سمعوا صوت انفجار. شباك المدخل انشگ.",
+      "وكملوا."
+    ]},
+    {"id": "twist", "depth": 10935, "visual": "the light turns and finds a plastic bag on the silt", "say": [
+      "تتلفت حواليك. تدور على وحش، على كنز، على أي شي.",
+      "وتلگي شي أبيض، دفنه الطين.",
+      "تقرب. تمد إيدك.",
+      "وتطلع كيس نايلون.",
+      "بأغمج مكان بالكرة الأرضية، اللي ما وصلوله إلا قلة من البشر، زبالتنا وصلت گبلنا."
+    ]},
+    {"id": "end", "depth": 0, "visual": "fast rise through all the zones, burst through the surface, sunrise", "say": [
+      "ترجع ليفوگ. الظلام يصير أزرگ، والأزرگ يصير ضوه.",
+      "وتطلع راسك، وتاخذ أول نفس.",
+      "كل اللي شافه الإنسان بعينه من القاع العميق، أقل من واحد بالمية ألف.",
+      "يعني الرحلة اللي سويتها هسه، بعدها ما بدت.",
+      "السؤال إلك: لو ننطيك غواصة حقيقية باچر، تنزل؟ لو تخاف؟"
+    ]}
+  ],
+  "sources": {
+    "m10, m30": "University of Western Australia, Problems with pressure: 10 m = 2 atm and 50% air volume, 30 m = 4 atm and 25%",
+    "m253": "Guinness World Records 673884: 253 m, Herbert Nitsch, 6 June 2012. Coma: Yahoo Sports article on the deepest free dive",
+    "m2992, m3800, bottom depth, share seen": "see ocean/script.json",
+    "bottom": "Descent 4 h 48 min: livescience.com/29534. Cracked entrance-tube window: history.navy.mil H-041-6 (it says temperature, not pressure, was the cause). Pressure about 1,071 atm: Wikipedia, Mariana Trench"
+  },
+  "check_before_rendering": [
+    "8336 m snailfish record: written from memory, needs a source",
+    "share of animals that make light at depth: written from memory (MBARI study), needs a source",
+    "plastic bag in the Mariana Trench: written from memory, needs a source and the exact depth",
+    "marine snow takes weeks to sink: written from memory, needs a source",
+    "red light and blood colour at 10 m, and the depth where a diver starts to sink: need a source"
+  ]
+}
