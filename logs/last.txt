@@ -1,41 +1,41 @@
-run 7 event push exit 0
+run 8 event push exit 0
 patch ok
 clouds P (1024, 512) alpha (0, 255)
 seconds 32.9 starts [0, 127, 219, 319, 465, 612, 730, 829]
-still 0 took 3s
+still 0 took 4s
 still 154 took 2s
 still 205 took 2s
 still 249 took 2s
-still 304 took 1s
-still 362 took 1s
+still 304 took 2s
+still 362 took 3s
 still 443 took 2s
 still 509 took 2s
-still 589 took 2s
-still 647 took 1s
-still 712 took 1s
+still 589 took 3s
+still 647 took 2s
+still 712 took 2s
 still 759 took 2s
-still 814 took 1s
+still 814 took 3s
 still 876 took 2s
-still 962 took 1s
+still 962 took 2s
 
-real	4m49.500s
-user	1m49.589s
-sys	0m1.139s
+real	7m47.121s
+user	3m5.555s
+sys	0m1.312s
 duration=32.875000
-size=42699919
-https://github.com/alhjawymwml-web/b30-shorts/releases/tag/cosmos-test7
+size=43438701
+https://github.com/alhjawymwml-web/b30-shorts/releases/tag/cosmos-test8
 COSMOS_OK
   Integrated loudness:
     I:         -14.1 LUFS
     Threshold: -24.2 LUFS
 
   Loudness range:
-    LRA:         1.5 LU
+    LRA:         1.4 LU
     Threshold: -34.1 LUFS
     LRA low:   -14.7 LUFS
-    LRA high:  -13.2 LUFS
+    LRA high:  -13.3 LUFS
 
   True peak:
     Peak:       -2.9 dBFS
-[out#0/null @ 0x55ca257b0440] video:0KiB audio:6164KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:00:32.87 bitrate=N/A speed= 515x elapsed=0:00:00.06    
+[out#0/null @ 0x55e1dfa7adc0] video:0KiB audio:6164KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:32.87 bitrate=N/A speed= 245x elapsed=0:00:00.13    
