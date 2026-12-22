@@ -1,5 +1,14 @@
 #!/bin/bash
 set -e
+if [ "$EVENT" = "push" ] && grep -q '^brand' run.txt; then
+  npm install --no-audit --no-fund --loglevel=error
+  mkdir -p brand
+  npx remotion still src/brand.jsx Avatar brand/avatar.png --log=warn
+  npx remotion still src/brand.jsx Banner brand/banner.png --log=warn
+  ls -la brand
+  echo BRAND_OK
+  exit 0
+fi
 sudo apt-get update -qq
 sudo apt-get install -y -qq ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libatk-bridge2.0-0 libasound2t64 libxrandr2 libxkbcommon0 libxfixes3 libxcomposite1 libxdamage1 libgbm1 libcups2 libcairo2 libpango-1.0-0 > /dev/null
 python3 -m venv .venv
@@ -8,7 +17,7 @@ python3 -m venv .venv
 source env.sh
 if [ "$SKIP" = "1" ]; then exit 0; fi
 npm install --no-audit --no-fund --loglevel=error
-npx remotion render src/index.jsx Short out/video.mp4 --props=props.json --crf=18 --log=warn
+npx remotion render src/index.jsx Short out/video.mp4 --props=props.json --crf=18 --log=warn > /dev/null
 ffprobe -v error -show_entries format=duration,size -of default=nw=1 out/video.mp4
 ffmpeg -v error -y -i out/video.mp4 -vf "fps=2/3,scale=270:-1,tile=6x4" -frames:v 1 preview.jpg
 if [ "$EVENT" = "push" ]; then
