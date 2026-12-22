@@ -29,7 +29,7 @@ const Captions = ({ scenes }) => {
   const sc = [...scenes].reverse().find((x) => x.words.length && frame >= x.words[0][1] - 3);
   if (!sc) return null;
   const groups = [];
-  for (let k = 0; k < sc.words.length; k += 3) groups.push(sc.words.slice(k, k + 3));
+  for (let k = 0; k < sc.words.length;) { const n = k === 0 && sc.first ? sc.first : 3; groups.push(sc.words.slice(k, k + n)); k += n; }
   if (groups.length > 1 && groups[groups.length - 1].length === 1) {
     const x = groups.pop();
     groups[groups.length - 1] = groups[groups.length - 1].concat(x);

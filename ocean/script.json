@@ -7,8 +7,8 @@
     {"id": "diver", "big": 332, "unit": "متر", "say": "هنا وصل الغواص المصري أحمد جبر، أعمق غوصة سكوبا بالعالم", "source": "https://guinnessworldrecords.com/news/announcement/deepest-scuba-dive", "note": "332.35 m, 2014; Guinness reviewed doubts from 2020 and kept the record"},
     {"id": "dark", "big": 1000, "unit": "متر", "say": "وبعد ألف متر، ظلام تام", "source": "https://oceanexplorer.noaa.gov/facts/deep-ocean.html"},
     {"id": "whale", "big": 2992, "unit": "متر", "say": "وهذا الحوت وصل تقريباً ثلاث آلاف متر", "source": "https://www.guinnessworldrecords.com/world-records/70515-deepest-dive-by-a-mammal"},
-    {"id": "titanic", "big": 3800, "unit": "متر", "say": "والتايتنك نايمة هنا", "source": "https://www.cbsnews.com/news/titanic-sub-debris-near-titan-ocean-depth-pressure-of-deep-sea"},
-    {"id": "everest", "big": 10935, "unit": "متر", "say": "وهذا القاع. لو تحط بيه جبل إيفرست، يغرگ كله", "source": "https://oceanexplorer.noaa.gov/?p=1795"},
+    {"id": "titanic", "big": 3800, "unit": "متر", "say": "والتايتنك نايمة هنا، من سنة ألف وتسعمية واثنعش", "source": "https://www.cbsnews.com/news/titanic-sub-debris-near-titan-ocean-depth-pressure-of-deep-sea"},
+    {"id": "everest", "first": 2, "big": 10935, "unit": "متر", "say": "وهذا القاع. لو تحط بيه جبل إيفرست، يغرگ كله", "source": "https://oceanexplorer.noaa.gov/?p=1795"},
     {"id": "unseen", "text": "أقل من 0.001%", "say": "وكل اللي شافه الإنسان من القاع العميق، أقل من واحد بالمية ألف", "source": "https://www.eurekalert.org/news-releases/1082535"}
   ]
 }

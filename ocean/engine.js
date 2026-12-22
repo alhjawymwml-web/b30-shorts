@@ -184,7 +184,7 @@ function diver() {
     return { hip, knee, s };
   });
   g.rotation.set(0, 0.42, -0.6);
-  g.position.set(-0.25, -0.2, 0);
+  g.position.set(-0.05, -0.2, 0);
   root.add(g);
   const rope = std(0xf2efe6, 0.8);
   put(root, new THREE.CylinderGeometry(0.014, 0.014, 30, 8), rope, 1.32, 0, -0.6);
@@ -236,9 +236,9 @@ function jellies() {
 function whale() {
   const g = new THREE.Group(), u = { value: 0 };
   const swim = (m) => { m.onBeforeCompile = (sh) => { sh.uniforms.sw = u; sh.vertexShader = `uniform float sw;\n${sh.vertexShader}`.replace("#include <begin_vertex>", "#include <begin_vertex>\n float q=clamp((1.55-position.x)/3.1,0.,1.); transformed.y+=sin(sw*2.3-q*3.2)*.2*q*q;"); }; return m; };
-  const prof = [[0, 0.012], [0.03, 0.06], [0.07, 0.1], [0.12, 0.19], [0.2, 0.27], [0.36, 0.35], [0.52, 0.34], [0.68, 0.24], [0.82, 0.125], [0.92, 0.07], [1, 0.03]];
-  const rad = (q) => { for (let i = 1; i < prof.length; i++) if (q <= prof[i][0]) return mix(prof[i - 1][1], prof[i][1], smooth((q - prof[i - 1][0]) / (prof[i][0] - prof[i - 1][0]))); return 0.03; };
-  const body = grid(240, 72, (a, b) => { const t = b * 6.2832, w = rad(a); return [1.55 - a * 3.1, Math.cos(t) * w * 1.02 - (a < 0.12 ? (0.12 - a) * 0.5 : 0), Math.sin(t) * w * 0.9]; });
+  const prof = [[0, 0.01], [0.015, 0.055], [0.05, 0.095], [0.1, 0.155], [0.18, 0.245], [0.34, 0.335], [0.52, 0.325], [0.68, 0.235], [0.82, 0.125], [0.92, 0.065], [1, 0.03]];
+  const rad = (q) => { for (let i = 1; i < prof.length; i++) if (q <= prof[i][0]) { const a = prof[i - 1], b = prof[i], z = prof[Math.max(0, i - 2)], y = prof[Math.min(prof.length - 1, i + 1)], h = b[0] - a[0], t = (q - a[0]) / h; const ma = ((b[1] - z[1]) / (b[0] - z[0] || 1)) * h, mb = ((y[1] - a[1]) / (y[0] - a[0] || 1)) * h; return Math.max(0.005, (2 * t ** 3 - 3 * t * t + 1) * a[1] + (t ** 3 - 2 * t * t + t) * ma + (3 * t * t - 2 * t ** 3) * b[1] + (t ** 3 - t * t) * mb); } return 0.03; };
+  const body = grid(240, 72, (a, b) => { const t = b * 6.2832, w = rad(a); return [1.55 - a * 3.1, Math.cos(t) * w * 1.02 - (a < 0.16 ? (0.16 - a) * 0.3 : 0), Math.sin(t) * w * 0.9]; });
   paint(body, (x, y, z, a) => {
     const c = C(0x6f6a68).lerp(C(0x8a7362), fbm(x * 3, y * 4, z * 4)).lerp(C(0xe2d6c4), smooth((0.3 - a) / 0.22) * 0.85);
     const scratch = Math.abs(vn(x * 5 + y * 13, y * 7 - x * 4, z * 5) - 0.5) < 0.014 || Math.abs(vn(x * 6 - y * 11 + 40, y * 6 + x * 5, z * 5) - 0.5) < 0.012;
@@ -253,8 +253,7 @@ function whale() {
   put(g, flat([[-0.3, 0.24], [-0.62, 0.47], [-0.6, 0.2]], 0.03), skin, 0, 0, -0.015);
   for (const s of [-1, 1]) {
     const f = flat([[0.75, 0], [0.6, 0.34], [0.46, 0.36], [0.52, 0]], 0.02);
-    f.rotateX(s * 0.95 + Math.PI / 2 * (s > 0 ? 0 : 0));
-    f.scale(1, -Math.abs(1), 1);
+    f.rotateX(s * (Math.PI - 0.95));
     f.translate(0, -0.14, s * 0.26);
     put(g, f, skin);
     put(g, new THREE.SphereGeometry(0.026, 16, 12), swim(std(0x050505, 0.1)), 1.06, 0.0, s * 0.205);
@@ -263,7 +262,7 @@ function whale() {
 }
 
 const floor = (y, tone, seed) => {
-  const g = grid(130, 130, (a, b) => { const x = (a - 0.5) * 16, z = (0.5 - b) * 16 - 2; return [x, y + (fbm(x * 0.8 + seed, 3, z * 0.8, 5) - 0.5) * 0.55 + (fbm(x * 5, 9, z * 5, 3) - 0.5) * 0.07, z]; });
+  const g = grid(190, 190, (a, b) => { const x = (a - 0.5) * 22, z = (0.5 - b) * 22 - 2; return [x, y + (fbm(x * 0.8 + seed, 3, z * 0.8, 5) - 0.5) * 0.55 + (fbm(x * 5, 9, z * 5, 3) - 0.5) * 0.07, z]; });
   paint(g, (x, yy, z) => C(tone).multiplyScalar(0.55 + 0.9 * fbm(x * 2.5, 1, z * 2.5)));
   return new THREE.Mesh(g, std(0xffffff, 0.95, 0, { vertexColors: true, side: THREE.DoubleSide }));
 };
@@ -318,6 +317,7 @@ function everest() {
   let top = 0, tx = 0, tz = 0;
   for (let i = 0; i <= 240; i++) for (let j = 0; j <= 240; j++) { const x = (i / 240 - 0.5) * 7, z = (0.5 - j / 240) * 7, h = raw(x, z); if (h > top) { top = h; tx = x; tz = z; } }
   const peak = 8.849 * KM;
+  root.add(floor(BASE + 0.02, 0x6f675b, 11));
   const m = grid(240, 240, (a, b) => { const x = (a - 0.5) * 7, z = (0.5 - b) * 7; return [x - tx, (raw(x, z) / top) * peak, z - tz]; });
   paint(m, (x, y, z, a, b, ny) => {
     const k = y / peak, n = fbm(x * 6, y * 6, z * 6);
@@ -332,21 +332,21 @@ function everest() {
 }
 
 function dots() {
-  const nx = 250, ny = 400, dx = 3.72 / nx, dy = 6.6 / ny, r = seeded(8), p = new Float32Array(nx * ny * 3), t = new Float32Array(nx * ny);
+  const px = (20 * Math.tan((17.5 * Math.PI) / 180)) / 1920, nx = 216, ny = 480, dx = 5 * px, dy = 4 * px, r = seeded(8), p = new Float32Array(nx * ny * 3), t = new Float32Array(nx * ny);
   for (let i = 0, q = 0; i < nx; i++) for (let j = 0; j < ny; j++, q++) { p.set([(i - nx / 2) * dx, (j - ny / 2) * dy, 0], q * 3); t[q] = i === nx / 2 && j === ny / 2 ? 0 : 0.35 + r() * 0.65; }
   const g = new THREE.BufferGeometry();
   g.setAttribute("position", new THREE.BufferAttribute(p, 3));
   g.setAttribute("t", new THREE.BufferAttribute(t, 1));
   const u = { z: { value: 1 }, o: { value: 1 } };
-  const F = (c) => `varying float a; uniform float o; void main(){ vec2 q=gl_PointCoord-.5; ${c} }`;
+  const F = (c) => `varying float a; uniform float o,z; void main(){ vec2 q=gl_PointCoord-.5; ${c} }`;
   const root = new THREE.Group();
   const all = new THREE.Points(g, new THREE.ShaderMaterial({ uniforms: u, transparent: true, depthTest: false, depthWrite: false,
-    vertexShader: "attribute float t; varying float a; uniform float z; void main(){ a=t; gl_PointSize=clamp(2.5*z,2.,46.); gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }",
-    fragmentShader: F("float k=smoothstep(.5,.36,length(q)); if(a<.01||k<=0.)discard; gl_FragColor=vec4(vec3(.09,.36,.62)*a,k*o);") }));
+    vertexShader: "attribute float t; varying float a; uniform float z; void main(){ a=t; gl_PointSize=clamp(2.4*z,3.,46.); gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }",
+    fragmentShader: F("float k=smoothstep(.5,.36,length(q)); if(a<.01||k<=0.)discard; gl_FragColor=vec4(vec3(.09,.4,.72)*a*mix(1.75,1.,clamp((z-1.)/5.,0.,1.)),k*o);") }));
   const og = new THREE.BufferGeometry();
   og.setAttribute("position", new THREE.BufferAttribute(new Float32Array(3), 3));
   const one = new THREE.Points(og, new THREE.ShaderMaterial({ uniforms: u, transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending,
-    vertexShader: "varying float a; uniform float z; void main(){ a=1.; gl_PointSize=clamp(46.*z,64.,240.); gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }",
+    vertexShader: "varying float a; uniform float z; void main(){ a=1.; gl_PointSize=clamp(46.*z,120.,240.); gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }",
     fragmentShader: F("float r=length(q); if(r>.5)discard; gl_FragColor=vec4((vec3(1.,.78,.3)*exp(-r*11.)*1.3+vec3(1.,.95,.8)*smoothstep(.09,.05,r))*smoothstep(.5,.3,r)*o,1.);") }));
   all.frustumCulled = one.frustumCulled = false;
   all.renderOrder = 20;
@@ -414,7 +414,7 @@ export function createEngine(canvas) {
         const g = get(id);
         g.obj.visible = true;
         g.obj.position.set(0, enter + leave, 0);
-        if (id === "whale") { g.obj.position.x = mix(0.5, -0.12, smooth(t / dur)); g.obj.position.y -= 0.2; g.obj.rotation.set(0.12, -0.5 + 0.18 * (t / dur), -0.12); }
+        if (id === "whale") { g.obj.scale.setScalar(0.9); g.obj.position.x = mix(0.42, 0.08, smooth(t / dur)); g.obj.position.y -= 0.2; g.obj.rotation.set(0.12, -0.5 + 0.18 * (t / dur), -0.12); }
         if (id === "titanic") g.obj.rotation.y = mix(-0.12, 0.12, t / dur);
         g.update(s);
       }
@@ -422,9 +422,10 @@ export function createEngine(canvas) {
         const g = get("everest"), T = dur * 0.3, k = smooth((t - T) / 1.15);
         g.obj.visible = true;
         g.obj.position.y = enter;
-        g.g.scale.set(1, mix(0.05, 1, k), 1);
+        g.g.scale.set(1, Math.max(k, 0.001), 1);
+        g.g.visible = t > T;
         g.g.rotation.y = 0.35 + t * 0.06;
-        g.surf.material.opacity = 0.2 * k;
+        g.surf.material.opacity = 0.09 * k;
         g.line.material.opacity = 0.95 * k;
         look = blend(look, COLUMN, k);
         p.k = mix(p.k, 0.07, k);
@@ -440,10 +441,13 @@ export function createEngine(canvas) {
         const g = get("unseen"), k = smooth(t / (dur * 0.62)), z = Math.exp(mix(Math.log(38), 0, k));
         g.obj.visible = true;
         g.obj.scale.setScalar(z);
-        g.obj.position.set(0, -0.1, 0);
+        g.obj.position.set(0, 0, 0);
+        cam.position.set(0, 0, 10);
+        cam.lookAt(0, 0, 0);
+        cam.updateMatrixWorld();
         g.u.z.value = z;
         g.u.o.value = clamp(t / 0.35);
-        marks.push({ ...project(new THREE.Vector3(0, -0.1, 0)), text: "اللي شفناه", o: clamp((t - dur * 0.5) / 0.35), dy: 44 });
+        marks.push({ ...project(new THREE.Vector3(0, 0, 0)), text: "اللي شفناه", o: clamp((t - dur * 0.5) / 0.35), dy: 44 });
       }
       const sr = (c) => c.map((x) => x);
       bg.u.s.value = s;
