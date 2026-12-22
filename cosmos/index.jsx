@@ -20,7 +20,7 @@ const Label = ({ sc, f, dur }) => {
   return (
     <div style={{ position: "absolute", top: 175, left: 0, right: 0, textAlign: "center", fontFamily: FONT, color: "#fff", opacity: out * Math.min(1, s), transform: `translateY(${(1 - s) * 50}px)`, direction: "rtl", textShadow: "0 4px 40px rgba(0,0,0,.85)" }}>
       {sc.name && <div style={{ fontSize: 50, fontWeight: 500, color: "#FFD27A" }}>{sc.name}</div>}
-      <div style={{ fontSize: last ? 230 : String(n).length > 10 ? 116 : String(n).length > 10 ? 116 : long ? 138 : 200, fontWeight: 800, lineHeight: 1.22, letterSpacing: 0 }}>
+      <div style={{ fontSize: last ? 230 : String(n).length > 10 ? 116 : String(n).length > 10 ? 116 : String(n).length > 10 ? 116 : long ? 138 : 200, fontWeight: 800, lineHeight: 1.22, letterSpacing: 0 }}>
         <span dir={sc.big ? "ltr" : "rtl"}>{sc.approx ? "~" : ""}{n}{sc.plus ? "+" : ""}</span>
       </div>
       <div style={{ fontSize: 60, fontWeight: 500, lineHeight: 1.25 }}>{sc.unit}</div>
@@ -87,7 +87,7 @@ const Cosmos = ({ scenes }) => {
         <canvas ref={canvas} width={1080} height={1920} style={{ width: 1080, height: 1920, display: "block" }} />
         <div ref={mark} style={{ position: "absolute", width: 0, height: 0, opacity: 0 }}>
           <div style={{ position: "absolute", transform: "translate(-50%,-50%)", border: "4px solid #FFC24A", borderRadius: "50%", boxShadow: "0 0 18px rgba(255,194,74,.7)" }} />
-          <div style={{ position: "absolute", transform: "translateX(-50%)", whiteSpace: "nowrap", fontFamily: FONT, fontWeight: 800, fontSize: 40, color: "#FFC24A", textShadow: "0 2px 14px #000, 0 0 6px #000", direction: "rtl" }}>{sc.prev || ""}</div>
+          <div style={{ position: "absolute", transform: "translateX(-50%)", whiteSpace: "nowrap", fontFamily: FONT, fontWeight: 800, fontSize: 40, lineHeight: 1.3, padding: "2px 20px 6px", borderRadius: 26, background: "rgba(2,3,14,.78)", color: "#FFC24A", textShadow: "0 2px 14px #000, 0 0 6px #000", direction: "rtl" }}>{sc.prev || ""}</div>
         </div>
       </div>
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,10,.72) 0%, rgba(0,0,10,0) 34%, rgba(0,0,10,0) 66%, rgba(0,0,10,.6) 100%)" }} />

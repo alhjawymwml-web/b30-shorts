@@ -171,7 +171,7 @@ function milky(t) {
   const ha = Math.log(0.54) * 3.1 + Math.PI;
   here.position.set(Math.cos(ha) * 0.54, 0, -Math.sin(ha) * 0.54);
   spin.add(here);
-  return { obj: g, here, update: (s, cam) => { spin.rotation.y = 0.6 + s * 0.05; const k = 0.06 + 0.94 * clamp(Math.log(cam.position.length() / 0.06) / Math.log(60)) ** 2; plane.material.color.setScalar(k); cloud.material.uniforms.gain.value = 0.9 * k; } };
+  return { obj: g, here, update: (s, cam) => { spin.rotation.y = 0.6 + s * 0.05; const k = 0.14 + 0.86 * clamp(Math.log(cam.position.length() / 0.06) / Math.log(60)) ** 2; plane.material.color.setScalar(k); cloud.material.uniforms.gain.value = 0.9 * k; } };
 }
 
 function deep(t) {
@@ -286,7 +286,7 @@ export function createEngine(canvas, t) {
       }
       if (id === "galaxy") {
         const w = world(id);
-        const d = t < T ? Math.exp(mix(Math.log(0.03), Math.log(3.9), e)) : 3.9 * (1 - 0.06 * post);
+        const d = t < T ? Math.exp(mix(Math.log(0.4), Math.log(3.9), e)) : 3.9 * (1 - 0.06 * post);
         shoot(w, d, yaw, s);
         w.here.getWorldPosition(v);
         const m = project(v.clone());
