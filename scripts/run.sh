@@ -1,5 +1,10 @@
 #!/bin/bash
-bash scripts/build.sh > build.log 2>&1
+MODE=$(head -n 1 run.txt | cut -d' ' -f1)
+if [ "$EVENT" = "push" ] && [ -f "scripts/modes/$MODE.sh" ]; then
+  bash "scripts/modes/$MODE.sh" > build.log 2>&1
+else
+  bash scripts/build.sh > build.log 2>&1
+fi
 code=$?
 cat build.log
 mkdir -p logs
