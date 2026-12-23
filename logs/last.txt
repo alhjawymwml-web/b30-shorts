@@ -1,14 +1,4 @@
-run 11 event push exit 0
-voice 1 ar-IQ-BasselNeural seconds 23.2
-voice 2 ar-IQ-BasselNeural seconds 21.8
-voice 3 ar-SA-HamedNeural seconds 24.7
-retry en-US-AndrewMultilingualNeural 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-retry en-US-AndrewMultilingualNeural 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-retry en-US-AndrewMultilingualNeural 0 The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
-voice 4 en-US-AndrewMultilingualNeural seconds 25.7
-voice 5 en-US-BrianMultilingualNeural seconds 26.1
-voice 6 ar-IQ-RanaNeural seconds 25.9
-duration=147.853515
-size=26668308
-https://github.com/alhjawymwml-web/b30-shorts/releases/tag/voices-test11
-VOICES_OK
+run 12 event schedule exit 0
+https://github.com/alhjawymwml-web/b30-shorts/releases/tag/post-ocean-test10
+left in queue: 0
+POSTED ocean-test10
