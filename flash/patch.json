@@ -1,3 +1,5 @@
 [
-["flash/index.jsx", "sc.big.toLocaleString(\"en-US\").length : 0;", "`${sc.pre || \"\"}${sc.big.toLocaleString(\"en-US\")}${sc.suf || \"\"}`.length : 0;"]
+["flash/prepare.py", "\nSTYLES = [", "\nfrom voice import voiceover\n\nSTYLES = ["],
+["flash/prepare.py", "    clips, scenes, t = [], [], 0.06\n", "    clips, scenes, t = [], [], 0.06\n    spoken = voiceover(e, decode, SR)\n"],
+["flash/prepare.py", "        mp3 = f\"/tmp/flash/{e['id']}-{i}.mp3\"\n        words = await speak(sc[\"say\"], mp3)\n        a, cut = trim(decode(mp3))\n", "        words, part = spoken[i]\n        a, cut = trim(part)\n"]
 ]
