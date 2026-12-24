@@ -1,6 +1,8 @@
-run 29 event push exit 0
+run 30 event push exit 0
 /tmp/v/1: RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 24000 Hz
-voice 1 29.660000s
+voice 1 18.580000s
+/tmp/v/2: RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 24000 Hz
+voice 2 17.760000s
 /tmp/v/3: RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 24000 Hz
-voice 3 36.590000s
-SAVED voices-29
+voice 3 19.400000s
+SAVED voices-30
