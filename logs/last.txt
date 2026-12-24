@@ -1,9 +1,7 @@
-run 36 event push exit 0
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-icons ok 146
-heard 02 (hint): 0.21 | إحنا بعدنا ما عبرنا قشرتها
-heard 02 (no hint): 0.92 | لو تحفر جوة رجلك ومتوغف شوكت تموت؟ أعمق حفر حفرها الإنسان وصلت ١٢ كيلو بس والصخورة هناك حرارتها ١٠٠ درجة مثل الفرن ومركز الأرض يبعد ستلاف كيلو وحرارتة قريبة من صدح الشمس يعني لو الأرض تفاحة إحنا بعدنا معبور نجشرتها
-voice 02: 19.7s match 0.92 (no hint)
-episode 02: 18.9s, 5 scenes
-done 02 in 62s, 18.944000s,  I: -14.9 LUFS
-FLASH_OK first 02 run 36
+run 38 event push exit 0
+flash-02-36 18.944000s
+flash-05-33 16.576000s
+flash-06-33 21.312000s
+flash-07-33 18.240000s
+flash-08-33 16.683000s
+SHEET check-38.jpg
