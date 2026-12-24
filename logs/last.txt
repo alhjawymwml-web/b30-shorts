@@ -1,2 +1,9 @@
-run 14 event push exit 0
-QUEUE_EMPTY: nothing to post
+run 13 event push exit 0
+icons ok 60
+episode 01: 20.2s, 5 scenes
+episode 02: 19.5s, 5 scenes
+episode 03: 22.4s, 6 scenes
+done 01 in 101s, 20.181000s,  I: -14.3 LUFS
+done 02 in 42s, 19.520000s,  I: -14.6 LUFS
+done 03 in 106s, 22.379000s,  I: -14.4 LUFS
+FLASH_OK first 01 run 13
