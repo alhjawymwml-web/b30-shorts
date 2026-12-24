@@ -1,11 +1,6 @@
-run 28 event push exit 0
-flash-13-22 18.368000s
-flash-14-22 19.584000s
-flash-19-21 21.269000s
-flash-20-21 22.784000s
-flash-21-21 21.845000s
-flash-25-23 16.405000s
-flash-26-23 16.341000s
-flash-27-23 17.835000s
-flash-28-23 17.920000s
-SHEET check-28.jpg
+run 29 event push exit 0
+/tmp/v/1: RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 24000 Hz
+voice 1 29.660000s
+/tmp/v/3: RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 24000 Hz
+voice 3 36.590000s
+SAVED voices-29
