@@ -1,22 +1,9 @@
-run 23 event push exit 0
-icons ok 146
-episode 25: 16.4s, 5 scenes
-episode 26: 16.3s, 5 scenes
-episode 27: 17.8s, 5 scenes
-episode 28: 17.9s, 6 scenes
-done 25 in 77s, 16.405000s,  I: -14.5 LUFS
-done 26 in 96s, 16.341000s,  I: -14.5 LUFS
-done 27 in 97s, 17.835000s,  I: -14.6 LUFS
-done 28 in 110s, 17.920000s,  I: -14.4 LUFS
-munmap_chunk(): invalid pointer
-scripts/modes/flash.sh: line 28:  6359 Aborted                    (core dumped) ffmpeg -v error -y $(for id in $(cat /tmp/flash/ids);
-do
-    echo -n "-i flash/out/$id.jpg ";
-done) -filter_complex "$(n=0; for id in $(cat /tmp/flash/ids);
-do
-    echo -n "[$n:v]scale=1800:533[v$n];"; n=$((n+1));
-done; k=0; while [ $k -lt $n ]; do
-    echo -n "[v$k]"; k=$((k+1));
-done; [ $n -gt 1 ] && echo -n "vstack=inputs=$n" || echo -n "null")" -frames:v 1 -q:v 4 flash/out/sheet-$RUN_NO.jpg
-no sheet
-FLASH_OK first 25 run 23
+run 27 event push exit 0
+flash-04-25 21.568000s
+flash-06-22 24.640000s
+flash-07-22 20.075000s
+flash-12-22 22.080000s
+flash-16-21 20.779000s
+flash-17-21 15.573000s
+flash-18-21 21.803000s
+SHEET check-27.jpg
