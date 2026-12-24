@@ -40,4 +40,7 @@ print(q.get('status') or p.get('status'), q.get('platformPostUrl') or '')")
   echo "POST_OK $R"
 elif [[ "$CODE" == 4* ]]; then
   gh release edit "$TAG" --notes "Not posted. HTTP $CODE" > /dev/null
-  head -c 600 /t
+  head -c 600 /tmp/post/res.json; exit 1
+else
+  echo "UNSURE: check Zernio before trying again"; exit 1
+fi
