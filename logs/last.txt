@@ -1,8 +1,9 @@
-run 24 event push exit 0
-flash-01-17 20.181000s
-flash-02-17 19.520000s
-flash-03-17 22.379000s
-flash-04-17 21.568000s
-flash-05-17 19.136000s
-flash-08-18 18.603000s
-SHEET check-24.jpg
+run 26 event push exit 0
+flash-09-18 21.952000s
+flash-10-18 17.813000s
+flash-11-18 18.005000s
+flash-15-21 19.840000s
+flash-22-20 27.008000s
+flash-23-20 20.501000s
+flash-24-20 20.608000s
+SHEET check-26.jpg
