@@ -125,7 +125,7 @@ const Head = ({ sc, f, first, p }) => {
   if (!sc.t && sc.big === undefined) return null;
   const s = sp(f, from, 11), v = ease(lerp(f, from + 2, from + 26, 0, 1));
   const num = sc.big !== undefined ? (sc.big * v).toLocaleString("en-US", { useGrouping: ![1750, 2560, 1883, 2007].includes(sc.big), maximumFractionDigits: sc.dec || 0, minimumFractionDigits: sc.dec || 0 }) : "";
-  const len = (sc.t || "").length, nl = sc.big !== undefined ? sc.big.toLocaleString("en-US").length : 0;
+  const len = (sc.t || "").length, nl = sc.big !== undefined ? `${sc.pre || ""}${sc.big.toLocaleString("en-US")}${sc.suf || ""}`.length : 0;
   return (
     <div style={{ position: "absolute", top: 180, left: 60, right: 60, textAlign: "center", direction: "rtl", fontFamily: FONT, color: "#fff", fontWeight: 800, transform: `scale(${0.6 + 0.4 * s})`, opacity: Math.min(1, s * 1.4), textShadow: "0 6px 40px rgba(0,0,0,.6)" }}>
       {sc.big !== undefined && <div dir="ltr" style={{ fontSize: nl > 9 ? 134 : nl > 7 ? 160 : 214, lineHeight: 1.12, color: p[3], fontVariantNumeric: "tabular-nums" }}>{sc.pre || ""}{num}{sc.suf || ""}</div>}
