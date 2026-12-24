@@ -1,4 +1,1 @@
-run 12 event schedule exit 0
-https://github.com/alhjawymwml-web/b30-shorts/releases/tag/post-ocean-test10
-left in queue: 0
-POSTED ocean-test10
+QUEUE_EMPTY: nothing to post
