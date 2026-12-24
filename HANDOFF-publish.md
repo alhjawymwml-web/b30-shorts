@@ -18,10 +18,11 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 
 ### Checked on 2026-12-24, and not checked yet
 - Checked outside GitHub: a full video for 2026-12-27 (33.7 s, passed), pictures of four topics with the new year race, and 13 posting cases against a fake Zernio.
-- Not checked yet: the new code on GitHub Actions, and `daily.py` against the real Zernio (the old script posted there).
+- Checked on GitHub (run 8): the test for 2026-12-27 passed, the Zernio key works and the channel was found by its id. The owner got the link of https://github.com/alhjawymwml-web/b30-shorts/releases/tag/race-2026-12-27
+- Not checked yet: a real post by `daily.py`, and a run started by the timer. Both happen first on 2026-12-27.
 
 ### Next for Who Wins?
-1. The change to `race/run.txt` starts the test for 2026-12-27. Look at that run: it must say `Zernio key and channel are fine` and `TEST_OK`. Send the owner the link of the release `race-2026-12-27`.
+1. If the owner wants changes to the test video, make them before 2026-12-27 16:00 Baghdad and run the test again. Without changes this video is posted.
 2. On 2026-12-27 look at the first real run. On 2027-01-01 look at the new year race.
 3. After about 10 races compare the retention, and write more topics before the 34 are used (about 2027-01-30). After that topics come back as a rematch on a new track.
 
