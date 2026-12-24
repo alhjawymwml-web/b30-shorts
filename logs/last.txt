@@ -1,23 +1,13 @@
-run 21 event push exit 0
-patched flash/index.jsx
-patched flash/eps/week3.json
-patched flash/eps/week3.json
-patched flash/eps/week3.json
-patched flash/eps/week4.json
-patched flash/eps/week4.json
+run 22 event push exit 0
 icons ok 146
-episode 15: 19.8s, 5 scenes
-episode 16: 20.8s, 6 scenes
-episode 17: 15.6s, 5 scenes
-episode 18: 21.8s, 5 scenes
-episode 19: 21.3s, 5 scenes
-episode 20: 22.8s, 6 scenes
-episode 21: 21.8s, 6 scenes
-done 15 in 99s, 19.840000s,  I: -14.4 LUFS
-done 16 in 152s, 20.779000s,  I: -15.1 LUFS
-done 17 in 82s, 15.573000s,  I: -14.6 LUFS
-done 18 in 98s, 21.803000s,  I: -14.7 LUFS
-done 19 in 118s, 21.269000s,  I: -14.5 LUFS
-done 20 in 106s, 22.784000s,  I: -14.4 LUFS
-done 21 in 102s, 21.845000s,  I: -14.5 LUFS
-FLASH_OK first 15 run 21
+episode 06: 24.6s, 6 scenes
+episode 07: 20.1s, 6 scenes
+episode 12: 22.1s, 6 scenes
+episode 13: 18.4s, 5 scenes
+episode 14: 19.6s, 5 scenes
+done 06 in 137s, 24.640000s,  I: -14.3 LUFS
+done 07 in 122s, 20.075000s,  I: -14.4 LUFS
+done 12 in 135s, 22.080000s,  I: -14.5 LUFS
+done 13 in 144s, 18.368000s,  I: -14.6 LUFS
+done 14 in 135s, 19.584000s,  I: -14.2 LUFS
+FLASH_OK first 06 run 22
