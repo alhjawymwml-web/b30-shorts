@@ -1,5 +1,6 @@
 #!/bin/bash
 set -e
+if [ "$GITHUB_EVENT_NAME" != "schedule" ] && grep -q "^post" race/run.txt; then bash race/post.sh; exit 0; fi
 if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then echo "daily posting is not on yet"; exit 0; fi
 grep -q END_PART2 race/part2.js || { echo "part2.js is not complete"; exit 1; }
 sudo apt-get update -qq
