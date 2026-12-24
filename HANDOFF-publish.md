@@ -6,7 +6,7 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - **Why countries**: on 2026-12-25 vidIQ showed that Shorts with country flags and knockouts do best in this niche (410K views on a channel with 365 subscribers, 1.3M on one with 21K).
 - **Video**: 25 to 35 s. Hook from the first knockout with WHO WINS?, countdown, 12 countries. At two closed gates only the first 8, then the first 4, are safe. Then the final, slow motion at each knockout and at the finish, the winner, and a question for the comments. The track is new every day.
 - **What runs**: `.github/workflows/race.yml` (GitHub timers at 16:07, 17:37 and 19:37 Baghdad; often late) → `race/run.sh` → `race/daily.py daily`. The later timers only help when an earlier one failed.
-- **Days**: `EXTRA` in `race/daily.py` has 2026-12-25 (the owner asked for it). Every day from `START`, 2026-12-27. To stop: `"enabled": false` in `race/posted.json`.
+- **Days**: `EXTRA` in `race/daily.py` has 2026-12-25 (the owner asked for it). Every day from `START`, 2026-12-26 (the owner said yes to 2026-12-26 too). To stop: `"enabled": false` in `race/posted.json`.
 - **Files**: `race/engine.js` (physics, picture, sound), `race/themes.json` (16 country topics and the new year race), `race/posted.json` (everything posted; the workflow writes it).
 - **New year**: `newyear` (2026 vs 2027) has the date 2027-01-01.
 - **Flags**: npm `flag-icons` (MIT). Saudi Arabia and Afghanistan are left out on purpose: their flags carry the shahada, and putting it on a ball offends many people. Knocked out balls fade away in a puff of colour; the flag itself is not broken.
@@ -20,8 +20,8 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 
 ### Next for Who Wins?
 1. 2026-12-25 after 16:07 Baghdad: check that the first race is public and that `race/posted.json` has it. This is the first real post by `daily.py` and the first start by the timer.
-2. 2026-12-26 has no race unless the owner wants one (add it to `EXTRA`).
-3. 2027-01-01: check the new year race. After about 10 races compare the retention and make more of what works. The 16 topics end about 2027-01-12; after that they come back as "Round 2" on a new track.
+2. 2026-12-26: the Arab countries race goes out by itself. Check it.
+3. 2027-01-01: check the new year race. After about 10 races compare the retention and make more of what works. The 16 topics end about 2027-01-10; after that they come back as "Round 2" on a new track.
 
 ## Voice (changed on 2026-12-24)
 - The owner REJECTED the old edge-tts voice: it sounded Egyptian and many Iraqi words were wrong. Never post a release with the old voice (flash releases with a run number below 32, `ocean-test10`, `cosmos-test8`).

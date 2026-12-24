@@ -9,7 +9,7 @@ Releases are always PRE-releases: a full release would start the Zapier workflow
 import datetime as dt, hashlib, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
-START = "2026-12-27"  # every day from here
+START = "2026-12-26"  # every day from here
 EXTRA = ["2026-12-25"]  # single days before START that the owner asked for
 CHANNEL_ID = "UCKcA8PkB3xUHkvoJ29kV42Q"  # Who Wins? @whowin121
 FIRST_VIDEO = "-6EbOKlxrqE"  # posted on this channel through Zernio on 2026-12-24
