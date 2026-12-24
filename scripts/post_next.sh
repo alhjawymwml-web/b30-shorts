@@ -1,7 +1,13 @@
 #!/bin/bash
 # Posts the first video in queue.json. Each entry is the tag of a checked test release.
 # A new full release starts the Zapier workflow, which posts to Instagram and YouTube.
+# Two timers can start this script (Zapier every day, GitHub as a backup), so it posts at most once in 16 hours.
 set -e
+WAIT=$(python3 -c "import json, time; d = json.load(open('queue.json')); print(int(time.time() - d.get('last', 0) < 16 * 3600))")
+if [ "$WAIT" = "1" ]; then
+  echo "ALREADY_POSTED: a video was posted less than 16 hours ago"
+  exit 0
+fi
 TAG=$(python3 -c "import json; q = json.load(open('queue.json'))['queue']; print(q[0] if q else '')")
 if [ -z "$TAG" ]; then
   echo "QUEUE_EMPTY: nothing to post"
@@ -17,11 +23,12 @@ else
   gh release create "post-$TAG" /tmp/post/*.mp4 --title "$TITLE" --notes-file /tmp/post/notes.txt
 fi
 python3 - "$TAG" <<'PY'
-import json, sys
+import json, sys, time
 d = json.load(open("queue.json"))
 d["queue"] = [t for t in d["queue"] if t != sys.argv[1]]
 if sys.argv[1] not in d["posted"]:
     d["posted"].append(sys.argv[1])
+d["last"] = int(time.time())
 json.dump(d, open("queue.json", "w"))
 print("left in queue:", len(d["queue"]))
 PY
