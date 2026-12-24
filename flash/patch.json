@@ -1,8 +1,3 @@
 [
-["flash/index.jsx", "PAL[sc.p || pal[i % pal.length]]", "PAL[pal[i % pal.length]]"],
-["flash/eps/week3.json", "المصدر: NASA (الزهرة: دورة", "المصدر: Natural History Museum (الزهرة: دورة"],
-["flash/eps/week3.json", "المصدر: Encyclopaedia Britannica (النظام الستيني السومري والبابلي).", "المصادر: Live Science وScientific American. التقسيم لدقايق انتشر عملياً بعدهم بقرون."],
-["flash/eps/week3.json", "المصدر: Sleep Foundation (نوم القطط).", "المصدر: Reader's Digest. الرقم يختلف من بزونة لبزونة."],
-["flash/eps/week4.json", "المصادر: USGS وBritannica (القارة", "المصادر: Guinness World Records وLive Science (القارة"],
-["flash/eps/week4.json", "المصادر: دراسة PNAS سنة 2002 (طاقة الدماغ) ودراسة سنة 2009 (86 مليار خلية عصبية).", "المصدر: دراسة PNAS سنة 2012 (الوزن والطاقة و86 مليار خلية عصبية)."]
+["flash/index.jsx", "sc.big.toLocaleString(\"en-US\").length : 0;", "`${sc.pre || \"\"}${sc.big.toLocaleString(\"en-US\")}${sc.suf || \"\"}`.length : 0;"]
 ]
