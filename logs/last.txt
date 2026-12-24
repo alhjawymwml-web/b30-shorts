@@ -1,57 +1,22 @@
-run 34 event push exit 0
- S: -13.2     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -4.7  -7.1 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 24.999979  TARGET:-23 LUFS    M: -14.0 S: -13.3     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -3.4  -3.4 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 25.099979  TARGET:-23 LUFS    M: -14.5 S: -13.5     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -4.4  -6.1 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 25.199979  TARGET:-23 LUFS    M: -14.1 S: -13.8     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -4.8  -6.9 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 25.299979  TARGET:-23 LUFS    M: -14.0 S: -13.8     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -4.8  -7.0 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 25.399979  TARGET:-23 LUFS    M: -14.4 S: -13.9     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -5.5  -6.2 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 25.499979  TARGET:-23 LUFS    M: -14.8 S: -14.0     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -7.2  -9.3 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 25.599979  TARGET:-23 LUFS    M: -15.4 S: -14.0     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -7.0 -10.6 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 25.699979  TARGET:-23 LUFS    M: -15.9 S: -14.1     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -8.0 -10.2 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 25.799979  TARGET:-23 LUFS    M: -15.8 S: -14.1     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -8.1  -7.5 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 25.899979  TARGET:-23 LUFS    M: -14.6 S: -14.2     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -3.7  -4.0 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 25.999979  TARGET:-23 LUFS    M: -14.1 S: -14.1     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -5.2  -4.8 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 26.099979  TARGET:-23 LUFS    M: -14.0 S: -14.1     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -6.3  -6.4 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 26.199979  TARGET:-23 LUFS    M: -14.0 S: -14.1     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -7.8  -9.0 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 26.299979  TARGET:-23 LUFS    M: -15.1 S: -14.2     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -7.4  -9.4 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 26.399979  TARGET:-23 LUFS    M: -15.1 S: -14.3     I: -13.4 LUFS       LRA:   1.8 LU  FTPK:  -7.1  -8.4 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 26.499979  TARGET:-23 LUFS    M: -14.9 S: -14.4     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -7.5  -8.5 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 26.599979  TARGET:-23 LUFS    M: -14.9 S: -14.4     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -8.1  -8.6 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 26.699979  TARGET:-23 LUFS    M: -14.5 S: -14.4     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -8.0  -8.4 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 26.799979  TARGET:-23 LUFS    M: -14.6 S: -14.4     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -6.5  -6.6 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 26.899979  TARGET:-23 LUFS    M: -14.7 S: -14.3     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -9.2  -9.0 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 26.999979  TARGET:-23 LUFS    M: -14.8 S: -14.3     I: -13.4 LUFS       LRA:   1.9 LU  FTPK:  -8.1  -9.7 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 27.099979  TARGET:-23 LUFS    M: -15.3 S: -14.3     I: -13.5 LUFS       LRA:   1.9 LU  FTPK:  -7.7  -9.5 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 27.199979  TARGET:-23 LUFS    M: -15.9 S: -14.4     I: -13.5 LUFS       LRA:   1.9 LU  FTPK:  -9.7  -9.7 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 27.299979  TARGET:-23 LUFS    M: -16.4 S: -14.4     I: -13.5 LUFS       LRA:   1.9 LU  FTPK:  -5.7  -7.5 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 27.399979  TARGET:-23 LUFS    M: -15.5 S: -14.5     I: -13.5 LUFS       LRA:   1.9 LU  FTPK:  -5.6  -6.3 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 27.499979  TARGET:-23 LUFS    M: -15.5 S: -14.7     I: -13.5 LUFS       LRA:   1.9 LU  FTPK: -10.1 -10.9 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 27.599979  TARGET:-23 LUFS    M: -15.2 S: -14.8     I: -13.5 LUFS       LRA:   1.9 LU  FTPK:  -6.9  -7.0 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 27.699979  TARGET:-23 LUFS    M: -15.5 S: -15.0     I: -13.5 LUFS       LRA:   1.9 LU  FTPK: -11.2 -12.0 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 27.799979  TARGET:-23 LUFS    M: -16.0 S: -15.0     I: -13.5 LUFS       LRA:   1.9 LU  FTPK:  -7.9  -6.3 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 27.899979  TARGET:-23 LUFS    M: -16.1 S: -15.0     I: -13.5 LUFS       LRA:   1.9 LU  FTPK:  -9.8 -11.0 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 27.999979  TARGET:-23 LUFS    M: -16.3 S: -15.1     I: -13.5 LUFS       LRA:   1.9 LU  FTPK:  -8.4  -9.8 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 28.099979  TARGET:-23 LUFS    M: -16.3 S: -15.2     I: -13.5 LUFS       LRA:   2.0 LU  FTPK: -10.0 -10.1 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 28.199979  TARGET:-23 LUFS    M: -16.8 S: -15.3     I: -13.5 LUFS       LRA:   2.0 LU  FTPK:  -7.6  -8.7 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 28.299979  TARGET:-23 LUFS    M: -16.7 S: -15.4     I: -13.5 LUFS       LRA:   2.0 LU  FTPK:  -7.7  -8.7 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 28.399979  TARGET:-23 LUFS    M: -17.0 S: -15.4     I: -13.5 LUFS       LRA:   2.0 LU  FTPK:  -9.9 -11.0 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 28.499979  TARGET:-23 LUFS    M: -17.0 S: -15.5     I: -13.6 LUFS       LRA:   2.0 LU  FTPK: -10.4 -12.7 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 28.599979  TARGET:-23 LUFS    M: -17.0 S: -15.5     I: -13.6 LUFS       LRA:   2.0 LU  FTPK:  -8.2  -9.9 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 28.699979  TARGET:-23 LUFS    M: -17.1 S: -15.5     I: -13.6 LUFS       LRA:   2.0 LU  FTPK:  -9.2 -11.0 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 28.799979  TARGET:-23 LUFS    M: -17.0 S: -15.5     I: -13.6 LUFS       LRA:   2.0 LU  FTPK: -10.0 -12.8 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 28.899979  TARGET:-23 LUFS    M: -16.7 S: -15.8     I: -13.6 LUFS       LRA:   2.1 LU  FTPK:  -8.4 -12.3 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 28.999979  TARGET:-23 LUFS    M: -16.3 S: -15.8     I: -13.6 LUFS       LRA:   2.1 LU  FTPK:  -7.8 -11.9 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 29.099979  TARGET:-23 LUFS    M: -16.6 S: -15.9     I: -13.6 LUFS       LRA:   2.1 LU  FTPK:  -9.1 -12.3 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 29.199979  TARGET:-23 LUFS    M: -16.5 S: -15.9     I: -13.6 LUFS       LRA:   2.1 LU  FTPK:  -9.0 -13.5 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 29.299979  TARGET:-23 LUFS    M: -16.3 S: -15.9     I: -13.6 LUFS       LRA:   2.1 LU  FTPK:  -7.8 -13.1 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 29.399979  TARGET:-23 LUFS    M: -17.3 S: -16.1     I: -13.6 LUFS       LRA:   2.1 LU  FTPK: -11.3 -14.0 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 29.499979  TARGET:-23 LUFS    M: -17.5 S: -16.2     I: -13.6 LUFS       LRA:   2.1 LU  FTPK: -11.8 -14.5 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 29.599979  TARGET:-23 LUFS    M: -18.2 S: -16.3     I: -13.6 LUFS       LRA:   2.2 LU  FTPK: -11.0 -16.7 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 29.699979  TARGET:-23 LUFS    M: -20.2 S: -16.5     I: -13.7 LUFS       LRA:   2.2 LU  FTPK: -15.5 -18.5 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 29.799979  TARGET:-23 LUFS    M: -21.4 S: -16.8     I: -13.7 LUFS       LRA:   2.2 LU  FTPK: -17.7 -22.3 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 29.899979  TARGET:-23 LUFS    M: -23.7 S: -17.0     I: -13.7 LUFS       LRA:   2.3 LU  FTPK: -22.8 -24.9 dBFS  TPK:  -2.8  -2.6 dBFS
-[Parsed_ebur128_0 @ 0x7f7538002080] t: 29.999979  TARGET:-23 LUFS    M: -27.3 S: -17.2     I: -13.7 LUFS       LRA:   2.2 LU  FTPK: -28.1 -28.5 dBFS  TPK:  -2.8  -2.6 dBFS
-    I:         -13.7 LUFS
-    Peak:       -2.6 dBFS
-https://github.com/alhjawymwml-web/b30-shorts/releases/tag/ocean-test34
-OCEAN_OK
+run 33 event push exit 0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+icons ok 146
+voice 02: 19.7s match 0.21  LOW | إحنا بعدنا ما عبرنا قشرتها
+episode 02: 20.4s, 5 scenes
+voice 04: 21.7s match 1.00 | أخطر حيوان بالعالم، مو القرش، ويمكن هسه وياك بالغرفة القرش يقتل تقريباً ست أشخاص بالسنة، والأفاعي حوالي مية ألف بس البعوضة أكثر من سبعمية ألف إنسان كل سنة مو من القرصة نفسها، من الأمراض اللي تنقلها مثل الملاريا منو صديقك اللي البعوض يحبه؟ دزها إله
+episode 04: 20.8s, 6 scenes
+voice 05: 17.6s match 0.99 | هالورقة، إذا تطويها، توصلك للقمر! شلون؟ كل طية، الضاعف السمك. بعشر طيات، يصير عشرة سنتيم بسبعة وعشرين طية، تصير أعلى من جبل إيفرست وباثنين وأربعين طية، تعبر القمر! جرب هسه، واكتبلي كم مرة گدرت تطوي ورقة!
+episode 05: 16.6s, 5 scenes
+voice 06: 22.5s match 1.00 | إذا ما نمت الليلة، دماغك باچر يصير مثل السكران بعد سبعطعش ساعة سهر، تركيزك يبدي ينزل بشكل خطير وبعد أربعة وعشرين ساعة، تصير أسوأ من واحد ممنوع يسوق من السكر لهذا السياقة وإنت نعسان، خطرها مثل السياقة وإنت سكران وأكو طالب ظل گاعد أحد عشر يوم ومحد لازم يقلده دزها لصديقك اللي يسهر للفجر
+episode 06: 21.3s, 6 scenes
+voice 07: 20.2s match 0.98 | حيوان دمه أزرق، وعنده ثلاث قلوب، قلبين للغلاصم، وواحد لباقي الجسم ومن يسبح، قلب الرئيسي يوگف، لهذا يفضل يمشي وثلثين خلاياه العصبية مو براسه، بأذرعه يعني كل ذراع تقدر تتصرف تقريباً وحدها لو عندك ثمن إيدين، شتسوي بيهن؟
+episode 07: 18.2s, 6 scenes
+voice 08: 17.2s match 0.99 | السنة اللي خلصت، سافرت تسعمية وأربعين مليون كيلو متر وما حسيت. لأن الأرض لفت لفة كاملة حوالين الشمس، وإنت راكب وياها. سرعتها مية وسبعة آلاف كيلو بالساعة يعني أسرع من الطيارة بأكثر من مية مرة. رحلة جديدة بدت اليوم. شنو أمنيتك بيها؟
+episode 08: 16.7s, 5 scenes
+done 02 in 68s, 20.416000s,  I: -15.0 LUFS
+done 04 in 176s, 20.843000s,  I: -14.8 LUFS
+done 05 in 94s, 16.576000s,  I: -14.4 LUFS
+done 06 in 116s, 21.312000s,  I: -14.3 LUFS
+done 07 in 107s, 18.240000s,  I: -14.6 LUFS
+done 08 in 115s, 16.683000s,  I: -14.5 LUFS
+FLASH_OK first 02 run 33
