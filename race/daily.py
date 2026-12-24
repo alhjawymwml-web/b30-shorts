@@ -9,15 +9,15 @@ Releases are always PRE-releases: a full release would start the Zapier workflow
 import datetime as dt, hashlib, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
-START = "2026-12-27"
+START = "2026-12-27"  # every day from here
+EXTRA = ["2026-12-25"]  # single days before START that the owner asked for
 CHANNEL_ID = "UCKcA8PkB3xUHkvoJ29kV42Q"  # Who Wins? @whowin121
 FIRST_VIDEO = "-6EbOKlxrqE"  # posted on this channel through Zernio on 2026-12-24
-ROUNDS = 30  # races in one league season
 API = "https://zernio.com/api/v1"
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 WORK = Path(os.environ.get("RACE_WORK", "/tmp/race"))
-STATE = HERE / "league.json"
+STATE = HERE / "posted.json"
 MIN_S, MAX_S = 25, 35
 
 
@@ -47,30 +47,23 @@ def plan(date, state):
     last = {p["theme"]: i for i, p in enumerate(posted)}
     # New topics first, in the order of the file. After that, the one used longest ago, on a new track.
     theme = special[0] if special else min(normal, key=lambda t: last.get(t["id"], -1))
-    season, rnd, points = state["season"], state["round"], state["points"]
-    if not special:
-        if rnd >= ROUNDS:
-            season, rnd, points = season + 1, 0, [0] * 6
-        rnd += 1
-    n = len(posted)
     return {
         "date": date, "seed": int(date.replace("-", "")) * 10, "theme": theme,
-        "question": theme.get("question") or data["questions"][n % len(data["questions"])],
-        "season": season, "round": rnd, "rounds": ROUNDS, "points": points,
+        "question": theme.get("question") or data["questions"][len(posted) % len(data["questions"])],
         "usedTracks": [p["track"] for p in posted if "track" in p],
         "again": sum(p["theme"] == theme["id"] for p in posted),
     }
 
 
 def texts(job):
-    t = job["theme"]
-    again = f" (Rematch {job['again']})" if job["again"] else ""
-    title = t.get("title") or f"Which {t['noun'].lower()} wins?{again} {t['emoji']} {t['ar']} #shorts"
-    q = job["question"]
-    lines = ["Pick your winner before the race starts! 👇", "اختار الفائز قبل لا يبدي السباق، واكتبه بالتعليقات.", ""]
-    if not t.get("special"):
-        lines += [f"🏆 League: season {job['season']}, race {job['round']} of {ROUNDS}. A new marble race every day.", ""]
-    lines += [f"{q[0].capitalize()} {q[1]}", "", "#marblerace #whowins #shorts #سباق #تحدي"]
+    t, q = job["theme"], job["question"]
+    title = t["title"]
+    if job["again"]:
+        title = title.replace(" #shorts", f" (Round {job['again'] + 1}) #shorts")
+    lines = [f"{len(t['teams'])} start, only 1 wins. Pick yours before the race starts! 👇", "اختار الفائز قبل لا يبدي السباق، واكتبه بالتعليقات.", ""]
+    if t.get("keep"):
+        lines += ["In the race: " + ", ".join(x[1].title() if len(x[1]) > 3 else x[1] for x in t["teams"]) + ".", ""]
+    lines += [f"{q[0].capitalize()} {q[1]}", "", "#marblerace #countries #whowins #shorts #سباق #تحدي"]
     return title, "\n".join(lines)
 
 
@@ -101,12 +94,11 @@ def quality(folder, job, state):
     ok(loud and -18 <= float(loud[-1]) <= -11, f"loudness is {loud[-1:]} LUFS")
     n = len(job["theme"]["teams"])
     ok(r["icons"] == n and len(set(r["order"])) == n, "a racer or an icon is missing")
-    ok(r["hookSeconds"] >= 1.5 and sec - r["questionAt"] >= 4, "the hook or the question is too short")
-    ok(r["leadChanges"] >= 2, "boring race: the leader changed less than 2 times")
+    ok(r["hookSeconds"] >= 1.5 and sec - r["questionAt"] >= 3.5, "the hook or the question is too short")
+    ok(r["leadChanges"] >= 4 and r["finalGap"] <= 120, "boring race: few new leaders or no fight at the finish")
+    keep = [n, *job["theme"].get("keep", [])]
+    ok(r["knockouts"] == [a - b for a, b in zip(keep, keep[1:])], "wrong knockouts")
     ok(r["date"] == job["date"] and r["theme"] == job["theme"]["id"], "this video is for another day or topic")
-    ok([r["season"], r["round"], r["before"]] == [job["season"], job["round"], job["points"]], "the league table is out of date")
-    ok(sum(r["gained"]) == (0 if r["special"] else 31), "wrong points")
-    ok(r["after"] == [x + y for x, y in zip(r["before"], r["gained"])], "wrong points total")
     h = digest(f)
     ok(all(p.get("sha256") != h for p in state["posted"]), "this same file was posted before")
     ok(all(p.get("track") != r["track"] for p in state["posted"]), "this same track was posted before")
@@ -163,6 +155,7 @@ def ready(job, state, fresh=False):
     files = [str(WORK / n) for n in ("race.mp4", "sheet.jpg", "result.json")]
     if old:
         sh("gh", "release", "upload", tag, *files, "--clobber")
+        sh("gh", "release", "edit", tag, "--title", texts(job)[0], "--notes", "Not posted.")
     else:
         sh("gh", "release", "create", tag, *files, "--prerelease", "--title", texts(job)[0], "--notes", "Not posted.")
     return tag, WORK / "race.mp4", r, h
@@ -250,7 +243,7 @@ def upload(f):
 def post(job, f, acc, ext, tries):
     title, text = texts(job)
     yt = {"title": title, "visibility": "public", "madeForKids": False, "containsSyntheticMedia": False, "categoryId": "24"}
-    body = {"content": text, "tags": ["marble race", "who wins", "race", "shorts"], "externalId": ext, "publishNow": True,
+    body = {"content": text, "tags": ["marble race", "countries", "country flags", "elimination", "who wins", "shorts"], "externalId": ext, "publishNow": True,
             "mediaItems": [{"type": "video", "url": upload(f)}],
             "platforms": [{"platform": "youtube", "accountId": acc, "platformSpecificData": yt}]}
     # The same key gives back the same post, so a repeated request cannot make a second video.
@@ -274,7 +267,6 @@ def git(*a):
 
 def save(job, r, h, url):
     s = load()
-    s.update(season=r["season"], round=r["round"], points=r["after"])
     s["posted"].append({"date": job["date"], "theme": r["theme"], "track": r["track"], "race": r["race"], "sha256": h,
                         "title": texts(job)[0], "order": r["order"], "url": url})
     rows = ",\n".join("    " + json.dumps(p, ensure_ascii=False) for p in s["posted"])
@@ -282,23 +274,23 @@ def save(job, r, h, url):
     STATE.write_text("{" + head + ',\n  "posted": [\n' + rows + "\n]}\n", encoding="utf-8")
     git("config", "user.name", "race-bot")
     git("config", "user.email", "race-bot@users.noreply.github.com")
-    git("add", "race/league.json")
+    git("add", "race/posted.json")
     git("commit", "-q", "-m", f"Race {job['date']} posted")
     for i in range(6):
         git("pull", "-q", "--rebase", "--autostash", "origin", "main")
         if git("push", "-q", "origin", "HEAD:main").returncode == 0:
             return
         time.sleep(5 * (i + 1))
-    fail("The video is posted, but race/league.json was not saved. The next run today saves it")
+    fail("The video is posted, but race/posted.json was not saved. The next run today saves it")
 
 
 def daily():
     now = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=3)  # Baghdad
     date, state = now.strftime("%Y-%m-%d"), load()
-    if date < START:
+    if date < START and date not in EXTRA:
         return print(f"Posting starts on {START}. Nothing to do on {date}.")
     if not state.get("enabled", True):
-        return print("Posting is turned off in race/league.json.")
+        return print("Posting is turned off in race/posted.json.")
     if any(p["date"] == date for p in state["posted"]):
         return print(f"{date} is posted already.")
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and now.hour < 12:
