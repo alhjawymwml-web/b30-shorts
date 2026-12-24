@@ -6,7 +6,7 @@ set -eo pipefail
 case "$GITHUB_EVENT_NAME" in
   schedule) ARGS="daily" ;;
   workflow_dispatch) ARGS="${MODE:-test} ${DAY:-$(TZ=Asia/Baghdad date +%F)}"; [ "$MODE" = "daily" ] && ARGS="daily" ;;
-  *) ARGS=$(head -n 1 race/run.txt | tr -d '\r'); [[ "$ARGS" == test\ * ]] || { echo "race/run.txt: only 'test YYYY-MM-DD'"; exit 1; } ;;
+  *) ARGS=$(head -n 1 race/run.txt | cut -d" " -f1,2 | tr -d '\r'); [[ "$ARGS" == test\ * ]] || { echo "race/run.txt: only 'test YYYY-MM-DD'"; exit 1; } ;;
 esac
 export RACE_WORK=/tmp/race
 mkdir -p $RACE_WORK

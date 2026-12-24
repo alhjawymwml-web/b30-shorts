@@ -191,7 +191,7 @@ def account():
     names = lambda a: " ".join(str(a.get(k) or "") for k in ("username", "displayName", "profileUrl")).lower()
     hit = [a for a in d["accounts"] if CHANNEL in names(a)]
     if len(hit) != 1:
-        fail(f"Zernio: expected the channel {CHANNEL} once, found {len(hit)} of {len(d['accounts'])} YouTube accounts")
+        fail(f"Zernio: expected the channel {CHANNEL} once, found {len(hit)}. Accounts there: {[names(a) for a in d['accounts']]}")
     return hit[0]["_id"]
 
 
