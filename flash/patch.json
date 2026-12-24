@@ -1,5 +1,3 @@
 [
-["flash/prepare.py", "\nSTYLES = [", "\nfrom voice import voiceover\n\nSTYLES = ["],
-["flash/prepare.py", "    clips, scenes, t = [], [], 0.06\n", "    clips, scenes, t = [], [], 0.06\n    spoken = voiceover(e, decode, SR)\n"],
-["flash/prepare.py", "        mp3 = f\"/tmp/flash/{e['id']}-{i}.mp3\"\n        words = await speak(sc[\"say\"], mp3)\n        a, cut = trim(decode(mp3))\n", "        words, part = spoken[i]\n        a, cut = trim(part)\n"]
+["flash/voice.py", "    segs, _ = MODEL.transcribe(mp3,", "    pcm = subprocess.run([\"ffmpeg\", \"-v\", \"error\", \"-i\", mp3, \"-ac\", \"1\", \"-ar\", \"16000\", \"-f\", \"f32le\", \"-\"], check=True, capture_output=True).stdout\n    segs, _ = MODEL.transcribe(np.frombuffer(pcm, dtype=np.float32).copy(),"]
 ]
