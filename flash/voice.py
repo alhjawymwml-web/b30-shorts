@@ -27,7 +27,8 @@ def voiceover(e, decode, sr):
     a = a * (0.9 / max(1e-6, np.abs(a).max()))
     dur = len(a) / sr
     text = " ".join(s["say"] for s in e["s"])
-    segs, _ = MODEL.transcribe(mp3, language="ar", word_timestamps=True, beam_size=5, initial_prompt=text, suppress_tokens=[-1] + DIGITS, condition_on_previous_text=False)
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", mp3, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], check=True, capture_output=True).stdout
+    segs, _ = MODEL.transcribe(np.frombuffer(pcm, dtype=np.float32).copy(), language="ar", word_timestamps=True, beam_size=5, initial_prompt=text, suppress_tokens=[-1] + DIGITS, condition_on_previous_text=False)
     heard, times, said = "", [], []
     for sg in segs:
         for w in sg.words or []:
