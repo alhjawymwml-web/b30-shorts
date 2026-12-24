@@ -87,7 +87,7 @@ const L = {
   path: ({ f, d, sc, p }) => {
     const t = interpolate(f, [6, Math.max(30, d * 0.8)], [0, 1], cl), e = t < 0.5 ? 2 * t * t : 1 - (2 - 2 * t) ** 2 / 2;
     const P0 = [880, 1230], P1 = [560, 300], P2 = [200, 1080], at = (u) => [0, 1].map((k) => (1 - u) ** 2 * P0[k] + 2 * u * (1 - u) * P1[k] + u * u * P2[k]);
-    const [x, y] = at(e);
+    const [x, y] = at(sc.i[2] ? e * 0.8 : e);
     return <><Svg><path d="M880 1230 Q560 300 200 1080" fill="none" stroke="#ffffff55" strokeWidth={12} strokeDasharray="6 34" strokeLinecap="round" /><path d="M880 1230 Q560 300 200 1080" fill="none" stroke={p[3]} strokeWidth={16} strokeLinecap="round" pathLength={1} strokeDasharray={`${e} 2`} /></Svg>
       {sc.i[1] && <Ico n={sc.i[1]} x={880} y={1230} s={300 * sp(f, 0)} />}{sc.i[2] && <Ico n={sc.i[2]} x={200} y={1080} s={300 * sp(f, 5) * (1 + 0.2 * sp(f, d * 0.8, 7))} />}<Ico n={sc.i[0]} x={x} y={y} s={230} r={Math.sin(f / 5) * 9} /></>;
   },
@@ -100,7 +100,7 @@ const L = {
     return <><Svg><g transform="translate(540 940) rotate(-90)"><circle r={R} fill={`${p[0]}99`} stroke="#ffffff26" strokeWidth={64} /><circle r={R} fill="none" stroke={p[3]} strokeWidth={64} strokeLinecap="round" strokeDasharray={`${C * v} ${C}`} />{Array.from({ length: 60 }, (_, i) => <path key={i} d="M300 0 L318 0" stroke="#fff" opacity={i % 5 ? 0.25 : 0.8} strokeWidth={6} transform={`rotate(${i * 6})`} />)}</g></Svg><Ico n={sc.i[0]} x={540} y={940} s={400 * sp(f, 2, 9) * (1 + 0.05 * Math.max(0, Math.sin(f / 4)))} /></>;
   },
   stack: ({ f, sc }) => {
-    const n = sc.n || 21; const out = []; let row = 6, k = 0, y = 1300;
+    const n = sc.n || 21; const out = []; let row = 6, k = 0, y = n < 12 ? 1080 : 1300;
     while (k < n && row > 0) { for (let j = 0; j < row && k < n; j++, k++) out.push([540 + (j - (row - 1) / 2) * 160, y, k]); row--; y -= 138; }
     return <>{out.map(([x, yy, i]) => { const q = sp(f, i * 1.3, 13); return <Ico key={i} n={sc.i[i % sc.i.length]} sh={false} x={x} y={lerp(q, 0, 1, -300, yy)} s={186} r={(random(`k${i}`) - 0.5) * 16} />; })}</>;
   },
@@ -112,7 +112,7 @@ const L = {
   earth: ({ f, d, sc }) => {
     const z = lerp(ease(lerp(f, 0, d * 0.6, 0, 1)), 0, 1, sc.z0 || 1, sc.z1 || 1), dep = ease(lerp(f, 4, d * 0.65, 0, 1)) * sc.dp, top = 940 - 430, tip = top + 430 * dep;
     const rings = [[430, "#4fae5b"], [422, "#7a4a2a"], [408, "#c23b16"], [330, "#e2571a"], [236, "#ff8f1f"], [160, "#ffb93a"], [84, "#fff3c4"]];
-    return <><Svg><g transform={`translate(540 ${sc.fy || 940}) scale(${z}) translate(-540 ${-lerp(lerp(f, 0, d * 0.6, 0, 1), 0, 1, sc.y0 || 940, sc.y1 || 940)})`}>{rings.map(([r, c], i) => <circle key={i} cx={540} cy={940} r={r + (i > 3 ? Math.sin(f / 6 + i) * 3 : 0)} fill={c} />)}<path d={`M540 ${top - 30} L540 ${tip}`} stroke="#111" strokeWidth={16 / Math.sqrt(z)} strokeLinecap="round" /><path d={`M540 ${top - 30} L540 ${tip}`} stroke="#fff" strokeWidth={7 / Math.sqrt(z)} strokeDasharray={`${12 / z} ${10 / z}`} strokeDashoffset={-f * 1.5} /></g></Svg>{sc.i[0] && <Ico n={sc.i[0]} x={840} y={660} s={250 * sp(f, 8, 9)} r={Math.sin(f / 7) * 10} />}</>;
+    return <><Svg><g transform={`translate(540 ${sc.fy || 1030}) scale(${z}) translate(-540 ${-lerp(lerp(f, 0, d * 0.6, 0, 1), 0, 1, sc.y0 || 940, sc.y1 || 940)})`}>{rings.map(([r, c], i) => <circle key={i} cx={540} cy={940} r={r + (i > 3 ? Math.sin(f / 6 + i) * 3 : 0)} fill={c} />)}<path d={`M540 ${top - 30} L540 ${tip}`} stroke="#111" strokeWidth={16 / Math.sqrt(z)} strokeLinecap="round" /><path d={`M540 ${top - 30} L540 ${tip}`} stroke="#fff" strokeWidth={7 / Math.sqrt(z)} strokeDasharray={`${12 / z} ${10 / z}`} strokeDashoffset={-f * 1.5} /></g></Svg>{sc.i[0] && <Ico n={sc.i[0]} x={840} y={660} s={250 * sp(f, 8, 9)} r={Math.sin(f / 7) * 10} />}</>;
   },
   ask: ({ f, sc, p }) => (
     <><Rays f={f} c={p[3]} o={0.16} /><Ico n={sc.i[0]} x={540} y={900 - Math.abs(Math.sin(f / 7)) * 46} s={480 * sp(f, 0, 9)} r={Math.sin(f / 9) * 6} />
@@ -124,11 +124,11 @@ const Head = ({ sc, f, first, p }) => {
   const from = first ? -20 : 4;
   if (!sc.t && sc.big === undefined) return null;
   const s = sp(f, from, 11), v = ease(lerp(f, from + 2, from + 26, 0, 1));
-  const num = sc.big !== undefined ? (sc.big * v).toLocaleString("en-US", { maximumFractionDigits: sc.dec || 0, minimumFractionDigits: sc.dec || 0 }) : "";
+  const num = sc.big !== undefined ? (sc.big * v).toLocaleString("en-US", { useGrouping: ![1750, 2560, 1883, 2007].includes(sc.big), maximumFractionDigits: sc.dec || 0, minimumFractionDigits: sc.dec || 0 }) : "";
   const len = (sc.t || "").length, nl = sc.big !== undefined ? sc.big.toLocaleString("en-US").length : 0;
   return (
     <div style={{ position: "absolute", top: 180, left: 60, right: 60, textAlign: "center", direction: "rtl", fontFamily: FONT, color: "#fff", fontWeight: 800, transform: `scale(${0.6 + 0.4 * s})`, opacity: Math.min(1, s * 1.4), textShadow: "0 6px 40px rgba(0,0,0,.6)" }}>
-      {sc.big !== undefined && <div dir="ltr" style={{ fontSize: nl > 11 ? 130 : nl > 7 ? 168 : 214, lineHeight: 1.12, color: p[3], fontVariantNumeric: "tabular-nums" }}>{sc.pre || ""}{num}{sc.suf || ""}</div>}
+      {sc.big !== undefined && <div dir="ltr" style={{ fontSize: nl > 9 ? 134 : nl > 7 ? 160 : 214, lineHeight: 1.12, color: p[3], fontVariantNumeric: "tabular-nums" }}>{sc.pre || ""}{num}{sc.suf || ""}</div>}
       {sc.t && <div style={{ fontSize: sc.big !== undefined ? 70 : len < 15 ? 128 : len < 26 ? 104 : 86, lineHeight: 1.28 }}>{sc.t}</div>}
     </div>
   );
