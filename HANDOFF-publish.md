@@ -9,7 +9,7 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - **League**: six fixed teams (RED, BLUE, GREEN, YELLOW, PURPLE, PINK). Each topic gives them six racers in this order. Points 10, 8, 6, 4, 2, 1. A season is 30 races. The code picks an exciting race and never looks at who wins.
 - **New year**: `newyear` (2026 vs 2027) has the date 2027-01-01 and gives no points.
 - **Quality check** (`quality` in `daily.py`): length, size, sound, loudness, black or frozen picture, icons, points, title, and that the file, track, day and title are new. A bad race is made again, 3 times at most.
-- **Never twice**: `league.json`, then a Zernio search for `externalId` `whowin-DATE`, then an `Idempotency-Key`. It posts only to the account whose name has `whowin121`.
+- **Never twice**: `league.json`, then a Zernio search for `externalId` `whowin-DATE`, then an `Idempotency-Key`. It posts only to the channel id `UCKcA8PkB3xUHkvoJ29kV42Q` (Zernio shows an old channel name, بس العراقي يحلها, so do not check by name).
 - **Errors**: any problem ends with exit code 1, so GitHub marks the run as failed and sends an email. For timers GitHub writes to the person who last changed the cron lines.
 - **Releases `race-DATE` must stay PRE-releases.** A full release would start the Zapier workflow of b30 and post the race there.
 - **Test**: write `test YYYY-MM-DD` in `race/run.txt`, or press Run workflow on GitHub. It makes the pre-release `race-DATE` and posts nothing. On that day the same checked video is posted, so what the owner saw is what goes out. If the league table changed after the test, the video is made again.

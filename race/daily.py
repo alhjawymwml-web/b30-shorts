@@ -10,7 +10,8 @@ import datetime as dt, hashlib, json, os, re, subprocess, sys, time, urllib.erro
 from pathlib import Path
 
 START = "2026-12-27"
-CHANNEL = "whowin121"
+CHANNEL_ID = "UCKcA8PkB3xUHkvoJ29kV42Q"  # Who Wins? @whowin121
+FIRST_VIDEO = "-6EbOKlxrqE"  # posted on this channel through Zernio on 2026-12-24
 ROUNDS = 30  # races in one league season
 API = "https://zernio.com/api/v1"
 HERE = Path(__file__).resolve().parent
@@ -185,14 +186,27 @@ def call(method, path, body=None, headers=None, timeout=900):
 
 
 def account():
+    """The Zernio account of the channel. Its name there can be an old one, so the fixed channel id decides:
+    either the account shows the id, or it is the account that posted the known video FIRST_VIDEO."""
     c, d = call("GET", "/accounts?platform=youtube", timeout=60)
     if c != 200:
         fail(f"Zernio accounts: HTTP {c} {str(d.get('error'))[:200]}")
-    names = lambda a: " ".join(str(a.get(k) or "") for k in ("username", "displayName", "profileUrl")).lower()
-    hit = [a for a in d["accounts"] if CHANNEL in names(a)]
+    hit = [a["_id"] for a in d["accounts"] if CHANNEL_ID in json.dumps(a)]
+    how = "channel id"
+    if not hit:
+        how = "first video"
+        c, q = call("GET", "/posts?platform=youtube&limit=100&sortBy=created-asc", timeout=60)
+        ids = set()
+        for p in q.get("posts", []):
+            for t in p.get("platforms") or []:
+                if FIRST_VIDEO in (str(t.get("platformPostId")) + str(t.get("platformPostUrl"))):
+                    a = t.get("accountId")
+                    ids.add(a.get("_id") if isinstance(a, dict) else a)
+        hit = [a["_id"] for a in d["accounts"] if a["_id"] in ids]
     if len(hit) != 1:
-        fail(f"Zernio: expected the channel {CHANNEL} once, found {len(hit)}. Accounts there: {[names(a) for a in d['accounts']]}")
-    return hit[0]["_id"]
+        fail(f"Zernio: the channel {CHANNEL_ID} was not found among {len(d['accounts'])} YouTube accounts")
+    print("Zernio channel found by its", how)
+    return hit[0]
 
 
 def target(post):
