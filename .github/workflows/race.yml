@@ -1,0 +1,119 @@
+name: race
+on:
+  push:
+    paths: [".github/workflows/race.yml", "race/run.txt"]
+  workflow_dispatch:
+  schedule:
+    - cron: "0 13 * * *"
+permissions:
+  contents: write
+jobs:
+  race:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the race video
+        run: |
+          set -e
+          if [ -f race/run.sh ]; then bash race/run.sh; exit 0; fi
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then echo "no race/run.sh yet"; exit 0; fi
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install --break-system-packages -q fonttools
+          mkdir -p /tmp/race && cd /tmp/race
+          curl -sSfL "https://github.com/google/fonts/raw/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o var.ttf
+          python3 -m fontTools.varLib.instancer var.ttf wght=800 -o bold.ttf
+          npm init -y > /dev/null
+          npm install --no-audit --no-fund --loglevel=error matter-js@0.19.0 @napi-rs/canvas
+          cat > race.js <<'JS'
+          const { Engine, Bodies, Body, Composite, Events } = require("matter-js");
+          const { createCanvas, GlobalFonts } = require("@napi-rs/canvas");
+          const { spawn } = require("child_process");
+          const fs = require("fs");
+          GlobalFonts.registerFromPath("/tmp/race/bold.ttf", "Race");
+          const W = 1080, H = 1920, K = 2.7, VH = H / K, WW = 400, END = 3060, GATE = 130;
+          const TEAM = [["RED", "الأحمر", "#E8384F"], ["BLUE", "الأزرق", "#1583E9"], ["GREEN", "الأخضر", "#12A150"], ["YELLOW", "الأصفر", "#F5B400"], ["PURPLE", "البنفسجي", "#7A4DF0"], ["PINK", "الوردي", "#FF5FA8"]];
+          const BG = ["#FFE9C7", "#CDEBFF", "#D9F5D5", "#FFD9E4", "#E5DCFF"], INK = "#1C2340";
+          const rng = (a) => () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+          const OBS = [];
+          const bar = (x, y, w, h, a = 0, c = "#26314F", sp = 0, gate = false) => OBS.push({ x, y, w, h, a, c, sp, gate });
+          const peg = (x, y, r, c) => OBS.push({ x, y, r, c });
+          const PC = ["#8FA3C8", "#6F86B5", "#A9B8D8"];
+          bar(200, 250, 400, 12, 0, "#E8384F", 0, true);
+          for (let r = 0; r < 7; r++) for (let i = 0; i < (r % 2 ? 5 : 6); i++) peg((r % 2 ? 70 : 32) + i * (r % 2 ? 65 : 67.2), 350 + r * 66, 9, PC[r % 3]);
+          [[150, 860, 0.2], [250, 960, -0.2], [150, 1060, 0.2], [250, 1160, -0.2]].forEach((a) => bar(a[0], a[1], 296, 14, a[2]));
+          [[115, 1310, 1], [285, 1310, -1], [200, 1440, 1], [90, 1570, -1], [310, 1570, 1]].forEach((a) => bar(a[0], a[1], 136, 14, 0, "#4B5C8C", a[2] * 0.045));
+          for (let r = 0; r < 6; r++) for (let i = 0; i < (r % 2 ? 4 : 5); i++) peg((r % 2 ? 80 : 40) + i * 80, 1710 + r * 72, 13, PC[r % 3]);
+          bar(75, 2200, 190, 14, 0.55); bar(325, 2200, 190, 14, -0.55);
+          [[130, 2360, 1], [270, 2360, -1], [200, 2470, -1]].forEach((a) => bar(a[0], a[1], 116, 14, 0, "#4B5C8C", a[2] * 0.06));
+          [[150, 2580, 0.19], [250, 2680, -0.19]].forEach((a) => bar(a[0], a[1], 296, 14, a[2]));
+          for (let r = 0; r < 3; r++) for (let i = 0; i < (r % 2 ? 5 : 6); i++) peg((r % 2 ? 70 : 32) + i * (r % 2 ? 65 : 67.2), 2800 + r * 66, 9, PC[r % 3]);
+
+          function sim(seed) {
+            const R = rng(seed), e = Engine.create(), pos = [], hits = [], order = [];
+            e.gravity.y = 0.62;
+            const st = OBS.map((o, k) => {
+              const b = o.r ? Bodies.circle(o.x, o.y, o.r, { isStatic: true, restitution: 0.75, friction: 0 })
+                : Bodies.rectangle(o.x, o.y, o.w, o.h, { isStatic: true, angle: o.a, friction: 0.01, restitution: 0.3 });
+              b.k = k; return b;
+            });
+            const wall = [Bodies.rectangle(-20, END / 2, 40, END + 800, { isStatic: true, friction: 0 }), Bodies.rectangle(WW + 20, END / 2, 40, END + 800, { isStatic: true, friction: 0 }), Bodies.rectangle(200, END + 150, 440, 40, { isStatic: true })];
+            const slot = [0, 1, 2, 3, 4, 5];
+            for (let i = 5; i > 0; i--) { const j = Math.floor(R() * (i + 1)); [slot[i], slot[j]] = [slot[j], slot[i]]; }
+            const balls = TEAM.map((t, i) => { const b = Bodies.circle(50 + slot[i] * 60 + R() * 6 - 3, 205, 17, { restitution: 0.55, friction: 0.004, frictionAir: 0.006, density: 0.002 }); b.team = i; b.slow = 0; return b; });
+            Composite.add(e.world, [...st, ...wall, ...balls]);
+            let n = 0;
+            Events.on(e, "collisionStart", (ev) => ev.pairs.forEach((q) => {
+              const ball = q.bodyA.team !== undefined ? q.bodyA : q.bodyB, other = ball === q.bodyA ? q.bodyB : q.bodyA;
+              if (ball.team !== undefined && other.k !== undefined && ball.speed > 2) hits.push({ n, k: other.k, v: ball.speed, x: ball.position.x, y: ball.position.y });
+            }));
+            let win = -1;
+            for (n = 0; n < 60 * 75; n++) {
+              if (n === GATE) Composite.remove(e.world, st[0]);
+              OBS.forEach((o, k) => { if (o.sp) Body.setAngle(st[k], o.a + o.sp * n); });
+              Engine.update(e, 1000 / 60);
+              const row = new Float32Array(12);
+              balls.forEach((b, i) => {
+                const p = b.position;
+                if (p.x < 8 || p.x > WW - 8) Body.setPosition(b, { x: Math.max(20, Math.min(WW - 20, p.x)), y: p.y });
+                if (n > GATE && p.y < END) { b.slow = b.speed < 0.45 ? b.slow + 1 : 0; if (b.slow > 45) { Body.setVelocity(b, { x: (R() - 0.5) * 7, y: -3 }); b.slow = 0; } }
+                if (p.y > END && !order.includes(i)) { order.push(i); if (win < 0) win = n; }
+                row[i * 2] = b.position.x; row[i * 2 + 1] = b.position.y;
+              });
+              pos.push(row);
+              if (win > 0 && n > win + 190) return { seed, pos, hits, order, win };
+            }
+            return null;
+          }
+          // The seed is chosen only by the length of the race, never by the winner.
+          let best = null;
+          const first = Number(process.env.GITHUB_RUN_ID || 1) % 1000000;
+          for (let s = first; s < first + 40; s++) {
+            const r = sim(s); if (!r) continue;
+            const sec = (r.win - GATE) / 60, off = Math.abs(sec - 24);
+            if (!best || off < best.off) best = { ...r, off, sec };
+            if (off < 5) break;
+          }
+          if (!best) { console.log("NO_RACE"); process.exit(1); }
+          const { pos, hits, order, win } = best, N = pos.length;
+          console.log("race seconds", best.sec.toFixed(1), "winner", TEAM[order[0]][0], "frames", N);
+
+          // sound
+          const SR = 44100, au = new Float32Array(Math.ceil((N / 60 + 0.2) * SR)), hz = (m) => 440 * 2 ** ((m - 69) / 12), nr = rng(7);
+          const note = (t, f, d, g) => { const a = Math.floor(t * SR), l = Math.floor(d * SR); for (let i = 0; i < l && a + i < au.length; i++) { const u = i / SR; au[a + i] += g * Math.min(1, i / 60) * Math.exp((-5 * u) / d) * (Math.sin(6.2832 * f * u) + 0.3 * Math.sin(12.5664 * f * u)); } };
+          const BT = 60 / 126;
+          for (let b = 0; b * BT < N / 60; b++) {
+            const t = b * BT, a = Math.floor(t * SR), run = t > GATE / 60;
+            if (run) for (let i = 0; i < 9000 && a + i < au.length; i++) { const u = i / SR; au[a + i] += 0.3 * Math.exp(-22 * u) * Math.sin(6.2832 * (48 * u + 5 * (1 - Math.exp(-30 * u)))); }
+            const h = a + Math.floor((BT / 2) * SR);
+            for (let i = 0; i < 1800 && h + i < au.length; i++) au[h + i] += 0.045 * (nr() * 2 - 1) * Math.exp(-i / 350);
+            const root = [45, 45, 48, 43][Math.floor(b / 4) % 4];
+            note(t, hz(root), 0.4, 0.15); note(t + BT / 2, hz(root + 12), 0.2, 0.07);
+          }
+          [0, 43, 86].forEach((n) => note(n / 60, 660, 0.25, 0.3)); note(GATE / 60, 1320, 0.5, 0.35);
+          let lastHit = -1;
+          hits.forEach((h) => { const t = h.n / 60; if (t - lastHit
