@@ -1,0 +1,153 @@
+<!doctype html><body style="margin:0;background:#000"><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from "three";
+import { RoomEnvironment } from "/node_modules/three/examples/jsm/environments/RoomEnvironment.js";
+import { RoundedBoxGeometry } from "/node_modules/three/examples/jsm/geometries/RoundedBoxGeometry.js";
+// Draws the race of engine.js in 3D. Track units: x 0..400, y down the slope. Here: X = x - 200, Y = -y, Z = up from the board.
+const D = await (await fetch("/data.json")).json();
+const { OBS, CUT, END, pos, out, cuts, open, TL, cams, COL, flags, RAD, order, win, nc, VH } = D, B = COL.length;
+const Wd = D.w, Hd = D.h, rnd = ((s) => () => ((s = (s * 16807) % 2147483647) / 2147483647))(7);
+const R = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+R.setPixelRatio(1); R.setSize(Wd, Hd); document.body.appendChild(R.domElement);
+R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.shadowMap.autoUpdate = true;
+R.toneMapping = THREE.NeutralToneMapping; R.toneMappingExposure = 0.92;
+const pm = new THREE.PMREMGenerator(R), env = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+const S = new THREE.Scene(); S.environment = env; S.environmentIntensity = 0.32;
+const cam = new THREE.PerspectiveCamera(40, Wd / Hd, 60, 6000); cam.up.set(0, 0, 1);
+const mat = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.28, metalness: 0.05, ...o });
+const add = (g, m, x, y, z, o = {}) => { const q = new THREE.Mesh(g, m); q.position.set(x, y, z); q.castShadow = o.cast ?? true; q.receiveShadow = o.recv ?? true; (o.to || S).add(q); return q; };
+const tex = (w, h, f, rep) => { const c = document.createElement("canvas"); c.width = w; c.height = h; f(c.getContext("2d"), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; if (rep) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(...rep); } return t; };
+
+// sky
+const SKY = ["#2f8df0", "#8a4be8", "#ff8a3c"], SKYT = ["#0a2a7a", "#2b0f6b", "#7a1f3d"], FLOOR = ["#0f49b8", "#5a1fb0", "#b3341a"], FL2 = ["#1558d2", "#6a2ac8", "#c94222"];
+const skyM = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false, uniforms: { a: { value: new THREE.Color() }, b: { value: new THREE.Color() } },
+  vertexShader: "varying vec4 p;void main(){p=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_Position=p;}", fragmentShader: "varying vec4 p;uniform vec3 a,b;void main(){float t=clamp(p.y/p.w*.5+.5,0.,1.);gl_FragColor=vec4(mix(a,b,t),1.);\n#include <colorspace_fragment>\n}" });
+const sky = new THREE.Mesh(new THREE.SphereGeometry(4000, 16, 12), skyM); S.add(sky);
+
+// board: one coloured part for each stage
+const yTop = 120, parts = [yTop, ...CUT.map((c) => c.g + 6), END + 420];
+for (let k = 0; k < parts.length - 1; k++) {
+  const a = parts[k], b = parts[k + 1], L = b - a, i = k % 3;
+  const t = tex(256, 256, (g) => { g.fillStyle = FLOOR[i]; g.fillRect(0, 0, 256, 256); g.fillStyle = FL2[i]; g.fillRect(0, 0, 128, 128); g.fillRect(128, 128, 128, 128); }, [4, L / 100]);
+  add(new THREE.BoxGeometry(400, L, 30), [0, 1, 2, 3, 4, 5].map((f) => (f === 4 ? mat("#fff", { map: t, roughness: 0.75, envMapIntensity: 0.6 }) : mat(FLOOR[i]))), 0, -(a + L / 2), -15, { cast: false });
+}
+{ // red and white rails
+  const L = END + 420 - yTop, t = tex(64, 64, (g) => { g.fillStyle = "#ffffff"; g.fillRect(0, 0, 64, 64); g.fillStyle = "#f0203c"; g.fillRect(0, 0, 64, 32); }, [1, L / 70]);
+  for (const s of [-1, 1]) add(new RoundedBoxGeometry(18, L, 62, 3, 7), mat("#fff", { map: t, roughness: 0.22 }), s * 209.5, -(yTop + L / 2), 4);
+}
+const flat = (w, h, y, m, z = 0.6) => add(new THREE.PlaneGeometry(w, h), m, 0, -y, z, { cast: false });
+const safeM = CUT.map((c) => { const m = mat("#19e07a", { transparent: true, opacity: 0.62, emissive: "#10c060", emissiveIntensity: 0.5 }); flat(400, c.g - c.line, (c.g + c.line) / 2, m);
+  flat(400, 10, c.line, mat("#fff", { map: tex(400, 10, (g) => { for (let q = 0; q < 14; q++) { g.fillStyle = q % 2 ? "#fff" : "#0a7a3c"; g.fillRect(q * 30 - 10, 0, 30, 10); } }) }), 0.9); return m; });
+flat(400, 44, END + 14, mat("#fff", { map: tex(400, 40, (g) => { for (let a = 0; a < 20; a++) for (let b = 0; b < 2; b++) { g.fillStyle = (a + b) % 2 ? "#fff" : "#10121f"; g.fillRect(a * 20, b * 20, 20, 20); } }) }), 0.9);
+{ // finish arch
+  const g = new THREE.Group(); g.position.set(0, -(END + 60), 0); S.add(g);
+  for (const s of [-1, 1]) add(new THREE.CylinderGeometry(9, 9, 190, 20).rotateX(Math.PI / 2), mat("#ffd12e", { metalness: 0.5 }), s * 226, 0, 80, { to: g });
+}
+
+// obstacles
+const PEG = ["#ffd23d", "#3df0ff", "#ffffff"], stageOf = (y) => CUT.filter((c) => y > c.g).length % 3, obj = [];
+const pegG = (r) => new THREE.LatheGeometry([[0, 27], [r * 0.45, 26.4], [r * 0.8, 24], [r, 19], [r, 0]].reverse().map((q) => new THREE.Vector2(...q)), 28).rotateX(Math.PI / 2);
+const cache = {};
+OBS.forEach((o, k) => {
+  const g = new THREE.Group(); g.position.set(o.x - 200, -o.y, 0); S.add(g); let m;
+  if (o.r && o.bounce) {
+    m = mat("#ff2e63", { emissive: "#ff2e63", emissiveIntensity: 0.15 });
+    add(new THREE.CylinderGeometry(o.r * 0.82, o.r * 0.95, 22, 32).rotateX(Math.PI / 2), mat("#ffffff"), 0, 0, 11, { to: g });
+    add(new THREE.TorusGeometry(o.r * 0.86, 5, 14, 36), m, 0, 0, 16, { to: g });
+    add(new THREE.SphereGeometry(o.r * 0.8, 28, 14, 0, 6.3, 0, 1.57).rotateX(Math.PI / 2).scale(1, 1, 0.55), mat("#ffd23d", { roughness: 0.12 }), 0, 0, 21, { to: g });
+  } else if (o.r) {
+    const c = PEG[stageOf(o.y)]; m = mat(c, { emissive: c, emissiveIntensity: 0, roughness: 0.18 });
+    add((cache[o.r] ||= pegG(o.r)), m, 0, 0, 0, { to: g });
+  } else if (o.gate !== undefined) {
+    m = mat("#ff1f3f", { emissive: "#ff1030", emissiveIntensity: 0.7 });
+    add(new RoundedBoxGeometry(400, 12, 34, 3, 5), m, 0, 0, 14, { to: g });
+  } else {
+    m = mat(o.sp || o.mv ? "#ffffff" : "#ffc928", { emissive: "#ffffff", emissiveIntensity: 0, roughness: 0.2 });
+    add(new RoundedBoxGeometry(o.w, o.h, 26, 4, 6), m, 0, 0, 13, { to: g });
+    if (o.sp) { for (const s of [-1, 1]) add(new RoundedBoxGeometry(o.w * 0.2, o.h + 1.2, 27, 4, 6), mat("#ff2e63"), s * o.w * 0.3, 0, 13.2, { to: g }); add(new THREE.CylinderGeometry(9, 9, 34, 24).rotateX(Math.PI / 2), mat("#ffd23d", { metalness: 0.6, roughness: 0.2 }), 0, 0, 17, { to: g }); }
+    if (o.mv) for (const s of [-1, 0, 1]) add(new RoundedBoxGeometry(o.w * 0.12, o.h + 1.2, 27, 4, 5), mat("#16c5ff"), s * o.w * 0.3, 0, 13.2, { to: g });
+  }
+  obj.push({ o, k, g, m, base: m.emissiveIntensity });
+});
+
+// balls: a cube blown up to a ball, so each of its six sides carries the whole flag
+const bg = new THREE.BoxGeometry(2, 2, 2, 20, 20, 20); { const p = bg.attributes.position, v = new THREE.Vector3(); for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i).normalize(); p.setXYZ(i, v.x, v.y, v.z); } bg.computeVertexNormals(); bg.setAttribute("normal", p.clone()); }
+const load = (s) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = "data:image/svg+xml;base64," + btoa(unescape(encodeURIComponent(s))); });
+const bm = [];
+for (let i = 0; i < B; i++) {
+  const im = flags[i].startsWith("text:") ? null : await load(flags[i]);
+  const t = tex(512, 512, (g) => { if (im) g.drawImage(im, 0, 0, 512, 512); else { g.fillStyle = COL[i]; g.fillRect(0, 0, 512, 512); g.fillStyle = "#fff"; g.font = "900 170px sans-serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(flags[i].slice(5), 256, 262); } });
+  bm.push(new THREE.MeshPhysicalMaterial({ map: t, roughness: 0.16, clearcoat: 1, clearcoatRoughness: 0.05, envMapIntensity: 2.2 }));
+}
+const balls = bm.map((m) => { const b = add(bg, m, 0, 0, RAD); b.scale.setScalar(RAD * 1.13); return b; });
+const Q = []; // rolling
+{ const q = bm.map((_, i) => new THREE.Quaternion().setFromEuler(new THREE.Euler(0.5, 0, 0))), d = new THREE.Quaternion(), ax = new THREE.Vector3();
+  for (let n = 0; n < pos.length; n++) { Q.push(q.map((z) => z.clone())); if (n + 1 < pos.length) q.forEach((z, i) => { const dx = pos[n + 1][i * 2] - pos[n][i * 2], dy = -(pos[n + 1][i * 2 + 1] - pos[n][i * 2 + 1]), l = Math.hypot(dx, dy); if (l > 0.01) { ax.set(-dy / l, dx / l, 0); z.premultiply(d.setFromAxisAngle(ax, (l / RAD) * 0.4)); } }); } }
+
+// lights
+const sun = new THREE.DirectionalLight("#fff4e0", 2.5); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -330, right: 330, top: 620, bottom: -620, near: 50, far: 1900 }); sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.8; sun.shadow.radius = 5; S.add(sun, sun.target);
+S.add(new THREE.HemisphereLight("#cfe4ff", "#6a4a9a", 0.45));
+
+// bits of the knocked out ones and confetti
+const PN = 420, bits = new THREE.InstancedMesh(new THREE.SphereGeometry(1, 8, 6), mat("#fff", { roughness: 0.3 }), PN); bits.castShadow = true; bits.frustumCulled = false; bits.setColorAt(0, new THREE.Color()); S.add(bits);
+const pr = Array.from({ length: PN }, () => [rnd() * 6.283, 0.4 + rnd() * 1.6, 1.5 + rnd() * 5, 2 + rnd() * 3.6]);
+const crownG = () => { const g = new THREE.Group(), m = mat("#ffc21a", { metalness: 0.9, roughness: 0.18, side: THREE.DoubleSide }); const pts = []; const N = 60; const geo = new THREE.CylinderGeometry(1.1, 0.92, 1, N, 1, true); const p = geo.attributes.position; for (let i = 0; i < p.count; i++) if (p.getY(i) > 0) { const a = Math.atan2(p.getX(i), p.getZ(i)); p.setY(i, 0.1 + 0.75 * Math.abs(((a / (2 * Math.PI)) * 6 + 6.5) % 1 - 0.5) * 2); } geo.computeVertexNormals(); add(geo, m, 0, 0, 0, { to: g }); add(new THREE.TorusGeometry(0.94, 0.1, 10, 48).rotateX(1.5708), m, 0, -0.45, 0, { to: g }); for (let i = 0; i < 6; i++) { const a = ((i + 0) / 6) * 6.283; add(new THREE.SphereGeometry(0.13, 14, 10), mat(i % 2 ? "#ff2e63" : "#25c8ff", { roughness: 0.1 }), Math.sin(a) * 1.1, 0.92, Math.cos(a) * 1.1, { to: g }); } return g; };
+const crown = crownG(); crown.rotation.x = Math.PI / 2; crown.scale.setScalar(10); S.add(crown);
+
+// winner scene
+const S2 = new THREE.Scene(); S2.environment = env; S2.environmentIntensity = 0.5; const cam2 = new THREE.PerspectiveCamera(32, Wd / Hd, 1, 100); cam2.position.set(0, 1.4, 21.4); cam2.lookAt(0, -0.25, 0);
+const sky2 = new THREE.Mesh(new THREE.SphereGeometry(60, 16, 12), skyM); S2.add(sky2);
+const big = add(bg, bm[order[0]], 0, 1.35, 0, { to: S2 }); big.scale.setScalar(1.55); const cr2 = crownG(); cr2.scale.setScalar(0.92); cr2.position.set(0, 3.25, 0); S2.add(cr2);
+[[1.9, 0.32, "#ffc21a"]].forEach((q, i) => add(new THREE.CylinderGeometry(q[0], q[0] + 0.12, q[1], 64), mat(q[2], { metalness: i ? 0 : 0.7, roughness: 0.2 }), 0, -0.36, 0, { to: S2 }));
+const l2 = new THREE.DirectionalLight("#fff", 2.4); l2.position.set(4, 9, 8); l2.castShadow = true; l2.shadow.mapSize.set(1024, 1024); Object.assign(l2.shadow.camera, { left: -5, right: 5, top: 6, bottom: -5 }); S2.add(l2);
+const CN = 160, con = new THREE.InstancedMesh(new THREE.BoxGeometry(0.2, 0.12, 0.02), mat("#fff", { side: THREE.DoubleSide }), CN), cp = Array.from({ length: CN }, () => [rnd() * 11 - 5.5, rnd() * 14, rnd() * 8 - 4, 0.03 + rnd() * 0.04, rnd() * 6]); con.frustumCulled = false; S2.add(con);
+const PALC = ["#ff2e63", "#ffd23d", "#25c8ff", "#3dff9a", "#ffffff"].map((c) => new THREE.Color(c)); cp.forEach((_, i) => con.setColorAt(i, PALC[i % 5]));
+
+const lerp = (f, n) => { const a = Math.max(0, Math.min(pos.length - 1, Math.floor(n))), b = Math.min(pos.length - 1, a + 1); return f(a) + (f(b) - f(a)) * (n - Math.floor(n)); };
+const M = new THREE.Matrix4(), V = new THREE.Vector3(), q0 = new THREE.Quaternion(), e0 = new THREE.Euler(), one = new THREE.Vector3(), hide = new THREE.Matrix4().makeScale(0, 0, 0);
+const stage = (n) => cuts.filter((c, k) => n >= open[k + 1]).length, cA = new THREE.Color(), cB = new THREE.Color();
+window.shot = (v) => {
+  const f = TL[v], n = f.n;
+  if (f.p === "win" || f.p === "end") {
+    const t = f.p === "win" ? f.i : 135 + f.i, z = Math.min(1, t / 16), s = z * (1 + 0.25 * Math.sin(z * Math.PI));
+    skyM.uniforms.a.value.set("#ff8a3c"); skyM.uniforms.b.value.set("#5b1a9a");
+    big.scale.setScalar(1.55 * s + 0.001); big.rotation.set(0.12, -0.35 + 0.35 * Math.sin(t * 0.03), 0); big.position.y = 1.35 + 0.06 * Math.sin(t * 0.08);
+    const c = Math.max(0, Math.min(1, (t - 10) / 16)), cy = 1 - (1 - c) ** 3; cr2.position.y = 3.2 + (1 - cy) * 6 + 0.06 * Math.sin(t * 0.08); cr2.rotation.y = t * 0.02;
+    cp.forEach((p, i) => { V.set(p[0], ((p[1] - t * p[3] * 1.6) % 14 + 14) % 14 - 6, p[2]); q0.setFromEuler(e0.set(t * 0.08 + p[4], t * 0.05 + p[4] * 2, 0)); con.setMatrixAt(i, M.compose(V, q0, one.set(1, 1, 1))); }); con.instanceMatrix.needsUpdate = true;
+    R.render(S2, cam2); return { img: R.domElement.toDataURL("image/jpeg", 0.95), at: [] };
+  }
+  const k = stage(n), kk = Math.min(2, k), since = k ? n - open[k] : 99, mx = Math.min(1, Math.max(0, since / 40)), p0 = Math.max(0, kk - 1);
+  skyM.uniforms.a.value.copy(cA.set(SKY[p0]).lerp(cB.set(SKY[kk]), mx)); skyM.uniforms.b.value.copy(cA.set(SKYT[p0]).lerp(cB.set(SKYT[kk]), mx));
+  const boom = cuts.find((c) => n >= c.n && n < c.n + 34), sk = boom ? (1 - (n - boom.n) / 34) * 9 : 0;
+  // camera: below the balls, looking up the slope; closer at a knockout and at the finish
+  const near = Math.max(...[...cuts.map((c) => c.n), win].map((c) => Math.max(0, 1 - Math.abs(n - c) / 70)));
+  const fy = lerp((a) => cams[a], n) + VH * 0.5, d = 1040 - 90 * near * near * (3 - 2 * near), tilt = 0.55 + 0.05 * Math.sin(n * 0.006), sx = 26 * Math.sin(n * 0.011);
+  cam.position.set(sx + sk * Math.sin(n * 2.1), -fy - d * Math.sin(tilt) + sk * Math.cos(n * 2.7), d * Math.cos(tilt)); cam.lookAt(sx * 0.35, -fy, 0); cam.updateMatrixWorld(); sky.position.copy(cam.position);
+  sun.position.set(-260, -fy + 330, 900); sun.target.position.set(0, -fy, 0);
+  const g = {}; for (const h of D.hits) if (h.n <= n && n - h.n < 14) g[h.k] = 1 - (n - h.n) / 14;
+  obj.forEach(({ o, k, g: G, m, base }) => {
+    G.visible = Math.abs(o.y - fy) < 900; const h = g[k] || 0;
+    if (o.gate !== undefined) { const t = n - (open[o.gate] ?? 1e9); G.position.z = t > 0 ? -5 * t : 0; if (t > 12) G.visible = false; return; }
+    if (o.sp) G.rotation.z = -(o.a + o.sp * n); else if (o.a) G.rotation.z = -o.a;
+    if (o.mv) G.position.x = o.x + o.mv * Math.sin(o.om * n) - 200;
+    if (o.r) { const s = 1 + h * 0.18; G.scale.set(s, s, 1 + h * 0.1); m.emissiveIntensity = base + h * 0.9; }
+  });
+  let pi = 0; const at = [], live = [];
+  balls.forEach((b, i) => {
+    const a = Math.min(pos.length - 1, Math.floor(n)); b.visible = true; b.quaternion.copy(Q[a][i]).slerp(Q[Math.min(pos.length - 1, a + 1)][i], n - a);
+    if (!out[i] || n < out[i]) {
+      const x = lerp((q) => pos[q][i * 2], n) - 200, y = -lerp((q) => pos[q][i * 2 + 1], n); b.position.set(x, y, RAD); live.push([i, x, y]);
+      V.set(x, y, RAD * 2.1).project(cam); at.push([i, (V.x * 0.5 + 0.5), (-V.y * 0.5 + 0.5)]);
+    } else { // thrown off the board
+      const t = n - out[i], x = pos[out[i]][i * 2] - 200, y = -pos[out[i]][i * 2 + 1], s = x < 0 ? -1 : 1; b.visible = t < 80;
+      b.position.set(x + s * t * 5.5, y - t * 1.2, RAD + t * 11 - t * t * 0.1); e0.set(t * 0.13, t * 0.17, 0); b.quaternion.setFromEuler(e0);
+      if (t < 48) for (let q = 0; q < 34 && pi < PN; q++, pi++) { const p = pr[pi]; V.set(x + Math.cos(p[0]) * p[1] * t * 2.6, y + Math.sin(p[0]) * p[1] * t * 2.6, Math.max(3, 10 + p[2] * t - 0.11 * t * t)); bits.setMatrixAt(pi, M.compose(V, q0.identity(), one.setScalar(p[3] * (1 - t / 48)))); bits.setColorAt(pi, cA.set(q % 4 ? COL[i] : "#ffffff")); }
+    }
+  });
+  for (; pi < PN; pi++) bits.setMatrixAt(pi, hide); bits.instanceMatrix.needsUpdate = true; bits.instanceColor.needsUpdate = true;
+  crown.visible = k === CUT.length && n > 140 && live.length > 0; if (crown.visible) { const l = live.reduce((a, b) => (b[2] < a[2] ? b : a)); crown.position.set(l[1], l[2] + 29, RAD * 1.8); }
+  R.render(S, cam);
+  return { img: R.domElement.toDataURL("image/jpeg", 0.95), at };
+};
+window.ready = true;
+</script>
