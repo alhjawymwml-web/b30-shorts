@@ -1,13 +1,11 @@
-run 22 event push exit 0
-icons ok 146
-episode 06: 24.6s, 6 scenes
-episode 07: 20.1s, 6 scenes
-episode 12: 22.1s, 6 scenes
-episode 13: 18.4s, 5 scenes
-episode 14: 19.6s, 5 scenes
-done 06 in 137s, 24.640000s,  I: -14.3 LUFS
-done 07 in 122s, 20.075000s,  I: -14.4 LUFS
-done 12 in 135s, 22.080000s,  I: -14.5 LUFS
-done 13 in 144s, 18.368000s,  I: -14.6 LUFS
-done 14 in 135s, 19.584000s,  I: -14.2 LUFS
-FLASH_OK first 06 run 22
+run 28 event push exit 0
+flash-13-22 18.368000s
+flash-14-22 19.584000s
+flash-19-21 21.269000s
+flash-20-21 22.784000s
+flash-21-21 21.845000s
+flash-25-23 16.405000s
+flash-26-23 16.341000s
+flash-27-23 17.835000s
+flash-28-23 17.920000s
+SHEET check-28.jpg
