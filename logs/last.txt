@@ -1,9 +1,6 @@
-run 26 event push exit 0
-flash-09-18 21.952000s
-flash-10-18 17.813000s
-flash-11-18 18.005000s
-flash-15-21 19.840000s
-flash-22-20 27.008000s
-flash-23-20 20.501000s
-flash-24-20 20.608000s
-SHEET check-26.jpg
+run 25 event push exit 0
+patched flash/index.jsx
+icons ok 146
+episode 04: 21.6s, 6 scenes
+done 04 in 126s, 21.568000s,  I: -14.3 LUFS
+FLASH_OK first 04 run 25
