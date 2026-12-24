@@ -48,6 +48,8 @@ def icons():
     print("icons ok", len(names))
 
 
+from voice import voiceover
+
 STYLES = [
     (112, [45, 41, 48, 43], [0, 7, 12, 15, 12, 7, 10, 7]),
     (120, [43, 46, 41, 38], [0, 3, 7, 10, 12, 10, 7, 3]),
@@ -87,11 +89,11 @@ def ding():
 async def episode(e):
     r = np.random.default_rng(int(e["id"]))
     clips, scenes, t = [], [], 0.06
+    spoken = voiceover(e, decode, SR)
     for i, sc in enumerate(e["s"]):
         sc = dict(sc)
-        mp3 = f"/tmp/flash/{e['id']}-{i}.mp3"
-        words = await speak(sc["say"], mp3)
-        a, cut = trim(decode(mp3))
+        words, part = spoken[i]
+        a, cut = trim(part)
         start = 0.0 if i == 0 else t - 0.09
         clips.append((t, a, start))
         sc["start"] = round(start * FPS)
