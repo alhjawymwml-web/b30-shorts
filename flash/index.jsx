@@ -137,7 +137,7 @@ const Head = ({ sc, f, first, p }) => {
 const Scene = ({ sc, i, pal }) => {
   const f = useCurrentFrame() - sc.start, d = sc.end - sc.start;
   if (f < 0 || f > d + 10) return null;
-  const p = PAL[sc.p || pal[i % pal.length]], g = ease(lerp(f, 0, 10, 0, 1)), first = i === 0, m = i % 3;
+  const p = PAL[pal[i % pal.length]], g = ease(lerp(f, 0, 10, 0, 1)), first = i === 0, m = i % 3;
   const st = first ? {} : m === 0 ? { clipPath: `circle(${150 * g}% at 50% 50%)` } : m === 1 ? { transform: `translateY(${(1 - g) * 1920}px)` } : { transform: `translateX(${(1 - g) * -1080}px)` };
   const punch = d > 80 && f > d * 0.55 ? 1.07 : 1, zoom = punch + 0.04 * (f / d), shake = first && f < 12 ? Math.sin(f * 2.6) * (12 - f) : 0;
   const Lay = L[sc.l];
