@@ -1,5 +1,30 @@
 # Publishing log and automatic posting (newest notes; where other notes differ, this file is right)
 
+## Who Wins? (@whowin121), a second channel: daily marble race (written on 2026-12-24)
+This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `render.yml` or Zapier.
+- **What runs**: `.github/workflows/race.yml` (GitHub timers at 16:07, 17:37 and 19:37 Baghdad; often late) → `race/run.sh` → `race/daily.py daily`. The first timer posts. The others only help when the first one failed: a posted day is never posted again.
+- **Start**: `START` in `race/daily.py` is 2026-12-27. Before that day the timers do nothing. To stop: `"enabled": false` in `race/league.json`.
+- **Files**: `race/engine.js` (physics, picture, sound; the old code inside `race.yml`, `part2.js` and `post.sh` was moved here or replaced), `race/themes.json` (34 topics and the new year race), `race/league.json` (points and everything posted; the workflow writes it).
+- **Video**: 25 to 35 s. Hook from just before the finish with WHO WINS?, countdown, race, slow motion finish, winner, league table, question for the comments. The track is built from 8 kinds of blocks and changes every day.
+- **League**: six fixed teams (RED, BLUE, GREEN, YELLOW, PURPLE, PINK). Each topic gives them six racers in this order. Points 10, 8, 6, 4, 2, 1. A season is 30 races. The code picks an exciting race and never looks at who wins.
+- **New year**: `newyear` (2026 vs 2027) has the date 2027-01-01 and gives no points.
+- **Quality check** (`quality` in `daily.py`): length, size, sound, loudness, black or frozen picture, icons, points, title, and that the file, track, day and title are new. A bad race is made again, 3 times at most.
+- **Never twice**: `league.json`, then a Zernio search for `externalId` `whowin-DATE`, then an `Idempotency-Key`. It posts only to the account whose name has `whowin121`.
+- **Errors**: any problem ends with exit code 1, so GitHub marks the run as failed and sends an email. For timers GitHub writes to the person who last changed the cron lines.
+- **Releases `race-DATE` must stay PRE-releases.** A full release would start the Zapier workflow of b30 and post the race there.
+- **Test**: write `test YYYY-MM-DD` in `race/run.txt`, or press Run workflow on GitHub. It makes the pre-release `race-DATE` and posts nothing. On that day the same checked video is posted, so what the owner saw is what goes out. If the league table changed after the test, the video is made again.
+- `race-test-4` (food) is public: https://www.youtube.com/watch?v=-6EbOKlxrqE. Do not post it again. It is in `league.json`.
+- Zernio's free plan covers 2 accounts with unlimited posts (web search, 2026-12-24). The key is only in the GitHub secret `ZERNIO_API_KEY`.
+
+### Checked on 2026-12-24, and not checked yet
+- Checked outside GitHub: a full video for 2026-12-27 (33.7 s, passed), pictures of four topics with the new year race, and 13 posting cases against a fake Zernio.
+- Not checked yet: the new code on GitHub Actions, and `daily.py` against the real Zernio (the old script posted there).
+
+### Next for Who Wins?
+1. The change to `race/run.txt` starts the test for 2026-12-27. Look at that run: it must say `Zernio key and channel are fine` and `TEST_OK`. Send the owner the link of the release `race-2026-12-27`.
+2. On 2026-12-27 look at the first real run. On 2027-01-01 look at the new year race.
+3. After about 10 races compare the retention, and write more topics before the 34 are used (about 2027-01-30). After that topics come back as a rematch on a new track.
+
 ## Voice (changed on 2026-12-24)
 - The owner REJECTED the old edge-tts voice: it sounded Egyptian and many Iraqi words were wrong. Never post a release with the old voice (flash releases with a run number below 32, `ocean-test10`, `cosmos-test8`).
 - He chose the Gemini voice "Puck" (`gemini-3.8-flash-tts`) and approved publishing with it after hearing episodes 01 and 03.
