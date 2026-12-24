@@ -1,8 +1,33 @@
-run 30 event push exit 0
-/tmp/v/1: RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 24000 Hz
-voice 1 18.580000s
-/tmp/v/2: RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 24000 Hz
-voice 2 17.760000s
-/tmp/v/3: RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 24000 Hz
-voice 3 19.400000s
-SAVED voices-30
+run 31 event push exit 1
+patched flash/prepare.py
+patched flash/prepare.py
+patched flash/prepare.py
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+icons ok 146
+Traceback (most recent call last):
+  File "/home/runner/work/b30-shorts/b30-shorts/flash/prepare.py", line 139, in <module>
+    asyncio.run(all_eps())
+    ~~~~~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/runner/work/b30-shorts/b30-shorts/flash/prepare.py", line 135, in all_eps
+    await episode(EPS[i])
+  File "/home/runner/work/b30-shorts/b30-shorts/flash/prepare.py", line 92, in episode
+    spoken = voiceover(e, decode, SR)
+  File "/home/runner/work/b30-shorts/b30-shorts/flash/voice.py", line 30, in voiceover
+    segs, _ = MODEL.transcribe(mp3, language="ar", word_timestamps=True, beam_size=5, initial_prompt=text, suppress_tokens=[-1] + DIGITS, condition_on_previous_text=False)
+              ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/b30-shorts/b30-shorts/.venv/lib/python3.14/site-packages/faster_whisper/transcribe.py", line 876, in transcribe
+    audio = decode_audio(audio, sampling_rate=sampling_rate)
+  File "/home/runner/work/b30-shorts/b30-shorts/.venv/lib/python3.14/site-packages/faster_whisper/audio.py", line 46, in decode_audio
+    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "generated/av/container/core.py", line 482, in av.container.core.open
+TypeError: open() got an unexpected keyword argument 'metadata_errors'
