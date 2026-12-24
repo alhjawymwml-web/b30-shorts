@@ -1,11 +1,8 @@
-run 19 event push exit 1
-icons ok 146
-episode 15: 19.8s, 5 scenes
-episode 16: 20.8s, 6 scenes
-episode 17: 15.6s, 5 scenes
-episode 18: 21.8s, 5 scenes
-episode 19: 21.3s, 5 scenes
-episode 20: 22.8s, 6 scenes
-episode 21: 21.8s, 6 scenes
-done 15 in 128s, 19.840000s,  I: -14.4 LUFS
-[31m[41m[37m TypeError [39m[31m[49m[39m [31mCannot read properties of undefined (reading '1')[39m
+run 24 event push exit 0
+flash-01-17 20.181000s
+flash-02-17 19.520000s
+flash-03-17 22.379000s
+flash-04-17 21.568000s
+flash-05-17 19.136000s
+flash-08-18 18.603000s
+SHEET check-24.jpg
