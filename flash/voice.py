@@ -16,6 +16,19 @@ def letters(s):
     return re.sub(r"[^ء-ي]", "", s.replace("گ", "ق").replace("چ", "ش").translate(SAME)).replace("ـ", "")
 
 
+def listen(pcm, hint):
+    segs, _ = MODEL.transcribe(pcm, language="ar", word_timestamps=True, beam_size=5, initial_prompt=hint, suppress_tokens=[-1] + DIGITS, condition_on_previous_text=False)
+    heard, times, said = "", [], []
+    for sg in segs:
+        for w in sg.words or []:
+            said.append(w.word)
+            c = letters(w.word)
+            for k in range(len(c)):
+                times.append(w.start + (w.end - w.start) * k / len(c))
+            heard += c
+    return heard, times, said
+
+
 def voiceover(e, decode, sr):
     os.makedirs("flash/out", exist_ok=True)
     mp3 = f"flash/out/voice-{e['id']}.mp3"
@@ -27,23 +40,25 @@ def voiceover(e, decode, sr):
     a = a * (0.9 / max(1e-6, np.abs(a).max()))
     dur = len(a) / sr
     text = " ".join(s["say"] for s in e["s"])
-    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", mp3, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], check=True, capture_output=True).stdout
-    segs, _ = MODEL.transcribe(np.frombuffer(pcm, dtype=np.float32).copy(), language="ar", word_timestamps=True, beam_size=5, initial_prompt=text, suppress_tokens=[-1] + DIGITS, condition_on_previous_text=False)
-    heard, times, said = "", [], []
-    for sg in segs:
-        for w in sg.words or []:
-            said.append(w.word)
-            c = letters(w.word)
-            for k in range(len(c)):
-                times.append(w.start + (w.end - w.start) * k / len(c))
-            heard += c
+    out16 = subprocess.run(["ffmpeg", "-v", "error", "-i", mp3, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], check=True, capture_output=True).stdout
+    pcm = np.frombuffer(out16, dtype=np.float32).copy()
     words = [(i, w) for i, s in enumerate(e["s"]) for w in s["say"].split()]
     script, spans = "", []
     for i, w in words:
         c = letters(w)
         spans.append((len(script), len(script) + len(c)))
         script += c
-    m = difflib.SequenceMatcher(None, script, heard, autojunk=False)
+    # With the whole script as a hint, Whisper sometimes skips to the last sentence. Without a hint it is an independent check.
+    best = None
+    for name, hint in (("hint", text), ("no hint", None)):
+        heard, times, said = listen(pcm, hint)
+        m = difflib.SequenceMatcher(None, script, heard, autojunk=False)
+        score = m.ratio()
+        print(f"heard {e['id']} ({name}): {score:.2f} | {' '.join(x.strip() for x in said)}", flush=True)
+        if best is None or score > best[0]:
+            best = (score, m, times, name)
+    score, m, times, name = best
+    print(f"voice {e['id']}: {dur:.1f}s match {score:.2f} ({name}){'  LOW' if score < 0.75 else ''}", flush=True)
     xs, ys = [0], [times[0] if times else 0.0]
     for b in m.get_matching_blocks():
         if b.size >= 2:
@@ -56,8 +71,6 @@ def voiceover(e, decode, sr):
     ys.append(max(ys[-1], loud[-1] / sr if len(loud) else dur))
     at = lambda c: float(np.interp(c, xs, ys))
     timed = [(i, w, at(s), at(t)) for (i, w), (s, t) in zip(words, spans)]
-    score = m.ratio()
-    print(f"voice {e['id']}: {dur:.1f}s match {score:.2f}{'  LOW' if score < 0.75 else ''} | {' '.join(x.strip() for x in said)}", flush=True)
     hop = int(0.02 * sr)
     power = np.array([np.sqrt(np.mean(a[k:k + 3 * hop] ** 2)) for k in range(0, max(1, len(a) - 3 * hop), hop)])
     cuts = [0.0]
