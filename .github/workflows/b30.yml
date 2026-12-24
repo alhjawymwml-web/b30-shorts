@@ -1,0 +1,37 @@
+# Channel b30: posts the next video of queue.json through Buffer, without Zapier. All notes: HANDOFF-publish.md
+# "daily" does nothing until "enabled" is true in b30/state.json.
+name: b30
+on:
+  push:
+    branches: [main]
+    paths: ["b30/test.txt"]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = check the key and the channels, posts nothing. daily = post today's video if it is not posted yet"
+        type: choice
+        options: [test, daily]
+        default: test
+  schedule:
+    # 17:47 Baghdad. The later ones finish a day when GitHub is late or a platform refuses.
+    - cron: "47 14 * * *"
+    - cron: "17 16 * * *"
+    - cron: "17 18 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: b30-post
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: python3 b30/post.py "$MODE"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          MODE: ${{ inputs.mode || (github.event_name == 'schedule' && 'daily' || 'test') }}

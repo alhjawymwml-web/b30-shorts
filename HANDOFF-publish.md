@@ -23,6 +23,21 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 2. 2026-12-26: the Arab countries race goes out by itself. Check it.
 3. 2027-01-01: check the new year race. After about 10 races compare the retention and make more of what works. The 16 topics end about 2027-01-10; after that they come back as "Round 2" on a new track.
 
+### 3D trial (2026-12-25)
+- `race/lab3d/` draws the same race in 3D (Three.js in headless Chrome, no graphics card). `make3d.js` takes `race/engine.js` as it is and swaps only the drawing. If `engine.js` changes, it may stop with "engine.js changed".
+- `bash race/lab3d/run3d.sh TOPIC SEED FOLDER` makes the video, about 6 minutes on 4 cores. The daily race does not use it.
+- One trial (world, seed 202612251, Germany wins, 30.4 s) was sent to the owner. It is not posted. Waiting for the answer. If yes: post one 3D race and compare it with the 2D ones. Not tried on GitHub Actions yet.
+
+## b30 without Zapier (built on 2026-12-25, still OFF)
+- `b30/post.py` and `.github/workflows/b30.yml` post the next video of `queue.json` to YouTube, TikTok and Instagram through the Buffer API (free plan: 3 channels, API key included). GitHub timers at 17:47, 19:17 and 21:17 Baghdad.
+- It makes no full release, so the Zapier workflow does not start from it.
+- **Needed from the owner**: connect the b30 YouTube channel in Buffer, and save a Buffer API key (publish.buffer.com/settings/api) as the GitHub secret `BUFFER_API_KEY`.
+- **Then**: write anything in `b30/test.txt` on main. `test` makes and deletes a draft on each channel and posts nothing.
+- **Switch, in this order, after TEST_OK**: turn off "b30 Daily Post" and "b30 Shorts to YouTube" in Zapier, then set `"enabled": true` in `b30/state.json`. Never have both on. The backup timer in `render.yml` makes full releases and pops the queue: remove its `schedule` at the same time. Do all this before 2027-01-05.
+- It posts to YouTube only when the channel in Buffer is `UCGuHTDHinfaEluz8n35FkOQ` (b30), never to Who Wins?. A platform that fails is tried again by the later timers, alone. After 20 hours it is left out and written to `missed` in `b30/state.json`.
+- Tested only with a fake Buffer (17 cases). The API shape is from Buffer's own npm package `@bufferapp/cli` 3.1.0.
+- "b30 Voice Maker" also ends with Zapier. Voices 09 to 28 should be ready before that. For newer episodes a free Gemini key in a GitHub secret is needed.
+
 ## Voice (changed on 2026-12-24)
 - The owner REJECTED the old edge-tts voice: it sounded Egyptian and many Iraqi words were wrong. Never post a release with the old voice (flash releases with a run number below 32, `ocean-test10`, `cosmos-test8`).
 - He chose the Gemini voice "Puck" (`gemini-3.8-flash-tts`) and approved publishing with it after hearing episodes 01 and 03.
@@ -36,7 +51,7 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Cosmos and ocean (old voice) are public on YouTube and Instagram. Cosmos is also public on TikTok. Do not post them again there.
 - The ocean video is being rendered again with the new voice (`ocean-testRUN`).
 - `queue.json` holds episodes 01 to 08 with the new voice, one a day from 2026-12-25. Episode 08 is about the new year, so it must go out on 2027-01-01 (place 8).
-- Episodes 09 to 28 still need the new voice. After Voice Maker renders them: look at the contact sheets, then add the tags to `queue.json`.
+- Episodes 09 to 28 still need the new voice (tried on 2026-12-25 at 02:47 Baghdad: the free day limit was used up; the noon run makes 09 to 18, the next day 19 to 28). After Voice Maker renders them: look at the contact sheets, then add the tags to `queue.json`.
 - The Zapier trial ends on 2027-01-05. Posting may stop then.
 
 ## Daily posting

@@ -1,0 +1,266 @@
+"""b30: posts the next video of queue.json to TikTok, Instagram and YouTube with the free Buffer API. No Zapier.
+
+python3 b30/post.py test    checks the key and the three channels with drafts, then deletes the drafts. Posts nothing.
+python3 b30/post.py daily   posts today's video. Does nothing while "enabled" in b30/state.json is false.
+
+Never twice: queue.json (last, posted), state.json (what is done on each platform), then a search in Buffer itself.
+Every problem ends with exit code 1, so GitHub marks the run as failed and sends an email.
+"""
+import json, os, subprocess, sys, time, urllib.error, urllib.request
+
+API = "https://api.buffer.com"
+REPO = os.environ.get("GITHUB_REPOSITORY", "alhjawymwml-web/b30-shorts")
+SERVICES = ["youtube", "tiktok", "instagram"]
+STATE, QUEUE = "b30/state.json", "queue.json"
+WAIT_HOURS = 16      # at most one video in this time
+GIVE_UP_HOURS = 20   # after this, a platform that keeps failing is left out and the next video may go
+POLL_SECONDS, POLL_TIMES = 20, 30
+DONE, BUSY = {"sent"}, {"scheduled", "sending"}
+
+
+class Stop(Exception):
+    pass
+
+
+class Unknown(Exception):
+    """No clear answer. The post may exist, so look before trying again."""
+
+
+def load(p):
+    with open(p, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save(p, d):
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(d, f, ensure_ascii=False)
+
+
+def http(url, body=None, headers=None):
+    req = urllib.request.Request(url, data=None if body is None else json.dumps(body).encode(), headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": "b30-shorts", **(headers or {})})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return json.loads(r.read().decode())
+
+
+def gql(query, **variables):
+    key = os.environ.get("BUFFER_API_KEY", "").strip()
+    if not key:
+        raise Stop("The GitHub secret BUFFER_API_KEY is missing")
+    try:
+        r = http(API, {"query": query, "variables": variables}, {"Authorization": "Bearer " + key})
+    except urllib.error.HTTPError as e:
+        text = e.read().decode(errors="replace")[:300].replace(key, "***")
+        if e.code in (401, 403):
+            raise Stop(f"Buffer refused the key ({e.code})")
+        if e.code == 429:
+            raise Stop("Buffer: too many requests, the next timer tries again")
+        if e.code < 500:
+            raise Stop(f"Buffer {e.code}: {text}")
+        raise Unknown(f"Buffer {e.code}: {text}")
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError) as e:
+        raise Unknown(f"No answer from Buffer: {type(e).__name__}")
+    if r.get("errors"):
+        raise Stop("Buffer: " + str(r["errors"][0].get("message"))[:300])
+    return r["data"]
+
+
+def channels(youtube_id):
+    """Exactly one good channel for each platform. For YouTube it must be the b30 channel, not the owner's other one."""
+    good, bad = {}, {}
+    orgs = gql("query { account { organizations { id } } }")["account"]["organizations"]
+    for o in orgs:
+        for c in gql("query C($input: ChannelsInput!) { channels(input: $input) { id name service serviceId externalLink isDisconnected isLocked } }", input={"organizationId": o["id"]})["channels"]:
+            s = c["service"]
+            if s not in SERVICES:
+                continue
+            c["org"] = o["id"]
+            print(f"channel {s}: {c['name']} (disconnected {c['isDisconnected']}, locked {c['isLocked']})")
+            if s == "youtube" and youtube_id not in (c.get("serviceId") or "") + " " + (c.get("externalLink") or ""):
+                bad[s] = "another YouTube channel is connected to Buffer"
+            elif c["isDisconnected"] or c["isLocked"]:
+                bad[s] = "the channel is disconnected or locked in Buffer"
+            elif s in good:
+                raise Stop(f"Two {s} channels in Buffer")
+            else:
+                good[s] = c
+    return good, {s: bad.get(s, "not connected to Buffer") for s in SERVICES if s not in good}
+
+
+def video(tag):
+    r = http(f"https://api.github.com/repos/{REPO}/releases/tags/{tag}", headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"]} if os.environ.get("GH_TOKEN") else {})
+    mp4 = [a["browser_download_url"] for a in r["assets"] if a["name"].endswith(".mp4")]
+    if not mp4 or not r["name"]:
+        raise Stop(f"The release {tag} has no video or no title")
+    return {"title": r["name"].strip()[:100], "body": (r["body"] or "").strip(), "url": mp4[0]}
+
+
+def content(service, v):
+    if service == "youtube":
+        return v["body"], {"youtube": {"title": v["title"], "categoryId": "27", "privacy": "public", "madeForKids": False}}
+    text = (v["title"].replace("#shorts", "").strip() + "\n\n" + v["body"]).strip()
+    return text, {"instagram": {"type": "reel", "shouldShareToFeed": True}} if service == "instagram" else None
+
+
+def create(c, v, draft=False):
+    text, meta = content(c["service"], v)
+    i = {"channelId": c["id"], "text": text, "mode": "shareNow", "schedulingType": "automatic", "assets": [{"video": {"url": v["url"]}}]}
+    if meta:
+        i["metadata"] = meta
+    if draft:
+        i.update(mode="addToQueue", saveToDraft=True)
+    errors = " ".join(f"... on {e} {{ message }}" for e in ("NotFoundError", "UnauthorizedError", "UnexpectedError", "RestProxyError", "LimitReachedError", "InvalidInputError"))
+    r = gql("mutation CreatePost($input: CreatePostInput!) { createPost(input: $input) { __typename ... on PostActionSuccess { post { id status } } " + errors + " } }", input=i)["createPost"]
+    if not r.get("post"):
+        raise Stop(f"{r.get('__typename')}: {r.get('message')}")
+    return r["post"]
+
+
+def look(post_id):
+    return gql("query P($input: PostInput!) { post(input: $input) { id status externalLink error { message } } }", input={"id": post_id})["post"]
+
+
+def find(c, v):
+    """A post of this video that Buffer already has on this channel. A failed one or a draft does not count."""
+    text = " ".join(content(c["service"], v)[0].split())
+    q = "query Ps($first: Int, $input: PostsInput!) { posts(first: $first, input: $input) { edges { node { id text status } } } }"
+    r = gql(q, first=50, input={"organizationId": c["org"], "filter": {"channelIds": [c["id"]]}, "sort": [{"field": "createdAt", "direction": "desc"}]})
+    for e in r["posts"]["edges"]:
+        n = e["node"]
+        if n["status"] in DONE | BUSY and " ".join((n["text"] or "").split()) == text:
+            return n
+    return None
+
+
+def test():
+    st, q = load(STATE), load(QUEUE)
+    good, bad = channels(st["youtube"])
+    v = video((q["queue"] or q["posted"])[0])
+    for s, c in good.items():
+        try:
+            p = create(c, v, draft=True)
+            print(f"{s}: draft made ({p['status']})")
+            find(c, v)
+            look(p["id"])
+            d = gql("mutation D($input: DeletePostInput!) { deletePost(input: $input) { __typename } }", input={"id": p["id"]})["deletePost"]
+            print(f"{s}: draft deleted ({d['__typename']})")
+            if d["__typename"] != "DeletePostSuccess":
+                bad[s] = "the test draft was not deleted"
+        except (Stop, Unknown) as e:
+            bad[s] = str(e)
+    if bad:
+        raise Stop("TEST_FAILED " + " | ".join(f"{s}: {m}" for s, m in bad.items()))
+    print("TEST_OK all three channels work. Nothing was posted.")
+
+
+def commit():
+    if os.environ.get("NO_GIT"):
+        return
+    run = lambda *a: subprocess.run(a, check=False).returncode == 0
+    run("git", "config", "user.name", "b30-bot")
+    run("git", "config", "user.email", "b30-bot@users.noreply.github.com")
+    run("git", "add", STATE, QUEUE)
+    if run("git", "diff", "--cached", "--quiet"):
+        return
+    run("git", "commit", "-q", "-m", "b30: posting log")
+    for _ in range(5):
+        if run("git", "pull", "-q", "--rebase", "--autostash", "origin", "main") and run("git", "push", "-q", "origin", "HEAD:main"):
+            return
+        time.sleep(4)
+    raise Stop("PUSH_FAILED: queue.json was not saved")
+
+
+def daily(now=time.time):
+    st, q = load(STATE), load(QUEUE)
+    if not st["enabled"]:
+        print("OFF: b30/state.json has enabled false, so Zapier still does the posting")
+        return
+    cur = st.get("current")
+    if cur and cur["tag"] in q["posted"]:
+        cur = None
+    if cur and now() - cur["since"] > GIVE_UP_HOURS * 3600:
+        left = [s for s in SERVICES if cur["done"].get(s, {}).get("status") not in DONE]
+        print(f"GIVE_UP {cur['tag']}: not on {', '.join(left)}")
+        st.setdefault("missed", []).append({"tag": cur["tag"], "services": left})
+        finish(st, q, cur["tag"], cur["since"])
+        cur = None
+    if not cur:
+        if now() - q.get("last", 0) < WAIT_HOURS * 3600:
+            print("ALREADY_POSTED: a video was posted less than 16 hours ago")
+            commit()
+            return
+        if not q["queue"]:
+            commit()
+            raise Stop("QUEUE_EMPTY: no video is ready")
+        cur = {"tag": q["queue"][0], "since": int(now()), "done": {}}
+    st["current"] = cur
+    try:
+        v = video(cur["tag"])
+        good, bad = channels(st["youtube"])
+    except (urllib.error.URLError, OSError) as e:
+        raise Stop(f"GitHub did not give the video: {e}")
+    wait = {}
+    for s in SERVICES:
+        old = cur["done"].get(s, {})
+        if old.get("status") in DONE or s not in good:
+            continue
+        try:
+            p = find(good[s], v)
+            if not p:
+                try:
+                    p = create(good[s], v)
+                except Unknown as e:
+                    print(f"{s}: {e}. Looking if it was posted.")
+                    time.sleep(POLL_SECONDS)
+                    p = find(good[s], v)
+                    if not p:
+                        raise
+            cur["done"][s] = {"id": p["id"], "status": p["status"]}
+            wait[s] = p["id"]
+        except (Stop, Unknown) as e:
+            bad[s] = str(e)
+        save(STATE, st)
+    for _ in range(POLL_TIMES):
+        for s, i in list(wait.items()):
+            try:
+                p = look(i)
+            except (Stop, Unknown) as e:
+                print(f"{s}: {e}")
+                continue
+            if p["status"] in BUSY:
+                continue
+            del wait[s]
+            cur["done"][s] = {"id": i, "status": p["status"], "link": p.get("externalLink")}
+            print(f"{s}: {p['status']} {p.get('externalLink') or ''}")
+            if p["status"] not in DONE:
+                bad[s] = str((p.get("error") or {}).get("message") or p["status"])
+        if not wait:
+            break
+        time.sleep(POLL_SECONDS)
+    bad.update({s: "still being sent, the next timer looks again" for s in wait})
+    if all(cur["done"].get(s, {}).get("status") in DONE for s in SERVICES):
+        finish(st, q, cur["tag"], int(now()))
+        commit()
+        print("POSTED", cur["tag"], "| left in queue:", len(q["queue"]))
+        return
+    save(STATE, st)
+    commit()
+    raise Stop(f"NOT_COMPLETE {cur['tag']} " + " | ".join(f"{s}: {m}" for s, m in bad.items()))
+
+
+def finish(st, q, tag, when):
+    q["queue"] = [t for t in q["queue"] if t != tag]
+    if tag not in q["posted"]:
+        q["posted"].append(tag)
+    q["last"] = when
+    st["log"] = (st.get("log", []) + [{"tag": tag, "done": st["current"]["done"]}])[-60:]
+    st["current"] = None
+    save(QUEUE, q)
+    save(STATE, st)
+
+
+if __name__ == "__main__":
+    try:
+        {"test": test, "daily": daily}[sys.argv[1]]()
+    except (Stop, Unknown) as e:
+        print("::error::" + str(e))
+        sys.exit(1)
