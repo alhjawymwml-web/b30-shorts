@@ -7,7 +7,31 @@ sudo apt-get install -y -qq ffmpeg > /dev/null
 pip install --break-system-packages -q fonttools
 D=/tmp/race
 mkdir -p $D
-sed -n "/race.js <<'JS'/,\$p" .github/workflows/race.yml | tail -n +2 | sed 's/^ \{10\}//' | sed '/^hits.forEach/,$d' > $D/race.js
+sed -n "/race.js <<'JS'/,\$p" .github/workflows/race.yml | tail -n +2 | sed 's/^ \{10\}//' | sed '/^hits.forEach/,$d' > $D/all.js
+sed '/^\/\/ The seed/,$d' $D/all.js > $D/race.js
+cat >> $D/race.js <<'JS'
+// Many races are simulated and the most exciting one is used. The score never looks at which color wins.
+let best = null, tried = 0;
+const first = Number(process.env.GITHUB_RUN_ID || 1) % 1000000, T0 = Date.now();
+for (let s = first; s < first + 1500 && Date.now() - T0 < 240000; s++) {
+  const r = sim(s); if (!r) continue;
+  tried++;
+  const sec = (r.win - GATE) / 60, late = GATE + (r.win - GATE) * 0.75;
+  let changes = 0, lead = -1, close = 0, count = 0, lateLead = -1, gap = 0;
+  for (let n = GATE + 60; n <= r.win; n += 10) {
+    const o = [0, 1, 2, 3, 4, 5].sort((a, b) => r.pos[n][b * 2 + 1] - r.pos[n][a * 2 + 1]);
+    gap = r.pos[n][o[0] * 2 + 1] - r.pos[n][o[1] * 2 + 1];
+    if (o[0] !== lead) { if (lead >= 0) changes++; lead = o[0]; }
+    if (n <= late) lateLead = o[0];
+    count++; if (gap < 220) close++;
+  }
+  const score = 2 * Math.min(changes, 8) + (14 * close) / Math.max(1, count) + (lateLead !== r.order[0] ? 5 : 0) + 8 * Math.max(0, 1 - gap / 300) - 0.8 * Math.abs(sec - 22);
+  if (!best || score > best.score) best = { ...r, score, sec, changes, gap };
+}
+if (!best) { console.log("NO_RACE"); process.exit(1); }
+console.log("tried", tried, "score", best.score.toFixed(1), "lead changes", best.changes, "final gap", Math.round(best.gap));
+JS
+sed -n '/^const { pos, hits, order, win }/,$p' $D/all.js >> $D/race.js
 cat >> $D/race.js <<'JS'
 hits.forEach((h) => {
   const t = h.n / 60; if (t - lastHit < 0.04) return; lastHit = t;
