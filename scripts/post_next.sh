@@ -3,6 +3,11 @@
 # A new full release starts the Zapier workflow, which posts to Instagram and YouTube.
 # Two timers can start this script (Zapier every day, GitHub as a backup), so it posts at most once in 16 hours.
 set -e
+# b30/post.py does the posting now. Only one of the two may be on.
+if python3 -c "import json, sys; sys.exit(0 if json.load(open('b30/state.json'))['enabled'] else 1)"; then
+  echo "OFF: b30/post.py does the posting (b30/state.json)"
+  exit 0
+fi
 WAIT=$(python3 -c "import json, time; d = json.load(open('queue.json')); print(int(time.time() - d.get('last', 0) < 16 * 3600))")
 if [ "$WAIT" = "1" ]; then
   echo "ALREADY_POSTED: a video was posted less than 16 hours ago"

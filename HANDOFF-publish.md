@@ -1,7 +1,7 @@
 # Publishing log and automatic posting (newest notes; where other notes differ, this file is right)
 
 ## Who Wins? (@whowin121), a second channel: daily knockout race (changed on 2026-12-25)
-This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `render.yml` or Zapier.
+This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `render.yml`, Buffer or Zapier.
 - **The owner rejected** the first version (animals and other small things, league with points). Do not bring back the league or such topics. He wants a strong race.
 - **Why countries**: on 2026-12-25 vidIQ showed that Shorts with country flags and knockouts do best in this niche (410K views on a channel with 365 subscribers, 1.3M on one with 21K).
 - **Video**: 25 to 35 s. Hook from the first knockout with WHO WINS?, countdown, 12 countries. At two closed gates only the first 8, then the first 4, are safe. Then the final, slow motion at each knockout and at the finish, the winner, and a question for the comments. The track is new every day.
@@ -13,7 +13,7 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - **Quality check** (`quality` in `daily.py`): length, size, sound, loudness, black or frozen picture, flags, knockouts, a fight at the finish, title, and that the file, track, day and title are new. A bad race is made again, 3 times at most.
 - **Never twice**: `posted.json`, then a Zernio search for `externalId` `whowin-DATE`, then an `Idempotency-Key`. It posts only to the channel id `UCKcA8PkB3xUHkvoJ29kV42Q` (Zernio shows an old channel name, بس العراقي يحلها, so do not check by name).
 - **Errors**: any problem ends with exit code 1, so GitHub marks the run as failed and sends an email.
-- **Releases `race-DATE` must stay PRE-releases.** A full release would start the Zapier workflow of b30 and post the race there.
+- **Releases `race-DATE` must stay PRE-releases.** The Zapier workflow that posted full releases to b30 is off since 2026-12-25; keep them pre-releases in case it is turned on again.
 - **Test**: write `test YYYY-MM-DD` in `race/run.txt`, or press Run workflow on GitHub. It makes the pre-release `race-DATE` and posts nothing. On that day the same checked video is posted.
 - `race-test-4` (food) is public: https://www.youtube.com/watch?v=-6EbOKlxrqE. Do not post it again. The release `race-2026-12-27` still has the rejected animals video; `daily.py` replaces it on that day because the topic is different.
 - Zernio's free plan covers 2 accounts with unlimited posts (web search, 2026-12-24). The key is only in the GitHub secret `ZERNIO_API_KEY`.
@@ -28,15 +28,14 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - `bash race/lab3d/run3d.sh TOPIC SEED FOLDER` makes the video, about 6 minutes on 4 cores. The daily race does not use it.
 - One trial (world, seed 202612251, Germany wins, 30.4 s) was sent to the owner. It is not posted. Waiting for the answer. If yes: post one 3D race and compare it with the 2D ones. Not tried on GitHub Actions yet.
 
-## b30 without Zapier (built on 2026-12-25, still OFF)
-- `b30/post.py` and `.github/workflows/b30.yml` post the next video of `queue.json` to YouTube, TikTok and Instagram through the Buffer API (free plan: 3 channels, API key included). GitHub timers at 17:47, 19:17 and 21:17 Baghdad.
-- It makes no full release, so the Zapier workflow does not start from it.
-- **Needed from the owner**: connect the b30 YouTube channel in Buffer, and save a Buffer API key (publish.buffer.com/settings/api) as the GitHub secret `BUFFER_API_KEY`.
-- **Then**: write anything in `b30/test.txt` on main. `test` makes and deletes a draft on each channel and posts nothing.
-- **Switch, in this order, after TEST_OK**: turn off "b30 Daily Post" and "b30 Shorts to YouTube" in Zapier, then set `"enabled": true` in `b30/state.json`. Never have both on. The backup timer in `render.yml` makes full releases and pops the queue: remove its `schedule` at the same time. Do all this before 2027-01-05.
+## b30 daily posting without Zapier (ON since 2026-12-25)
+- `b30/post.py` and `.github/workflows/b30.yml` post the next video of `queue.json` to YouTube, TikTok and Instagram through the Buffer API (free plan: 3 channels). GitHub timers at 17:47, 19:17 and 21:17 Baghdad, sometimes late. The key is only in the GitHub secret `BUFFER_API_KEY`.
+- The real test with drafts passed on 2026-12-25 on all three channels. The first real post is on 2026-12-25 (flash-01-32): check it.
+- Turned off on 2026-12-25: the Zapier workflows "b30 Daily Post" and "b30 Shorts to YouTube", and the timer of `render.yml`. `scripts/post_next.sh` does nothing while `enabled` is true in `b30/state.json`. Never turn the Zapier ones on together with this.
+- To stop posting: `"enabled": false` in `b30/state.json`. To test: change `b30/test.txt` on main (makes and deletes drafts, posts nothing).
 - It posts to YouTube only when the channel in Buffer is `UCGuHTDHinfaEluz8n35FkOQ` (b30), never to Who Wins?. A platform that fails is tried again by the later timers, alone. After 20 hours it is left out and written to `missed` in `b30/state.json`.
-- Tested only with a fake Buffer (17 cases). The API shape is from Buffer's own npm package `@bufferapp/cli` 3.1.0.
-- "b30 Voice Maker" also ends with Zapier. Voices 09 to 28 should be ready before that. For newer episodes a free Gemini key in a GitHub secret is needed.
+- The API shape is from Buffer's own npm package `@bufferapp/cli` 3.1.0.
+- "b30 Voice Maker" is the only part still on Zapier and ends with the trial on 2027-01-05. Voices 09 to 28 should be ready before that. For newer episodes a free Gemini key in a GitHub secret is needed.
 
 ## Voice (changed on 2026-12-24)
 - The owner REJECTED the old edge-tts voice: it sounded Egyptian and many Iraqi words were wrong. Never post a release with the old voice (flash releases with a run number below 32, `ocean-test10`, `cosmos-test8`).
@@ -52,15 +51,7 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - The ocean video is being rendered again with the new voice (`ocean-testRUN`).
 - `queue.json` holds episodes 01 to 08 with the new voice, one a day from 2026-12-25. Episode 08 is about the new year, so it must go out on 2027-01-01 (place 8).
 - Episodes 09 to 28 still need the new voice (tried on 2026-12-25 at 02:47 Baghdad: the free day limit was used up; the noon run makes 09 to 18, the next day 19 to 28). After Voice Maker renders them: look at the contact sheets, then add the tags to `queue.json`.
-- The Zapier trial ends on 2027-01-05. Posting may stop then.
-
-## Daily posting
-1. The Zapier workflow "b30 Daily Post" runs at 18:00 Baghdad (15:00 UTC) and writes `post TIME` to `run.txt`.
-2. This push runs `scripts/modes/post.sh`, then `scripts/post_next.sh`. It takes the first tag of `queue.json` and makes the full release `post-TAG`.
-3. The Zapier workflow "b30 Shorts to YouTube" posts each full release to TikTok and Instagram (Buffer) and YouTube (public).
-4. The GitHub timer (Monday, Wednesday, Saturday 16:00 UTC, often hours late) is only a backup. `post_next.sh` posts at most one video in 16 hours.
-- To stop: turn off "b30 Daily Post" in Zapier and empty `queue` in `queue.json`.
-- YouTube uploads through Zapier are often refused with error 429. The workflow tries again every 3 hours, up to 8 times. The ocean video went through on try 5.
+- The Zapier trial ends on 2027-01-05. Posting does not need it any more.
 
 ## Flash series
 - 28 episodes, about 20 seconds each. Scripts: `flash/eps/week1.json` to `week4.json`. Engine: `flash/index.jsx` (layouts hero, rain, vs, bar, grid, path, size, ring, stack, zoom, earth, ask). Music and icons: `flash/prepare.py`. Icons: Microsoft Fluent Emoji (MIT).

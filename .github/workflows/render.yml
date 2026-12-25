@@ -1,7 +1,5 @@
 name: render
 on:
-  schedule:
-    - cron: "0 16 * * 1,3,6"
   push:
     paths: [run.txt, .github/workflows/render.yml]
   workflow_dispatch:
