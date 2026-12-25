@@ -52,8 +52,16 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - First check: does it write Arabic joined and from right to left? If not, stop and tell the owner.
 - If yes: 10 seconds of an existing episode, shown side by side with the present version, with the render time. Post nothing.
 
+## New identity of channel 1: "الطابق الجاي" (approved by the owner on 2026-12-25)
+- For YouTube, TikTok and Instagram. Tagline: "ما تدري شنو وراه". A lift in a building without an end: every episode is a new floor (a fact, a mystery story, space, history, the future) and ends with a hint about the next floor. No last number and no series mystery that has to end. No fixed mascot, and no clock.
+- Switch everything together on 2027-01-02, with the story "لا تفتح الباب" as floor 1 (only if the owner approves the full version). Until 2027-01-01 the episodes in `queue.json` go out unchanged.
+- Files: `brand/next-floor-avatar.png`, `brand/next-floor-banner.png`, `story/lift.js` (opening 0.75 s before the first word, closing with the next floor; the demo was sent to the owner).
+- Suggested handle: `altabiq.aljay` (no public Instagram or TikTok profile had it on 2026-12-25). The owner changes names, handles and pictures by hand. After the change run the b30 workflow in test mode, because Buffer may need a new login.
+- To do: put the lift around the episodes that go out from 2027-01-02 (also the ready facts episodes), new titles, descriptions and hashtags.
+- `brand/banner.png` and `brand/avatar3d.png` (the clock) are the old look.
+
 ## Look of the channels (checked on 2026-12-25)
-- b30: the 3D clock (`brand/avatar3d.png`) is on YouTube, TikTok and Instagram. YouTube has no banner yet: `brand/banner-new.png`. The YouTube description says "حياتك بالأرقام", TikTok and Instagram say "معلومة تصدمك". The YouTube handle is still the random @anbqi.
+- b30: the 3D clock (`brand/avatar3d.png`) is on YouTube, TikTok and Instagram. YouTube has no banner; it gets the new one on 2027-01-02. The YouTube description says "حياتك بالأرقام", TikTok and Instagram say "معلومة تصدمك". The YouTube handle is still the random @anbqi.
 - Who Wins?: no picture, banner or description yet. New files: `brand/who-avatar.png`, `brand/who-banner.png`. No forbidden flags in them.
 - The owner uploads pictures by hand from the phone.
 
