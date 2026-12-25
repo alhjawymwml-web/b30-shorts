@@ -69,7 +69,7 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 
 ## GitHub timers (2026-12-25)
 - The 16:07 timer of race.yml had not fired at 17:08, so the race was started by hand at 16:41 (workflow_dispatch, mode daily). Both posting workflows never post a day twice, so this is safe.
-- Backup: a daily scheduled task of the Claude session at 18:12 Baghdad looks at both channels and starts what is missing.
+- No timer of the posting workflows fired on that day. So two daily scheduled tasks of the Claude session start them: race.yml at 16:09 and b30.yml at 17:49 Baghdad (the second one looks at both). If this session ends, somebody must watch the GitHub timers.
 - The Zapier workflow "b30 Voice Maker" is off: voices come from voices/gemini.py.
 
 ## Name of channel 1 (open until about 2027-01-08)
