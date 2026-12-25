@@ -67,6 +67,10 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Exception to the flag rule, asked for by the owner on 2026-12-25: in this game Iraq has its real flag (`"flagOk": ["iq"]` in the topic). Only Iraq, only this game. Everywhere else the rule stays: a plain ball with IRAQ.
 - Next ideas for games of our own: teams of two, a country with a second life, a hole that moves by itself. One new thing at a time.
 
+## Story 1 is approved (2026-12-25)
+- The owner approved posting "لا تفتح الباب" on 2027-01-02. It is `story-s01-45`, place 9 in `queue.json`, right after episode 08 (2027-01-01). If a day is missed, check that it still falls on 2 January.
+- It starts without the lift: its first sentence is a strong hook, and most viewers leave in the first second. Try the lift on other episodes first.
+
 ## Running test: stronger first half second (26 to 31 December 2026)
 - With the hit (tags end with h, made by `scripts/modes/hook.sh`): 03, 04, 06. Without: 01, 02, 05, 07, 08. They alternate by day.
 - Compare the share of engaged views on YouTube at 48 hours, on 2 January. The topics differ and there are few videos, so only a large and repeated difference counts.
