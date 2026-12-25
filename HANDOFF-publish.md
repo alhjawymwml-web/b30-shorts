@@ -61,6 +61,11 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Weekly review every Thursday evening: views at 48 hours, watched share, subscribers per 1,000 views, by format and platform. Then one decision, written here.
 - The owner already changed the YouTube name to "الطابق الجاي" on 2026-12-25. The post script uses the channel id, so posting is not affected.
 
+## Who Wins?: second game, "The hole" (first time on 2026-12-29)
+- `race/ring.js`, a topic with `"engine": "ring"`: 12 balls in a turning ring with one hole. Who falls through is out, one at a time; the last one wins. Real physics, never looks at who wins. Made in about 1 minute, same checks and same posting as the race.
+- Compare it with the normal races at the same age (48 hours). If it is better, give it more days; if not, keep it as a change now and then.
+- Next ideas for games of our own: teams of two, a country with a second life, a hole that moves by itself. One new thing at a time.
+
 ## Running test: stronger first half second (26 to 31 December 2026)
 - With the hit (tags end with h, made by `scripts/modes/hook.sh`): 03, 04, 06. Without: 01, 02, 05, 07, 08. They alternate by day.
 - Compare the share of engaged views on YouTube at 48 hours, on 2 January. The topics differ and there are few videos, so only a large and repeated difference counts.

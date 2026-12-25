@@ -63,8 +63,10 @@ def texts(job):
     if job["again"]:
         title = title.replace(" #shorts", f" (Round {job['again'] + 1}) #shorts")
     lines = [f"{len(t['teams'])} start, only 1 wins. Pick yours before the race starts! 👇", "اختار الفائز قبل لا يبدي السباق، واكتبه بالتعليقات.", ""]
-    if t.get("keep"):
-        lines += ["In the race: " + ", ".join(x[1].title() if len(x[1]) > 3 else x[1] for x in t["teams"]) + ".", ""]
+    if t.get("engine") == "ring":
+        lines = [f"{len(t['teams'])} balls, one hole. Fall through and you are out. The last one wins! 👇", "كرة وحدة بس تبقى. اختار دولتك قبل لا تبدي اللعبة، واكتبها بالتعليقات.", ""]
+    if t.get("keep") or t.get("engine") == "ring":
+        lines += ["In the race: " + ", ".join(x[1].title() if len(x[1]) > 3 else x[1] for x in t["teams"]).replace("i\u0307", "i") + ".", ""]
     lines += [f"{q[0].capitalize()} {q[1]}", "", "#marblerace #countries #whowins #shorts #سباق #تحدي"]
     return title, "\n".join(lines)
 
@@ -98,8 +100,12 @@ def quality(folder, job, state):
     ok(r["icons"] == n and len(set(r["order"])) == n, "a racer or an icon is missing")
     ok(r.get("flags") == [t[3] for t in job["theme"]["teams"]] and not NO_FLAG & set(r["flags"]), "a forbidden flag, or a video from before the flag rule")
     ok(r["hookSeconds"] >= 1.5 and sec - r["questionAt"] >= 3.5, "the hook or the question is too short")
-    ok(r["leadChanges"] >= 4 and r["finalGap"] <= 120, "boring race: few new leaders or no fight at the finish")
-    keep = [n, *job["theme"].get("keep", [])]
+    ring = job["theme"].get("engine") == "ring"  # one ball out at a time, until one is left
+    if ring:
+        ok(r.get("engine") == "ring" and r["nearMisses"] >= 5 and 2 <= r["duelSeconds"] <= 9, "boring game: few near misses, or the last duel is too short or too long")
+    else:
+        ok(r["leadChanges"] >= 4 and r["finalGap"] <= 120, "boring race: few new leaders or no fight at the finish")
+    keep = [*range(n, 0, -1)] if ring else [n, *job["theme"].get("keep", [])]
     ok(r["knockouts"] == [a - b for a, b in zip(keep, keep[1:])], "wrong knockouts")
     ok(r["date"] == job["date"] and r["theme"] == job["theme"]["id"], "this video is for another day or topic")
     h = digest(f)
@@ -109,7 +115,7 @@ def quality(folder, job, state):
     title, _ = texts(job)
     ok(len(title) <= 100, "the title is too long")
     ok(all(p.get("title") != title for p in state["posted"][-60:]), "this title was used before")
-    print(f"QUALITY {'BAD' if bad else 'OK'}: {sec:.1f} s, {loud[-1:]} LUFS, winner {r['order'][0]}, {r['leadChanges']} lead changes, {title}")
+    print(f"QUALITY {'BAD' if bad else 'OK'}: {sec:.1f} s, {loud[-1:]} LUFS, winner {r['order'][0]}, {r.get('leadChanges', r.get('nearMisses'))} {'near misses' if ring else 'lead changes'}, {title}")
     return bad, r, h
 
 
@@ -121,7 +127,7 @@ def make(job, state):
         (WORK / "job.json").write_text(json.dumps(j, ensure_ascii=False), encoding="utf-8")
         for f in ("race.mp4", "result.json"):
             (WORK / f).unlink(missing_ok=True)
-        script = str(HERE / "lab3d" / "make3d.js") if job["theme"].get("engine") == "3d" else "race.js"
+        script = {"3d": str(HERE / "lab3d" / "make3d.js"), "ring": "ring.js"}.get(job["theme"].get("engine"), "race.js")
         if subprocess.run(["node", script], cwd=WORK).returncode:
             bad = ["the engine stopped"]
             continue
