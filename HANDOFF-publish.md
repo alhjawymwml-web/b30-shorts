@@ -45,6 +45,13 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - `story/build.py` (voice, sounds, times) then `story/draw.js` (picture). `run.txt`: `story N ep1` makes the pre-release `story-s01-RUN` and posts nothing. The voice link must be in `voices/flash.json` under `s01`.
 - State: the picture and the sounds work with a fake voice. Next: make the real voice after the Gemini day limit resets (11:00 Baghdad), render, show the owner, and post only after a yes.
 
+## To do, not urgent: try EffectCraft for b30 (asked by the owner on 2026-12-25)
+- Start only after the daily posting has worked for some days. Do not change the present system or `queue.json`.
+- Only the official repository `storytold/effectcraft`, no forks or copies. Read the code before running it.
+- A separate workflow without any keys or secrets, with read-only permissions (`contents: read`).
+- First check: does it write Arabic joined and from right to left? If not, stop and tell the owner.
+- If yes: 10 seconds of an existing episode, shown side by side with the present version, with the render time. Post nothing.
+
 ## Voice (changed on 2026-12-24)
 - The owner REJECTED the old edge-tts voice: it sounded Egyptian and many Iraqi words were wrong. Never post a release with the old voice (flash releases with a run number below 32, `ocean-test10`, `cosmos-test8`).
 - He chose the Gemini voice "Puck" (`gemini-3.8-flash-tts`) and approved publishing with it after hearing episodes 01 and 03.
