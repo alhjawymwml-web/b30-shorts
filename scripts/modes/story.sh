@@ -12,5 +12,6 @@ cd $D; node $ROOT/story/draw.js $ROOT/story/$EP.json t.json audio.wav story.mp4
 L=$(ffprobe -v error -show_entries format=duration -of csv=p=0 story.mp4)
 ffmpeg -v error -y -i story.mp4 -vf "fps=16/$L,scale=300:-1,tile=8x2" -frames:v 1 -q:v 4 sheet.jpg
 ID=$(python3 -c "import json;print(json.load(open('$ROOT/story/$EP.json'))['id'])"); TITLE=$(python3 -c "import json;print(json.load(open('$ROOT/story/$EP.json'))['title'])")
-cd $ROOT; gh release create "story-$ID-$RUN_NO" $D/story.mp4 $D/sheet.jpg $D/t.json --prerelease --title "$TITLE" --notes "Test only. Not posted." > /dev/null
+python3 -c "import json;print(json.load(open('$ROOT/story/$EP.json'))['notes'])" > $D/notes.txt  # the description of the post
+cd $ROOT; gh release create "story-$ID-$RUN_NO" $D/story.mp4 $D/sheet.jpg $D/t.json --prerelease --title "$TITLE" --notes-file $D/notes.txt > /dev/null
 echo "STORY_OK story-$ID-$RUN_NO $L s"
