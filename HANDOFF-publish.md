@@ -61,6 +61,14 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Weekly review every Thursday evening: views at 48 hours, watched share, subscribers per 1,000 views, by format and platform. Then one decision, written here.
 - The owner already changed the YouTube name to "الطابق الجاي" on 2026-12-25. The post script uses the channel id, so posting is not affected.
 
+## Running test: stronger first half second (26 to 31 December 2026)
+- With the hit (tags end with h, made by `scripts/modes/hook.sh`): 03, 04, 06. Without: 01, 02, 05, 07, 08. They alternate by day.
+- Compare the share of engaged views on YouTube at 48 hours, on 2 January. The topics differ and there are few videos, so only a large and repeated difference counts.
+- Do not add another change to these episodes.
+- `b30/stats.py` runs after each b30 run and writes the numbers of all three platforms to `b30/stats.json` (free, from Buffer). Buffer has no engaged views for YouTube: read those with Zapier until 2027-01-05.
+- Instagram on 2026-12-25: 4 views and 1 view on the two reels. TikTok: no numbers read yet.
+- A push of `run.txt` to both branches starts the job twice. The second run can fail with "same tag name already exists"; that is harmless.
+
 ## First YouTube numbers of channel 1 (read 2026-12-25; data to about 2026-12-24)
 - Way to read them for free: Zapier `youtube_make_api_get_request` on `https://youtubeanalytics.googleapis.com/v2/reports` with `ids=channel==MINE` (only channel 1; vidIQ has Who Wins?). vidIQ asks money for a second channel: do not pay. Zapier ends 2027-01-05; find another free way before that, else a monthly screenshot from YouTube Studio.
 - Engaged views / views: 43% (universe) and 34% (phone). Most people leave at the very start: the first second is the first thing to improve.
