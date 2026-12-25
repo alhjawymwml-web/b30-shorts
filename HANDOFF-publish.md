@@ -73,6 +73,14 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Until then: the YouTube name stays "الطابق الجاي". Do not change the names on TikTok and Instagram, so that everything changes only once.
 - Test before deciding: a series "صدگ لو چذب؟" inside some new episodes (question at the start, answer at the end, viewers vote in the comments). Compare with the others on 2027-01-08.
 
+### Test "صدگ لو چذب؟"
+- Episodes 10 (true), 12 (true) and 26 (false): question at the start, answer inside, subscribe request at the end. 09 and 11 stay normal, for comparison.
+- Order after the story: 10, 09, 26, 12, 11 (3 to 7 January).
+
+### Channel page of channel 1 (2026-12-25)
+- The owner put in the new picture, banner and description. Set through the YouTube API (Zapier connection, until 2027-01-05): language Arabic, new channel keywords, public playlist "معلومات تصدمك 🤯" (PLbXc-O_i4do4) with the first three videos.
+- Who Wins? is not reachable for channel settings: picture, banner and description are done by the owner by hand.
+
 ## Comments (checked on 2026-12-25)
 - Buffer (free) reads comments: query `engagementInboxByChannelIds` with `engagementType: comment` and `status: unreplied`. It showed the real YouTube comments. TikTok and Instagram answered without an error, with 0 comments. No private messages.
 - Buffer has the mutation `replyToEngagement` (engagementId, engagementType, text). The first reply was sent and seen on YouTube on 2026-12-25. TikTok and Instagram: not tried, no comments there yet.
