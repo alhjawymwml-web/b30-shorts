@@ -52,6 +52,11 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - First check: does it write Arabic joined and from right to left? If not, stop and tell the owner.
 - If yes: 10 seconds of an existing episode, shown side by side with the present version, with the render time. Post nothing.
 
+## Look of the channels (checked on 2026-12-25)
+- b30: the 3D clock (`brand/avatar3d.png`) is on YouTube, TikTok and Instagram. YouTube has no banner yet: `brand/banner-new.png`. The YouTube description says "حياتك بالأرقام", TikTok and Instagram say "معلومة تصدمك". The YouTube handle is still the random @anbqi.
+- Who Wins?: no picture, banner or description yet. New files: `brand/who-avatar.png`, `brand/who-banner.png`. No forbidden flags in them.
+- The owner uploads pictures by hand from the phone.
+
 ## Voice (changed on 2026-12-24)
 - The owner REJECTED the old edge-tts voice: it sounded Egyptian and many Iraqi words were wrong. Never post a release with the old voice (flash releases with a run number below 32, `ocean-test10`, `cosmos-test8`).
 - He chose the Gemini voice "Puck" (`gemini-3.8-flash-tts`) and approved publishing with it after hearing episodes 01 and 03.
