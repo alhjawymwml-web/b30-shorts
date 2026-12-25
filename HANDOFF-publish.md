@@ -67,6 +67,11 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Exception to the flag rule, asked for by the owner on 2026-12-25: in this game Iraq has its real flag (`"flagOk": ["iq"]` in the topic). Only Iraq, only this game. Everywhere else the rule stays: a plain ball with IRAQ.
 - Next ideas for games of our own: teams of two, a country with a second life, a hole that moves by itself. One new thing at a time.
 
+## GitHub timers (2026-12-25)
+- The 16:07 timer of race.yml had not fired at 17:08, so the race was started by hand at 16:41 (workflow_dispatch, mode daily). Both posting workflows never post a day twice, so this is safe.
+- Backup: a daily scheduled task of the Claude session at 18:12 Baghdad looks at both channels and starts what is missing.
+- The Zapier workflow "b30 Voice Maker" is off: voices come from voices/gemini.py.
+
 ## Name of channel 1 (open until about 2027-01-08)
 - The owner would like a popular, spoken name instead of "الطابق الجاي". YouTube does not let the owner change the name again for 14 days (told on 2026-12-25).
 - Proposed: "صدگ لو چذب؟" (true or lie?). The owner has not chosen yet. Weak point: about 7 of 10 views come from outside Iraq, and گ and چ are hard to search there. Names with "سالفة" are mostly taken.
@@ -82,7 +87,7 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 
 ### Channel page of channel 1 (2026-12-25)
 - The owner put in the new picture, banner and description. Set through the YouTube API (Zapier connection, until 2027-01-05): language Arabic, new channel keywords, public playlist "معلومات تصدمك 🤯" (PLbXc-O_i4do4) with the first three videos.
-- Who Wins? is not reachable for channel settings: picture, banner and description are done by the owner by hand.
+- Who Wins? is not reachable for channel settings. The owner put in its picture and description by hand on 2026-12-25 (both seen; banner not checked).
 
 ## Comments (checked on 2026-12-25)
 - Buffer (free) reads comments: query `engagementInboxByChannelIds` with `engagementType: comment` and `status: unreplied`. It showed the real YouTube comments. TikTok and Instagram answered without an error, with 0 comments. No private messages.
