@@ -33,8 +33,10 @@ def voiceover(e, decode, sr):
     os.makedirs("flash/out", exist_ok=True)
     mp3 = f"flash/out/voice-{e['id']}.mp3"
     links = json.load(open("voices/flash.json", encoding="utf-8"))
-    raw = f"/tmp/flash/raw-{e['id']}"
-    urllib.request.urlretrieve(links[e["id"]], raw)
+    raw = f"/tmp/flash/voice-{e['id']}.wav"  # made by voices/gemini.py just before
+    if e["id"] in links:
+        raw = f"/tmp/flash/raw-{e['id']}"
+        urllib.request.urlretrieve(links[e["id"]], raw)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", "atempo=1.05", "-ar", "44100", "-b:a", "160k", mp3], check=True)
     a = decode(mp3)
     a = a * (0.9 / max(1e-6, np.abs(a).max()))

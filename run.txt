@@ -1,1 +1,1 @@
-hook 1 flash-03-32 flash-04-33 flash-06-33
+story 1 ep1

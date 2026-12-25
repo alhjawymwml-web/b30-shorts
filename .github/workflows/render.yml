@@ -11,6 +11,12 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
+      - name: Voices that are still missing
+        if: github.event_name == 'push'
+        run: python3 voices/gemini.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - run: bash scripts/run.sh
         env:
           GH_TOKEN: ${{ github.token }}

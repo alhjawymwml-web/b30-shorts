@@ -107,7 +107,7 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - The free limit is 10 audio files a day (it resets at about 11:00 Baghdad) and about 3 a minute.
 - The Zapier workflow "b30 Voice Maker" runs at 12:00 Baghdad. It makes voices for flash episodes that are missing in `voices/flash.json` (at most 10), saves the links, and writes `flash TIME IDS` to `run.txt` for a test render. It posts nothing and does not change the queue.
 - `flash/voice.py` downloads the voice, finds the word times and cuts the scenes to fit.
-- The Gemini key is only in the Zapier connection. This repository is public: never put keys here.
+- Since 2026-12-25 `voices/gemini.py` makes missing voices without Zapier, as its own step before `story` and `flash` renders, with the GitHub secret `GEMINI_API_KEY` (the same free day limit). Each voice is kept in a pre-release `voice-ID-HASH`. This repository is public: never put keys here.
 
 ## Status on 2026-12-24
 - Cosmos and ocean (old voice) are public on YouTube and Instagram. Cosmos is also public on TikTok. Do not post them again there.
