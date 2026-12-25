@@ -1,0 +1,24 @@
+name: comments
+on:
+  push:
+    branches: [main]
+    paths: ["b30/replies.json"]
+  workflow_dispatch:
+  schedule:
+    - cron: "23 17 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: comments
+  cancel-in-progress: false
+jobs:
+  comments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: python3 b30/comments.py
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
