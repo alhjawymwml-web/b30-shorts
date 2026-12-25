@@ -39,6 +39,12 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - The API shape is from Buffer's own npm package `@bufferapp/cli` 3.1.0.
 - "b30 Voice Maker" is the only part still on Zapier and ends with the trial on 2027-01-05. Voices 09 to 28 should be ready before that. For newer episodes a free Gemini key in a GitHub secret is needed.
 
+## b30 mystery stories (idea of the owner, for after 2027-01-01; nothing is approved for posting yet)
+- 45 to 60 s, 2D night cartoon (big heads, thick lines), voice Puck. The first sentence is a shock, the end a surprise. Own stories and characters, never copied from a channel. No blood, no visible violence.
+- The owner picked idea 1 of 5: `story/ep1.json`. The narrator is a mirror image: the number on his shirt is reversed from the first second and his scar is on the other side.
+- `story/build.py` (voice, sounds, times) then `story/draw.js` (picture). `run.txt`: `story N ep1` makes the pre-release `story-s01-RUN` and posts nothing. The voice link must be in `voices/flash.json` under `s01`.
+- State: the picture and the sounds work with a fake voice. Next: make the real voice after the Gemini day limit resets (11:00 Baghdad), render, show the owner, and post only after a yes.
+
 ## Voice (changed on 2026-12-24)
 - The owner REJECTED the old edge-tts voice: it sounded Egyptian and many Iraqi words were wrong. Never post a release with the old voice (flash releases with a run number below 32, `ocean-test10`, `cosmos-test8`).
 - He chose the Gemini voice "Puck" (`gemini-3.8-flash-tts`) and approved publishing with it after hearing episodes 01 and 03.
