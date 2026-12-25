@@ -58,7 +58,7 @@ def make(name, text, f):
 
 def jobs():
     a = Path("run.txt").read_text().split("\n")[0].split()
-    if a[:1] == ["story"]:
+    if a[:1] in (["story"], ["voice"]):  # "voice N ep2" makes only the voice of a story
         e = json.loads(Path(f"story/{a[2]}.json").read_text(encoding="utf-8"))
         return [(e["id"], " ".join(l["say"] for l in e["lines"]))]
     if a[:1] == ["flash"]:
