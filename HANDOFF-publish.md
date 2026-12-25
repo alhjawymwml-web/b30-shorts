@@ -52,6 +52,15 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - First check: does it write Arabic joined and from right to left? If not, stop and tell the owner.
 - If yes: 10 seconds of an existing episode, shown side by side with the present version, with the render time. Post nothing.
 
+## Goals and rules of the manager (the owner gave full responsibility on 2026-12-25: views first, money after)
+- Start, 2026-12-25: channel 1 has 3 subscribers and 3 Shorts with 917 to 1,956 views. Who Wins? starts today.
+- YouTube money: 500 subscribers + 3 million Shorts views in 90 days (fan funding), 1,000 + 10 million (ads). That is 33,000 and 111,000 views a day. Iraq is in an older YouTube country list; the present list is not checked.
+- YouTube refuses money for mass-produced, repeated videos. So every episode needs its own idea, and Who Wins? needs new game types, not only new flags.
+- Seen in small channels in December 2026: country + a new mechanic works (country music marble run 385,000 views in 5 days with 4,600 subscribers; merging countries by GDP 163,000; flags on a breaking piano 1.3 million).
+- Rules: one new thing per test. After 5 or 6 videos keep the better type, stop the weaker one. Compare at the same age (48 hours). No bought views or followers, no copied videos, no misleading titles.
+- Weekly review every Thursday evening: views at 48 hours, watched share, subscribers per 1,000 views, by format and platform. Then one decision, written here.
+- The owner already changed the YouTube name to "الطابق الجاي" on 2026-12-25. The post script uses the channel id, so posting is not affected.
+
 ## AI label (2026-12-25)
 - Meta asks for a label on reels with a realistic AI voice, and since December 2026 Instagram may not recommend posts without it (from search results; the policy pages are blocked here). TikTok asks for a label on realistic AI audio.
 - So `b30/post.py` sets `isAiGenerated` on Instagram and TikTok and leaves out the text line there. YouTube: animation with a general voice needs no label, the line stays in the description.
