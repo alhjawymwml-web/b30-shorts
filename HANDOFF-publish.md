@@ -52,6 +52,11 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - First check: does it write Arabic joined and from right to left? If not, stop and tell the owner.
 - If yes: 10 seconds of an existing episode, shown side by side with the present version, with the render time. Post nothing.
 
+## AI label (2026-12-25)
+- Meta asks for a label on reels with a realistic AI voice, and since December 2026 Instagram may not recommend posts without it (from search results; the policy pages are blocked here). TikTok asks for a label on realistic AI audio.
+- So `b30/post.py` sets `isAiGenerated` on Instagram and TikTok and leaves out the text line there. YouTube: animation with a general voice needs no label, the line stays in the description.
+- Nothing about AI in the profile texts (bio).
+
 ## New identity of channel 1: "الطابق الجاي" (approved by the owner on 2026-12-25)
 - For YouTube, TikTok and Instagram. Tagline: "ما تدري شنو وراه". A lift in a building without an end: every episode is a new floor (a fact, a mystery story, space, history, the future) and ends with a hint about the next floor. No last number and no series mystery that has to end. No fixed mascot, and no clock.
 - Switch everything together on 2027-01-02, with the story "لا تفتح الباب" as floor 1 (only if the owner approves the full version). Until 2027-01-01 the episodes in `queue.json` go out unchanged.

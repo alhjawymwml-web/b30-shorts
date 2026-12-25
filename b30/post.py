@@ -15,6 +15,7 @@ STATE, QUEUE = "b30/state.json", "queue.json"
 WAIT_HOURS = 16      # at most one video in this time
 GIVE_UP_HOURS = 20   # after this, a platform that keeps failing is left out and the next video may go
 POLL_SECONDS, POLL_TIMES = 20, 30
+AI_LINE = "الصوت مولّد بالذكاء الاصطناعي."
 DONE, BUSY = {"sent"}, {"scheduled", "sending"}
 
 
@@ -98,7 +99,9 @@ def content(service, v):
     if service == "youtube":
         return v["body"], {"youtube": {"title": v["title"], "categoryId": "27", "privacy": "public", "madeForKids": False}}
     text = (v["title"].replace("#shorts", "").strip() + "\n\n" + v["body"]).strip()
-    return text, {"instagram": {"type": "reel", "shouldShareToFeed": True}} if service == "instagram" else None
+    # The voice is a realistic AI voice, so Instagram and TikTok get their own AI label. The line in the text is then not needed.
+    text = "\n".join(l for l in text.split("\n") if l.strip() != AI_LINE)
+    return text, {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}} if service == "instagram" else {"tiktok": {"isAiGenerated": True}}
 
 
 def create(c, v, draft=False):
@@ -132,10 +135,6 @@ def find(c, v):
 
 
 def test():
-    try:
-        fields()
-    except (Stop, Unknown) as e:
-        print("fields:", e)
     st, q = load(STATE), load(QUEUE)
     good, bad = channels(st["youtube"])
     v = video((q["queue"] or q["posted"])[0])
@@ -154,15 +153,6 @@ def test():
     if bad:
         raise Stop("TEST_FAILED " + " | ".join(f"{s}: {m}" for s, m in bad.items()))
     print("TEST_OK all three channels work. Nothing was posted.")
-
-
-def fields():
-    """Prints what Buffer lets us set for each platform (for example an AI label)."""
-    q = "query T($n: String!) { __type(name: $n) { inputFields { name description type { name kind ofType { name } } } } }"
-    names = ["PostInputMetaData"] + [f["type"].get("name") or (f["type"].get("ofType") or {}).get("name") for f in ((gql(q, n="PostInputMetaData")["__type"] or {}).get("inputFields") or []) if f["name"] in SERVICES]
-    for n in names + ["CreatePostInput"]:
-        t = gql(q, n=n)["__type"]
-        print(n, "|", ", ".join(f["name"] + " (" + (f.get("description") or "")[:120] + ")" for f in (t or {}).get("inputFields") or []))
 
 
 def commit():
