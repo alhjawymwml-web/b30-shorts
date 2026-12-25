@@ -67,6 +67,12 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Exception to the flag rule, asked for by the owner on 2026-12-25: in this game Iraq has its real flag (`"flagOk": ["iq"]` in the topic). Only Iraq, only this game. Everywhere else the rule stays: a plain ball with IRAQ.
 - Next ideas for games of our own: teams of two, a country with a second life, a hole that moves by itself. One new thing at a time.
 
+## Name of channel 1 (open until about 2027-01-08)
+- The owner would like a popular, spoken name instead of "الطابق الجاي". YouTube does not let the owner change the name again for 14 days (told on 2026-12-25).
+- Proposed: "صدگ لو چذب؟" (true or lie?). The owner has not chosen yet. Weak point: about 7 of 10 views come from outside Iraq, and گ and چ are hard to search there. Names with "سالفة" are mostly taken.
+- Until then: the YouTube name stays "الطابق الجاي". Do not change the names on TikTok and Instagram, so that everything changes only once.
+- Test before deciding: a series "صدگ لو چذب؟" inside some new episodes (question at the start, answer at the end, viewers vote in the comments). Compare with the others on 2027-01-08.
+
 ## Comments (checked on 2026-12-25)
 - Buffer (free) reads comments: query `engagementInboxByChannelIds` with `engagementType: comment` and `status: unreplied`. It showed the real YouTube comments. TikTok and Instagram answered without an error, with 0 comments. No private messages.
 - Buffer has the mutation `replyToEngagement` (engagementId, engagementType, text). The first reply was sent and seen on YouTube on 2026-12-25. TikTok and Instagram: not tried, no comments there yet.
