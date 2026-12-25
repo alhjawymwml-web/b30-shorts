@@ -42,3 +42,9 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           DRY: ${{ (inputs.mode == 'test' || github.event_name == 'push') && '1' || '' }}
+      - name: Look for comment tools (temporary)
+        if: github.event_name == 'push'
+        continue-on-error: true
+        run: python3 b30/look.py
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
