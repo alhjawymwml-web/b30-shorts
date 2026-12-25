@@ -61,6 +61,13 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Weekly review every Thursday evening: views at 48 hours, watched share, subscribers per 1,000 views, by format and platform. Then one decision, written here.
 - The owner already changed the YouTube name to "الطابق الجاي" on 2026-12-25. The post script uses the channel id, so posting is not affected.
 
+## First YouTube numbers of channel 1 (read 2026-12-25; data to about 2026-12-24)
+- Way to read them for free: Zapier `youtube_make_api_get_request` on `https://youtubeanalytics.googleapis.com/v2/reports` with `ids=channel==MINE` (only channel 1; vidIQ has Who Wins?). vidIQ asks money for a second channel: do not pay. Zapier ends 2027-01-05; find another free way before that, else a monthly screenshot from YouTube Studio.
+- Engaged views / views: 43% (universe) and 34% (phone). Most people leave at the very start: the first second is the first thing to improve.
+- Universe: the biggest loss is between second 5 and 10. About 35 to 40% are left at the end.
+- Countries, views and average share watched: Iraq 763 (85%), Saudi Arabia 421 (75%), Syria 312 (66%), Algeria 311 (63%), Egypt 160 (59%). About 7 of 10 views are from outside Iraq, and they watch less. Possible reason: the dialect. So keep the Iraqi voice but choose words that all Arabs know. Small numbers, check again.
+- 96% of the views come from the Shorts feed.
+
 ## AI label (2026-12-25)
 - Meta asks for a label on reels with a realistic AI voice, and since December 2026 Instagram may not recommend posts without it (from search results; the policy pages are blocked here). TikTok asks for a label on realistic AI audio.
 - So `b30/post.py` sets `isAiGenerated` on Instagram and TikTok and leaves out the text line there. YouTube: animation with a general voice needs no label, the line stays in the description.
