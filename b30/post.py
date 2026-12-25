@@ -134,15 +134,7 @@ def find(c, v):
     return None
 
 
-def fields():
-    q = "query T($n: String!) { __type(name: $n) { fields { name description type { name kind ofType { name kind ofType { name } } } args { name } } } }"
-    for n in ("Post", "Query", "PostMetric", "PostMetrics", "PostStatistics"):
-        t = gql(q, n=n)["__type"]
-        print("SCHEMA", n, "|", ", ".join(f["name"] + ":" + str(f["type"].get("name") or ((f["type"].get("ofType") or {}).get("name") or ((f["type"].get("ofType") or {}).get("ofType") or {}).get("name"))) + "(" + " ".join(a["name"] for a in f["args"]) + ")" for f in (t or {}).get("fields") or []))
-
-
 def test():
-    fields()
     st, q = load(STATE), load(QUEUE)
     good, bad = channels(st["youtube"])
     v = video((q["queue"] or q["posted"])[0])

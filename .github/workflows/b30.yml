@@ -35,3 +35,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           MODE: ${{ inputs.mode || (github.event_name == 'schedule' && 'daily' || 'test') }}
+      - name: Numbers of the last posts
+        if: always()
+        continue-on-error: true
+        run: python3 b30/stats.py
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          DRY: ${{ (inputs.mode == 'test' || github.event_name == 'push') && '1' || '' }}
