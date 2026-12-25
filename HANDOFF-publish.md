@@ -77,6 +77,9 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Episodes 10 (true), 12 (true) and 26 (false): question at the start, answer inside, subscribe request at the end. 09 and 11 stay normal, for comparison.
 - Order after the story: 10, 09, 26, 12, 11 (3 to 7 January).
 
+- Captions in `flash/index.jsx` are measured and made smaller, never wider than 940 px (episode 16 was cut at the edge). The combined sheet of `flash.sh` can crash in ffmpeg; the videos are fine, look at frames from the videos.
+- `render.yml` runs from main only.
+
 ### Channel page of channel 1 (2026-12-25)
 - The owner put in the new picture, banner and description. Set through the YouTube API (Zapier connection, until 2027-01-05): language Arabic, new channel keywords, public playlist "معلومات تصدمك 🤯" (PLbXc-O_i4do4) with the first three videos.
 - Who Wins? is not reachable for channel settings: picture, banner and description are done by the owner by hand.
