@@ -28,7 +28,7 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - `race/lab3d/` draws the same race in 3D (Three.js in headless Chrome, no graphics card). `make3d.js` takes `race/engine.js` as it is and swaps only the drawing. If `engine.js` changes, it may stop with "engine.js changed".
 - `camera.js` keeps every ball that is still in the race inside the picture and below the texts (the owner asked for this). `make3d.js` stops if one ball leaves the picture.
 - A topic in `race/themes.json` with `"engine": "3d"` is made in 3D by the normal daily system, with the same checks. The first one is `world3d` on 2026-12-26, one day after the 2D race with the same 12 countries, so the two can be compared (views, retention after 48 hours). Then decide 2D or 3D for the rest.
-- By hand: `bash race/lab3d/run3d.sh TOPIC SEED FOLDER`, about 6 minutes on 4 cores.
+- By hand: `bash race/lab3d/run3d.sh TOPIC SEED FOLDER`. Drawing takes about 5 minutes in the Claude container and 21 minutes on GitHub Actions.
 
 ## b30 daily posting without Zapier (ON since 2026-12-25)
 - `b30/post.py` and `.github/workflows/b30.yml` post the next video of `queue.json` to YouTube, TikTok and Instagram through the Buffer API (free plan: 3 channels). GitHub timers at 17:47, 19:17 and 21:17 Baghdad, sometimes late. The key is only in the GitHub secret `BUFFER_API_KEY`.
