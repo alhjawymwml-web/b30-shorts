@@ -19,6 +19,8 @@ ROOT = HERE.parent
 WORK = Path(os.environ.get("RACE_WORK", "/tmp/race"))
 STATE = HERE / "posted.json"
 MIN_S, MAX_S = 25, 35
+# Fixed rule of the owner: never a flag with the name of God or a religious text. engine.js has the same list.
+NO_FLAG = {"iq", "sa", "ir", "af", "bn", "sv", "do"}
 
 
 def fail(msg):
@@ -94,6 +96,7 @@ def quality(folder, job, state):
     ok(loud and -18 <= float(loud[-1]) <= -11, f"loudness is {loud[-1:]} LUFS")
     n = len(job["theme"]["teams"])
     ok(r["icons"] == n and len(set(r["order"])) == n, "a racer or an icon is missing")
+    ok(r.get("flags") == [t[3] for t in job["theme"]["teams"]] and not NO_FLAG & set(r["flags"]), "a forbidden flag, or a video from before the flag rule")
     ok(r["hookSeconds"] >= 1.5 and sec - r["questionAt"] >= 3.5, "the hook or the question is too short")
     ok(r["leadChanges"] >= 4 and r["finalGap"] <= 120, "boring race: few new leaders or no fight at the finish")
     keep = [n, *job["theme"].get("keep", [])]

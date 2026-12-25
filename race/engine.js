@@ -8,6 +8,9 @@ if (!GlobalFonts.registerFromPath("bold.ttf", "Race")) { console.error("FONT MIS
 
 const JOB = JSON.parse(fs.readFileSync("job.json", "utf8")), TH = JOB.theme;
 const W = 1080, H = 1920, K = 2.7, VH = H / K, WW = 400, FPS = 60, GATE = 96, INK = "#0D1030", GOLD = "#FFD53D";
+// The owner's fixed rule: no flag with the name of God or a religious text, anywhere. Such a country is a plain ball: "text:IRAQ".
+const NO_FLAG = ["iq", "sa", "ir", "af", "bn", "sv", "do"];
+for (const t of TH.teams) if (NO_FLAG.includes(t[3])) throw new Error("FORBIDDEN FLAG " + t[3]);
 const T = TH.teams, B = T.length, ID = [...Array(B).keys()], RAD = B > 6 ? 16 : 20, COL = T.map((t) => t[4]);
 const KEEP = TH.keep || []; // how many stay after each knockout line
 const rng = (a) => () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
@@ -149,7 +152,7 @@ const IMG = [];
 for (const [i, t] of T.entries()) {
   const S = 512, c = createCanvas(S, S), g = c.getContext("2d");
   g.beginPath(); g.arc(S / 2, S / 2, S / 2, 0, 7); g.clip();
-  if (t[3].startsWith("text:")) { g.fillStyle = COL[i]; g.fillRect(0, 0, S, S); g.fillStyle = "#fff"; g.textAlign = "center"; g.textBaseline = "middle"; g.font = "176px Race"; g.fillText(t[3].slice(5), S / 2, S / 2 + 12); }
+  if (t[3].startsWith("text:")) { g.fillStyle = COL[i]; g.fillRect(0, 0, S, S); g.fillStyle = "#fff"; g.textAlign = "center"; g.textBaseline = "middle"; const w = t[3].slice(5); g.font = "176px Race"; g.font = `${Math.floor(Math.min(176, (176 * S * 0.8) / g.measureText(w).width))}px Race`; g.fillText(w, S / 2, S / 2 + 12); }
   else { const im = await loadImage(`node_modules/flag-icons/flags/1x1/${t[3]}.svg`); if (!im.width) throw new Error("FLAG " + t[3]); g.drawImage(im, 0, 0, S, S); }
   const sh = g.createRadialGradient(S * 0.36, S * 0.28, S * 0.05, S / 2, S / 2, S / 2);
   sh.addColorStop(0, "rgba(255,255,255,0.45)"); sh.addColorStop(0.35, "rgba(255,255,255,0.05)"); sh.addColorStop(0.75, "rgba(0,0,0,0)"); sh.addColorStop(1, "rgba(0,0,20,0.42)");
@@ -316,7 +319,7 @@ fs.writeFileSync("audio.raw", pcm);
   ff.stdin.end(); await done;
   fs.writeFileSync("result.json", JSON.stringify({
     date: JOB.date, theme: TH.id, track: best.TR.seed, race: best.s, blocks: names, order: order.map((i) => T[i][1]), knockouts: cuts.map((c) => c.lost.length),
-    icons, racers: B, seconds: +(N / FPS).toFixed(2), hookSeconds: HOOK / FPS, raceSeconds: +best.sec.toFixed(1), leadChanges: best.changes, finalGap: Math.round(best.gap), questionAt: +(END0 / FPS).toFixed(2),
+    icons, flags: T.map((t) => t[3]), racers: B, seconds: +(N / FPS).toFixed(2), hookSeconds: HOOK / FPS, raceSeconds: +best.sec.toFixed(1), leadChanges: best.changes, finalGap: Math.round(best.gap), questionAt: +(END0 / FPS).toFixed(2),
   }));
   console.log("VIDEO_OK", (N / FPS).toFixed(1), "seconds, winner", T[order[0]][1]);
 })().catch((e) => { console.error(e); process.exit(1); });

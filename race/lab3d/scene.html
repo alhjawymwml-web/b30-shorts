@@ -76,7 +76,7 @@ const load = (s) => new Promise((ok, no) => { const i = new Image(); i.onload = 
 const bm = [];
 for (let i = 0; i < B; i++) {
   const im = flags[i].startsWith("text:") ? null : await load(flags[i]);
-  const t = tex(512, 512, (g) => { if (im) g.drawImage(im, 0, 0, 512, 512); else { g.fillStyle = COL[i]; g.fillRect(0, 0, 512, 512); g.fillStyle = "#fff"; g.font = "900 170px sans-serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(flags[i].slice(5), 256, 262); } });
+  const t = tex(512, 512, (g) => { if (im) g.drawImage(im, 0, 0, 512, 512); else { g.fillStyle = COL[i]; g.fillRect(0, 0, 512, 512); g.fillStyle = "#fff"; const w = flags[i].slice(5); g.font = "900 170px sans-serif"; g.font = `900 ${Math.min(170, (170 * 400) / g.measureText(w).width)}px sans-serif`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(flags[i].slice(5), 256, 262); } });
   bm.push(new THREE.MeshPhysicalMaterial({ map: t, roughness: 0.16, clearcoat: 1, clearcoatRoughness: 0.05, envMapIntensity: 2.2 }));
 }
 const balls = bm.map((m) => { const b = add(bg, m, 0, 0, RAD); b.scale.setScalar(RAD * 1.13); return b; });

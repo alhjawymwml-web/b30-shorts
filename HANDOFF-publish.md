@@ -9,7 +9,8 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - **Days**: `EXTRA` in `race/daily.py` has 2026-12-25 (the owner asked for it). Every day from `START`, 2026-12-26 (the owner said yes to 2026-12-26 too). To stop: `"enabled": false` in `race/posted.json`.
 - **Files**: `race/engine.js` (physics, picture, sound), `race/themes.json` (16 country topics and the new year race), `race/posted.json` (everything posted; the workflow writes it).
 - **New year**: `newyear` (2026 vs 2027) has the date 2027-01-01.
-- **Flags**: npm `flag-icons` (MIT). Saudi Arabia and Afghanistan are left out on purpose: their flags carry the shahada, and putting it on a ball offends many people. Knocked out balls fade away in a puff of colour; the flag itself is not broken.
+- **FIXED RULE from the owner (2026-12-25): never use a flag that carries the name of God or a religious text** (Iraq, Saudi Arabia, Iran, Afghanistan, and also Brunei, El Salvador, Dominican Republic). Not on balls, not in the top strip, not on the winner screen, not as an emoji in a title; in 2D and in 3D, in every video. Such a country is a plain coloured ball with its name, like `"text:IRAQ"` in `race/themes.json`. `engine.js` stops on these flags (`NO_FLAG`) and the quality check in `daily.py` refuses such a video. Do not remove these checks.
+- **Flags**: npm `flag-icons` (MIT).
 - **Quality check** (`quality` in `daily.py`): length, size, sound, loudness, black or frozen picture, flags, knockouts, a fight at the finish, title, and that the file, track, day and title are new. A bad race is made again, 3 times at most.
 - **Never twice**: `posted.json`, then a Zernio search for `externalId` `whowin-DATE`, then an `Idempotency-Key`. It posts only to the channel id `UCKcA8PkB3xUHkvoJ29kV42Q` (Zernio shows an old channel name, بس العراقي يحلها, so do not check by name).
 - **Errors**: any problem ends with exit code 1, so GitHub marks the run as failed and sends an email.
