@@ -1,0 +1,67 @@
+# Story 2 in Blender: sound and times, pictures on 20 free machines, then the film as a pre-release story-s02-N. No secrets, posts nothing.
+name: film
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [story/film.py, story/film.js, story/ep2.json, .github/workflows/film.yml]
+permissions:
+  contents: read
+jobs:
+  sound:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
+          python3 -m venv .venv; .venv/bin/pip install -q numpy; mkdir -p s /tmp/flash
+          T=$(gh release list -L 60 --json tagName -q '[.[].tagName|select(startswith("voice-s02-"))][0]'); gh release download $T -D /tmp/flash
+          .venv/bin/python story/build.py story/ep2.json s
+          cd s; npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1
+          curl -sSfL --retry 5 https://raw.githubusercontent.com/google/fonts/main/ofl/arefruqaa/ArefRuqaa-Bold.ttf -o hand.ttf; node ../story/note.js hand.ttf note.png
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NODE_PATH: ${{ github.workspace }}/s/node_modules
+      - uses: actions/upload-artifact@v4
+        with: {name: s, path: "s/t.json\ns/audio.wav\ns/note.png", retention-days: 5}
+  part:
+    needs: sound
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      matrix:
+        p: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - uses: actions/download-artifact@v4
+        with: {name: s, path: s}
+      - run: pip install -q bpy==5.2.6 && sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libgl1 libxxf86vm1 libxfixes3 > /dev/null
+      - run: |
+          mkdir f; N=$(python -c "import json;print(int(json.load(open('s/t.json'))['total']*24))")
+          python story/film.py s/t.json s/note.png f ${{ matrix.p }} $N 20 720 14 2>&1 | grep -E "FRAME|Error"
+      - uses: actions/upload-artifact@v4
+        with: {name: "f${{ matrix.p }}", path: f, retention-days: 5}
+  join:
+    needs: part
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with: {pattern: "f*", path: f, merge-multiple: true}
+      - uses: actions/download-artifact@v4
+        with: {name: s, path: s}
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; ls f | wc -l; cd s
+          pip install -q --break-system-packages fonttools==4.69.1; curl -sSfL --retry 5 "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o var.ttf
+          python3 -m fontTools.varLib.instancer var.ttf wght=800 -o bold.ttf > /dev/null 2>&1
+          npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1
+          node ../story/film.js ../story/ep2.json t.json ../f audio.wav story.mp4 bold.ttf
+          L=$(ffprobe -v error -show_entries format=duration -of csv=p=0 story.mp4); ffmpeg -v error -y -i story.mp4 -vf "fps=24/$L,scale=270:-1,tile=8x3" -frames:v 1 -q:v 4 sheet.jpg
+          python3 -c "import json;e=json.load(open('../story/ep2.json'));open('notes.txt','w').write(e['notes']);open('title.txt','w').write(e['title'])"
+          gh release create "story-s02-${{ github.run_number }}" story.mp4 sheet.jpg t.json --prerelease --title "$(cat title.txt)" --notes-file notes.txt -R ${{ github.repository }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NODE_PATH: ${{ github.workspace }}/s/node_modules
