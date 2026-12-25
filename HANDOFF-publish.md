@@ -67,6 +67,12 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Exception to the flag rule, asked for by the owner on 2026-12-25: in this game Iraq has its real flag (`"flagOk": ["iq"]` in the topic). Only Iraq, only this game. Everywhere else the rule stays: a plain ball with IRAQ.
 - Next ideas for games of our own: teams of two, a country with a second life, a hole that moves by itself. One new thing at a time.
 
+## Comments (checked on 2026-12-25)
+- Buffer (free) reads comments: query `engagementInboxByChannelIds` with `engagementType: comment` and `status: unreplied`. It showed the real YouTube comments. TikTok and Instagram answered without an error, with 0 comments. No private messages.
+- Buffer has the mutation `replyToEngagement` (engagementId, engagementType, text). It is not tried yet: the first reply needs the owner's yes.
+- Who Wins? is not in Buffer. vidIQ has a reply tool for it, not tried.
+- Never: automatic comments on other people's videos, bought likes, follow for follow.
+
 ## Story 1 is approved (2026-12-25)
 - The owner approved posting "لا تفتح الباب" on 2027-01-02. It is `story-s01-45`, place 9 in `queue.json`, right after episode 08 (2027-01-01). If a day is missed, check that it still falls on 2 January.
 - It starts without the lift: its first sentence is a strong hook, and most viewers leave in the first second. Try the lift on other episodes first.
