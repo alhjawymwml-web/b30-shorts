@@ -50,7 +50,7 @@ def plan(date, state):
     # New topics first, in the order of the file. After that, the one used longest ago, on a new track.
     theme = special[0] if special else min(normal, key=lambda t: last.get(t["id"], -1))
     return {
-        "date": date, "seed": int(date.replace("-", "")) * 10, "theme": theme,
+        "date": date, "seed": theme.get("seed") or int(date.replace("-", "")) * 10, "theme": theme,
         "question": theme.get("question") or data["questions"][len(posted) % len(data["questions"])],
         "usedTracks": [p["track"] for p in posted if "track" in p],
         "again": sum(p["theme"] == theme["id"] for p in posted),
@@ -121,7 +121,8 @@ def make(job, state):
         (WORK / "job.json").write_text(json.dumps(j, ensure_ascii=False), encoding="utf-8")
         for f in ("race.mp4", "result.json"):
             (WORK / f).unlink(missing_ok=True)
-        if subprocess.run(["node", "race.js"], cwd=WORK).returncode:
+        script = str(HERE / "lab3d" / "make3d.js") if job["theme"].get("engine") == "3d" else "race.js"
+        if subprocess.run(["node", script], cwd=WORK).returncode:
             bad = ["the engine stopped"]
             continue
         bad, r, h = quality(WORK, job, state)

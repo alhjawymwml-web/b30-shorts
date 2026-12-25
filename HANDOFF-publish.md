@@ -21,13 +21,14 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 
 ### Next for Who Wins?
 1. 2026-12-25 after 16:07 Baghdad: check that the first race is public and that `race/posted.json` has it. This is the first real post by `daily.py` and the first start by the timer.
-2. 2026-12-26: the Arab countries race goes out by itself. Check it.
-3. 2027-01-01: check the new year race. After about 10 races compare the retention and make more of what works. The 16 topics end about 2027-01-10; after that they come back as "Round 2" on a new track.
+2. 2026-12-26: the 3D race goes out by itself. Check it. The Arab countries race moved to 2026-12-27.
+3. 2027-01-01: check the new year race. After about 10 races compare the retention and make more of what works. The 16 topics end about 2027-01-11; after that they come back as "Round 2" on a new track.
 
-### 3D trial (2026-12-25)
+### 3D race (approved by the owner on 2026-12-25)
 - `race/lab3d/` draws the same race in 3D (Three.js in headless Chrome, no graphics card). `make3d.js` takes `race/engine.js` as it is and swaps only the drawing. If `engine.js` changes, it may stop with "engine.js changed".
-- `bash race/lab3d/run3d.sh TOPIC SEED FOLDER` makes the video, about 6 minutes on 4 cores. The daily race does not use it.
-- One trial (world, seed 202612251, Germany wins, 30.4 s) was sent to the owner. It is not posted. Waiting for the answer. If yes: post one 3D race and compare it with the 2D ones. Not tried on GitHub Actions yet.
+- `camera.js` keeps every ball that is still in the race inside the picture and below the texts (the owner asked for this). `make3d.js` stops if one ball leaves the picture.
+- A topic in `race/themes.json` with `"engine": "3d"` is made in 3D by the normal daily system, with the same checks. The first one is `world3d` on 2026-12-26, one day after the 2D race with the same 12 countries, so the two can be compared (views, retention after 48 hours). Then decide 2D or 3D for the rest.
+- By hand: `bash race/lab3d/run3d.sh TOPIC SEED FOLDER`, about 6 minutes on 4 cores.
 
 ## b30 daily posting without Zapier (ON since 2026-12-25)
 - `b30/post.py` and `.github/workflows/b30.yml` post the next video of `queue.json` to YouTube, TikTok and Instagram through the Buffer API (free plan: 3 channels). GitHub timers at 17:47, 19:17 and 21:17 Baghdad, sometimes late. The key is only in the GitHub secret `BUFFER_API_KEY`.

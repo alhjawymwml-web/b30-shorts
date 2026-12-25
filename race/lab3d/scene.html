@@ -85,7 +85,7 @@ const Q = []; // rolling
   for (let n = 0; n < pos.length; n++) { Q.push(q.map((z) => z.clone())); if (n + 1 < pos.length) q.forEach((z, i) => { const dx = pos[n + 1][i * 2] - pos[n][i * 2], dy = -(pos[n + 1][i * 2 + 1] - pos[n][i * 2 + 1]), l = Math.hypot(dx, dy); if (l > 0.01) { ax.set(-dy / l, dx / l, 0); z.premultiply(d.setFromAxisAngle(ax, (l / RAD) * 0.4)); } }); } }
 
 // lights
-const sun = new THREE.DirectionalLight("#fff4e0", 2.5); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -330, right: 330, top: 620, bottom: -620, near: 50, far: 1900 }); sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.8; sun.shadow.radius = 5; S.add(sun, sun.target);
+const sun = new THREE.DirectionalLight("#fff4e0", 2.5); sun.castShadow = true; sun.shadow.mapSize.set(2048, 4096); Object.assign(sun.shadow.camera, { left: -330, right: 330, top: 1000, bottom: -1000, near: 50, far: 2600 }); sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.8; sun.shadow.radius = 5; S.add(sun, sun.target);
 S.add(new THREE.HemisphereLight("#cfe4ff", "#6a4a9a", 0.45));
 
 // bits of the knocked out ones and confetti
@@ -119,14 +119,13 @@ window.shot = (v) => {
   const k = stage(n), kk = Math.min(2, k), since = k ? n - open[k] : 99, mx = Math.min(1, Math.max(0, since / 40)), p0 = Math.max(0, kk - 1);
   skyM.uniforms.a.value.copy(cA.set(SKY[p0]).lerp(cB.set(SKY[kk]), mx)); skyM.uniforms.b.value.copy(cA.set(SKYT[p0]).lerp(cB.set(SKYT[kk]), mx));
   const boom = cuts.find((c) => n >= c.n && n < c.n + 34), sk = boom ? (1 - (n - boom.n) / 34) * 9 : 0;
-  // camera: below the balls, looking up the slope; closer at a knockout and at the finish
-  const near = Math.max(...[...cuts.map((c) => c.n), win].map((c) => Math.max(0, 1 - Math.abs(n - c) / 70)));
-  const fy = lerp((a) => cams[a], n) + VH * 0.5, d = 1040 - 90 * near * near * (3 - 2 * near), tilt = 0.55 + 0.05 * Math.sin(n * 0.006), sx = 26 * Math.sin(n * 0.011);
-  cam.position.set(sx + sk * Math.sin(n * 2.1), -fy - d * Math.sin(tilt) + sk * Math.cos(n * 2.7), d * Math.cos(tilt)); cam.lookAt(sx * 0.35, -fy, 0); cam.updateMatrixWorld(); sky.position.copy(cam.position);
-  sun.position.set(-260, -fy + 330, 900); sun.target.position.set(0, -fy, 0);
+  // camera.js decides where to look, so that every ball still in the race is in the picture
+  const Y = D.camera, fy = lerp((a) => Y.cy[a], n), d = lerp((a) => Y.d[a], n), tilt = Y.tilt;
+  cam.position.set(sk * Math.sin(n * 2.1) * 0.5, -fy - d * Math.sin(tilt) + sk * Math.cos(n * 2.7) * 0.5, d * Math.cos(tilt)); cam.lookAt(0, -fy, 0); cam.updateMatrixWorld(); sky.position.copy(cam.position);
+  sun.position.set(-260, -fy + 330, 1200); sun.target.position.set(0, -fy, 0);
   const g = {}; for (const h of D.hits) if (h.n <= n && n - h.n < 14) g[h.k] = 1 - (n - h.n) / 14;
   obj.forEach(({ o, k, g: G, m, base }) => {
-    G.visible = Math.abs(o.y - fy) < 900; const h = g[k] || 0;
+    G.visible = Math.abs(o.y - fy) < 1700; const h = g[k] || 0;
     if (o.gate !== undefined) { const t = n - (open[o.gate] ?? 1e9); G.position.z = t > 0 ? -5 * t : 0; if (t > 12) G.visible = false; return; }
     if (o.sp) G.rotation.z = -(o.a + o.sp * n); else if (o.a) G.rotation.z = -o.a;
     if (o.mv) G.position.x = o.x + o.mv * Math.sin(o.om * n) - 200;
