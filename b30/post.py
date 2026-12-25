@@ -132,6 +132,10 @@ def find(c, v):
 
 
 def test():
+    try:
+        fields()
+    except (Stop, Unknown) as e:
+        print("fields:", e)
     st, q = load(STATE), load(QUEUE)
     good, bad = channels(st["youtube"])
     v = video((q["queue"] or q["posted"])[0])
@@ -150,6 +154,15 @@ def test():
     if bad:
         raise Stop("TEST_FAILED " + " | ".join(f"{s}: {m}" for s, m in bad.items()))
     print("TEST_OK all three channels work. Nothing was posted.")
+
+
+def fields():
+    """Prints what Buffer lets us set for each platform (for example an AI label)."""
+    q = "query T($n: String!) { __type(name: $n) { inputFields { name description type { name kind ofType { name } } } } }"
+    names = ["PostInputMetaData"] + [f["type"].get("name") or (f["type"].get("ofType") or {}).get("name") for f in ((gql(q, n="PostInputMetaData")["__type"] or {}).get("inputFields") or []) if f["name"] in SERVICES]
+    for n in names + ["CreatePostInput"]:
+        t = gql(q, n=n)["__type"]
+        print(n, "|", ", ".join(f["name"] + " (" + (f.get("description") or "")[:120] + ")" for f in (t or {}).get("inputFields") or []))
 
 
 def commit():
