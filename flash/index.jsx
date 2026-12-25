@@ -76,8 +76,8 @@ const L = {
   },
   bar: ({ f, sc, p }) => {
     const n = sc.i.length, w = n > 2 ? 210 : 270, gap = 1080 / (n + 0.4), mx = Math.max(...sc.v);
-    return <>{sc.i.map((ic, k) => { const x = 1080 - gap * (k + 0.7), g = ease(lerp(f, 6 + k * 7, 30 + k * 7, 0, 1)), h = Math.max(14, (560 * sc.v[k]) / mx) * g, top = 1350 - h;
-      return <React.Fragment key={k}><div style={{ position: "absolute", left: x - w / 2, top, width: w, height: h, borderRadius: "34px 34px 10px 10px", background: `linear-gradient(180deg, ${k === n - 1 ? p[3] : "#fff"} 0%, ${p[2]} 100%)`, boxShadow: `0 0 60px ${p[2]}66` }} /><Ico n={ic} x={x} y={top - 120} s={210 * sp(f, 3 + k * 7)} r={Math.sin(f / 7 + k) * 6} /><Pill x={x} y={1400} c="#fff" size={42} s={sp(f, 14 + k * 7)}>{sc.lab[k]}</Pill></React.Fragment>; })}</>;
+    return <>{sc.i.map((ic, k) => { const x = 1080 - gap * (k + 0.7), g = ease(lerp(f, 6 + k * 7, 30 + k * 7, 0, 1)), h = Math.max(14, (540 * sc.v[k]) / mx) * g, top = 1310 - h;
+      return <React.Fragment key={k}><div style={{ position: "absolute", left: x - w / 2, top, width: w, height: h, borderRadius: "34px 34px 10px 10px", background: `linear-gradient(180deg, ${k === n - 1 ? p[3] : "#fff"} 0%, ${p[2]} 100%)`, boxShadow: `0 0 60px ${p[2]}66` }} /><Ico n={ic} x={x} y={top - 120} s={210 * sp(f, 3 + k * 7)} r={Math.sin(f / 7 + k) * 6} /><Pill x={x} y={1358} c="#fff" size={42} s={sp(f, 14 + k * 7)}>{sc.lab[k]}</Pill></React.Fragment>; })}</>;
   },
   grid: ({ f, sc, p }) => {
     const c = sc.c || 10, n = sc.n || 100, r = n / c, cell = Math.min(920 / c, 820 / r);
@@ -101,7 +101,7 @@ const L = {
   },
   stack: ({ f, sc }) => {
     const n = sc.n || 21; const out = []; let row = 6, k = 0, y = n < 12 ? 1080 : 1300;
-    while (k < n && row > 0) { for (let j = 0; j < row && k < n; j++, k++) out.push([540 + (j - (row - 1) / 2) * 160, y, k]); row--; y -= 138; }
+    while (k < n && row > 0) { for (let j = 0; j < row && k < n; j++, k++) out.push([540 + (j - (row - 1) / 2) * 160, y, k]); row--; y -= 126; }
     return <>{out.map(([x, yy, i]) => { const q = sp(f, i * 1.3, 13); return <Ico key={i} n={sc.i[i % sc.i.length]} sh={false} x={x} y={lerp(q, 0, 1, -300, yy)} s={186} r={(random(`k${i}`) - 0.5) * 16} />; })}</>;
   },
   zoom: ({ f, sc, p }) => (
