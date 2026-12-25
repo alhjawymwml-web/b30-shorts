@@ -98,7 +98,9 @@ def quality(folder, job, state):
     ok(loud and -18 <= float(loud[-1]) <= -11, f"loudness is {loud[-1:]} LUFS")
     n = len(job["theme"]["teams"])
     ok(r["icons"] == n and len(set(r["order"])) == n, "a racer or an icon is missing")
-    ok(r.get("flags") == [t[3] for t in job["theme"]["teams"]] and not NO_FLAG & set(r["flags"]), "a forbidden flag, or a video from before the flag rule")
+    # The owner allowed the flag of Iraq in the ring game only (2026-12-25).
+    allowed = {"iq"} & set(job["theme"].get("flagOk", [])) if job["theme"].get("engine") == "ring" else set()
+    ok(r.get("flags") == [t[3] for t in job["theme"]["teams"]] and not (NO_FLAG - allowed) & set(r["flags"]), "a forbidden flag, or a video from before the flag rule")
     ok(r["hookSeconds"] >= 1.5 and sec - r["questionAt"] >= 3.5, "the hook or the question is too short")
     ring = job["theme"].get("engine") == "ring"  # one ball out at a time, until one is left
     if ring:

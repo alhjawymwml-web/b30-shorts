@@ -64,6 +64,7 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 ## Who Wins?: second game, "The hole" (first time on 2026-12-29)
 - `race/ring.js`, a topic with `"engine": "ring"`: 12 balls in a turning ring with one hole. Who falls through is out, one at a time; the last one wins. Real physics, never looks at who wins. Made in about 1 minute, same checks and same posting as the race.
 - Compare it with the normal races at the same age (48 hours). If it is better, give it more days; if not, keep it as a change now and then.
+- Exception to the flag rule, asked for by the owner on 2026-12-25: in this game Iraq has its real flag (`"flagOk": ["iq"]` in the topic). Only Iraq, only this game. Everywhere else the rule stays: a plain ball with IRAQ.
 - Next ideas for games of our own: teams of two, a country with a second life, a hole that moves by itself. One new thing at a time.
 
 ## Running test: stronger first half second (26 to 31 December 2026)

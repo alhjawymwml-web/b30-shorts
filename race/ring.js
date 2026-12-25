@@ -9,7 +9,9 @@ const JOB = JSON.parse(fs.readFileSync("job.json", "utf8")), TH = JOB.theme;
 const W = 1080, H = 1920, K = 2.7, VH = H / K, FPS = 60, GATE = 96, INK = "#0D1030", GOLD = "#FFD53D";
 // The owner's fixed rule: no flag with the name of God or a religious text, anywhere. Such a country is a plain ball: "text:IRAQ".
 const NO_FLAG = ["iq", "sa", "ir", "af", "bn", "sv", "do"];
-for (const t of TH.teams) if (NO_FLAG.includes(t[3])) throw new Error("FORBIDDEN FLAG " + t[3]);
+// One exception, asked for by the owner on 2026-12-25: the flag of Iraq in this game only ("flagOk": ["iq"] in the topic).
+const OK_FLAG = (TH.flagOk || []).filter((f) => f === "iq");
+for (const t of TH.teams) if (NO_FLAG.includes(t[3]) && !OK_FLAG.includes(t[3])) throw new Error("FORBIDDEN FLAG " + t[3]);
 const T = TH.teams, B = T.length, ID = [...Array(B).keys()], COL = T.map((t) => t[4]);
 const CX = 200, CY = 352, R0 = 172, RAD = 17, EDGE = 5, CORE = 15, TAU = Math.PI * 2;
 const rng = (a) => () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
