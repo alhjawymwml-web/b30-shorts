@@ -72,6 +72,11 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - No timer of the posting workflows fired on that day. So two daily scheduled tasks of the Claude session start them: race.yml at 16:09 and b30.yml at 17:49 Baghdad (the second one looks at both). If this session ends, somebody must watch the GitHub timers.
 - The Zapier workflow "b30 Voice Maker" is off: voices come from voices/gemini.py.
 
+## Blender test (2026-12-26)
+- `lab/blender/door.py` + `.github/workflows/blender-test.yml` (work branch only, no secrets, 10 free machines, pre-release test-blender-N): 5 s of the door scene of story 1. Library: `pip install bpy==5.2.6`, Python 3.13, engine Cycles on the processor with denoising.
+- Result: far more like a film than the drawing. 1080x1920, 16 samples: about 84 s a picture where the log was read, 26 minutes for 150 pictures on 10 machines. A full 50 s story at that size is about 35 machine hours; 720p scaled up should need less than half (not measured).
+- Plan: story 2 in the first person (no drawn figure) with a few Blender scenes, still camera shots reused where possible, captions of the channel on top. Knocks must shake the door more. Story 1 stays as it is.
+
 ## Name of channel 1 (open until about 2027-01-08)
 - The owner would like a popular, spoken name instead of "الطابق الجاي". YouTube does not let the owner change the name again for 14 days (told on 2026-12-25).
 - Proposed: "صدگ لو چذب؟" (true or lie?). The owner has not chosen yet. Weak point: about 7 of 10 views come from outside Iraq, and گ and چ are hard to search there. Names with "سالفة" are mostly taken.
