@@ -1,8 +1,8 @@
-import React from "react";
-import { AbsoluteFill, Audio, Composition, Img, interpolate, random, registerRoot, spring, staticFile, useCurrentFrame } from "remotion";
+import React, { useEffect, useState } from "react";
+import { AbsoluteFill, Audio, Composition, continueRender, delayRender, Img, interpolate, random, registerRoot, spring, staticFile, useCurrentFrame } from "remotion";
 import { loadFont } from "@remotion/google-fonts/Alexandria";
 
-loadFont("normal", { weights: ["500", "800"], subsets: ["arabic", "latin"] });
+const font = loadFont("normal", { weights: ["500", "800"], subsets: ["arabic", "latin"] });
 const FONT = "Alexandria", FPS = 30;
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" };
 const lerp = (f, a, b, c, d) => interpolate(f, [a, b], [c, d], cl);
@@ -151,8 +151,21 @@ const Scene = ({ sc, i, pal }) => {
   );
 };
 
+// A caption line is never wider than 940 of 1080 pixels: measured with the real font, then made smaller.
+const LINE = 940, GAP = 20;
+let pen;
+const fit = (words, size) => {
+  pen = pen || document.createElement("canvas").getContext("2d");
+  pen.font = `800 ${size}px ${FONT}`;
+  const text = words.reduce((n, w) => n + pen.measureText(w).width, 0), room = LINE - GAP * (words.length - 1);
+  return text > room ? Math.floor((size * room) / text) : size;
+};
+
 const Captions = ({ scenes }) => {
   const frame = useCurrentFrame();
+  const [wait] = useState(() => delayRender("caption font"));
+  const [, ready] = useState(false);
+  useEffect(() => { font.waitUntilDone().then(() => { ready(true); continueRender(wait); }); }, [wait]);
   const sc = [...scenes].reverse().find((x) => x.words.length && frame >= x.words[0][1] - 3) || scenes[0];
   if (!sc || !sc.words.length) return null;
   const groups = [];
@@ -162,7 +175,7 @@ const Captions = ({ scenes }) => {
   const s = spring({ frame: frame - g[0][1] + 4, fps: FPS, config: { damping: 13, stiffness: 210 } });
   const chars = g.map((w) => w[0]).join(" ").length;
   return (
-    <div style={{ position: "absolute", top: 1480, left: 0, right: 0, display: "flex", justifyContent: "center", direction: "rtl", gap: 20, fontFamily: FONT, fontWeight: 800, fontSize: chars > 24 ? 62 : chars > 18 ? 74 : 86, transform: `scale(${0.82 + 0.18 * s})`, textShadow: "0 0 24px rgba(0,0,0,.95), 0 5px 10px rgba(0,0,0,.9)", whiteSpace: "nowrap" }}>
+    <div style={{ position: "absolute", top: 1480, left: 0, right: 0, display: "flex", justifyContent: "center", direction: "rtl", gap: GAP, fontFamily: FONT, fontWeight: 800, fontSize: fit(g.map((w) => w[0]), chars > 24 ? 62 : chars > 18 ? 74 : 86), transform: `scale(${0.82 + 0.18 * s})`, textShadow: "0 0 24px rgba(0,0,0,.95), 0 5px 10px rgba(0,0,0,.9)", whiteSpace: "nowrap" }}>
       {g.map(([w, a], k) => <span key={k} style={{ color: frame >= a - 1 && frame < (g[k + 1] ? g[k + 1][1] - 1 : 1e9) ? "#FFD23F" : "#fff" }}>{w}</span>)}
     </div>
   );
