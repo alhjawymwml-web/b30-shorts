@@ -33,6 +33,8 @@
 **Accounts of أبو فرحان (opened by the owner on 26-12)**
 - YouTube `@abufarhan.t` = UCRTXszgSpxwFbynIBkyuRCA (picture and cover are in, description empty), Instagram `abufarhan.iq`, a Facebook page. No TikTok yet.
 - Posting: a separate free Buffer account with the new e-mail for these three. Buffer's terms (buffer.com/legal, read 26-12) have no rule against a second account; extra accounts are only forbidden to collect referral links, credit or trials, so take no trial. Its key goes only into the GitHub secret `BUFFER_API_KEY_FARHAN`. Then make b30/post.py work for a second state, queue and key, add Facebook, and test with drafts.
+- 26-12, evening: `farhan-post.yml` posts `farhan/queue.json` (tag, day, title, text) at 14:17 on the planned day; same program as b30/post.py with its own state. Test drafts work on YouTube and Instagram. Facebook is not connected in Buffer: add "facebook" to "services" in farhan/state.json when it is. **Posting is on**, first film 2027-01-01.
+- In the same hour Buffer lost the Instagram login of الطابق الجاي (it worked at 18:01): the owner has to connect it again in the OLD Buffer account, then run b30.yml `mode=test`.
 - This session now uses the environment "b30-shorts" (buffer.com, support.buffer.com, support.google.com are open). support.buffer.com refuses automatic reading.
 
 **While the owner is away (from 26-12-2026, about a month)**
