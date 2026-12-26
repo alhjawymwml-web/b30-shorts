@@ -43,9 +43,10 @@ def digest(f):
 
 
 # ---------- plan ----------
-def plan(date, state):
+def plan(date, state, skip=()):
+    """The topic of the day. skip = topics that could not be made today."""
     data = json.loads((HERE / "themes.json").read_text(encoding="utf-8"))
-    themes, posted = data["themes"], state["posted"]
+    themes, posted = [t for t in data["themes"] if t["id"] not in skip], state["posted"]
     special = [t for t in themes if t.get("date") == date]
     last = {p["theme"]: i for i, p in enumerate(posted)}
     # A duel is a fact and a drama is a story, so they are never shown twice. A race can come again on a new track.
@@ -194,7 +195,7 @@ def make(job, state):
             sh("ffmpeg", "-v", "error", "-y", "-i", str(WORK / "race.mp4"), "-vf", f"fps=12/{sec},scale=360:-1,tile=6x2", "-frames:v", "1", "-q:v", "3", str(WORK / "sheet.jpg"))
             return r, h
         print("quality problems:", "; ".join(bad))
-    fail("Quality check failed 3 times: " + "; ".join(bad))
+    print("::warning::Not made, 3 tries: " + job["theme"]["id"] + ": " + "; ".join(bad))
 
 
 def release(tag):
@@ -207,7 +208,7 @@ def release(tag):
 
 
 def ready(job, state, fresh=False):
-    """The checked video of the day: the one in the release (so the one you saw is the one that goes out), or a new one."""
+    """The checked video of the day: the one in the release (so the one you saw is the one that goes out), or a new one. None when it cannot be made."""
     tag = "race-" + job["date"]
     old = release(tag)
     if old and not fresh and {"race.mp4", "result.json"} <= {a["name"] for a in old["assets"]}:
@@ -218,7 +219,10 @@ def ready(job, state, fresh=False):
         if not bad:
             return tag, d / "race.mp4", r, h
         print("the saved video is not used:", "; ".join(bad))
-    r, h = make(job, state)
+    new = make(job, state)
+    if not new:
+        return None
+    r, h = new
     files = [str(WORK / n) for n in ("race.mp4", "sheet.jpg", "result.json")]
     if old:
         sh("gh", "release", "upload", tag, *files, "--clobber")
@@ -373,7 +377,15 @@ def daily():
         sh("gh", "release", "download", "race-" + date, "--dir", str(d), "--clobber")
         r, h, tag = json.loads((d / "result.json").read_text()), digest(d / "race.mp4"), "race-" + date
     else:
-        tag, f, r, h = ready(job, state)
+        got, skip = ready(job, state), []
+        while not got and len(skip) < 2:  # a day without a video is worse than another topic
+            skip.append(job["theme"]["id"])
+            job = plan(date, state, skip)
+            print("::warning::Another topic today:", job["theme"]["id"])
+            got = ready(job, state)
+        if not got:
+            fail("Three topics could not be made")
+        tag, f, r, h = got
         url = post(job, f, acc, ext, len(old))
     save(job, r, h, url)
     subprocess.run(["gh", "release", "edit", tag, "--notes", "POSTED " + url], stdout=subprocess.DEVNULL)
@@ -392,6 +404,7 @@ if __name__ == "__main__":
         if os.environ.get("ZERNIO_API_KEY"):
             account()
             print("Zernio key and channel are fine")
-        print("TEST_OK, nothing was posted:", ready(job, s, fresh=True)[0])
+        got = ready(job, s, fresh=True)
+        print("TEST_OK, nothing was posted:", got[0]) if got else fail("The video was not made")
     else:
         fail("Use: daily.py daily | daily.py test YYYY-MM-DD")
