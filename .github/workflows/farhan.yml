@@ -1,0 +1,63 @@
+# Farhan in Blender: sound and times, pictures on 20 free machines, then the film as a pre-release farhan-f01-N. No secrets, posts nothing.
+name: farhan  # a change of this file starts it. Version 1
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [.github/workflows/farhan.yml]
+permissions:
+  contents: read
+jobs:
+  sound:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
+          python3 -m venv .venv; .venv/bin/pip install -q numpy; mkdir -p s /tmp/flash
+          python3 -c "import json,hashlib;e=json.load(open('hero/f01.json'));[print(e['id']+w,'voice-'+e['id']+w+'-'+hashlib.sha256(('gemini-3.8-flash-tts'+v+h+'\n\n'.join(l['say'] for l in e['lines'] if l['who']==w)).encode()).hexdigest()[:8]) for w,(v,h) in e['voices'].items()]" | while read I T; do gh release download $T -p "voice-$I.wav" -D /tmp/flash; done
+          .venv/bin/python hero/build.py hero/f01.json s
+          cd s; npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1
+          ../.venv/bin/pip install -q fonttools==4.69.1; curl -sSfL --retry 5 "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o var.ttf; ../.venv/bin/python -m fontTools.varLib.instancer var.ttf wght=800 -o bold.ttf > /dev/null 2>&1
+          node ../hero/plate.js bold.ttf name.png "وزير الكهرباء"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NODE_PATH: ${{ github.workspace }}/s/node_modules
+      - uses: actions/upload-artifact@v4
+        with: {name: s, path: "s/t.json\ns/audio.wav\ns/name.png\ns/bold.ttf", retention-days: 5}
+  part:
+    needs: sound
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      matrix:
+        p: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - uses: actions/download-artifact@v4
+        with: {name: s, path: s}
+      - run: pip install -q bpy==5.2.6 && sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libgl1 libxxf86vm1 libxfixes3 > /dev/null
+      - run: |
+          mkdir f; python hero/farhan.py s/t.json s/name.png f ${{ matrix.p }} 20 720 20 2>&1 | grep -E "FRAME|HEAD|Error"
+      - uses: actions/upload-artifact@v4
+        with: {name: "f${{ matrix.p }}", path: f, retention-days: 5}
+  join:
+    needs: part
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with: {pattern: "f*", path: f, merge-multiple: true}
+      - uses: actions/download-artifact@v4
+        with: {name: s, path: s}
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; ls f | wc -l; cd s
+          npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1
+          node ../hero/cap.js t.json ../f audio.wav film.mp4 bold.ttf "شنو نعصّبه بيه باچر؟" "اكتبها بالتعليقات"
+          gh release create "farhan-f01-${{ github.run_number }}" film.mp4 t.json audio.wav --prerelease --title "Farhan 1" --notes "Test. Not posted." -R ${{ github.repository }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NODE_PATH: ${{ github.workspace }}/s/node_modules

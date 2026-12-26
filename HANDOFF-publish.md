@@ -100,6 +100,8 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - "حسوني الخريج" was drawn and a 60 s 2D pilot was built (hero/h01.json, film.js, build.py, hero.yml, pre-release hero-h01-1), then the owner said he does not like the character. Not sent, not posted. He wants a folksy, spontaneous character in 3D.
 - Fourth proposal: "فرحان", an old man who shouts "أني مو عصبي!!" over nothing; cap flies off, gold tooth. Blender: `python hero/farhan.py calm|angry OUT.png 720 22`.
 - Lesson: this Gemini voice model reads an instruction in front of the text aloud. Never put directions in `voices` of a comedy episode; use only the text.
+- The owner agreed to an episode with Farhan ("طيب"). Episode 1 "فرحان وزير الكهرباء": hero/f01.json (script, sounds), hero/build.py, hero/farhan.py (Blender rig), hero/plate.js, hero/cap.js, .github/workflows/farhan.yml (20 machines, pre-release farhan-f01-N). Show it to him before anything is posted; no accounts are open yet. Audience: Iraqis of 16-30, then families; not made for kids.
+- Voices of a comedy episode go to gemini-3.8-flash-lite-tts and the other free speech models when the day limit of the main one is used up (voices/gemini.py). Farhan = Algenib, reporter = Puck.
 - Proposed lines for politics: laugh at situations and an invented minister; no real persons, parties, religions or sects.
 - Posting: the free Buffer plan is full (3 channels). Zernio's free plan has 2 accounts, one is used by Who Wins?. So the way for the new accounts is open.
 
@@ -195,3 +197,5 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 1. After about 10 episodes, compare `engagedViews` and `averageViewPercentage` (YouTube Analytics) and make more of what works.
 2. Write new episodes before the queue ends.
 3. Automatic replies with Manychat.
+
+- Story 2, version 2 = pre-release `story-s02-2` (44.4 s, checked, sent to the owner on 2026-12-26). In queue.json for Saturday 2027-01-09.
