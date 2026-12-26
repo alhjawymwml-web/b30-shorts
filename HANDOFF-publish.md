@@ -34,6 +34,8 @@
 - Mexico drama: YouTube 755 views, 14 likes at 2.9 h (12-country race: 965, 6 likes at 26.5 h).
 - Floor 8: Instagram 1,281 views, 975 people, 12 likes, average watch 28.75 s at 1.2 h (dinar: 78 views, 9.6 s at 25 h). YouTube 188 at 1.3 h (dinar 1,113 at 25 h). TikTok not counted yet by Buffer.
 - Too early to judge: look again at 48 h.
+- The owner said on 26-12 that all decisions are the manager's: decide, do it, note it here, do not ask.
+- Decided: (1) floor stories get 40 to 50 s, not 82, and the secret is hinted in the first 3 s. (2) Floor 9 is made right after d04 China and goes to the front of the queue when ready, before the facts. (3) If floor 8 keeps its lead over the facts at 48 h (28-12, 18:00), two floor stories a week instead of one. (4) Who Wins? stays with dramas; no more races unless no film is ready.
 
 **Accounts of أبو فرحان (opened by the owner on 26-12)**
 - YouTube `@abufarhan.t` = UCRTXszgSpxwFbynIBkyuRCA (picture and cover are in, description empty), Instagram `abufarhan.iq`, a Facebook page. No TikTok yet.
