@@ -34,13 +34,13 @@
 - YouTube `@abufarhan.t` = UCRTXszgSpxwFbynIBkyuRCA (picture and cover are in, description empty), Instagram `abufarhan.iq`, a Facebook page. No TikTok yet.
 - Posting: a separate free Buffer account with the new e-mail for these three. Buffer's terms (buffer.com/legal, read 26-12) have no rule against a second account; extra accounts are only forbidden to collect referral links, credit or trials, so take no trial. Its key goes only into the GitHub secret `BUFFER_API_KEY_FARHAN`. Then make b30/post.py work for a second state, queue and key, add Facebook, and test with drafts.
 - 26-12, evening: `farhan-post.yml` posts `farhan/queue.json` (tag, day, title, text) at 14:17 on the planned day; same program as b30/post.py with its own state. Test drafts work on YouTube and Instagram. Facebook is not connected in Buffer: add "facebook" to "services" in farhan/state.json when it is. **Posting is on**, first film 2027-01-01.
-- In the same hour Buffer lost the Instagram login of الطابق الجاي (it worked at 18:01): the owner has to connect it again in the OLD Buffer account, then run b30.yml `mode=test`.
+- In the same hour Buffer lost the Instagram login of الطابق الجاي; the owner connected it again in the old Buffer account as `altabiq.aljay`. 19:08: test drafts work on all 3 channels of الطابق الجاي (run 51972887967) and on both of أبو فرحان (run 51972885784).
 - This session now uses the environment "b30-shorts" (buffer.com, support.buffer.com, support.google.com are open). support.buffer.com refuses automatic reading.
 
 **While the owner is away (from 26-12-2026, about a month)**
 - The owner is not there, follows the plan with us and leaves the work and new ideas to the manager. A scheduled task wakes the manager every day at 12:23 Baghdad. Two more check the posts at 16:21 and 17:58. The older ones (16:09, 17:49) are off: on 26-12 they opened new sessions without this repository and could do nothing. The new texts say how to add it. Posting itself runs on GitHub and does not need it.
 - Order of work: Who Wins? films from 29-12 (none is ready after 28-12: d04 China first), أبو فرحان f02, floor 9, the long "What If Every Country Took Back What It Invented?", the long أبو فرحان.
-- Needs the owner, so it waits: opening the accounts of channel 3 (asked on 26-12, before they left), TikTok name, a new login at Buffer or Zernio. If channel 3 has no accounts by 1-1, its films are kept, not put on another channel.
+- Needs the owner, so it waits: TikTok for channel 3, connecting its Facebook page in Buffer, TikTok name, a new login at Buffer or Zernio. If channel 3 has no accounts by 1-1, its films are kept, not put on another channel.
 - Not without the owner: payment, deleting, renaming, comments about religion, politics or threats (left unanswered).
 
 **Look of the three channels (made 26-12, chosen on 26-12: the owner left the decision to the manager; he puts them in by phone)**
