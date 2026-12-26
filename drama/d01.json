@@ -1,65 +1,48 @@
 {
  "id": "d01",
  "fps": 60,
- "title": "They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts",
- "notes": "",
+ "intro": "Italy told Mexico it has no real food. So Mexico took everything back.",
+ "true": "tomatoes, chili peppers, corn and many beans were first farmed in the Americas, with Mexico as a main home, and Mexico was drinking chocolate long before Europe tasted it. No pizza was hurt for long. Just a joke between friends.",
+ "ask": "What would YOUR country take back?",
+ "hashtags": "#countryballs #mexico #geography #history #food #whowins #shorts",
+ "tags": ["countryballs", "country balls", "countryball animation", "mexico", "italy", "food history", "geography", "who wins", "shorts"],
+ "source": "https://history.com/articles/native-american-foods-crops , https://en.wikipedia.org/wiki/Domesticated_plants_of_Mesoamerica , https://pmc.ncbi.nlm.nih.gov/articles/PMC5420584",
+ "tempo": 1.2,
+ "gold": ["NO", "MY", "WATER", "NEUTRAL", "TOAST", "BEST", "COFFEE", "PLEASE", "NOOO"],
  "voices": {
-  "it": [
-   "Fenrir",
-   "Voice acting for a funny cartoon with talking country balls. You are ITALY: a very proud, loud Italian chef with a strong Italian accent. Big, comic, dramatic emotions. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:",
-   17.9
-  ],
-  "mx": [
-   "Algenib",
-   "Voice acting for a funny cartoon with talking country balls. You are MEXICO: a calm, cool man with a low voice and a Mexican accent. Dry humour, slow, never loud, like the quiet hero of a western film. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:",
-   20.4
-  ],
-  "in": [
-   "Sadachbia",
-   "Say in a cheerful, lively voice with an Indian accent:"
-  ],
-  "ch": [
-   "Schedar",
-   "Say in a polite, very nervous voice with a Swiss German accent:"
-  ],
-  "us": [
-   "Puck",
-   "Say like a loud, happy American guy at the cinema:"
-  ],
-  "uk": [
-   "Algieba",
-   "Say like a posh English gentleman, first very sure of himself, then heartbroken:"
-  ],
-  "et": [
-   "Orus",
-   "Say in a deep, calm, slow and mysterious voice with an East African accent:"
-  ]
+  "it": ["Fenrir", "Voice acting for a funny cartoon with talking country balls. You are ITALY: a very proud, loud Italian chef with a strong Italian accent. Big, comic, dramatic emotions. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:"],
+  "mx": ["Algenib", "Voice acting for a funny cartoon with talking country balls. You are MEXICO: a calm, cool man with a low voice and a Mexican accent. Dry humour, slow, never loud, like the quiet hero of a western film. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:"],
+  "in": ["Sadachbia", "Say in a cheerful, lively voice with an Indian accent:"],
+  "ch": ["Schedar", "Say in a polite, very nervous voice with a Swiss German accent:"],
+  "us": ["Puck", "Say like a loud, happy American guy at the cinema:"],
+  "uk": ["Algieba", "Say like a posh English gentleman, first very sure of himself, then heartbroken:"],
+  "et": ["Orus", "Say in a deep, calm, slow and mysterious voice with an East African accent:"]
  },
  "lines": [
-  {"scene": "hook", "who": "it", "say": "Mexico! You have NO real food!"},
-  {"scene": "really", "who": "mx", "say": "Really?"},
-  {"scene": "pizza", "who": "it", "say": "I have pizza! Mamma mia!"},
-  {"scene": "tomato", "who": "mx", "say": "With my tomato."},
-  {"scene": "nopizza", "who": "it", "say": "NOOO! My pizza!"},
-  {"scene": "curry", "who": "in", "say": "Ha ha ha! I have spicy curry!"},
-  {"scene": "chili", "who": "mx", "say": "With my chili."},
-  {"scene": "water", "who": "in", "say": "It tastes like... water!"},
-  {"scene": "swiss", "who": "ch", "say": "I... I am neutral!"},
-  {"scene": "choc", "who": "mx", "say": "My chocolate."},
-  {"scene": "movie", "who": "us", "say": "Ha! This is better than a movie!"},
-  {"scene": "corn", "who": "mx", "say": "My corn."},
-  {"scene": "nono", "who": "us", "say": "No! No no no no!"},
-  {"scene": "beans", "who": "uk", "say": "You cannot take my food. It's just beans!"},
-  {"scene": "mybeans", "who": "mx", "say": "My beans."},
-  {"scene": "toast", "who": "uk", "say": "I have... toast."},
-  {"scene": "please", "who": "it", "say": "Mexico! Please!"},
+  {"scene": "hook", "who": "it", "say": "Mexico! You have NO real food!", "after": 0.04, "mood": "fun", "fx": [["hit", 0.0, 1.0], ["boom", "w:no", 0.9]]},
+  {"scene": "really", "who": "mx", "say": "Really?", "after": 0.14, "mood": "duel", "fx": [["scratch", -0.12, 0.7]]},
+  {"scene": "pizza", "who": "it", "say": "I have pizza! Mamma mia!", "use": [0, 3], "after": 0.03, "mood": "fun", "fx": [["whoosh", -0.1, 0.7], ["star", "w:pizza", 0.8]]},
+  {"scene": "tomato", "who": "mx", "say": "With my tomato.", "after": 0.5, "mood": "stop", "fx": [["spin", 0.0, 0.9], ["whip", "e-0.16", 1.0], ["whoosh", "e+0.08", 0.8], ["pull", "e+0.42", 0.9], ["squish", "e+0.52", 1.0], ["pop", "e+0.72", 0.8]]},
+  {"scene": "nopizza", "who": "it", "say": "NOOO! My pizza!", "after": 0.05, "mood": "fun", "fx": [["boom", 0.0, 0.9]]},
+  {"scene": "curry", "who": "in", "say": "Ha ha ha! I have spicy curry!", "after": 0.03, "fx": [["fire", "w:spicy-0.05", 0.8]]},
+  {"scene": "chili", "who": "mx", "say": "With my chili.", "after": 0.46, "mood": "stop", "fx": [["whip", "e-0.16", 1.0], ["whoosh", "e+0.05", 0.7], ["pull", "e+0.32", 0.9], ["pop", "e+0.42", 0.8], ["pop", "e+0.5", 0.8], ["pop", "e+0.58", 0.8]]},
+  {"scene": "water", "who": "in", "say": "It tastes like... water!", "after": 0.22, "mood": "fun", "fx": [["drip", "w:like+0.25", 0.9], ["splash", "w:water", 0.8]]},
+  {"scene": "swiss", "who": "ch", "say": "I... I am neutral!", "after": 0.05, "fx": [["boing", 0.02, 0.5]]},
+  {"scene": "choc", "who": "mx", "say": "My chocolate.", "after": 0.42, "mood": "stop", "fx": [["whip", "e-0.16", 1.0], ["whoosh", "e+0.05", 0.7], ["pull", "e+0.34", 0.9], ["pop", "e+0.44", 0.9]]},
+  {"scene": "movie", "who": "us", "say": "Ha! This is better than a movie!", "use": [1, 7], "after": 0.03, "mood": "fun", "fx": [["corn", 0.0, 0.5]]},
+  {"scene": "corn", "who": "mx", "say": "My corn.", "after": 0.36, "mood": "stop", "fx": [["whip", "e-0.16", 1.0], ["corn", "e+0.12", 1.0], ["whoosh", "e+0.2", 0.8]]},
+  {"scene": "nono", "who": "us", "say": "No! No no no no!", "after": 0.05, "mood": "fun", "fx": [["boom", 0.0, 0.8], ["corn", 0.1, 0.5]]},
+  {"scene": "beans", "who": "uk", "say": "You cannot take my food. It's just beans!", "after": 0.05, "fx": [["tink", 0.05, 0.4]]},
+  {"scene": "mybeans", "who": "mx", "say": "My beans.", "after": 0.46, "mood": "stop", "fx": [["whip", "e-0.16", 1.0], ["whoosh", "e+0.05", 0.7], ["squish", "e+0.36", 1.0], ["tumble", "e+0.42", 0.9]]},
+  {"scene": "toast", "who": "uk", "say": "I have... toast.", "after": 0.55, "mood": "stop", "fx": [["tink", "e+0.0", 0.9], ["cricket", 0.0, 0.6], ["cricket", "e-0.35", 0.7]]},
+  {"scene": "please", "who": "it", "say": "Mexico! Please!", "after": 0.1, "mood": "sad"},
   {"scene": "please2", "who": "in", "say": "Please, Mexico!", "with": "please"},
   {"scene": "please3", "who": "us", "say": "Come on, Mexico! Please!", "with": "please"},
   {"scene": "please4", "who": "uk", "say": "Please, dear Mexico!", "with": "please"},
-  {"scene": "say", "who": "mx", "say": "Say it."},
-  {"scene": "best", "who": "it", "say": "You have... the best food."},
-  {"scene": "fiesta", "who": "mx", "say": "Good. Let's eat!"},
-  {"scene": "next", "who": "et", "say": "America. Who gave you... coffee?"},
-  {"scene": "uhoh", "who": "us", "say": "Uh oh."}
+  {"scene": "say", "who": "mx", "say": "Say it.", "after": 0.3, "mood": "duel", "fx": [["boom", 0.0, 1.0]]},
+  {"scene": "best", "who": "it", "say": "You have... the best food.", "after": 0.12, "mood": "sad"},
+  {"scene": "fiesta", "who": "mx", "say": "Good. Let's eat!", "after": 1.15, "mood": "fiesta", "fx": [["hit", 0.0, 0.8], ["cheer", "e-0.5", 0.9], ["star", "e-0.2", 0.8]]},
+  {"scene": "next", "who": "et", "say": "America. Who gave you... coffee?", "after": 0.12, "mood": "dark", "fx": [["slurp", 0.0, 0.6], ["heart", "w:who", 1.0]]},
+  {"scene": "uhoh", "who": "us", "say": "Uh oh.", "after": 1.25, "mood": "stop", "fx": [["whip", "e-0.18", 0.9], ["pull", "e+0.12", 0.9], ["slurp", "e+0.16", 0.7], ["boom", "e+0.5", 1.0]]}
  ]
 }

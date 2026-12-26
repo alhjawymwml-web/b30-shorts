@@ -1,4 +1,4 @@
-"""Daily video for the YouTube channel Who Wins? (@whowin121): "who has more?" (duel.js) or a marble race (engine.js, ring.js, lab3d).
+"""Daily video for the YouTube channel Who Wins? (@whowin121): a ball drama (drama/), "who has more?" (duel.js) or a marble race (engine.js, ring.js, lab3d).
 
   daily.py test DATE   make the video of that day and put it in the pre-release race-DATE. Never posts.
   daily.py daily       post today's video through Zernio, once. Does nothing before START.
@@ -20,6 +20,7 @@ WORK = Path(os.environ.get("RACE_WORK", "/tmp/race"))
 STATE = HERE / "posted.json"
 MIN_S, MAX_S = 25, 35
 DUEL_S = 10, 26  # "who has more?" (duel.js)
+DRAMA_S = 15, 38  # a story with talking balls (drama/)
 # Fixed rule of the owner: never a flag with the name of God or a religious text. engine.js has the same list.
 NO_FLAG = {"iq", "sa", "ir", "af", "bn", "sv", "do"}
 
@@ -47,8 +48,8 @@ def plan(date, state):
     themes, posted = data["themes"], state["posted"]
     special = [t for t in themes if t.get("date") == date]
     last = {p["theme"]: i for i, p in enumerate(posted)}
-    # A duel is a fact, so it is never shown twice. A race can come again on a new track.
-    normal = [t for t in themes if "date" not in t and not (t.get("engine") == "duel" and t["id"] in last)]
+    # A duel is a fact and a drama is a story, so they are never shown twice. A race can come again on a new track.
+    normal = [t for t in themes if "date" not in t and not (t.get("engine") in ("duel", "drama") and t["id"] in last)]
     # New topics first, in the order of the file. After that, the one used longest ago, on a new track.
     theme = special[0] if special else min(normal, key=lambda t: last.get(t["id"], -1))
     return {
@@ -63,8 +64,15 @@ def name(s):
     return s if len(s) <= 3 else s.title().replace("i\u0307", "i")
 
 
+def story(t):
+    return json.loads((ROOT / "drama" / f"{t['drama']}.json").read_text(encoding="utf-8"))
+
+
 def texts(job):
     t, q = job["theme"], job["question"]
+    if t.get("engine") == "drama":
+        e = story(t)
+        return t["title"], "\n".join([e["intro"], "", "True story behind the joke: " + e["true"], "", e["ask"] + " 👇", "", e["hashtags"]])
     if t.get("engine") == "duel":
         a, b = ([name(x[0]) for x in t[k]["balls"]] for k in "ab")
         text = [f"{' + '.join(a)} against {' + '.join(b)}. {t['ask'].capitalize()} Guess before the scale stops! 👇", "", f"Numbers: {t['source']}.", "", "Which country should play next? Write it in the comments!", "", "#countryballs #geography #countries #whowins #shorts"]
@@ -90,8 +98,8 @@ def quality(folder, job, state):
     v = next((s for s in info["streams"] if s["codec_type"] == "video"), {})
     a = next((s for s in info["streams"] if s["codec_type"] == "audio"), {})
     sec = float(info["format"]["duration"])
-    duel = job["theme"].get("engine") == "duel"
-    lo, hi = DUEL_S if duel else (MIN_S, MAX_S)
+    duel, drama = (job["theme"].get("engine") == x for x in ("duel", "drama"))
+    lo, hi = DUEL_S if duel else DRAMA_S if drama else (MIN_S, MAX_S)
     ok(lo <= sec <= hi, f"length is {sec:.1f} s, not {lo}-{hi}")
     ok((v.get("width"), v.get("height")) == (1080, 1920), "size is not 1080x1920")
     ok(v.get("codec_name") == "h264" and v.get("pix_fmt") == "yuv420p", "wrong video format")
@@ -117,6 +125,12 @@ def quality(folder, job, state):
         ok(r["flags"] == [x[1] for x in A + B] and r["icons"] == len(A + B) and not NO_FLAG & set(r["flags"]), "a forbidden or a missing flag")
         ok(r["verdictAt"] < r["questionAt"] and sec - r["questionAt"] >= 1.5, "the question at the end is too short")
         ok(t.get("source"), "the numbers have no source")
+    elif drama:
+        e = story(job["theme"])
+        ok(r.get("engine") == "drama" and r["flags"] and not NO_FLAG & set(r["flags"]), "a forbidden or a missing flag")
+        ok(r["words"] >= 30 and r["scenes"] == len([x for x in e["lines"] if not x.get("with")]), "a scene or the voices are missing")
+        ok(r["lastSeconds"] >= 1.0, "the last scene is too short")
+        ok(all(e.get(k) for k in ("true", "source", "intro", "ask", "hashtags", "tags")), "the story has no source or no text")
     else:
         n = len(job["theme"]["teams"])
         ok(r["icons"] == n and len(set(r["order"])) == n, "a racer or an icon is missing")
@@ -139,11 +153,25 @@ def quality(folder, job, state):
     title, _ = texts(job)
     ok(len(title) <= 100, "the title is too long")
     ok(all(p.get("title") != title for p in state["posted"][-60:]), "this title was used before")
-    print(f"QUALITY {'BAD' if bad else 'OK'}: {sec:.1f} s, {loud[-1:]} LUFS, winner {r['order'][0]}, {r['sums'] if duel else r.get('leadChanges', r.get('nearMisses'))} {'the two sums' if duel else 'near misses' if ring else 'lead changes'}, {title}")
+    print(f"QUALITY {'BAD' if bad else 'OK'}: {sec:.1f} s, {loud[-1:]} LUFS, winner {r['order'][0]}, {r['sums'] if duel else r['words'] if drama else r.get('leadChanges', r.get('nearMisses'))} {'the two sums' if duel else 'words' if drama else 'near misses' if ring else 'lead changes'}, {title}")
     return bad, r, h
 
 
 # ---------- make ----------
+def drama_film(j):
+    """drama/make.sh: voices (made before by "voice N d01"), sounds, picture. The numbers for quality() come from its files."""
+    t, d = j["theme"], WORK / "drama"
+    env = {**os.environ, "NODE_PATH": str(WORK / "node_modules"), "FONT": str(WORK / "bold.ttf")}
+    if subprocess.run(["bash", str(ROOT / "drama" / "make.sh"), t["drama"], str(d)], env=env).returncode:
+        return False
+    (d / "film.mp4").replace(WORK / "race.mp4")
+    x, cast = (json.loads((d / f).read_text(encoding="utf-8")) for f in ("t.json", "cast.json"))
+    s = [k for k in x["scenes"] if not k.get("with")]
+    (WORK / "result.json").write_text(json.dumps({"date": j["date"], "theme": t["id"], "engine": "drama", "track": j["seed"], "race": j["seed"], "order": [t["hero"]],
+                                                  "flags": cast["flags"], "seconds": x["total"], "words": len(x["words"]), "scenes": len(s), "lastSeconds": s[-1]["len"]}))
+    return True
+
+
 def make(job, state):
     bad = []
     for attempt in range(3):  # a bad race is replaced by another one
@@ -151,10 +179,15 @@ def make(job, state):
         (WORK / "job.json").write_text(json.dumps(j, ensure_ascii=False), encoding="utf-8")
         for f in ("race.mp4", "result.json"):
             (WORK / f).unlink(missing_ok=True)
-        script = {"3d": str(HERE / "lab3d" / "make3d.js"), "ring": "ring.js", "duel": "duel.js"}.get(job["theme"].get("engine"), "race.js")
-        if subprocess.run(["node", script], cwd=WORK).returncode:
-            bad = ["the engine stopped"]
-            continue
+        if job["theme"].get("engine") == "drama":
+            if not drama_film(j):
+                bad = ["the engine stopped"]
+                continue
+        else:
+            script = {"3d": str(HERE / "lab3d" / "make3d.js"), "ring": "ring.js", "duel": "duel.js"}.get(job["theme"].get("engine"), "race.js")
+            if subprocess.run(["node", script], cwd=WORK).returncode:
+                bad = ["the engine stopped"]
+                continue
         bad, r, h = quality(WORK, job, state)
         if not bad:
             sec = r["seconds"]
@@ -277,7 +310,7 @@ def upload(f):
 def post(job, f, acc, ext, tries):
     title, text = texts(job)
     yt = {"title": title, "visibility": "public", "madeForKids": False, "containsSyntheticMedia": False, "categoryId": "24"}
-    tags = ["countryballs", "geography", "country comparison", "who has more", "who wins", "shorts"] if job["theme"].get("engine") == "duel" else ["marble race", "countries", "country flags", "elimination", "who wins", "shorts"]
+    tags = story(job["theme"])["tags"] if job["theme"].get("engine") == "drama" else ["countryballs", "geography", "country comparison", "who has more", "who wins", "shorts"] if job["theme"].get("engine") == "duel" else ["marble race", "countries", "country flags", "elimination", "who wins", "shorts"]
     body = {"content": text, "tags": tags, "externalId": ext, "publishNow": True,
             "mediaItems": [{"type": "video", "url": upload(f)}],
             "platforms": [{"platform": "youtube", "accountId": acc, "platformSpecificData": yt}]}

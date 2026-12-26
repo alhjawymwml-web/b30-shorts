@@ -51,7 +51,7 @@ def main():
     if not KEY:
         sys.exit("The secret GEMINI_API_KEY is missing")
     names, out = models(), HERE / "watched.jsonl"
-    rows = [l.split(None, 1) for l in (HERE / "watch.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
+    rows = [l.split(None, 1) for l in (HERE / "watch.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith(("#", "viewer "))]
     for vid, *note in rows:
         body = {"contents": [{"parts": [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + vid, "mimeType": "video/mp4"}}, {"text": ASK}]}],
                 "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}

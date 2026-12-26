@@ -12,8 +12,18 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
+      # lines "viewer TAG FILE KIND": two first viewers for our own film in a pre-release
+      - run: |
+          if grep -q "^viewer " radar/watch.txt; then
+            sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
+            grep "^viewer " radar/watch.txt | while read -r _ tag file kind; do
+              echo "== $tag $file"; curl -sSfL "https://github.com/${{ github.repository }}/releases/download/$tag/$file" -o film.mp4 && python3 radar/viewer.py film.mp4 $kind < /dev/null
+            done
+          fi
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - run: python3 radar/watch.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - uses: actions/upload-artifact@v4
-        with: {name: watched, path: radar/watched.jsonl, retention-days: 14}
+        with: {name: watched, path: radar/watched.jsonl, retention-days: 14, if-no-files-found: ignore}
