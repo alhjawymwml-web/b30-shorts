@@ -43,9 +43,7 @@ facts UCLjk0nrwWb6vo2r8V0kNMLw أطلس متحرك
 facts UCmAfEOue64nJDnBZUjw_QBg مفتاح
 facts UCZmEG8Db-FrCIkQDf97fJRg نادي الستين ثانية
 facts UCkrFGAmayn0O56hz01V9Gaw مشع
-facts UCADsFl6vcvTTlBFCHItnVwA عوالم صغار
 facts UCGwXofU9s-RkEiFlg8ux6Jg أفاق حكاية
-iraq_story UCxV_niSMMWwI2qsq7aix1TQ سوالف عراقية
 iraq_story UCdx6WFBHB42hIJlfOlhQICA حكاوي
 iraq_story UCgCe-qSP8eomRM5HHEsl34g ربما قصة
 iraq_story UCWJ7svylO0_6in3nHU1wT6w أسرار الظل
@@ -60,3 +58,17 @@ iraq_fun UCvsShb2fH2b3ESTd_1xigkw حر العلوم
 iraq_fun UCuNiF-hF2cVZW4xyltYpQwg يوميات لفلوف
 iraq_fun UCobNna4z2Mb0I01VdMSug3A ناجي
 iraq_fun UCSt0qVrzRwdZylo_nyEn5rg عراق AI
+rule UCADsFl6vcvTTlBFCHItnVwA عوالم صغار
+rule UCaeqZvkq0g8As6EramTgYKQ سوالف إيمان
+rule UCkN8X-S6U1uKqL0Lr7vWGyg حكايات المدينة
+rule UCxid83n9uMHhrksWIm2VkcQ قصص وحكايات
+rule UCdm60I7J47eBvwMOiq5QcBg سواليفو
+rule UCN2FFwwUi2rbFEOyD1UyDbA سَواليفو
+rule UCwDCPajnAoOnNmAa2obHYgA من الصفر
+rule UCPvUVh3Siu-7ViKuiCOQjLA وراء الملف
+rule UCNArkkMMwVviKh-IFc_WC3Q انميشناوي
+rule UCurCNmeZiX-LbRVT3Nwj1NA Srx Clips
+rule UCvgIqXprhzxvS89gzGKMYdQ VORQLO
+rule UCMTw1vd3y4mYVkqOmPWlHgg خارج المنطق
+rule UCByV-IDjaj98N8dmTiqUn7w yufi
+rule UCxV_niSMMWwI2qsq7aix1TQ سوالف عراقية

@@ -12,7 +12,7 @@ DATA, REPORT = HERE / "data.json", HERE / "report.md"
 NS = {"a": "http://www.w3.org/2005/Atom", "y": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
 KEEP_DAYS = 45
 KIND = {"ours_b30": "قناة الطابق الجاي", "ours_who": "Who Wins?", "more": "Who has more (balls on a scale)", "drama": "Small history dramas with balls", "flags": "Tricks with flags", "race": "Marble races",
-        "planets": "One thing on every planet (Arabic)", "body": "A small thing in the body (Arabic)", "facts": "Curiosity (Arabic)", "iraq_story": "Iraqi stories", "iraq_fun": "Iraqi comedy"}
+        "planets": "One thing on every planet (Arabic)", "body": "A small thing in the body (Arabic)", "facts": "Curiosity (Arabic)", "rule": "Stories with one strange rule (Arabic)", "iraq_story": "Iraqi stories", "iraq_fun": "Iraqi comedy"}
 
 
 def feed(cid):
