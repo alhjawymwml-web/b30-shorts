@@ -31,7 +31,7 @@
 - Render time: 25 s took about 33 minutes on 20 free machines, so 4 minutes is about 5 to 6 hours: possible over night, not daily.
 
 **While the owner is away (from 26-12-2026, about a month)**
-- The owner is not there, follows the plan with us and leaves the work and new ideas to the manager. A scheduled task wakes the manager every day at 12:23 Baghdad. Posting itself runs on GitHub and does not need it.
+- The owner is not there, follows the plan with us and leaves the work and new ideas to the manager. A scheduled task wakes the manager every day at 12:23 Baghdad. Two more check the posts at 16:21 and 17:58. The older ones (16:09, 17:49) are off: on 26-12 they opened new sessions without this repository and could do nothing. The new texts say how to add it. Posting itself runs on GitHub and does not need it.
 - Order of work: Who Wins? films from 29-12 (none is ready after 28-12: d04 China first), أبو فرحان f02, floor 9, the long "What If Every Country Took Back What It Invented?", the long أبو فرحان.
 - Needs the owner, so it waits: opening the accounts of channel 3 (asked on 26-12, before they left), TikTok name, a new login at Buffer or Zernio. If channel 3 has no accounts by 1-1, its films are kept, not put on another channel.
 - Not without the owner: payment, deleting, renaming, comments about religion, politics or threats (left unanswered).
