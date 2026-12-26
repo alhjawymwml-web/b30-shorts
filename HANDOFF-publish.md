@@ -26,6 +26,10 @@
 - Top comments praise the story telling, not the pictures.
 - Decision: no copy of its hero or stories. One long test (5 to 8 min) on Who Wins? with the 2D drama engine in the first week of January: "What If Every Country Took Back What It Invented?", built from the dramas. 3D is too slow for this length. It also brings watch hours for earnings. Compare with the Shorts after 7 days.
 
+**أبو فرحان as a "what if" hero (idea of the owner, 26-12)**
+- Yes, in two steps. First the 5 short episodes (1-1 to 9-1). Then one long test of 3 to 4 minutes, about 12-1: «أبو فرحان تدرّب 10 سنين حتى ما يعصّب» (each year a harder trial of his patience: queue, generator, traffic, neighbour's drill, in-laws; he comes back calm as a monk, and one small thing ends it).
+- Render time: 25 s took about 33 minutes on 20 free machines, so 4 minutes is about 5 to 6 hours: possible over night, not daily.
+
 **Look of the three channels (made 26-12, chosen on 26-12: the owner left the decision to the manager; he puts them in by phone)**
 - Made from the people of the films. `brand/look.js` (الطابق الجاي, أبو فرحان) and `brand/who.js` make `next-floor-`, `farhan-`, `who-` + `avatar.png` (1080) and `banner.png` (2560x1440; phones show only the middle 1546x423); `brand/cut/` = people without background; `brand/sheet.js` = all in one picture.
 - الطابق الجاي: lift red #ff2f45 on steel #232a38, Alawi in the lift button. Who Wins?: purple #5a1fd1, yellow #ffd93b, the angry red ball with a crown. أبو فرحان: yellow #ffc414, red #e3201b, comic dots. Font: Alexandria 800.
