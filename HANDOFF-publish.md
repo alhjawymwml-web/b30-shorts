@@ -19,6 +19,13 @@
 **Posting on time (26-12, evening)**
 - GitHub started the timers of 25-12 between 5 and 6 hours late, and on 26-12 the scheduled tasks (16:09, 17:49) had not started the posts either: both posts were started by hand. Now b30.yml and race.yml also have three timers hours before the time; `.github/wait.sh` waits for the real time (13:07 and 14:47 UTC). A day is still never posted twice. First real proof: 27-12.
 
+**Channel Miko @mikoif (sent by the owner, read from the YouTube API on 26-12)**
+- English cartoon stories "What If You…?", 8 to 25 minutes, one hero (white-purple head, yellow shirt), AI made. Oldest video 2026-10-17; 44 videos, 167K subscribers, 42.6M views. Middle video about 164K, 19 of 44 under 100K.
+- Best: 1,000-pound weights for 10 years 10.8M, Bermuda Triangle 9.9M in 3 days, 100x gravity 6.2M, 100 years of training 3.5M. It found "extreme training" after about 30 videos and stayed with it; videos grew from 9 to 25 minutes.
+- "A number over every head" (our floor 8): lies 1.0M, crush 2.2M, body count 455K, time left 263K, but regrets 14K, friends 27K, talent 33K. The secret behind the number decides.
+- Top comments praise the story telling, not the pictures.
+- Decision: no copy of its hero or stories. One long test (5 to 8 min) on Who Wins? with the 2D drama engine in the first week of January: "What If Every Country Took Back What It Invented?", built from the dramas. 3D is too slow for this length. It also brings watch hours for earnings. Compare with the Shorts after 7 days.
+
 **Look of the three channels (made 26-12, chosen on 26-12: the owner left the decision to the manager; he puts them in by phone)**
 - Made from the people of the films. `brand/look.js` (الطابق الجاي, أبو فرحان) and `brand/who.js` make `next-floor-`, `farhan-`, `who-` + `avatar.png` (1080) and `banner.png` (2560x1440; phones show only the middle 1546x423); `brand/cut/` = people without background; `brand/sheet.js` = all in one picture.
 - الطابق الجاي: lift red #ff2f45 on steel #232a38, Alawi in the lift button. Who Wins?: purple #5a1fd1, yellow #ffd93b, the angry red ball with a crown. أبو فرحان: yellow #ffc414, red #e3201b, comic dots. Font: Alexandria 800.
