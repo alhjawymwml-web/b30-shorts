@@ -77,6 +77,13 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Result: far more like a film than the drawing. 1080x1920, 16 samples: about 84 s a picture where the log was read, 26 minutes for 150 pictures on 10 machines. A full 50 s story at that size is about 35 machine hours; 720p scaled up should need less than half (not measured).
 - Plan: story 2 in the first person (no drawn figure) with a few Blender scenes, still camera shots reused where possible, captions of the channel on top. Knocks must shake the door more. Story 1 stays as it is.
 
+## Story 2, "the seventh floor" (first version 2026-12-26, waits for the owner's yes)
+- Pre-release `story-s02-1`, 46 s. Files: `story/ep2.json` (text, sounds, marked words), `story/build.py`, `story/film.py` (Blender, 720x1280, 24 a second, 14 samples), `story/film.js` (captions, peephole, end question), `story/note.js`, `.github/workflows/film.yml` (work branch only, 20 machines, about 45 minutes in all).
+- `run.txt`: `voice N ep2` on main makes only the voice.
+- The hidden sign: he presses 5, but the screen of the lift stays at 7.
+- Checked: voice match 0.95, no black, frozen or silent parts, -15.7 LUFS. To mend: sound peak is +0.9 dB (should be under -1), the shot of the door handle is dark.
+- Proposed day: Saturday 2027-01-09, a week after story 1. NOT in `queue.json` yet.
+
 ## Name of channel 1 (open until about 2027-01-08)
 - The owner would like a popular, spoken name instead of "الطابق الجاي". YouTube does not let the owner change the name again for 14 days (told on 2026-12-25).
 - Proposed: "صدگ لو چذب؟" (true or lie?). The owner has not chosen yet. Weak point: about 7 of 10 views come from outside Iraq, and گ and چ are hard to search there. Names with "سالفة" are mostly taken.
