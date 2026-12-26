@@ -26,7 +26,7 @@ function bag(X, Y, s, o = {}) { // India's bag for zeros. fill 0..1, tag: the la
 }
 function phone(X, Y, s, pct, o = {}) { // pct: text, on: 0 = dead
   x.save(); x.translate(X, Y); x.rotate(o.a || 0); x.scale(s, s); x.fillStyle = "#1D2036"; x.strokeStyle = INK; x.lineWidth = 0.07; x.beginPath(); x.roundRect(-0.62, -1.15, 1.24, 2.3, 0.18); x.fill(); x.stroke(); const on = o.on ?? 1; x.fillStyle = on ? o.low ? "#4A1020" : "#1F5FD0" : "#07070d"; x.beginPath(); x.roundRect(-0.52, -1.03, 1.04, 2.06, 0.10); x.fill();
-  if (on) { const c = o.low ? "#FF4438" : "#6BF08A"; x.lineWidth = 0.05; x.strokeStyle = "#fff"; x.beginPath(); x.roundRect(-0.34, -0.72, 0.62, 0.32, 0.06); x.stroke(); x.fillStyle = "#fff"; x.fillRect(0.30, -0.63, 0.06, 0.14); x.fillStyle = c; x.fillRect(-0.30, -0.68, 0.54 * (o.low ? 0.10 : 1), 0.24); x.scale(1 / 100, 1 / 100); if (!o.low || Math.floor(S.T * 7) % 3) text(pct, 0, 12, o.low ? 62 : 40, { color: "#fff", line: 9, max: 92 }); }
+  if (on) { const c = o.low ? "#FF4438" : "#6BF08A"; x.lineWidth = 0.05; x.strokeStyle = "#fff"; x.beginPath(); x.roundRect(-0.34, -0.72, 0.62, 0.32, 0.06); x.stroke(); x.fillStyle = "#fff"; x.fillRect(0.30, -0.63, 0.06, 0.14); x.fillStyle = c; x.fillRect(-0.30, -0.68, 0.54 * (o.low ? 0.10 : 1), 0.24); x.scale(1 / 100, 1 / 100); if (!o.low || Math.floor(S.T * 8) % 6) text(pct, 0, 12, o.low ? 62 : 40, { color: "#fff", line: 9, max: 92 }); }
   else { x.fillStyle = "rgba(255,255,255,0.10)"; x.beginPath(); x.moveTo(-0.5, 0.2); x.lineTo(0.5, -0.9); x.lineTo(0.5, -0.4); x.lineTo(-0.5, 0.7); x.fill(); } x.restore();
 }
 function calendar(X, Y, s, y, k = 0) { // the year; k: how much the gap of the lost zero has closed, 2 = whole again
