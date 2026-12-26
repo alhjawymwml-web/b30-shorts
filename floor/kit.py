@@ -114,7 +114,7 @@ def ik(a, b, l1, l2, way):  # the elbow or knee between a and b, and the end tha
     n = n.normalized() if n.length > 1e-4 else Vector((0, 0, -1)); return a + d * c + n * math.sqrt(max(0, l1 * l1 - c * c)), a + d * L
 
 
-RED_ON, RED_OFF = mat("#ff2a08", emit=2.6, name="led"), mat("#2a0b08", 0.4, name="ledoff")
+RED_ON, RED_OFF = mat("#ff1c02", emit=1.5, name="led"), mat("#2a0b08", 0.4, name="ledoff")
 SEG = {"0": "abcdef", "1": "bc", "2": "abged", "3": "abgcd", "4": "fgbc", "5": "afgcd", "6": "afgedc", "7": "abc", "8": "abcdefg", "9": "abcdfg", " ": "", "-": "g"}
 class Sign:  # the floor display of a lift. It floats over the head of a person
     def __init__(s, par=None, loc=(0, 0, 0), h=0.12, places=4):
@@ -137,7 +137,7 @@ class Sign:  # the floor display of a lift. It floats over the head of a person
 
 WHITE, BLACK, MOUTH, TONGUE, TEETH, SHINE = mat("#f7f4ee", 0.18, coat=0.5, name="eye"), mat("#0c0a0c", 0.12, coat=1, name="pupil"), mat("#4a0f16", 0.7, name="mouth"), mat("#d9606a", 0.5, name="tongue"), mat("#fbf8f0", 0.3, name="teeth"), mat("#ffffff", emit=1.6, name="shine")
 FEEL = {  # lids open (0-1.3), tilt of the lids, brows (height, inner end, outer end), mouth (half width, open up, open down, corners up)
-    "calm": (0.80, 0.00, (0.00, 0.00, 0.00), (0.26, 0.0, 0.0, 0.05)), "smile": (0.78, -0.05, (0.03, 0.01, 0.00), (0.34, 0.0, 0.0, 0.13)), "happy": (0.88, -0.05, (0.07, 0.02, 0.00), (0.34, 0.02, 0.24, 0.12)),
+    "calm": (0.80, 0.00, (0.00, 0.035, 0.00), (0.26, 0.0, 0.0, 0.05)), "smile": (0.78, -0.05, (0.03, 0.045, 0.00), (0.34, 0.0, 0.0, 0.13)), "happy": (0.88, -0.05, (0.07, 0.02, 0.00), (0.34, 0.02, 0.24, 0.12)),
     "laugh": (0.24, -0.10, (0.08, 0.02, 0.00), (0.38, 0.03, 0.34, 0.14)), "wow": (1.30, 0.00, (0.13, 0.02, 0.00), (0.17, 0.16, 0.20, 0.00)), "think": (0.72, 0.00, (0.05, 0.00, 0.05), (0.20, 0.0, 0.0, -0.02)),
     "sad": (0.62, 0.22, (0.03, 0.08, -0.05), (0.24, 0.0, 0.0, -0.10)), "cry": (0.40, 0.26, (0.04, 0.11, -0.06), (0.24, 0.02, 0.10, -0.12)), "hurt": (0.95, 0.20, (0.08, 0.10, -0.04), (0.20, 0.0, 0.0, -0.08)),
     "angry": (0.62, -0.24, (-0.05, -0.08, 0.05), (0.24, 0.0, 0.0, -0.07)), "bored": (0.46, 0.02, (-0.01, 0.00, 0.00), (0.24, 0.0, 0.0, -0.02)), "shout": (1.15, 0.05, (0.10, 0.03, 0.00), (0.30, 0.10, 0.36, 0.03)), "tender": (0.66, 0.12, (0.05, 0.08, -0.04), (0.28, 0.0, 0.0, 0.09)),
@@ -154,7 +154,7 @@ class Person:
         if dress:  # a long dress or a dishdasha, down to the feet
             q = lambda z: leg * (z - 1) + 0.03
             s.gown = lathe([(w * 1.22, q(0.04)), (w * 1.20, q(0.10)), (w * 1.06, q(0.5)), (w * 0.98, 0), (w * 1.02, torso * 0.35), (w * 0.98, torso * 0.68), (w * 0.72, torso * 0.90), (w * 0.36, torso * 0.99), (w * 0.30, torso * 1.03)], mat(dress, 0.85, 0.2, bump=0.2, scale=170), s.body, sy=flat, wav=0.05)
-            tors = [(w * 1.0, -0.02), (w * 1.05, torso * 0.12), (w * 1.07, torso * 0.4), (w * 1.02, torso * 0.68), (w * 0.76, torso * 0.90), (w * 0.40, torso * 0.985), (w * 0.34, torso * 1.02)] if top != dress else None
+            tors = [(w * 0.98, -0.075), (w * 1.09, -0.055), (w * 1.09, 0.0), (w * 1.07, torso * 0.15), (w * 1.07, torso * 0.4), (w * 1.02, torso * 0.68), (w * 0.76, torso * 0.90), (w * 0.40, torso * 0.985), (w * 0.34, torso * 1.02)] if top != dress else None
         else: tors = [(w * 0.80, -0.05), (w * 0.95, -0.02), (w * 1.02, torso * 0.15), (w * 1.0, torso * 0.45), (w * 0.96, torso * 0.70), (w * 0.74, torso * 0.89), (w * 0.40, torso * 0.98), (w * 0.34, torso * 1.02)]
         if tors: s.shirt = lathe(tors, s.top, s.body, sy=flat)
         s.flat = flat; tube([(0, 0, torso * 0.92), (0, 0, torso + 0.25 * R)], [w * 0.30, w * 0.30], s.skin, s.body); s.sh = (w * 0.94, 0, torso * 0.755); s.al = (torso * 0.52 + 0.05) * (0.86 if kind == "boy" else 1); ar = w * 0.27

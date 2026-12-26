@@ -1,4 +1,4 @@
-# A film of the floor series: sound and times, pictures on 20 free machines, then the film as a pre-release floor-ID-N. No secrets, posts nothing.
+# A film of the floor series: sound and times, pictures on 20 free machines, then the film as a pre-release floor-ID-N. Posts nothing. The key of Gemini goes only to the last job, the first viewer.
 # A change of floor/run.txt starts it: "sound e01 1" = only the sound, "film e01 2" = everything (the last number only makes the change)
 name: floor
 on:
@@ -72,3 +72,16 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           E: ${{ needs.sound.outputs.id }}
           NODE_PATH: ${{ github.workspace }}/s/node_modules
+  viewer:
+    needs: [sound, join]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
+          gh release download "floor-${{ needs.sound.outputs.id }}-${{ github.run_number }}" -p film.mp4
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: python3 radar/viewer.py film.mp4
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

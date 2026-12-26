@@ -3,9 +3,9 @@ from kit import *
 
 
 def alawi(): return Person(R=0.25, leg=0.30, torso=0.34, wide=0.15, top="#e8442f", low="#2d4a78", shoe="#f2c230", style="curly", kind="boy", nose=0.13)
-def engineer(): p = Person(skin="#dda176", top="#f08a24", low="#39424f", style="helmet", nose=0.19, shave="#8a7568"); p.glasses(); return p
+def engineer(): p = Person(skin="#dda176", top="#f08a24", low="#39424f", style="helmet", nose=0.19, shave="#8a7568"); p.glasses(); p.sign.o.location.z += 0.10; return p
 def samer(): p = Person(skin="#dfab82", top="#26324a", low="#26324a", shoe="#17120f", style="part", nose=0.17, shave="#7b6659", hair="#15110f"); p.suit(); return p
-def yousif(): p = Person(skin="#cf956b", top="#6b4a35", dress="#efe7d6", style="sidara", hair="#bdb8ae", nose=0.23, brow=0.10, wide=0.21, leg=0.54); p.moustache("#ebe7de", 1.15); p.sign.o.location.z += 0.10; chairbound(p); return p
+def yousif(): p = Person(skin="#cf956b", top="#6b4a35", dress="#efe7d6", style="sidara", hair="#bdb8ae", nose=0.23, brow=0.10, wide=0.21, leg=0.54); p.moustache("#ebe7de", 1.15); p.sign.o.location.z += 0.15; chairbound(p); return p
 def mum(): p = Person(skin="#dfa97f", top="#2f7f79", dress="#2f7f79", style="scarf", hair="#e9a13b", brows="#2a1a14", brow=0.05, nose=0.13, wide=0.20, leg=0.52, ears=False); p.apron(); return p
 def suad(): return Person(skin="#e0ad85", top="#7d4a94", dress="#7d4a94", style="scarf", hair="#e7c6d8", brows="#2a1a14", brow=0.05, nose=0.14, wide=0.21, leg=0.54, ears=False)
 def karrar(): p = Person(skin="#c98d62", top="#eef0ec", low="#41607c", style="short", nose=0.20, wide=0.27, torso=0.58, leg=0.52, shave="#7b6659", shoe="#6a4a30"); p.moustache("#1b1412", 1.25); return p
