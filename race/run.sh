@@ -13,7 +13,7 @@ mkdir -p $RACE_WORK
 command -v ffmpeg > /dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; }
 pip install --break-system-packages -q fonttools==4.69.1
 cp race/engine.js $RACE_WORK/race.js
-cp race/ring.js $RACE_WORK/ring.js
+cp race/ring.js race/duel.js race/ball.js race/dots.json $RACE_WORK/
 ( cd $RACE_WORK
   curl -sSfL --retry 5 --retry-all-errors "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o var.ttf
   python3 -m fontTools.varLib.instancer var.ttf wght=800 -o bold.ttf > /dev/null 2>&1

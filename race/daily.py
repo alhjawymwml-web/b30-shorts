@@ -1,4 +1,4 @@
-"""Daily marble race for the YouTube channel Who Wins? (@whowin121).
+"""Daily video for the YouTube channel Who Wins? (@whowin121): "who has more?" (duel.js) or a marble race (engine.js, ring.js, lab3d).
 
   daily.py test DATE   make the video of that day and put it in the pre-release race-DATE. Never posts.
   daily.py daily       post today's video through Zernio, once. Does nothing before START.
@@ -19,6 +19,7 @@ ROOT = HERE.parent
 WORK = Path(os.environ.get("RACE_WORK", "/tmp/race"))
 STATE = HERE / "posted.json"
 MIN_S, MAX_S = 25, 35
+DUEL_S = 10, 26  # "who has more?" (duel.js)
 # Fixed rule of the owner: never a flag with the name of God or a religious text. engine.js has the same list.
 NO_FLAG = {"iq", "sa", "ir", "af", "bn", "sv", "do"}
 
@@ -45,8 +46,9 @@ def plan(date, state):
     data = json.loads((HERE / "themes.json").read_text(encoding="utf-8"))
     themes, posted = data["themes"], state["posted"]
     special = [t for t in themes if t.get("date") == date]
-    normal = [t for t in themes if "date" not in t]
     last = {p["theme"]: i for i, p in enumerate(posted)}
+    # A duel is a fact, so it is never shown twice. A race can come again on a new track.
+    normal = [t for t in themes if "date" not in t and not (t.get("engine") == "duel" and t["id"] in last)]
     # New topics first, in the order of the file. After that, the one used longest ago, on a new track.
     theme = special[0] if special else min(normal, key=lambda t: last.get(t["id"], -1))
     return {
@@ -57,8 +59,16 @@ def plan(date, state):
     }
 
 
+def name(s):
+    return s if len(s) <= 3 else s.title().replace("i\u0307", "i")
+
+
 def texts(job):
     t, q = job["theme"], job["question"]
+    if t.get("engine") == "duel":
+        a, b = ([name(x[0]) for x in t[k]["balls"]] for k in "ab")
+        text = [f"{' + '.join(a)} against {' + '.join(b)}. {t['ask'].capitalize()} Guess before the scale stops! 👇", "", f"Numbers: {t['source']}.", "", "Which country should play next? Write it in the comments!", "", "#countryballs #geography #countries #whowins #shorts"]
+        return t["title"], "\n".join(text)
     title = t["title"]
     if job["again"]:
         title = title.replace(" #shorts", f" (Round {job['again'] + 1}) #shorts")
@@ -80,7 +90,9 @@ def quality(folder, job, state):
     v = next((s for s in info["streams"] if s["codec_type"] == "video"), {})
     a = next((s for s in info["streams"] if s["codec_type"] == "audio"), {})
     sec = float(info["format"]["duration"])
-    ok(MIN_S <= sec <= MAX_S, f"length is {sec:.1f} s, not {MIN_S}-{MAX_S}")
+    duel = job["theme"].get("engine") == "duel"
+    lo, hi = DUEL_S if duel else (MIN_S, MAX_S)
+    ok(lo <= sec <= hi, f"length is {sec:.1f} s, not {lo}-{hi}")
     ok((v.get("width"), v.get("height")) == (1080, 1920), "size is not 1080x1920")
     ok(v.get("codec_name") == "h264" and v.get("pix_fmt") == "yuv420p", "wrong video format")
     ok(v.get("avg_frame_rate") == "60/1", "not 60 frames a second")
@@ -96,19 +108,29 @@ def quality(folder, job, state):
     ok("silence_start" not in log, "a silent part")
     loud = re.findall(r"I:\s+(-?[\d.]+) LUFS", log)
     ok(loud and -18 <= float(loud[-1]) <= -11, f"loudness is {loud[-1:]} LUFS")
-    n = len(job["theme"]["teams"])
-    ok(r["icons"] == n and len(set(r["order"])) == n, "a racer or an icon is missing")
-    # The owner allowed the flag of Iraq in the ring game only (2026-12-25).
-    allowed = {"iq"} & set(job["theme"].get("flagOk", [])) if job["theme"].get("engine") == "ring" else set()
-    ok(r.get("flags") == [t[3] for t in job["theme"]["teams"]] and not (NO_FLAG - allowed) & set(r["flags"]), "a forbidden flag, or a video from before the flag rule")
-    ok(r["hookSeconds"] >= 1.5 and sec - r["questionAt"] >= 3.5, "the hook or the question is too short")
-    ring = job["theme"].get("engine") == "ring"  # one ball out at a time, until one is left
-    if ring:
-        ok(r.get("engine") == "ring" and r["nearMisses"] >= 5 and 2 <= r["duelSeconds"] <= 9, "boring game: few near misses, or the last duel is too short or too long")
+    if duel:
+        t = job["theme"]
+        A, B = t["a"]["balls"], t["b"]["balls"]
+        sums = [sum(x[2] for x in k) for k in (A, B)]
+        ok(r.get("engine") == "duel" and all(abs(x - y) < 0.01 for x, y in zip(r["sums"], sums)), "the numbers are not the ones of the topic")
+        ok(r["order"][0] == t["ab"[sums[1] > sums[0]]]["name"], "the wrong side wins")
+        ok(r["flags"] == [x[1] for x in A + B] and r["icons"] == len(A + B) and not NO_FLAG & set(r["flags"]), "a forbidden or a missing flag")
+        ok(r["verdictAt"] < r["questionAt"] and sec - r["questionAt"] >= 1.5, "the question at the end is too short")
+        ok(t.get("source"), "the numbers have no source")
     else:
-        ok(r["leadChanges"] >= 4 and r["finalGap"] <= 120, "boring race: few new leaders or no fight at the finish")
-    keep = [*range(n, 0, -1)] if ring else [n, *job["theme"].get("keep", [])]
-    ok(r["knockouts"] == [a - b for a, b in zip(keep, keep[1:])], "wrong knockouts")
+        n = len(job["theme"]["teams"])
+        ok(r["icons"] == n and len(set(r["order"])) == n, "a racer or an icon is missing")
+        # The owner allowed the flag of Iraq in the ring game only (2026-12-25).
+        allowed = {"iq"} & set(job["theme"].get("flagOk", [])) if job["theme"].get("engine") == "ring" else set()
+        ok(r.get("flags") == [t[3] for t in job["theme"]["teams"]] and not (NO_FLAG - allowed) & set(r["flags"]), "a forbidden flag, or a video from before the flag rule")
+        ok(r["hookSeconds"] >= 1.5 and sec - r["questionAt"] >= 3.5, "the hook or the question is too short")
+        ring = job["theme"].get("engine") == "ring"  # one ball out at a time, until one is left
+        if ring:
+            ok(r.get("engine") == "ring" and r["nearMisses"] >= 5 and 2 <= r["duelSeconds"] <= 9, "boring game: few near misses, or the last duel is too short or too long")
+        else:
+            ok(r["leadChanges"] >= 4 and r["finalGap"] <= 120, "boring race: few new leaders or no fight at the finish")
+        keep = [*range(n, 0, -1)] if ring else [n, *job["theme"].get("keep", [])]
+        ok(r["knockouts"] == [a - b for a, b in zip(keep, keep[1:])], "wrong knockouts")
     ok(r["date"] == job["date"] and r["theme"] == job["theme"]["id"], "this video is for another day or topic")
     h = digest(f)
     ok(all(p.get("sha256") != h for p in state["posted"]), "this same file was posted before")
@@ -117,7 +139,7 @@ def quality(folder, job, state):
     title, _ = texts(job)
     ok(len(title) <= 100, "the title is too long")
     ok(all(p.get("title") != title for p in state["posted"][-60:]), "this title was used before")
-    print(f"QUALITY {'BAD' if bad else 'OK'}: {sec:.1f} s, {loud[-1:]} LUFS, winner {r['order'][0]}, {r.get('leadChanges', r.get('nearMisses'))} {'near misses' if ring else 'lead changes'}, {title}")
+    print(f"QUALITY {'BAD' if bad else 'OK'}: {sec:.1f} s, {loud[-1:]} LUFS, winner {r['order'][0]}, {r['sums'] if duel else r.get('leadChanges', r.get('nearMisses'))} {'the two sums' if duel else 'near misses' if ring else 'lead changes'}, {title}")
     return bad, r, h
 
 
@@ -129,7 +151,7 @@ def make(job, state):
         (WORK / "job.json").write_text(json.dumps(j, ensure_ascii=False), encoding="utf-8")
         for f in ("race.mp4", "result.json"):
             (WORK / f).unlink(missing_ok=True)
-        script = {"3d": str(HERE / "lab3d" / "make3d.js"), "ring": "ring.js"}.get(job["theme"].get("engine"), "race.js")
+        script = {"3d": str(HERE / "lab3d" / "make3d.js"), "ring": "ring.js", "duel": "duel.js"}.get(job["theme"].get("engine"), "race.js")
         if subprocess.run(["node", script], cwd=WORK).returncode:
             bad = ["the engine stopped"]
             continue
@@ -255,7 +277,8 @@ def upload(f):
 def post(job, f, acc, ext, tries):
     title, text = texts(job)
     yt = {"title": title, "visibility": "public", "madeForKids": False, "containsSyntheticMedia": False, "categoryId": "24"}
-    body = {"content": text, "tags": ["marble race", "countries", "country flags", "elimination", "who wins", "shorts"], "externalId": ext, "publishNow": True,
+    tags = ["countryballs", "geography", "country comparison", "who has more", "who wins", "shorts"] if job["theme"].get("engine") == "duel" else ["marble race", "countries", "country flags", "elimination", "who wins", "shorts"]
+    body = {"content": text, "tags": tags, "externalId": ext, "publishNow": True,
             "mediaItems": [{"type": "video", "url": upload(f)}],
             "platforms": [{"platform": "youtube", "accountId": acc, "platformSpecificData": yt}]}
     # The same key gives back the same post, so a repeated request cannot make a second video.
