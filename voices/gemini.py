@@ -61,7 +61,7 @@ def make(name, text, f, voice=VOICE, how=None):
 
 def jobs():
     a = Path("run.txt").read_text().split("\n")[0].split()
-    who = next((f for f in (Path(f"{d}/{a[2]}.json") for d in ("floor", "hero")) if f.exists()), None) if a[:1] == ["voice"] else None
+    who = next((f for f in (Path(f"{d}/{a[2]}.json") for d in ("floor", "hero", "drama")) if f.exists()), None) if a[:1] == ["voice"] else None
     if who:  # "voice N e01": one file for each person of an episode
         e = json.loads(who.read_text(encoding="utf-8"))
         return [(f"{e['id']}{w}", "\n\n".join(l["say"] for l in e["lines"] if l["who"] == w), v, how) for w, (v, how) in e["voices"].items()]
