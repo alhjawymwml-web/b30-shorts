@@ -62,14 +62,14 @@ const shots = {
   },
   mine(u, s) {
     const [X, Y] = at("et"), e = s.end + 0.02; if (u < e) { const mx = X - 150, my = Y + 205; cam(mx, my - 40, 2.0 + 0.35 * ease(u / 0.6), { dim: 0.55, dy: 40, a: 0.03 }); lines(540, 860, 0.2, "255,217,59"); ball("et", mx, my, 215, { mood: feel(u, [[0, "flat"], [s.word("mine") - 0.05, "sly"]]), look: [0.45, -0.5], talk: s.talk("et") }); return; }
-    const v = (S.u = u - e), f = back(v / 0.18, 1.2), nod = mix(0.9, 0, ease((v - 0.72) / 0.16)), dr = clamp((v - 0.2) / 0.45), k = Math.exp(-Math.max(0, v - 0.17) * 8) * (v > 0.17), ax = X - 130, ay = Y - 70, cx = ax + 250, cy = ay + 195; cam(X + 20, Y + 30, 1.0 + 0.04 * v, { sh: 14 * k + 10 * Math.exp(-Math.max(0, v - 1.1) * 10) * (v > 1.1) });
+    const v = (S.u = u - e), f = back(v / 0.18, 1.2), nod = mix(0.9, 0, ease((v - 0.72) / 0.16)), dr = clamp((v - 0.2) / 0.45), k = Math.exp(-Math.max(0, v - 0.17) * 8) * (v > 0.17), ax = X - 185, ay = Y - 80, cx = ax + 345, cy = ay + 225; cam(X + 20, Y + 30, 1.0 + 0.04 * v, { sh: 14 * k + 10 * Math.exp(-Math.max(0, v - 1.1) * 10) * (v > 1.1) });
     doze("us", ax, ay, 280, v - 0.86, { dir: -1, mood: v < 0.12 ? "happy" : lids(v, 0.12), look: [0.7, 0.6], ...AMI }); if (v < 0.92) hand("us", ax - 290, ay + 170, 47);
     const jx = mix(X + 1200, cx + 20, f), jy = cy - 40 - 330 * Math.sin(clamp(v / 0.18) * Math.PI) * (v < 0.18) + (dr > 0 && dr < 1 ? 14 * Math.sin(v * 44) : 0); cup(cx, cy, 255, u, 0.10 * Math.sin(v * 40) * (dr > 0 && dr < 1), dr < 0.9 ? 1 : 0); if (v < 0.92) hand("us", cx - 60, cy + 92, 47);
-    drink(jx, jy, 235, { nod, wild: mix(GOAT[0], GOAT[1], ease((v - 0.62) / 0.2)), pop: 1.4 * wob(v - 0.74, 14, 5), mouth: dr > 0 && dr < 1 ? 0.8 : 0.15, a: 0.02 }); if (v > 0.2) drops(cx, cy - 60, v - 0.2, 10);
+    drink(jx, jy, 215, { nod, wild: mix(GOAT[0], GOAT[1], ease((v - 0.62) / 0.2)), pop: 1.4 * wob(v - 0.74, 14, 5), mouth: dr > 0 && dr < 1 ? 0.8 : 0.15, a: 0.02 }); if (v > 0.2) drops(cx, cy - 60, v - 0.2, 10);
   },
   espresso(u, s) {
-    const [X, Y] = at("it"), e = s.end, v = u - e, f = back((v + 0.05) / 0.17, 1.3), dr = clamp((v - 0.14) / 0.3), sh = 5 * Math.sin(u * 55); cam(X, Y + 20, 1.04 + 0.07 * u); const cx = X + 30, cy = Y + 285;
-    ball("it", X + 60 + sh, Y - 135, 290, { mood: v < 0.12 ? feel(u, [[0, "worry"], [0.12, "rage"]]) : "shock", look: [v > 0 ? -0.2 : -0.6 * Math.sin(u * 7), v > 0 ? 0.9 : 0.2], talk: s.talk("it"), a: 0.05 * Math.sin(u * 15) }); if (v > -0.05) drink(mix(X - 1150, cx - 24, f), cy - 58, 190, { flip: 1, nod: mix(0.75, 0, ease((v - 0.44) / 0.14)), wild: mix(GOAT[1], GOAT[2], dr), pop: 1.3 * wob(v - 0.44, 14, 5), mouth: 0.7 * (dr > 0 && dr < 1) });
+    const [X, Y] = at("it"), e = s.end, v = u - e, f = back((v + 0.05) / 0.17, 1.3), dr = clamp((v - 0.14) / 0.3), sh = 5 * Math.sin(u * 55); cam(X, Y + 20, 1.04 + 0.07 * u); const cx = X - 40, cy = Y + 320;
+    ball("it", X + 60 + sh, Y - 135, 290, { mood: v < 0.12 ? feel(u, [[0, "worry"], [0.12, "rage"]]) : "shock", look: [v > 0 ? -0.2 : -0.6 * Math.sin(u * 7), v > 0 ? 0.9 : 0.2], talk: s.talk("it"), a: 0.05 * Math.sin(u * 15) }); if (v > -0.05) drink(mix(X - 1150, cx - 24, f), cy - 52, 175, { flip: 1, nod: mix(0.75, 0, ease((v - 0.44) / 0.14)), wild: mix(GOAT[1], GOAT[2], dr), pop: 1.3 * wob(v - 0.44, 14, 5), mouth: 0.7 * (dr > 0 && dr < 1) });
     cup(cx + sh, cy, 165, u, 0, dr < 0.6 ? 1 : 0); hand("it", cx + 92 + sh, cy + 30, 44); if (v < 0) hand("it", cx - 92 + sh, cy + 30, 44); else hand("it", X + 330, Y - 290, 44);
   },
   mamma(u, s) {
@@ -78,7 +78,7 @@ const shots = {
   },
   train(u, s) {
     const [X, Y] = at("de"), e = s.end, v = u - e, q = u / 0.95, f = back((v + 0.07) / 0.18, 1.2), dr = clamp((v - 0.13) / 0.4); cam(X, Y + 10, 1.0 + 0.03 * u, { sh: 7 * Math.sin(clamp(q) * Math.PI) }); platform(X, Y); if (q < 1) train(mix(X + 900, X - 5200, q), Y - 235, 165, 3); clock(X - 330, Y - 470, 122, 0, 58 + u);
-    ball("de", X + 10, Y + 10, 285, { mood: v > 0.1 ? "shock" : feel(u, [[0, "smug"]]), look: [v > 0 ? 0.6 : 0, v > 0 ? 0.6 : -0.1], talk: s.talk("de"), a: 0.03 * Math.sin(u * 8), hat: [0, -0.03 * Math.sin(u * 40) * (q < 1), 0] }); const cx = X + 215, cy = Y + 205; cup(cx, cy, 235, u, 0, dr < 0.8 ? 1 : 0); hand("de", cx - 40, cy + 88, 46); hand("de", X - 285, Y + 150 - 60 * jump(u, 9), 46);
+    ball("de", X - 75, Y + 10, 275, { mood: v > 0.1 ? "shock" : feel(u, [[0, "smug"]]), look: [v > 0 ? 0.6 : 0, v > 0 ? 0.6 : -0.1], talk: s.talk("de"), a: 0.03 * Math.sin(u * 8), hat: [0, -0.03 * Math.sin(u * 40) * (q < 1), 0] }); const cx = X + 215, cy = Y + 235; cup(cx, cy, 235, u, 0, dr < 0.8 ? 1 : 0); hand("de", cx - 40, cy + 88, 46); hand("de", X - 360, Y + 150 - 60 * jump(u, 9), 46);
     if (v > -0.07) { x.save(); x.translate(0, -1100 * (1 - f)); const k = 0.06 * Math.sin(v * 30) * (dr > 0 && dr < 1); goat(cx + 262, cy - 268, 205, { flip: 1, a: Math.PI + k, wild: mix(GOAT[2], GOAT[3], dr), mouth: dr > 0 && dr < 1 ? 0.9 : 0.2, pop: 1.3 * wob(v - 0.5, 14, 5), ground: false, dance: 0.5 }); x.restore(); drops(cx, cy - 70, v - 0.13, 9); }
   },
   late(u, s) {
