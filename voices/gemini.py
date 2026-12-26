@@ -64,7 +64,7 @@ def jobs():
     who = next((f for f in (Path(f"{d}/{a[2]}.json") for d in ("floor", "hero", "drama")) if f.exists()), None) if a[:1] == ["voice"] else None
     if who:  # "voice N e01": one file for each person of an episode
         e = json.loads(who.read_text(encoding="utf-8"))
-        return [(f"{e['id']}{w}", "\n\n".join(l["say"] for l in e["lines"] if l["who"] == w), v, how) for w, (v, how) in e["voices"].items()]
+        return [(f"{e['id']}{w}", "\n\n".join(l["say"] for l in e["lines"] if l["who"] == w), v, how) for w, (v, how, *_) in e["voices"].items()]
     if a[:1] in (["story"], ["voice"]):  # "voice N ep2" makes only the voice of a story
         e = json.loads(Path(f"story/{a[2]}.json").read_text(encoding="utf-8"))
         return [(e["id"], " ".join(l["say"] for l in e["lines"]))]
@@ -91,11 +91,15 @@ def main():
         if subprocess.run(["gh", "release", "download", tag, "-p", f.name, "-D", str(OUT), "--clobber"], capture_output=True).returncode == 0:
             print("VOICE_OK (made before)", tag); continue
         name = name or model()
-        make(name, text, f, *role)
-        with wave.open(str(f)) as w:
-            sec = w.getnframes() / w.getframerate()
-        if not len(text) / 25 < sec < len(text) / (3 if role else 5):
-            stop(f"Voice {i} has a strange length: {sec:.1f} s for {len(text)} letters")
+        for go in range(3):  # a file that is much too long has read the directions aloud: once more, the last time without them
+            make(name, text, f, *(role if go < 2 or not role else (role[0], "")))
+            with wave.open(str(f)) as w:
+                sec = w.getnframes() / w.getframerate()
+            if len(text) / 25 < sec < (len(text) / 5 + 1.3 * text.count("\n\n") + 2 if role and role[1] else len(text) / (3 if role else 5)):
+                break
+            print(f"Voice {i} has a strange length: {sec:.1f} s for {len(text)} letters")
+            if not role or not role[1] or go == 2:
+                stop(f"Voice {i} has a strange length")
         subprocess.run(["gh", "release", "create", tag, str(f), "--prerelease", "--title", f"Voice {i}", "--notes", "Voice-over only. Not posted."], check=True, stdout=subprocess.DEVNULL)
         print(f"VOICE_OK {tag} {sec:.1f} s")
 

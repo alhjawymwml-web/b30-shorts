@@ -6,161 +6,60 @@
  "voices": {
   "it": [
    "Fenrir",
-   "Voice acting for a funny cartoon with talking country balls. You are ITALY: a very proud, loud Italian chef with a strong Italian accent. Big, comic, dramatic emotions. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:"
+   "Voice acting for a funny cartoon with talking country balls. You are ITALY: a very proud, loud Italian chef with a strong Italian accent. Big, comic, dramatic emotions. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:",
+   17.9
   ],
   "mx": [
    "Algenib",
-   "Voice acting for a funny cartoon with talking country balls. You are MEXICO: a calm, cool man with a low voice and a Mexican accent. Dry humour, slow, never loud, like the quiet hero of a western film. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:"
+   "Voice acting for a funny cartoon with talking country balls. You are MEXICO: a calm, cool man with a low voice and a Mexican accent. Dry humour, slow, never loud, like the quiet hero of a western film. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:",
+   20.4
   ],
   "in": [
    "Sadachbia",
-   "Voice acting for a funny cartoon with talking country balls. You are INDIA: a cheerful, lively man with an Indian accent, who enjoys the moment a little too much. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:"
+   "Say in a cheerful, lively voice with an Indian accent:"
   ],
   "ch": [
    "Schedar",
-   "Voice acting for a funny cartoon with talking country balls. You are SWITZERLAND: a very polite, nervous man with a Swiss German accent, who wants no trouble. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:"
+   "Say in a polite, very nervous voice with a Swiss German accent:"
   ],
   "us": [
    "Puck",
-   "Voice acting for a funny cartoon with talking country balls. You are the USA: a loud, happy American guy at the cinema. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:"
+   "Say like a loud, happy American guy at the cinema:"
   ],
   "uk": [
    "Algieba",
-   "Voice acting for a funny cartoon with talking country balls. You are the UK: a posh English gentleman with a very proper British accent, sure of himself, then quietly heartbroken in the last lines. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:"
+   "Say like a posh English gentleman, first very sure of himself, then heartbroken:"
   ],
   "et": [
    "Orus",
-   "Voice acting for a funny cartoon with talking country balls. You are ETHIOPIA: a calm, deep, mysterious man with an East African accent. Slow and a little dangerous. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:"
+   "Say in a deep, calm, slow and mysterious voice with an East African accent:"
   ]
  },
  "lines": [
-  {
-   "scene": "hook",
-   "who": "it",
-   "say": "Mexico! You have NO real food!"
-  },
-  {
-   "scene": "really",
-   "who": "mx",
-   "say": "Really?"
-  },
-  {
-   "scene": "pizza",
-   "who": "it",
-   "say": "I have pizza! Mamma mia!"
-  },
-  {
-   "scene": "tomato",
-   "who": "mx",
-   "say": "With my tomato."
-  },
-  {
-   "scene": "nopizza",
-   "who": "it",
-   "say": "NOOO! My pizza!"
-  },
-  {
-   "scene": "curry",
-   "who": "in",
-   "say": "Ha ha ha! I have spicy curry!"
-  },
-  {
-   "scene": "chili",
-   "who": "mx",
-   "say": "With my chili."
-  },
-  {
-   "scene": "water",
-   "who": "in",
-   "say": "It tastes like... water!"
-  },
-  {
-   "scene": "swiss",
-   "who": "ch",
-   "say": "I... I am neutral!"
-  },
-  {
-   "scene": "choc",
-   "who": "mx",
-   "say": "My chocolate."
-  },
-  {
-   "scene": "movie",
-   "who": "us",
-   "say": "Ha! This is better than a movie!"
-  },
-  {
-   "scene": "corn",
-   "who": "mx",
-   "say": "My corn."
-  },
-  {
-   "scene": "nono",
-   "who": "us",
-   "say": "No! No no no no!"
-  },
-  {
-   "scene": "beans",
-   "who": "uk",
-   "say": "You cannot take my food. It's just beans!"
-  },
-  {
-   "scene": "mybeans",
-   "who": "mx",
-   "say": "My beans."
-  },
-  {
-   "scene": "toast",
-   "who": "uk",
-   "say": "I have... toast."
-  },
-  {
-   "scene": "please",
-   "who": "it",
-   "say": "Mexico! Please!"
-  },
-  {
-   "scene": "please2",
-   "who": "in",
-   "say": "Please, Mexico!",
-   "with": "please"
-  },
-  {
-   "scene": "please3",
-   "who": "us",
-   "say": "Come on, Mexico! Please!",
-   "with": "please"
-  },
-  {
-   "scene": "please4",
-   "who": "uk",
-   "say": "Please, dear Mexico!",
-   "with": "please"
-  },
-  {
-   "scene": "say",
-   "who": "mx",
-   "say": "Say it."
-  },
-  {
-   "scene": "best",
-   "who": "it",
-   "say": "You have... the best food."
-  },
-  {
-   "scene": "fiesta",
-   "who": "mx",
-   "say": "Good. Let's eat!"
-  },
-  {
-   "scene": "next",
-   "who": "et",
-   "say": "America. Who gave you... coffee?"
-  },
-  {
-   "scene": "uhoh",
-   "who": "us",
-   "say": "Uh oh."
-  }
+  {"scene": "hook", "who": "it", "say": "Mexico! You have NO real food!"},
+  {"scene": "really", "who": "mx", "say": "Really?"},
+  {"scene": "pizza", "who": "it", "say": "I have pizza! Mamma mia!"},
+  {"scene": "tomato", "who": "mx", "say": "With my tomato."},
+  {"scene": "nopizza", "who": "it", "say": "NOOO! My pizza!"},
+  {"scene": "curry", "who": "in", "say": "Ha ha ha! I have spicy curry!"},
+  {"scene": "chili", "who": "mx", "say": "With my chili."},
+  {"scene": "water", "who": "in", "say": "It tastes like... water!"},
+  {"scene": "swiss", "who": "ch", "say": "I... I am neutral!"},
+  {"scene": "choc", "who": "mx", "say": "My chocolate."},
+  {"scene": "movie", "who": "us", "say": "Ha! This is better than a movie!"},
+  {"scene": "corn", "who": "mx", "say": "My corn."},
+  {"scene": "nono", "who": "us", "say": "No! No no no no!"},
+  {"scene": "beans", "who": "uk", "say": "You cannot take my food. It's just beans!"},
+  {"scene": "mybeans", "who": "mx", "say": "My beans."},
+  {"scene": "toast", "who": "uk", "say": "I have... toast."},
+  {"scene": "please", "who": "it", "say": "Mexico! Please!"},
+  {"scene": "please2", "who": "in", "say": "Please, Mexico!", "with": "please"},
+  {"scene": "please3", "who": "us", "say": "Come on, Mexico! Please!", "with": "please"},
+  {"scene": "please4", "who": "uk", "say": "Please, dear Mexico!", "with": "please"},
+  {"scene": "say", "who": "mx", "say": "Say it."},
+  {"scene": "best", "who": "it", "say": "You have... the best food."},
+  {"scene": "fiesta", "who": "mx", "say": "Good. Let's eat!"},
+  {"scene": "next", "who": "et", "say": "America. Who gave you... coffee?"},
+  {"scene": "uhoh", "who": "us", "say": "Uh oh."}
  ]
 }
