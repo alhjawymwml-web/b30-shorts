@@ -84,6 +84,12 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Checked: voice match 0.95, no black, frozen or silent parts, -15.7 LUFS. To mend: sound peak is +0.9 dB (should be under -1), the shot of the door handle is dark.
 - Proposed day: Saturday 2027-01-09, a week after story 1. NOT in `queue.json` yet.
 
+## Idea: a football comedy in parts (2026-12-26, looked at with vidIQ)
+- The owner showed a reel of the donkey "Abu Saber" (part 12). Checked: @abosaber.de part 6 = 1.9M views with 28.5K followers; @h_n.m03 844.6K; TikTok @ta_17d part 4 = 1.1M; @daght_aksi (drawn friends who buy a broke club, viewers decide) = 94.9K with 528 followers.
+- What works: one fixed character, numbered parts that stop at the exciting moment, football, dialect, talk from the first second.
+- Not for us: the character itself (many accounts already use it) and real clubs' crests, players or match pictures. Lifelike AI video needs paid tools.
+- Plan: an own drawn series, a poor neighbourhood team against giants, the viewers choose the next step in the comments. One pilot of about 40 s for the owner first, then 3 parts as a test. For Who Wins?: a penalty shoot-out of country balls as a test (flag rule applies).
+
 ## Name of channel 1 (open until about 2027-01-08)
 - The owner would like a popular, spoken name instead of "الطابق الجاي". YouTube does not let the owner change the name again for 14 days (told on 2026-12-25).
 - Proposed: "صدگ لو چذب؟" (true or lie?). The owner has not chosen yet. Weak point: about 7 of 10 views come from outside Iraq, and گ and چ are hard to search there. Names with "سالفة" are mostly taken.
