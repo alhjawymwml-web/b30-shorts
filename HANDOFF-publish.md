@@ -7,9 +7,9 @@
 - Who Wins?: Mexico 26-12, Ethiopia 27-12 (d02), India 28-12 (d03) are rendered and stored in `race-DATE`, QUALITY OK. Next idea: d04, China takes back everything "Made in China". `drama/kit.js` holds parts that episodes share.
 - `race/daily.py`: if a film cannot be made, two other topics are tried, so no day is lost.
 - Radar: YouTube answered 503 to most feeds in two runs on 26-12. `radar.py` now pauses and asks again; the table of 05:25 is the last good one.
-- The plan with all numbers is a private page of the owner (claude.ai). Decisions: Who Wins? after 5 dramas (middle at 48 h over 5K = daily), channel 1 after 3 floors, channel 3 waits for the owner's word on the pilot.
+- The plan with all numbers is a private page of the owner (claude.ai). Decisions: Who Wins? after 5 dramas (middle at 48 h over 5K = daily), channel 1 after 3 floors, channel 3 starts 2027-01-01 (the owner left the decision to the manager on 26-12), as soon as he has opened the accounts.
 
-**Look of the three channels (made 26-12, waits for the owner's yes; the channels still show the older pictures)**
+**Look of the three channels (made 26-12, chosen on 26-12: the owner left the decision to the manager; he puts them in by phone)**
 - Made from the people of the films. `brand/look.js` (الطابق الجاي, أبو فرحان) and `brand/who.js` make `next-floor-`, `farhan-`, `who-` + `avatar.png` (1080) and `banner.png` (2560x1440; phones show only the middle 1546x423); `brand/cut/` = people without background; `brand/sheet.js` = all in one picture.
 - الطابق الجاي: lift red #ff2f45 on steel #232a38, Alawi in the lift button. Who Wins?: purple #5a1fd1, yellow #ffd93b, the angry red ball with a crown. أبو فرحان: yellow #ffc414, red #e3201b, comic dots. Font: Alexandria 800.
 
