@@ -1,0 +1,80 @@
+"""Watches public YouTube Shorts with the free Gemini API and writes down how they are built (hook, cuts, sound, ending).
+Input: radar/watch.txt, one line for each video: ID note. Output: one JSON line for each video in the log and radar/watched.jsonl.
+We learn how a video is built. We never copy its pictures, words or sound. The key is the GitHub secret GEMINI_API_KEY."""
+import json, os, re, sys, time, urllib.error, urllib.request
+from pathlib import Path
+
+API, HERE = "https://generativelanguage.googleapis.com/v1beta/", Path(__file__).resolve().parent
+KEY = (os.environ.get("GEMINI_API_KEY") or "").strip()
+ASK = """You are a strict editor of short vertical videos. Watch this video with its sound and describe how it is BUILT. Times in seconds with one decimal.
+Answer only with JSON with these keys:
+first_frame: what is on the screen at 0.0 (objects, faces, size, text word for word);
+first_3s: list of [time, what happens or is said];
+voice: null or {language_or_dialect, man_or_woman, tone, words_per_second, first_sentence, sounds_like_ai};
+music: style, energy, does it follow the pictures;
+sound_effects: list of the main ones and when;
+text_on_screen: how much, where, size, colours, word-by-word captions or titles;
+cuts: number of scenes or camera changes, and the longest time without a change;
+story: list of [time, step] with at most 9 steps;
+twist_or_payoff: {time, what};
+ending: what happens in the last 2 seconds and whether it loops back to the start;
+characters: how faces and feelings are shown;
+picture_style: 2D, 3D, AI video, real footage, detail level;
+why_people_stay: at most 3 short reasons, based on what you saw;
+why_people_comment: at most 2 short reasons;
+weak_points: at most 3."""
+
+
+def call(path, body=None):
+    q = urllib.request.Request(API + path, data=json.dumps(body).encode() if body else None, headers={"x-goog-api-key": KEY, "Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(q, timeout=300) as r:
+            return r.status, json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        return e.code, {"error": e.read().decode("utf-8", "replace").replace(KEY, "***")[:400]}
+    except OSError as e:
+        return 0, {"error": type(e).__name__}
+
+
+def models():
+    c, d = call("models?pageSize=1000")
+    if c != 200:
+        sys.exit(f"Gemini refused the key: HTTP {c}")
+    ok = [m["name"].split("/")[-1] for m in d["models"] if "generateContent" in m.get("supportedGenerationMethods", [])]
+    ok = [n for n in ok if re.fullmatch(r"gemini-[\d.]+-flash(-lite)?(-preview.*)?", n)]
+    ok.sort(key=lambda n: ("lite" in n, -float(re.search(r"[\d.]+", n)[0]), "preview" in n))
+    print("models:", ", ".join(ok))
+    return ok
+
+
+def main():
+    if not KEY:
+        sys.exit("The secret GEMINI_API_KEY is missing")
+    names, out = models(), HERE / "watched.jsonl"
+    rows = [l.split(None, 1) for l in (HERE / "watch.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
+    for vid, *note in rows:
+        body = {"contents": [{"parts": [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + vid, "mimeType": "video/mp4"}}, {"text": ASK}]}],
+                "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
+        for k in range(8):
+            if not names:
+                return print("No model left for today")
+            c, d = call(f"models/{names[0]}:generateContent", body)
+            text = "".join(p.get("text", "") for x in d.get("candidates", []) for p in x.get("content", {}).get("parts", []))
+            if c == 200 and text:
+                try:
+                    a = json.loads(text)
+                except ValueError:
+                    a = {"raw": text[:3000]}
+                line = json.dumps({"id": vid, "note": " ".join(note), "model": names[0], "a": a}, ensure_ascii=False)
+                print("WATCHED " + line, flush=True)
+                with out.open("a", encoding="utf-8") as f:
+                    f.write(line + "\n")
+                break
+            print("HTTP", c, names[0], str(d.get("error") or d)[:260], flush=True)
+            if c in (404, 400, 403) or "PerDay" in str(d.get("error")) or k in (3, 5):
+                names.append(names.pop(0)) if c not in (404,) and "PerDay" not in str(d.get("error")) else names.pop(0)
+            time.sleep(20 if c in (429, 503, 500, 0) else 3)
+        time.sleep(5)
+
+
+main()

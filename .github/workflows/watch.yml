@@ -1,0 +1,19 @@
+# Learns how good Shorts are built, with the free Gemini API. Posts nothing. A change of radar/watch.txt starts it.
+name: watch
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [radar/watch.txt]
+permissions:
+  contents: read
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 radar/watch.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        with: {name: watched, path: radar/watched.jsonl, retention-days: 14}
