@@ -16,9 +16,10 @@ KIND = {"ours_b30": "قناة الطابق الجاي", "ours_who": "Who Wins?",
 
 
 def feed(cid):
-    """The 15 newest Shorts of a channel. UUSH... is YouTube's own list of its Shorts; the normal feed is the spare one."""
+    """The 15 newest Shorts of a channel. UUSH... is YouTube's own list of its Shorts; the normal feed is the spare one. None: YouTube is busy, ask again later."""
+    err = "empty"
     for q in ("playlist_id=UUSH" + cid[2:], "channel_id=" + cid):
-        for k in range(3):
+        for k in range(2):
             try:
                 with urllib.request.urlopen(urllib.request.Request("https://www.youtube.com/feeds/videos.xml?" + q, headers={"User-Agent": "Mozilla/5.0"}), timeout=25) as r:
                     root = ET.fromstring(r.read())
@@ -31,11 +32,27 @@ def feed(cid):
                 break
             except Exception as x:
                 err = f"{type(x).__name__} {getattr(x, 'code', '')}"
+                if getattr(x, "code", 0) in (429, 503):
+                    return None
                 if getattr(x, "code", 0) == 404:
                     break
                 time.sleep(2 + 3 * k)
-    print("NO FEED", cid, locals().get("err", "empty"))
+    print("NO FEED", cid, err)
     return []
+
+
+def feeds_of(cids):
+    """All feeds. When YouTube is busy: a pause, then the rest again with fewer questions at a time."""
+    got, left = {}, list(dict.fromkeys(cids))
+    for wait, many in ((0, 6), (60, 3), (120, 2)):
+        if not left:
+            break
+        time.sleep(wait)
+        with ThreadPoolExecutor(many) as ex:
+            got.update(zip(left, ex.map(feed, left)))
+        left = [c for c in left if got[c] is None]
+        print(f"feeds: {len(got) - len(left)} of {len(got)} answered, {len(left)} busy", flush=True)
+    return [got[c] or [] for c in cids]
 
 
 def at_age(v, t0, h):
@@ -51,8 +68,7 @@ def main():
     now = time.time()
     chans = [l.split(None, 2) for l in (HERE / "channels.txt").read_text(encoding="utf-8").splitlines() if l.strip() and l[0] != "#"]
     old = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {}
-    with ThreadPoolExecutor(8) as ex:
-        feeds = list(ex.map(lambda c: feed(c[1]), chans))
+    feeds = feeds_of([c[1] for c in chans])
     missing = [c[2].strip() for c, f in zip(chans, feeds) if not f]
     if len(missing) > len(chans) / 2:
         sys.exit(f"YouTube gave no feed for {len(missing)} of {len(chans)} channels: nothing saved")
