@@ -126,10 +126,14 @@ class Sign:  # the floor display of a lift. It floats over the head of a person
             s.d.append((e, g))
         s.set("0")
     def set(s, n):
-        n = str(n); s.n = n; k = len(n); W = k * s.w + s.h * 0.45
+        n = str(n); s.n = n; k = len(n); W = k * s.w + s.h * 0.45; love = n == "♥"
+        if love and not hasattr(s, "love"):  # a heart of light in place of the number
+            q = [(0.053 * s.h * 16 * math.sin(a) ** 3 / 1.7, 0.053 * s.h * (13 * math.cos(a) - 5 * math.cos(2 * a) - 2 * math.cos(3 * a) - math.cos(4 * a)) / 1.7 + 0.04 * s.h) for a in (2 * PI * i / 40 for i in range(40))]
+            s.love = mesh([(0, -0.034, 0)] + [(x, -0.034, z) for x, z in q], [(0, i + 1, (i + 1) % 40 + 1) for i in range(40)], mat("#f0142c", 0.4, emit=1.1, name="heart"), s.o)
+        if hasattr(s, "love"): s.love.hide_render = not love or bool(getattr(s, "gone", False))
         for q in (s.case, s.rim): q.scale = (W * (1.05 if q is s.rim else 1), 1, 1)
         for i, (e, g) in enumerate(s.d):
-            on = i < k; e.location.x = (i - (k - 1) / 2) * s.w
+            on = i < k and not love; e.location.x = (i - (k - 1) / 2) * s.w
             for a, o in g.items(): o.hide_render = not on or bool(getattr(s, "gone", False)); o.data.materials[0] = RED_ON if on and a in SEG[n[i]] else RED_OFF
         for q in (s.case, s.rim): q.hide_render = bool(getattr(s, "gone", False))
     def hide(s, v=True): s.gone = v; s.set(s.n)

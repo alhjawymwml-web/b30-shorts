@@ -35,7 +35,9 @@ for who in ep["voices"]:
 
 t, S, W, V, g = 0.0, [], [], [], 0
 for l in ep["lines"]:
-    ws, a = next(said[l["who"]]); a = a.astype(float); e = np.convolve(np.abs(a), np.ones(900) / 900, "same"); k = np.where(e > 0.02 * max(1e-6, e.max()) + 0.004)[0]
+    ws, a = next(said[l["who"]])
+    if "tempo" in l: a, ws = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"atempo={l['tempo']}", "-f", "f32le", "-"], input=a.astype("<f4").tobytes(), check=True, capture_output=True).stdout, dtype="<f4"), [[w, b / l["tempo"], d / l["tempo"]] for w, b, d in ws]  # a line said a little faster
+    a = a.astype(float); e = np.convolve(np.abs(a), np.ones(900) / 900, "same"); k = np.where(e > 0.02 * max(1e-6, e.max()) + 0.004)[0]
     c0, c1 = max(0, k[0] - int(0.05 * SR)), min(len(a), k[-1] + int(0.08 * SR)); a = a[c0:c1]; a *= 0.12 / max(1e-6, np.sqrt(np.mean(a ** 2)))  # no silence at the ends, one loudness for all
     ws = [[w, max(0.0, s - c0 / SR), d] for w, s, d in ws]; dur = len(a) / SR; gap = l.get("after", 0.12); s = {"name": l["scene"], "who": l["who"], "t": round(t, 3), "len": round(dur + gap, 3), "end": round(dur, 3), "w": []}; n = 0
     for w, b, d in ws:
@@ -54,6 +56,7 @@ tone = lambda x, f: np.sin(2 * np.pi * np.cumsum(np.broadcast_to(f, x.shape)) / 
 def bell(f, d=1.4): x = tt(d); return 0.22 * (np.sin(2 * np.pi * f * x) + 0.45 * np.sin(2 * np.pi * f * 2.76 * x) * np.exp(-x * 6) + 0.2 * np.sin(2 * np.pi * f * 5.4 * x) * np.exp(-x * 12)) * np.exp(-x * 3.2)
 def ding(): a = bell(1318); b = bell(1047); c = np.zeros(len(a) + int(0.2 * SR)); c[:len(a)] += a; c[int(0.2 * SR):] += b; return c * 0.8
 def doors(): x = tt(0.75); return low(noise(x), 9) * 0.34 * np.sin(np.pi * x / 0.75) ** 0.7 + 0.05 * tone(x, 90 + 60 * x) * np.sin(np.pi * x / 0.75) + np.pad(low(noise(tt(0.05)), 20) * 1.3, (int(0.66 * SR), len(x) - int(0.66 * SR) - int(0.05 * SR)))
+def love(): a = np.zeros(int(2.2 * SR)); [a.__setitem__(slice(int(q * SR), int(q * SR) + int(1.4 * SR)), a[int(q * SR):int(q * SR) + int(1.4 * SR)] + 0.55 * bell(f)) for q, f in ((0, 784), (0.09, 988), (0.18, 1175), (0.30, 1568))]; return a
 def blip(): x = tt(0.22); return 0.20 * np.sign(tone(x, 880 + 440 * (x > 0.08))) * np.exp(-x * 14)
 def pop(): x = tt(0.12); return 0.5 * tone(x, 420 + 4200 * x) * np.exp(-x * 26)
 def whistle(): x = tt(0.7); return 0.12 * tone(x, 1250 + 350 * np.sin(x * 9) + 12 * np.sin(x * 40)) * np.minimum(1, x * 20) * np.minimum(1, (0.7 - x) * 8)
@@ -81,7 +84,7 @@ def steps():
     return a
 def tea(): x = tt(1.6); f = 520 + 380 * x / 1.6; return (low(noise(x), 6) * 0.16 + 0.05 * tone(x, f + 60 * np.sin(x * 90)) * (0.5 + 0.5 * np.sin(x * 57))) * np.minimum(1, x * 10) * np.minimum(1, (1.6 - x) * 5)
 def off(): x = tt(0.9); return 0.28 * tone(x, 420 * np.exp(-x * 3.4) + 40) * np.exp(-x * 4) + 0.10 * tone(x, 1568) * np.exp(-x * 5) * (x > 0.25)
-kinds = dict(ding=ding, doors=doors, blip=blip, pop=pop, whistle=whistle, thud=thud, pour=pour, cloth=cloth, drop=drop, low=lowb, heart=heart, buzz=buzz, click=click, clack=clack, swish=swish, up1=lambda: up(523), up2=lambda: up(659), up3=lambda: up(880), run=run, steps=steps, tea=tea, off=off)
+kinds = dict(ding=ding, doors=doors, blip=blip, pop=pop, whistle=whistle, thud=thud, pour=pour, cloth=cloth, drop=drop, low=lowb, heart=heart, buzz=buzz, click=click, clack=clack, swish=swish, love=love, up1=lambda: up(523), up2=lambda: up(659), up3=lambda: up(880), run=run, steps=steps, tea=tea, off=off)
 
 
 def when(s, w):
