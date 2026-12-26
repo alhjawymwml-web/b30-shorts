@@ -38,7 +38,7 @@ else:
 t, S, W, g, V = 0.0, [], [], 0, []
 for l, (ws, a) in zip(ep["lines"], said):
     dur, after = len(a) / SR, l.get("after", 0)
-    s = {"t": round(t, 3), "len": round(dur + after, 3), "say": round(ws[0][1], 3), "end": round(ws[-1][1] + ws[-1][2], 3), "shock": l["scene"] in ("peep", "mirror")}
+    s = {"name": l["scene"], "t": round(t, 3), "len": round(dur + after, 3), "say": round(ws[0][1], 3), "end": round(ws[-1][1] + ws[-1][2], 3), "shock": l["scene"] in ("peep", "mirror")}
     for w, b, d in ws:
         if l.get("mark") and l["mark"] in w.replace("ّ", "") and "mark" not in s:
             s["mark"] = round(b, 2)
@@ -122,5 +122,5 @@ env = low(np.abs(voice), 6000); duck = 1 - 0.45 * np.clip(env / 0.05, 0, 1)
 mix = voice * 0.9 + fx * duck; mix = np.tanh(mix * 1.1); mix *= 0.95 / np.abs(mix).max()
 with wave.open(f"{out}/raw.wav", "wb") as f:
     f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((mix * 32767).astype("<i2").tobytes())
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{out}/raw.wav", "-af", "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=140:makeup=2,loudnorm=I=-15:TP=-1.5:LRA=9", "-ar", "44100", "-ac", "2", f"{out}/audio.wav"], check=True)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{out}/raw.wav", "-af", "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=140:makeup=2,loudnorm=I=-15:TP=-1.5:LRA=9,aresample=44100,alimiter=limit=0.75:level=false", "-ar", "44100", "-ac", "2", f"{out}/audio.wav"], check=True)
 print(f"BUILD_OK {t:.1f} s", "" if 35 <= t <= 60 else "LENGTH IS NOT 35-60")

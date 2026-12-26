@@ -18,7 +18,8 @@ async function frame(v) {
     const g = x.createRadialGradient(540, 830, r * 0.55, 540, 830, r + 2); g.addColorStop(0, "rgba(3,3,6,0)"); g.addColorStop(1, "rgba(3,3,6,0.94)"); x.fillStyle = g; x.beginPath(); x.arc(540, 830, r + 2, 0, 2 * Math.PI); x.fill(); x.lineWidth = 16; x.strokeStyle = "#6f5423"; x.beginPath(); x.arc(540, 830, r + 6, 0, 2 * Math.PI); x.stroke();
   }
   caption(t);
-  if (n === "end") { const q = cl((T - s.end - 1.2) / 0.25), f = cl((T - s.len + 0.25) / 0.25); if (q) { txt("المصعد ما تحرك من السابع!", 540, 330, 62, "#ffe04a", q); txt("ارجع شوف الشاشة", 540, 430, 52, "#fff", q); } }
+  const f = (n === "stay" || n === "paper") && T < 0.12 ? 0.75 * (1 - T / 0.12) : 0; if (f) { x.fillStyle = `rgba(255,255,255,${f})`; x.fillRect(0, 0, W, H); } // a flash when he remembers
+  if (n === "paper") { const q = cl((T - s.end - 1.8) / 0.25); if (q) { txt("منو اللي يدگ الباب؟", 540, 330, 82, "#ffe04a", q); txt("اكتبها بالتعليقات", 540, 440, 56, "#fff", q); } }
 }
 (async () => {
   if (process.env.STILLS) { for (const v of process.env.STILLS.split(",")) { await frame(+v); fs.writeFileSync(`st-${v.padStart(5, "0")}.jpg`, cv.toBuffer("image/jpeg", 88)); } return; }

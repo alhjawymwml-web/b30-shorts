@@ -3,7 +3,7 @@ python film.py T.json NOTE.png OUTDIR FIRST LAST STEP WIDTH SAMPLES   (pictures 
 import bpy, sys, math, json, time, addon_utils
 from mathutils import Vector
 tj, notepng, out = sys.argv[1:4]; A, B, ST, W, SMP = map(int, sys.argv[4:9]); FPS = 24
-tm = json.load(open(tj)); NAMES = ["lift", "open", "walk", "note", "handle", "back", "home", "knock", "peep", "seven", "end"]
+tm = json.load(open(tj))
 bpy.ops.wm.read_factory_settings(use_empty=True); addon_utils.enable("cycles"); sc = bpy.context.scene
 SETS = {"hall": [], "home": [], "lift": []}; now = [None]
 
@@ -126,6 +126,11 @@ def digit(n):
 def flick(T): return .25 if S(T * 31) * S(T * 7.3 + 1) > .62 else 1
 
 def shot(n, T, s):
+    if n == "stay": n, T, s = "back", T + 2.0, {"len": 6, "end": 2, "mark": 0}  # again: he pressed 5 and the screen says 7
+    elif n == "paper":
+        c = s["end"] + .3
+        if T < c: n, T, s = "note", T + 2.2, {"len": c + 2.4, "end": 1}
+        else: n, T, s = "end", T - c, {"len": s["len"] - c, "end": 0}
     L, e, m = s["len"], s["end"], s.get("mark", 0); u = T / L
     home, inlift = n in ("home", "knock", "end"), n in ("lift", "open", "back", "peep", "seven")
     for k, v in (("hall", not home), ("home", home), ("lift", inlift)):
@@ -143,7 +148,7 @@ def shot(n, T, s):
     elif n == "note": look((.03 + .015 * S(T * .9), mix(-.98, -.66, ez(u)), 1.31), (0, -.05, 1.29), 30, -.03 + .01 * S(T * .7)); hall = .8
     elif n == "handle":
         a = max(0, S((T - m) * 6.5)) if 0 < T - m < .97 else 0; a2 = ez((T - e - .2) / .35) * (1 - .15 * abs(S(T * 30))); q = max(a, a2); lever.rotation_euler = (0, -.62 * q, 0); door.location = (0, .003 * S(T * 60) * q, 0)
-        look((.14, -.62 + .10 * u, 1.17), (.33, -.04, 1.07), 30, .03, .60); hall = flick(T * 1.7) * .9
+        look((.14, -.62 + .10 * u, 1.17), (.33, -.04, 1.07), 30, .03, .60); hall = .55 + .45 * flick(T * 1.7); sc.view_settings.exposure = 1.1
     elif n == "back":
         op = 1 - ez((T - .5) / 1.3); hall = flick(T * 2); g = ez((T - .35) / .9); sh = (1 - ez(T / 1.2)) * .03; ring5.default_value = 5 if T > m else 0
         look((.26 * g + sh * S(T * 13), y0 - mix(1.35, .74, g), 1.50 + sh * S(T * 26)), (mix(0, .66, g), y0, mix(1.4, 1.36, g)), mix(22, 24, g), .012 * S(T * 2))
@@ -156,7 +161,7 @@ def shot(n, T, s):
             hit = max([math.exp(-(T - e - .15 - q) * 9) if T >= e + .15 + q else 0 for q in (0, .32, .64)]); door.location = (0, -.022 * hit * abs(math.cos(T * 60)), 0); door.rotation_euler = (0, 0, .009 * hit * S(T * 85))
             look((.06 + .010 * hit * S(T * 90), mix(-3.9, -3.2, u), 1.45 + .008 * hit * S(T * 70)), (0, 0, 1.12), 27, .01 * S(T) + .006 * hit * S(T * 77))
         else:
-            pk = ez((T - .35) / .12); eg = 26 * (1 - pk) + .1 * pk; q = ez((T - e - .5) / .5) * (1 - .12 * abs(S(T * 26))); lever.rotation_euler = (0, -.62 * q, 0); sf = ez((T - e - .1) / .5); legs[0].location.x += .10 * sf; legs[1].location.x += .10 * sf
+            pk = ez((T - .35) / .12); eg = 26 * (1 - pk) + .1 * pk; q = ez((T - 2.2) / .5) * (1 - .12 * abs(S(T * 26))); hit = max([math.exp(-(T - .45 - k) * 9) if T >= .45 + k else 0 for k in (0, .32, .64)]); door.location = (0, -.022 * hit * abs(math.cos(T * 60)), 0); door.rotation_euler = (0, 0, .009 * hit * S(T * 85)); lever.rotation_euler = (0, -.62 * q, 0); sf = ez((T - 1.5) / .5); legs[0].location.x += .10 * sf; legs[1].location.x += .10 * sf
             look((.04, mix(-1.55, -3.0, ez(T / (L - .8))), mix(1.55, 1.42, u)), (0, 0, mix(1.45, 1.10, ez(T / (L - .8)))), 27, .012 * S(T * .9))
     elif n in ("peep", "seven"):  # through the peephole: the lift stands open, and its number is 7
         op = 1; hall = flick(T * 1.3 + (4 if n == "seven" else 0)); g = ez(T / .9) if n == "seven" else 0
@@ -170,5 +175,5 @@ def shot(n, T, s):
 if __name__ == "__main__":
     F = [int(q) for q in sys.argv[9].split(",")] if len(sys.argv) > 9 else range(A, B, ST)
     for f in F:
-        t = f / FPS; k = max(i for i, s in enumerate(tm["scenes"]) if s["t"] <= t + 1e-6); s = tm["scenes"][k]; q = time.time(); shot(NAMES[k], t - s["t"], s)
-        r.filepath = f"{out}/{f:05d}.jpg"; bpy.ops.render.render(write_still=True); print("FRAME", f, NAMES[k], round(time.time() - q, 1), flush=True)
+        t = f / FPS; k = max(i for i, s in enumerate(tm["scenes"]) if s["t"] <= t + 1e-6); s = tm["scenes"][k]; q = time.time(); shot(s["name"], t - s["t"], s)
+        r.filepath = f"{out}/{f:05d}.jpg"; bpy.ops.render.render(write_still=True); print("FRAME", f, s["name"], round(time.time() - q, 1), flush=True)

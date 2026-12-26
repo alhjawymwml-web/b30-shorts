@@ -1,9 +1,9 @@
 # Story 2 in Blender: sound and times, pictures on 20 free machines, then the film as a pre-release story-s02-N. No secrets, posts nothing.
-name: film
+name: film  # a change of this file starts it. Version 2
 on:
   push:
     branches: [claude/wonderful-pascal-u19bq2]
-    paths: [story/film.py, story/film.js, story/ep2.json, .github/workflows/film.yml]
+    paths: [.github/workflows/film.yml]
 permissions:
   contents: read
 jobs:
@@ -14,7 +14,7 @@ jobs:
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
           python3 -m venv .venv; .venv/bin/pip install -q numpy; mkdir -p s /tmp/flash
-          T=$(gh release list -L 60 --json tagName -q '[.[].tagName|select(startswith("voice-s02-"))][0]'); gh release download $T -D /tmp/flash
+          T=$(python3 -c "import json,hashlib;e=json.load(open('story/ep2.json'));print('voice-s02-'+hashlib.sha256(('gemini-3.8-flash-tts'+'Puck'+' '.join(l['say'] for l in e['lines'])).encode()).hexdigest()[:8])"); gh release download $T -D /tmp/flash
           .venv/bin/python story/build.py story/ep2.json s
           cd s; npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1
           curl -sSfL --retry 5 https://raw.githubusercontent.com/google/fonts/main/ofl/arefruqaa/ArefRuqaa-Bold.ttf -o hand.ttf; node ../story/note.js hand.ttf note.png
