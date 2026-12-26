@@ -1,0 +1,24 @@
+{"id": "h01", "title": "حسوني صار مدرب المنتخب! 🎓⚽ #shorts",
+ "voices": {
+  "h": ["Puck", "Read this as a funny young Iraqi man, Baghdadi accent, very proud and over-confident, fast comic timing, big reactions. The last two lines: first sad and small, then hopeful. Leave a clear pause between the lines."],
+  "c": ["Fenrir", "Read this as an over-excited Iraqi football commentator during a crazy match, shouting with energy, Baghdadi accent. Leave a clear pause between the lines."],
+  "p": ["Charon", "Read this as a grumpy old Iraqi office boss, deep slow voice, Baghdadi accent, comic. The last line is an angry shout. Leave a clear pause between the lines."]},
+ "lines": [
+ {"scene": "hook", "who": "c", "say": "خمسة صفر! والمدرب، لابس روب تخرج؟!"},
+ {"scene": "proud", "who": "h", "say": "أني خريج، مو أي واحد!"},
+ {"scene": "office", "who": "p", "say": "شهادتك هندسة، شجابك على التدريب؟"},
+ {"scene": "wait", "who": "h", "say": "أستاذ، سبع سنين أنتظر التعيين. أدرّب حتى سمچ!"},
+ {"scene": "nopay", "who": "p", "say": "بس ترى، ماكو راتب."},
+ {"scene": "used", "who": "h", "say": "عادي، متعود!"},
+ {"scene": "hurt", "who": "c", "say": "لاعبنا انصاب! ويطلب تبديل!"},
+ {"scene": "stamp", "who": "h", "say": "تبديل؟ وين الكتاب الرسمي؟ وين الختم؟"},
+ {"scene": "six", "who": "c", "say": "يريد أربع نسخ وصورة شخصية! وگول سادس!"},
+ {"scene": "plan", "who": "h", "say": "بس! عندي خطة. إحدعش حارس!"},
+ {"scene": "wall", "who": "c", "say": "مستحيل! الكرة ما تدخل!"},
+ {"scene": "smart", "who": "h", "say": "شفت؟ العلم نور!"},
+ {"scene": "who", "who": "c", "say": "بس أستاذ، منو راح يسجل؟"},
+ {"scene": "oops", "who": "h", "say": "ها؟ هاي ما حسبتها!"},
+ {"scene": "fired", "who": "p", "say": "مطرود!"},
+ {"scene": "mom", "who": "h", "say": "يمه، هم ما تعينت."},
+ {"scene": "end", "who": "h", "say": "شنو أشتغل باچر؟ وزير، لو دكتور؟"}
+]}

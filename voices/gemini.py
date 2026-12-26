@@ -38,9 +38,9 @@ def model():
     return hit[0] if hit else stop("No model " + WANT)
 
 
-def make(name, text, f):
+def make(name, text, f, voice=VOICE, how=""):
     for k in range(3):
-        c, d = call(f"models/{name}:generateContent", {"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}}}})
+        c, d = call(f"models/{name}:generateContent", {"contents": [{"parts": [{"text": (how + "\n\n" if how else "") + text}]}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}})
         part = next((p["inlineData"] for x in d.get("candidates", []) for p in x.get("content", {}).get("parts", []) if "inlineData" in p), None)
         if part:
             raw, rate = base64.b64decode(part["data"]), int((re.search(r"rate=(\d+)", part["mimeType"]) or [0, 24000])[1])
@@ -58,6 +58,9 @@ def make(name, text, f):
 
 def jobs():
     a = Path("run.txt").read_text().split("\n")[0].split()
+    if a[:1] == ["voice"] and Path(f"hero/{a[2]}.json").exists():  # "voice N h01": one file for each person of a comedy episode
+        e = json.loads(Path(f"hero/{a[2]}.json").read_text(encoding="utf-8"))
+        return [(f"{e['id']}{w}", "\n\n".join(l["say"] for l in e["lines"] if l["who"] == w), v, how) for w, (v, how) in e["voices"].items()]
     if a[:1] in (["story"], ["voice"]):  # "voice N ep2" makes only the voice of a story
         e = json.loads(Path(f"story/{a[2]}.json").read_text(encoding="utf-8"))
         return [(e["id"], " ".join(l["say"] for l in e["lines"]))]
@@ -77,17 +80,17 @@ def jobs():
 def main():
     links, name = json.loads(Path("voices/flash.json").read_text()), None
     OUT.mkdir(parents=True, exist_ok=True)
-    for i, text in jobs():
+    for i, text, *role in jobs():
         if i in links:
             continue
-        f, tag = OUT / f"voice-{i}.wav", f"voice-{i}-" + hashlib.sha256((WANT + VOICE + text).encode()).hexdigest()[:8]
+        f, tag = OUT / f"voice-{i}.wav", f"voice-{i}-" + hashlib.sha256((WANT + (role[0] + role[1] if role else VOICE) + text).encode()).hexdigest()[:8]
         if subprocess.run(["gh", "release", "download", tag, "-p", f.name, "-D", str(OUT), "--clobber"], capture_output=True).returncode == 0:
             print("VOICE_OK (made before)", tag); continue
         name = name or model()
-        make(name, text, f)
+        make(name, text, f, *role)
         with wave.open(str(f)) as w:
             sec = w.getnframes() / w.getframerate()
-        if not len(text) / 25 < sec < len(text) / 5:
+        if not len(text) / 25 < sec < len(text) / (3 if role else 5):
             stop(f"Voice {i} has a strange length: {sec:.1f} s for {len(text)} letters")
         subprocess.run(["gh", "release", "create", tag, str(f), "--prerelease", "--title", f"Voice {i}", "--notes", "Voice-over only. Not posted."], check=True, stdout=subprocess.DEVNULL)
         print(f"VOICE_OK {tag} {sec:.1f} s")
