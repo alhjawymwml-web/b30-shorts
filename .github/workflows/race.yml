@@ -16,17 +16,33 @@ on:
         required: false
   schedule:
     # 16:07 Baghdad. The later ones are for days when GitHub is late or YouTube refuses. A posted day is never posted again.
+    # The first three are early on purpose: GitHub can be 6 hours late, .github/wait.sh waits for the real time.
+    - cron: "51 5 * * *"
+    - cron: "51 7 * * *"
+    - cron: "51 9 * * *"
     - cron: "7 13 * * *"
     - cron: "37 14 * * *"
     - cron: "37 16 * * *"
 permissions:
   contents: write
-concurrency:
-  group: race
-  cancel-in-progress: false
 jobs:
-  race:
+  wait:
+    if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
+    timeout-minutes: 350
+    outputs:
+      go: ${{ steps.w.outputs.go }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: w
+        run: bash .github/wait.sh 13:07
+  race:
+    needs: wait
+    if: ${{ !cancelled() && (needs.wait.result == 'skipped' || needs.wait.outputs.go == 'yes') }}
+    runs-on: ubuntu-latest
+    concurrency:
+      group: race
+      cancel-in-progress: false
     timeout-minutes: 100
     steps:
       - uses: actions/checkout@v5

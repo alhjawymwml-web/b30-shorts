@@ -15,6 +15,9 @@
 - Done by the owner 26-12, 13:15: Who Wins? description (checked), Instagram and TikTok texts and pictures (his word, not checked). TikTok name still the old one (7-day limit): reminder set for 2027-01-02 19:10. User name on both: after 18:00 today. The two January reminders about a new channel name are switched off.
 - أبو فرحان film for 1-1: pre-release `farhan-f01-2` (25.75 s, -14.2 LUFS, checked). The owner approved film and voice (Fenrir) on 26-12: use this voice in every episode. Accounts are opened with him on 27-12.
 
+**Posting on time (26-12, evening)**
+- GitHub started the timers of 25-12 between 5 and 6 hours late, and on 26-12 the scheduled tasks (16:09, 17:49) had not started the posts either: both posts were started by hand. Now b30.yml and race.yml also have three timers hours before the time; `.github/wait.sh` waits for the real time (13:07 and 14:47 UTC). A day is still never posted twice. First real proof: 27-12.
+
 **Look of the three channels (made 26-12, chosen on 26-12: the owner left the decision to the manager; he puts them in by phone)**
 - Made from the people of the films. `brand/look.js` (الطابق الجاي, أبو فرحان) and `brand/who.js` make `next-floor-`, `farhan-`, `who-` + `avatar.png` (1080) and `banner.png` (2560x1440; phones show only the middle 1546x423); `brand/cut/` = people without background; `brand/sheet.js` = all in one picture.
 - الطابق الجاي: lift red #ff2f45 on steel #232a38, Alawi in the lift button. Who Wins?: purple #5a1fd1, yellow #ffd93b, the angry red ball with a crown. أبو فرحان: yellow #ffc414, red #e3201b, comic dots. Font: Alexandria 800.
