@@ -1,24 +1,36 @@
-{"id": "h01", "title": "حسوني صار مدرب المنتخب! 🎓⚽ #shorts",
+{
+ "id": "h01",
+ "title": "حسوني صار مدرب المنتخب! 🎓⚽ #shorts",
  "voices": {
-  "h": ["Puck", "Read this as a funny young Iraqi man, Baghdadi accent, very proud and over-confident, fast comic timing, big reactions. The last two lines: first sad and small, then hopeful. Leave a clear pause between the lines."],
-  "c": ["Fenrir", "Read this as an over-excited Iraqi football commentator during a crazy match, shouting with energy, Baghdadi accent. Leave a clear pause between the lines."],
-  "p": ["Charon", "Read this as a grumpy old Iraqi office boss, deep slow voice, Baghdadi accent, comic. The last line is an angry shout. Leave a clear pause between the lines."]},
+  "h": [
+   "Puck",
+   "Read this as a funny young Iraqi man, Baghdadi accent, very proud and over-confident, fast comic timing, big reactions. The last two lines: first sad and small, then hopeful. Leave a clear pause between the lines."
+  ],
+  "c": [
+   "Fenrir",
+   "Read this as an over-excited Iraqi football commentator during a crazy match, shouting with energy, Baghdadi accent. Leave a clear pause between the lines."
+  ],
+  "p": [
+   "Charon",
+   "Read this as a grumpy old Iraqi office boss, deep slow voice, Baghdadi accent, comic. The last line is an angry shout. Leave a clear pause between the lines."
+  ]
+ },
  "lines": [
- {"scene": "hook", "who": "c", "say": "خمسة صفر! والمدرب، لابس روب تخرج؟!"},
- {"scene": "proud", "who": "h", "say": "أني خريج، مو أي واحد!"},
- {"scene": "office", "who": "p", "say": "شهادتك هندسة، شجابك على التدريب؟"},
- {"scene": "wait", "who": "h", "say": "أستاذ، سبع سنين أنتظر التعيين. أدرّب حتى سمچ!"},
- {"scene": "nopay", "who": "p", "say": "بس ترى، ماكو راتب."},
- {"scene": "used", "who": "h", "say": "عادي، متعود!"},
- {"scene": "hurt", "who": "c", "say": "لاعبنا انصاب! ويطلب تبديل!"},
- {"scene": "stamp", "who": "h", "say": "تبديل؟ وين الكتاب الرسمي؟ وين الختم؟"},
- {"scene": "six", "who": "c", "say": "يريد أربع نسخ وصورة شخصية! وگول سادس!"},
- {"scene": "plan", "who": "h", "say": "بس! عندي خطة. إحدعش حارس!"},
- {"scene": "wall", "who": "c", "say": "مستحيل! الكرة ما تدخل!"},
- {"scene": "smart", "who": "h", "say": "شفت؟ العلم نور!"},
- {"scene": "who", "who": "c", "say": "بس أستاذ، منو راح يسجل؟"},
- {"scene": "oops", "who": "h", "say": "ها؟ هاي ما حسبتها!"},
- {"scene": "fired", "who": "p", "say": "مطرود!"},
- {"scene": "mom", "who": "h", "say": "يمه، هم ما تعينت."},
- {"scene": "end", "who": "h", "say": "شنو أشتغل باچر؟ وزير، لو دكتور؟"}
+ {"scene": "hook", "who": "c", "say": "خمسة صفر! والمدرب، لابس روب تخرج؟!", "mark": "روب", "after": 0.15, "fx": [["whistle", 0, 0.8], ["thud", 0.15, 0.5], ["pop", "m", 0.8]]},
+ {"scene": "proud", "who": "h", "say": "أني خريج، مو أي واحد!", "after": 0.3, "fx": [["ta", "e-0.1", 0.7]]},
+ {"scene": "office", "who": "p", "say": "شهادتك هندسة، شجابك على التدريب؟", "fx": [["rev", 0, 0.7], ["pop", 0.1, 0.6]]},
+ {"scene": "wait", "who": "h", "say": "أستاذ، سبع سنين أنتظر التعيين. أدرّب حتى سمچ!", "mark": "سمچ", "fx": [["pop", 0.35, 0.6], ["pop", "m", 0.9]]},
+ {"scene": "nopay", "who": "p", "say": "بس ترى، ماكو راتب.", "after": 0.35, "fx": [["flutter", 0.4, 0.7]]},
+ {"scene": "used", "who": "h", "say": "عادي، متعود!", "after": 0.35, "fx": [["pop", 0, 0.7], ["boing", 0.2, 0.4]]},
+ {"scene": "hurt", "who": "c", "say": "لاعبنا انصاب! ويطلب تبديل!", "fx": [["thud", 0, 0.7], ["whistle", 0.1, 0.8]]},
+ {"scene": "stamp", "who": "h", "say": "تبديل؟ وين الكتاب الرسمي؟ وين الختم؟", "mark": "الختم", "after": 0.55, "fx": [["rev", 0, 0.4]]},
+ {"scene": "six", "who": "c", "say": "يريد أربع نسخ وصورة شخصية! وگول سادس!", "mark": "وگول", "after": 0.2, "fx": [["kick", "m", 0.9], ["cheer", "m", 0.7]]},
+ {"scene": "plan", "who": "h", "say": "بس! عندي خطة. إحدعش حارس!", "mark": "إحدعش", "after": 0.2, "fx": [["pop", "m", 0.9]]},
+ {"scene": "wall", "who": "c", "say": "مستحيل! الكرة ما تدخل!", "after": 0.7, "fx": [["boing", 0.27, 0.8], ["boing", 0.86, 0.8], ["boing", 1.45, 0.8], ["boing", 2.04, 0.8]]},
+ {"scene": "smart", "who": "h", "say": "شفت؟ العلم نور!", "mark": "العلم", "after": 0.35, "fx": [["ta", "m", 0.9]]},
+ {"scene": "who", "who": "c", "say": "بس أستاذ، منو راح يسجل؟", "after": 0.9, "fx": [["cricket", 0.2, 0.9]]},
+ {"scene": "oops", "who": "h", "say": "ها؟ هاي ما حسبتها!", "after": 0.35, "fx": [["rev", 0, 0.4]]},
+ {"scene": "fired", "who": "p", "say": "مطرود!", "after": 0.5, "fx": [["thud", 0, 1], ["wah", 0.35, 0.9]]},
+ {"scene": "mom", "who": "h", "say": "يمه، هم ما تعينت.", "after": 0.5, "fx": [["ring", 0, 0.6]]},
+ {"scene": "end", "who": "h", "say": "شنو أشتغل باچر؟ وزير، لو دكتور؟", "after": 1.6, "fx": [["pop", 0.55, 0.8], ["pop", 1.1, 0.8], ["ta", "e+0.3", 0.6]]}
 ]}

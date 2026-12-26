@@ -1,0 +1,102 @@
+"""Voices, sounds, times and mouth of a comedy episode: python3 hero/build.py hero/h01.json OUTDIR [--fake]   (run it from the root of the repository)
+Each person has one Gemini file, made by voices/gemini.py ("voice N h01"). --fake uses a tone in place of the voices."""
+import json, subprocess, sys, wave
+import numpy as np
+
+SR, FPS = 44100, 30
+ep, out = json.load(open(sys.argv[1], encoding="utf-8")), sys.argv[2]
+R = np.random.default_rng(5)
+
+
+def decode(f):
+    return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], check=True, capture_output=True).stdout, dtype=np.float32).copy()
+
+
+def fake(lines):
+    res = []
+    for l in lines:
+        t, ws = 0.1, []
+        for w in l["say"].split():
+            d = (len(w) + 1) / 13; ws.append([w, t, d]); t += d
+        a = np.zeros(int((t + 0.1) * SR))
+        for _, s, d in ws:
+            n = int(d * 0.8 * SR); a[int(s * SR):int(s * SR) + n] = 0.3 * np.sin(np.arange(n) * 2 * np.pi * 140 / SR) * np.hanning(n)
+        res.append((ws, a))
+    return res
+
+
+said = {}
+if "--fake" not in sys.argv:
+    sys.path.insert(0, "flash")
+    from voice import voiceover
+for who in ep["voices"]:
+    ls = [l for l in ep["lines"] if l["who"] == who]
+    said[who] = iter(fake(ls) if "--fake" in sys.argv else voiceover({"id": ep["id"] + who, "s": [{"say": l["say"]} for l in ls]}, decode, SR))
+
+t, S, W, V, g = 0.0, [], [], [], 0
+for l in ep["lines"]:
+    ws, a = next(said[l["who"]]); a = a.astype(float)
+    e = np.convolve(np.abs(a), np.ones(900) / 900, "same"); k = np.where(e > 0.02 * max(1e-6, e.max()) + 0.004)[0]
+    c0, c1 = max(0, k[0] - int(0.05 * SR)), min(len(a), k[-1] + int(0.08 * SR)); a = a[c0:c1]; a *= 0.12 / max(1e-6, np.sqrt(np.mean(a ** 2)))  # no silence at the ends, one loudness for all
+    ws = [[w, max(0.0, s - c0 / SR), d] for w, s, d in ws]; dur = len(a) / SR; gap = l.get("after", 0.1)
+    s = {"name": l["scene"], "who": l["who"], "t": round(t, 3), "len": round(dur + gap, 3), "end": round(dur, 3)}
+    n = 0
+    for w, b, d in ws:
+        b = min(b, dur - 0.1)
+        if l.get("mark") and l["mark"] in w.replace("ّ", "") and "mark" not in s:
+            s["mark"] = round(b, 2)
+        W.append({"w": w.strip("،:.!؟"), "t": round(t + b, 3), "e": round(t + min(dur, b + d), 3), "g": g}); n += 1
+        if w[-1] in "،:.!؟" or n == 4:
+            g += 1; n = 0
+    g += bool(n); S.append(s); V.append((t, a)); t += dur + gap
+N = int(t * SR) + 1
+voice, fx = np.zeros(N), np.zeros(N)
+for b, a in V:
+    i = int(b * SR); a = a[: N - i]; k = 300; a[:k] *= np.linspace(0, 1, k); a[-k:] *= np.linspace(1, 0, k); voice[i:i + len(a)] += a
+h = SR // FPS; rms = np.array([np.sqrt(np.mean(voice[k * h:(k + 1) * h] ** 2)) for k in range(N // h)]); m = np.clip((rms - 0.025) / 0.19, 0, 1) ** 0.75
+json.dump({"total": round(t, 3), "scenes": S, "words": W, "mouth": [round(float(v), 2) for v in m]}, open(f"{out}/t.json", "w"), ensure_ascii=False)
+
+tt = lambda d: np.arange(int(d * SR)) / SR
+low = lambda a, k: np.convolve(a, np.ones(k) / k, "same")
+noise = lambda x: R.standard_normal(len(x))
+def tone(x, f): return np.sin(2 * np.pi * np.cumsum(np.broadcast_to(f, x.shape)) / SR)
+def whistle(): x = tt(0.6); return 0.16 * tone(x, 2350 + 90 * np.sign(np.sin(x * 190))) * np.minimum(1, x * 60) * np.minimum(1, (0.6 - x) * 12)
+def pop(): x = tt(0.12); return 0.5 * tone(x, 420 + 4200 * x) * np.exp(-x * 26)
+def boing(): x = tt(0.5); return 0.4 * tone(x, 190 + 70 * np.sin(x * 60) + 160 * x) * np.exp(-x * 7)
+def thud(): x = tt(0.4); return tone(x, 110 * np.exp(-x * 6) + 40) * np.exp(-x * 12) + low(noise(x), 12) * np.exp(-x * 50)
+def kick(): x = tt(0.18); return 0.8 * tone(x, 150 * np.exp(-x * 12) + 50) * np.exp(-x * 20)
+def cheer(d=1.6): x = tt(d); return (low(noise(x), 14) - low(noise(x), 90)) * 0.9 * np.minimum(1, x * 6) * np.minimum(1, (d - x) * 2) * (1 + 0.3 * np.sin(x * 31))
+def flutter(): x = tt(1.3); return low(noise(x), 25) * 0.5 * (np.sin(x * 140) > 0) * np.sin(np.pi * x / 1.3)
+def ta(): x = tt(1.1); return 0.13 * sum(np.sign(tone(x, f)) * 0.4 + tone(x, f) for f in (523, 659, 784)) * np.exp(-x * 3) * np.minimum(1, x * 80)
+def wah():
+    a = np.zeros(int(1.7 * SR))
+    for k, f in enumerate((311, 294, 277, 247)):
+        d = 0.3 if k < 3 else 0.75; x = tt(d); f0 = f * (1 + 0.012 * np.sin(x * (36 if k == 3 else 0))); y = sum(tone(x, f0 * q) / q for q in (1, 2, 3, 4, 5)); y = low(y, 14) * 0.17 * np.minimum(1, x * 40) * np.minimum(1, (d - x) * 12); i = int(k * 0.31 * SR); a[i:i + len(y)] += y
+    return a
+def cricket(): x = tt(1.6); return 0.09 * tone(x, 4300) * (np.sin(x * 190) > 0) * ((x * 1.9) % 1 < 0.35)
+def ring(): x = tt(0.5); return 0.12 * (tone(x, 880) + tone(x, 1109)) * (np.sin(x * 130) > 0) * np.minimum(1, (0.5 - x) * 9)
+def rev(): x = tt(0.45); return low(noise(x), 6) * 0.7 * (x / 0.45) ** 2
+
+
+def put(at, a, v=1.0):
+    i = max(0, int(at * SR)); a = a[: max(0, N - i)]; fx[i:i + len(a)] += a * v
+
+
+kinds = dict(whistle=whistle, pop=pop, boing=boing, thud=thud, kick=kick, cheer=cheer, flutter=flutter, ta=ta, wah=wah, cricket=cricket, ring=ring, rev=rev)
+field = {"hook", "hurt", "stamp", "six", "wall"}
+for l, s in zip(ep["lines"], S):
+    n = int(s["len"] * SR); i = int(s["t"] * SR); x = tt(s["len"])
+    if s["name"] in field:
+        put(s["t"], cheer(s["len"]), 0.30)
+    if s["name"] != "mom" and s["name"] not in ("who", "oops"):  # a light walking bass, 120 beats in a minute
+        q = (s["t"] + x) % 0.5; b = ((s["t"] + x) // 0.5).astype(int) % 8; f = np.array([98, 147, 98, 165, 110, 165, 123, 147])[b]
+        put(s["t"], 0.13 * np.sin(2 * np.pi * f * q) * np.exp(-q * 7) + 0.03 * noise(x) * np.exp(-((q + 0.25) % 0.5) * 60))
+    if s["name"] == "mom":
+        put(s["t"], 0.05 * sum(np.sin(2 * np.pi * f * x) for f in (220, 261.6, 329.6)) * np.minimum(1, x * 3) * np.minimum(1, (s["len"] - x) * 3))
+    for k, w, v in l.get("fx", []):
+        put(s["t"] + (s.get("mark", 0) if w == "m" else s["end"] + float(w[1:]) if isinstance(w, str) else w), kinds[k](), v)
+env = low(np.abs(voice), 5000); mixd = voice * 1.6 + fx * (1 - 0.4 * np.clip(env / 0.05, 0, 1)); mixd = np.tanh(mixd * 1.1); mixd *= 0.95 / np.abs(mixd).max()
+with wave.open(f"{out}/raw.wav", "wb") as f:
+    f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((mixd * 32767).astype("<i2").tobytes())
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{out}/raw.wav", "-af", "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=140:makeup=2,loudnorm=I=-14.5:TP=-1.5:LRA=9,aresample=44100,alimiter=limit=0.75:level=false", "-ar", "44100", "-ac", "2", f"{out}/audio.wav"], check=True)
+print(f"BUILD_OK {t:.1f} s")

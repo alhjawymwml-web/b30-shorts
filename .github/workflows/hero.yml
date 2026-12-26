@@ -1,0 +1,27 @@
+# Comedy pilot: sound, pictures and film as a pre-release hero-h01-N. No keys, posts nothing.
+name: hero
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [.github/workflows/hero.yml]  # a change of this file starts it. Version 1
+permissions:
+  contents: write
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
+          python3 -m venv .venv; .venv/bin/pip install -q numpy edge-tts fonttools==4.69.1; mkdir -p s /tmp/flash
+          python3 -c "import json,hashlib;e=json.load(open('hero/h01.json'));[print(e['id']+w,'voice-'+e['id']+w+'-'+hashlib.sha256(('gemini-3.8-flash-tts'+v+h+'\n\n'.join(l['say'] for l in e['lines'] if l['who']==w)).encode()).hexdigest()[:8]) for w,(v,h) in e['voices'].items()]" | while read I T; do gh release download $T -p "voice-$I.wav" -D /tmp/flash && echo "GEMINI_VOICE $T" || true; done
+          .venv/bin/python hero/spare.py hero/h01.json
+          .venv/bin/python hero/build.py hero/h01.json s
+          cd s; curl -sSfL --retry 5 "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o var.ttf; ../.venv/bin/python -m fontTools.varLib.instancer var.ttf wght=800 -o bold.ttf > /dev/null 2>&1
+          npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1
+          node ../hero/film.js ../hero/h01.json t.json audio.wav film.mp4 bold.ttf
+          gh release create "hero-h01-${{ github.run_number }}" film.mp4 t.json audio.wav --prerelease --title "Comedy pilot" --notes "Test. Not posted."
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NODE_PATH: ${{ github.workspace }}/s/node_modules
