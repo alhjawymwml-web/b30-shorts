@@ -32,6 +32,7 @@
 - Next floors: 9 "ممنوع تگول شبعت" (grandmother; ends when the boy asks her "بيبي، انتِ أكلتي؟"); "باچر" becomes a box; a shadow that tells the truth; who says "هسه أجي" grows roots; who says "عادي" but is sad becomes transparent.
 
 ## Channel 3: أبو فرحان
+- Plan (26-12, private page of the owner). Every episode a new job, the same line "أني مو عصبي", 20-30 s, end loops. Evidence: عراق AI "أبو سرحان" (same character, new trouble each time) middle 68K; daily joke channels 3-4K. Days: 1-1 وزير الكهرباء, 3-1 صراف الدولار, 5-1 أبو المولدة, 7-1 الأستاذ, 9-1 مدرب المنتخب, 11-1 أبو العريس, 13-1 المعلق, 16-1 الدكتور, 18-1 حكم الفار, Ramadan (~8-2) قبل الفطور. 14:17 Baghdad. Iraq in the Asian Cup: 10-1 Tajikistan, 14-1 Australia, 19-1 Singapore (from search summaries, check again). Rule after 5 episodes, all three platforms at 48 h: middle over 10K = more often, 2-10K = better hook, after 10 under 2K = change it.
 - Pilot "وزير الكهرباء" (25 s) was sent to the owner on 2026-12-26; no answer yet. Nothing is posted and no account is opened before his yes. Then he opens by phone: new e-mail, YouTube, Instagram (creator account), TikTok, handle `abufarhan.iq` (else `abufarhan.tv`), two-step verification.
 - Free way to post: a second Buffer account with the new e-mail (3 channels free); check Buffer's terms first.
 
