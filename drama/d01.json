@@ -9,6 +9,7 @@
  "source": "https://history.com/articles/native-american-foods-crops , https://en.wikipedia.org/wiki/Domesticated_plants_of_Mesoamerica , https://pmc.ncbi.nlm.nih.gov/articles/PMC5420584",
  "tempo": 1.2,
  "gold": ["NO", "MY", "WATER", "NEUTRAL", "TOAST", "BEST", "COFFEE", "PLEASE", "NOOO"],
+ "twang": {"tomato": ["E3", "B3"], "chili": ["G3", "D4"], "choc": ["A3", "E4"], "corn": ["B3", "Gb4"], "mybeans": ["C4", "G4"]},
  "voices": {
   "it": ["Fenrir", "Voice acting for a funny cartoon with talking country balls. You are ITALY: a very proud, loud Italian chef with a strong Italian accent. Big, comic, dramatic emotions. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:"],
   "mx": ["Algenib", "Voice acting for a funny cartoon with talking country balls. You are MEXICO: a calm, cool man with a low voice and a Mexican accent. Dry humour, slow, never loud, like the quiet hero of a western film. Read only the lines below, each one like a separate take, with a clear pause of one second between the lines.\n\nLines:"],
