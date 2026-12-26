@@ -11,7 +11,8 @@ import json, os, subprocess, sys, time, urllib.error, urllib.request
 API = "https://api.buffer.com"
 REPO = os.environ.get("GITHUB_REPOSITORY", "alhjawymwml-web/b30-shorts")
 SERVICES = ["youtube", "tiktok", "instagram"]
-STATE, QUEUE = "b30/state.json", "queue.json"
+# Another channel uses the same program: STATE and QUEUE say where its files are, "services" in its state says where it posts.
+STATE, QUEUE = os.environ.get("STATE") or "b30/state.json", os.environ.get("QUEUE") or "queue.json"
 WAIT_HOURS = 16      # at most one video in this time
 GIVE_UP_HOURS = 20   # after this, a platform that keeps failing is left out and the next video may go
 POLL_SECONDS, POLL_TIMES = 20, 30
@@ -90,6 +91,9 @@ def channels(youtube_id):
 def video(tag):
     r = http(f"https://api.github.com/repos/{REPO}/releases/tags/{tag}", headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"]} if os.environ.get("GH_TOKEN") else {})
     mp4 = [a["browser_download_url"] for a in r["assets"] if a["name"].endswith(".mp4")]
+    own = load(QUEUE).get("texts", {}).get(tag)  # title and description can also stand in the queue file
+    if own and mp4:
+        return {"title": own["title"][:100], "body": own["body"], "url": mp4[0], "category": own.get("category")}
     if not mp4 or not r["name"]:
         raise Stop(f"The release {tag} has no video or no title")
     return {"title": r["name"].strip()[:100], "body": (r["body"] or "").strip(), "url": mp4[0]}
@@ -97,10 +101,12 @@ def video(tag):
 
 def content(service, v):
     if service == "youtube":
-        return v["body"], {"youtube": {"title": v["title"], "categoryId": "27", "privacy": "public", "madeForKids": False}}
+        return v["body"], {"youtube": {"title": v["title"], "categoryId": v.get("category") or "27", "privacy": "public", "madeForKids": False}}
     text = (v["title"].replace("#shorts", "").strip() + "\n\n" + v["body"]).strip()
     # The voice is a realistic AI voice, so Instagram and TikTok get their own AI label. The line in the text is then not needed.
     text = "\n".join(l for l in text.split("\n") if l.strip() != AI_LINE)
+    if service == "facebook":
+        return text, {"facebook": {"type": "reel"}}
     return text, {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}} if service == "instagram" else {"tiktok": {"isAiGenerated": True}}
 
 
@@ -186,6 +192,10 @@ def daily(now=time.time):
         st.setdefault("missed", []).append({"tag": cur["tag"], "services": left})
         finish(st, q, cur["tag"], cur["since"])
         cur = None
+    first = (q["queue"] or [""])[0]
+    if not cur and q.get("dates", {}).get(first, "") > time.strftime("%Y-%m-%d", time.gmtime(now() + 3 * 3600)):
+        print(f"NOT_TODAY: {first} is planned for {q['dates'][first]}")
+        return
     if not cur:
         if now() - q.get("last", 0) < WAIT_HOURS * 3600:
             print("ALREADY_POSTED: a video was posted less than 16 hours ago")
@@ -263,6 +273,7 @@ def finish(st, q, tag, when):
 
 if __name__ == "__main__":
     try:
+        SERVICES[:] = load(STATE).get("services", SERVICES)
         {"test": test, "daily": daily}[sys.argv[1]]()
     except (Stop, Unknown) as e:
         print("::error::" + str(e))

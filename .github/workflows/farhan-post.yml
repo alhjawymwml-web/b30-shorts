@@ -1,0 +1,49 @@
+# Channel أبو فرحان: posts the first video of farhan/queue.json on its day, with its own Buffer account. Notes: HANDOFF-publish.md
+name: farhan-post
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = check the key and the channels, posts nothing. daily = post today's video if one is planned"
+        type: choice
+        options: [test, daily]
+        default: test
+  schedule:
+    # 14:17 Baghdad. The first ones are early on purpose, .github/wait.sh waits for the real time.
+    - cron: "3 6 * * *"
+    - cron: "3 8 * * *"
+    - cron: "17 11 * * *"
+    - cron: "47 13 * * *"
+    - cron: "47 16 * * *"
+permissions:
+  contents: write
+jobs:
+  wait:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    outputs:
+      go: ${{ steps.w.outputs.go }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: w
+        run: bash .github/wait.sh 11:17
+  post:
+    needs: wait
+    if: ${{ !cancelled() && (needs.wait.result == 'skipped' || needs.wait.outputs.go == 'yes') }}
+    runs-on: ubuntu-latest
+    concurrency:
+      group: farhan-post
+      cancel-in-progress: false
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: python3 b30/post.py "$MODE"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY_FARHAN }}
+          STATE: farhan/state.json
+          QUEUE: farhan/queue.json
+          MODE: ${{ inputs.mode || (github.event_name == 'schedule' && 'daily' || 'test') }}
