@@ -1,4 +1,4 @@
-{"id": "f01", "fps": 24, "music": false, "title": "فرحان وزير الكهرباء 😂⚡ #shorts",
+{"id": "f01", "fps": 24, "music": false, "title": "أبو فرحان وزير الكهرباء 😂⚡ #shorts",
  "voices": {"f": ["Algenib", ""], "j": ["Puck", ""]},
  "lines": [
  {"scene": "ask", "who": "j", "say": "معالي الوزير، ليش ماكو كهرباء؟", "after": 0.35, "fx": [["flash", 0, 0.7], ["flash", 0.7, 0.5]]},
