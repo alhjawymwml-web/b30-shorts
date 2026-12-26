@@ -30,6 +30,11 @@
 - Yes, in two steps. First the 5 short episodes (1-1 to 9-1). Then one long test of 3 to 4 minutes, about 12-1: «أبو فرحان تدرّب 10 سنين حتى ما يعصّب» (each year a harder trial of his patience: queue, generator, traffic, neighbour's drill, in-laws; he comes back calm as a monk, and one small thing ends it).
 - Render time: 25 s took about 33 minutes on 20 free machines, so 4 minutes is about 5 to 6 hours: possible over night, not daily.
 
+**First numbers of the new formats (26-12, 19:09)**
+- Mexico drama: YouTube 755 views, 14 likes at 2.9 h (12-country race: 965, 6 likes at 26.5 h).
+- Floor 8: Instagram 1,281 views, 975 people, 12 likes, average watch 28.75 s at 1.2 h (dinar: 78 views, 9.6 s at 25 h). YouTube 188 at 1.3 h (dinar 1,113 at 25 h). TikTok not counted yet by Buffer.
+- Too early to judge: look again at 48 h.
+
 **Accounts of أبو فرحان (opened by the owner on 26-12)**
 - YouTube `@abufarhan.t` = UCRTXszgSpxwFbynIBkyuRCA (picture and cover are in, description empty), Instagram `abufarhan.iq`, a Facebook page. No TikTok yet.
 - Posting: a separate free Buffer account with the new e-mail for these three. Buffer's terms (buffer.com/legal, read 26-12) have no rule against a second account; extra accounts are only forbidden to collect referral links, credit or trials, so take no trial. Its key goes only into the GitHub secret `BUFFER_API_KEY_FARHAN`. Then make b30/post.py work for a second state, queue and key, add Facebook, and test with drafts.
