@@ -90,6 +90,12 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Not for us: the character itself (many accounts already use it) and real clubs' crests, players or match pictures. Lifelike AI video needs paid tools.
 - Plan: an own drawn series, a poor neighbourhood team against giants, the viewers choose the next step in the comments. One pilot of about 40 s for the owner first, then 3 parts as a test. For Who Wins?: a penalty shoot-out of country balls as a test (flag rule applies).
 
+## Channel 3: a comic character with his own channel (owner's idea, 2026-12-26)
+- The owner opens a separate YouTube channel, Instagram and TikTok for ONE funny popular character who takes part in all kinds of stories: football, politics, jobs. This takes the place of the football series on channel 1.
+- First proposal sent: "أبو الحلول", big moustache, vest and pyjamas, red slippers in every role, always sure: "لا تخاف، عندي الحل!", and his solution makes it worse. Drawing: `node hero/look.js bold.ttf out.png`. The owner has not chosen the name or the look yet.
+- Proposed lines for politics: laugh at situations and an invented minister; no real persons, parties, religions or sects.
+- Posting: the free Buffer plan is full (3 channels). Zernio's free plan has 2 accounts, one is used by Who Wins?. So the way for the new accounts is open.
+
 ## Name of channel 1 (open until about 2027-01-08)
 - The owner would like a popular, spoken name instead of "الطابق الجاي". YouTube does not let the owner change the name again for 14 days (told on 2026-12-25).
 - Proposed: "صدگ لو چذب؟" (true or lie?). The owner has not chosen yet. Weak point: about 7 of 10 views come from outside Iraq, and گ and چ are hard to search there. Names with "سالفة" are mostly taken.
