@@ -1,6 +1,45 @@
 # Publishing log and automatic posting (newest notes; where other notes differ, this file is right)
 
-## Who Wins? (@whowin121), a second channel: daily knockout race (changed on 2026-12-25)
+# START HERE: state on 2026-12-26 (this part replaces older parts below where they differ)
+
+## What we know now (research of 2026-12-26, own numbers + public YouTube data; read `radar/report.md` for the newest)
+- Shorts of the last 14 days in 73 watched channels (middle / share over 100K / share over 1M): ball dramas 505K / 70% / 36%; who has more 84K / 44% / 8%; Arabic stories with one strange rule 43K / 35% / 13%; marble races 31K / 20% / 2%; curiosity 29K / 34% / 3%; Iraqi comedy 27K / 21% / 4%; Iraqi stories 8K / 7% / 0%. Ours at that time: 0.9K to 2K a video.
+- New channels grow with ball dramas too: Madeography (opened 2026-12-05) had 31.45M views after 19 videos, Simply Countryballs 1.94M in 8 days, HanniBall 2.10M with its first drama. The form matters more than the topic: the first words insult somebody, one absurd object, the quiet one turns strong at 40 to 50% of the time, 20 to 36 s, title "They said X … Big mistake 💀".
+- Arabic: a building or town where one thing is forbidden or strange, family, an own 3D figure, dialect, a complete end. First videos of سوالف إيمان 3.99M, of حكايات المدينة 2 to 3M.
+- Decision: Who Wins? changes from races to its own drama series "take it back". Channel 1 changes from facts to its own building "الطابق الجاي" where every floor has one strange rule. Races, duels and facts fill the days in between until the new things are ready every day.
+
+## Who Wins?: ball dramas (`drama/`)
+- Idea of the series: a country is told "you gave us nothing", takes back what it gave the world (Mexico: tomato, chocolate, vanilla, corn; Ethiopia: coffee), everybody begs. No war, politics, religion, no Israel. The flag rule holds here too.
+- `drama/dNN.json` = lines, voices, sounds, music moods, look at `d02.json`. `drama/dNN.js` = one drawing function per scene. `drama/play.js` = the stage (map plate, balls with moods, hats, hands, goat, captions). `drama/build.py EP.json OUT [--fake]` = sound and word times (`--fake`: tone voices, to draw before the voices exist). `drama/make.sh dNN OUT` = everything, about 1 minute on 4 cores.
+- Things to know: draw only on the main canvas (`still()` stops a memory leak); captions stand at y 1425, so keep the action above 1290; nothing may cover the eyes; `STILLS="scene:part,…"` draws single pictures.
+- Voices: `run.txt` on main `voice N dNN` (N only counts up). 10 free files a day for each speech model, new at 11:00 Baghdad. One file = one role. A changed word makes the whole role again. For English the direction is one short sentence; long ones are read aloud.
+- Posting: an entry in `race/themes.json` with `"engine": "drama", "drama": "dNN", "date": …`; `race.yml` with `mode=test` and `day` makes the film of that day and keeps it in `race-DATE`; the daily job posts exactly that film if theme and date fit and the check passes. A drama is never repeated.
+- First viewer: `radar/viewer.py film.mp4 drama` (two free Gemini models look at the film as strangers), started by a line `viewer TAG FILE drama` in `radar/watch.txt` on the work branch. Film 1 (Mexico): 9 and 9 of 10, funny 7 and 7.
+- Days: 26-12 d01 Mexico, 27-12 d02 Ethiopia. Next ideas: India takes back zero, China takes back tea (hint at the end of d02), Peru potato, Indonesia spices, Turkey tulips, Japan emojis, Iraq (plain ball) writing and the hour of 60 minutes.
+- Also there: `race/duel.js` "who has more people?" (engine `duel`, World Bank numbers of 2025), `race/ring.js` "The hole".
+
+## Channel 1: the building (`floor/`)
+- One boy, Allawi, sells bread in a building where every floor has one strange rule. Every film: rule in the first sentence, people, a turn that is about family, a complete end, then two short questions and the next floor. 3D (Blender), Iraqi dialect, 70 to 85 s; longer later if people stay.
+- `floor/eNN.json` (words, voices, sounds, title, notes), `floor/eNN.py` (scenes), `kit.py`, `rooms.py`, `people.py`, `plates.js`, `cap.js`, `build.py`. `floor/run.txt` on the work branch starts `.github/workflows/floor.yml`: `sound e01 N` (2 minutes: times and stills), `film e01 N` (20 free machines, about 30 minutes, pre-release `floor-e01-RUN`, then the first viewer), `caps e01 N RUN` (new sound and captions on old pictures).
+- A finished film goes into `queue.json` with its release tag; title and description come from the release.
+- Next floors: 9 "ممنوع تگول شبعت" (grandmother; ends when the boy asks her "بيبي، انتِ أكلتي؟"); "باچر" becomes a box; a shadow that tells the truth; who says "هسه أجي" grows roots; who says "عادي" but is sad becomes transparent.
+
+## Channel 3: أبو فرحان
+- Pilot "وزير الكهرباء" (25 s) was sent to the owner on 2026-12-26; no answer yet. Nothing is posted and no account is opened before his yes. Then he opens by phone: new e-mail, YouTube, Instagram (creator account), TikTok, handle `abufarhan.iq` (else `abufarhan.tv`), two-step verification.
+- Free way to post: a second Buffer account with the new e-mail (3 channels free); check Buffer's terms first.
+
+## Money, facts so far
+- YouTube, from 2027-02-01: ads need 1,000 subscribers and 8,000 hours in 365 days or 20M Shorts views in 90 days (until then 4,000 or 10M); 500 subscribers and 3,000 hours or 3M Shorts views in 90 days open fan funding, where that is offered. Iraq was on YouTube's normal country list, not found in the 500-subscriber list: to be confirmed on support.google.com (blocked in this container).
+- Shorts pay little: guides name about $0.33 for 1,000 views in the USA (2025) and $0.02 to $0.07 in Saudi Arabia. So the larger levers are: a world audience (Who Wins?), long videos made of the stories, Facebook pages (Iraq is named in lists, by invitation), Iraqi sponsors.
+- "Inauthentic content" (mass-made, repeated) gets no money: every film needs its own story.
+
+## Tools that watch and help
+- `radar/` = free daily picture of our videos and 87 others by public feeds (`radar.yml`, once a day); groups in `radar/channels.txt`.
+- Session tasks (not GitHub) start the posting: race 16:09, channel 1 17:49, comments 20:52, numbers, a weekly review on Thursdays 20:41. If the Claude session ends, somebody must press Run workflow.
+
+# Older notes
+
+## Who Wins? (@whowin121): the knockout race and how posting works (races are now only for days without a drama)
 This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `render.yml`, Buffer or Zapier.
 - **The owner rejected** the first version (animals and other small things, league with points). Do not bring back the league or such topics. He wants a strong race.
 - **Why countries**: on 2026-12-25 vidIQ showed that Shorts with country flags and knockouts do best in this niche (410K views on a channel with 365 subscribers, 1.3M on one with 21K).
@@ -19,15 +58,10 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - `race-test-4` (food) is public: https://www.youtube.com/watch?v=-6EbOKlxrqE. Do not post it again. The release `race-2026-12-27` still has the rejected animals video; `daily.py` replaces it on that day because the topic is different.
 - Zernio's free plan covers 2 accounts with unlimited posts (web search, 2026-12-24). The key is only in the GitHub secret `ZERNIO_API_KEY`.
 
-### Next for Who Wins?
-1. 2026-12-25 after 16:07 Baghdad: check that the first race is public and that `race/posted.json` has it. This is the first real post by `daily.py` and the first start by the timer.
-2. 2026-12-26: the 3D race goes out by itself. Check it. The Arab countries race moved to 2026-12-27.
-3. 2027-01-01: check the new year race. After about 10 races compare the retention and make more of what works. The 16 topics end about 2027-01-11; after that they come back as "Round 2" on a new track.
-
 ### 3D race (approved by the owner on 2026-12-25)
 - `race/lab3d/` draws the same race in 3D (Three.js in headless Chrome, no graphics card). `make3d.js` takes `race/engine.js` as it is and swaps only the drawing. If `engine.js` changes, it may stop with "engine.js changed".
 - `camera.js` keeps every ball that is still in the race inside the picture and below the texts (the owner asked for this). `make3d.js` stops if one ball leaves the picture.
-- A topic in `race/themes.json` with `"engine": "3d"` is made in 3D by the normal daily system, with the same checks. The first one is `world3d` on 2026-12-26, one day after the 2D race with the same 12 countries, so the two can be compared (views, retention after 48 hours). Then decide 2D or 3D for the rest.
+- A topic in `race/themes.json` with `"engine": "3d"` is made in 3D by the normal daily system, with the same checks. `world3d` has the same 12 countries as the race of 2026-12-25, so the two can be compared (views after 48 hours). It waits for a day without a drama.
 - By hand: `bash race/lab3d/run3d.sh TOPIC SEED FOLDER`. Drawing takes about 5 minutes in the Claude container and 21 minutes on GitHub Actions.
 
 ## b30 daily posting without Zapier (ON since 2026-12-25)
