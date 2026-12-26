@@ -2,7 +2,7 @@
 Everything is made here with code: no outside models or pictures. A person looks to -Y. All sizes are in metres."""
 import bpy, bmesh, math, random
 import numpy as np
-from mathutils import Vector, Euler
+from mathutils import Vector, Euler, Matrix
 
 PI = math.pi
 clamp = lambda v, a=0.0, b=1.0: max(a, min(b, v))
@@ -105,6 +105,10 @@ def show(*names):  # only these rooms are drawn
         if g.room: g.hide(g.room not in names)
 
 
+def W(o):  # where a thing is in the world, right now
+    m = o.matrix_basis.copy()
+    while o.parent: o = o.parent; m = o.matrix_basis @ m
+    return m
 def ik(a, b, l1, l2, way):  # the elbow or knee between a and b, and the end that the arm can reach
     a, b, way = Vector(a), Vector(b), Vector(way); d = b - a; L = clamp(d.length, 0.02, (l1 + l2) * 0.999); d.normalize(); c = (l1 * l1 - l2 * l2 + L * L) / (2 * L); n = way - d * way.dot(d)
     n = n.normalized() if n.length > 1e-4 else Vector((0, 0, -1)); return a + d * c + n * math.sqrt(max(0, l1 * l1 - c * c)), a + d * L
@@ -136,7 +140,8 @@ FEEL = {  # lids open (0-1.3), tilt of the lids, brows (height, inner end, outer
     "calm": (0.80, 0.00, (0.00, 0.00, 0.00), (0.26, 0.0, 0.0, 0.05)), "smile": (0.78, -0.05, (0.03, 0.01, 0.00), (0.34, 0.0, 0.0, 0.13)), "happy": (0.88, -0.05, (0.07, 0.02, 0.00), (0.34, 0.02, 0.24, 0.12)),
     "laugh": (0.24, -0.10, (0.08, 0.02, 0.00), (0.38, 0.03, 0.34, 0.14)), "wow": (1.30, 0.00, (0.13, 0.02, 0.00), (0.17, 0.16, 0.20, 0.00)), "think": (0.72, 0.00, (0.05, 0.00, 0.05), (0.20, 0.0, 0.0, -0.02)),
     "sad": (0.62, 0.22, (0.03, 0.08, -0.05), (0.24, 0.0, 0.0, -0.10)), "cry": (0.40, 0.26, (0.04, 0.11, -0.06), (0.24, 0.02, 0.10, -0.12)), "hurt": (0.95, 0.20, (0.08, 0.10, -0.04), (0.20, 0.0, 0.0, -0.08)),
-    "angry": (0.62, -0.24, (-0.05, -0.08, 0.05), (0.24, 0.0, 0.0, -0.07)), "bored": (0.46, 0.02, (-0.01, 0.00, 0.00), (0.24, 0.0, 0.0, -0.02)), "shout": (1.15, 0.05, (0.10, 0.03, 0.00), (0.30, 0.10, 0.36, 0.03)), "tender": (0.66, 0.10, (0.04, 0.05, -0.02), (0.28, 0.0, 0.0, 0.08)),
+    "angry": (0.62, -0.24, (-0.05, -0.08, 0.05), (0.24, 0.0, 0.0, -0.07)), "bored": (0.46, 0.02, (-0.01, 0.00, 0.00), (0.24, 0.0, 0.0, -0.02)), "shout": (1.15, 0.05, (0.10, 0.03, 0.00), (0.30, 0.10, 0.36, 0.03)), "tender": (0.66, 0.12, (0.05, 0.08, -0.04), (0.28, 0.0, 0.0, 0.09)),
+    "love": (0.30, 0.16, (0.10, 0.17, -0.10), (0.30, 0.0, 0.0, 0.13)), "teary": (0.70, 0.18, (0.06, 0.12, -0.06), (0.32, 0.015, 0.16, 0.10)),
 }
 
 
@@ -221,6 +226,8 @@ class Person:
             if walk is not None: p = walk + (PI if q == 1 else 0); f = (x, math.sin(p) * step, max(0, math.cos(p)) * step * 0.55)
             k, b = ik(hip, (f[0], f[1], f[2] + 0.07), s.leg * 0.49, s.leg * 0.49, (0, -1, 0)); bend(s.legs[i], (hip, k, b) if not s.dress else ((b.x, b.y, b.z + 0.10), b)); s.feet[i].location = (b.x, b.y, b.z - 0.07); s.feet[i].rotation_euler = ((-0.5 * max(0, math.cos(walk + (PI if q == 1 else 0))) if walk is not None else 0), 0, q * 0.12)
     def at(s, x, y, face=0.0, z=0.0): s.root.location = (x, y, z); s.root.rotation_euler = (0, 0, face); return s
+    def reach(s, pt, lean=(0, 0, 0), bob=0.0): return tuple((W(s.root) @ Matrix.Translation((0, 0, s.leg + bob)) @ Euler(lean).to_matrix().to_4x4()).inverted() @ Vector(pt))  # a place in the world -> left / right of pose()
+    def on(s, x=0, y=0, z=0): return W(s.h) @ Vector((x * s.R, y * s.R, z * s.R))  # a place on the head in the world, in head sizes
     def all(s): return [s.root] + list(s.root.children_recursive)
     def hide(s, v=True):
         for o in s.all(): o.hide_render = v
@@ -257,7 +264,7 @@ class Person:
             mesh([(1.10 * R * math.cos(2 * PI * i / n) * math.cos(PI / 2 * j / (k - 1)), 1.10 * R * math.sin(2 * PI * i / n) * math.cos(PI / 2 * j / (k - 1)), 0.92 * R * math.sin(PI / 2 * j / (k - 1))) for j in range(k) for i in range(n)], rings(n, k), h, s.h, (0, 0, z))
             for x in (-0.34, 0, 0.34): tube([(x * R, 1.12 * R * math.cos(t) * (1 - 0.18 * abs(x)), z + 0.94 * R * math.sin(t) * (1 - 0.16 * abs(x))) for t in [PI * v / 10 for v in range(11)]], [0.05 * R] * 11, h, s.h, 4)
         elif st == "sidara":  # the folded hat of old gentlemen in Baghdad
-            s.cap(lambda a: 0.50 if abs(a) < 1.15 else mix(0.50, -0.10, ez((abs(a) - 1.15) / 0.25)) if abs(a) < 1.8 else mix(-0.10, -0.55, ez((abs(a) - 1.8) / 0.4)), 0.055 * R, m, 0.08); n, k = 64, 18; vs = []; b = mat("#1b1a1d", 0.92, 0.15, bump=0.3, scale=220); z0 = 0.44 * s.Rz; f = s.ring(0.44)
+            s.cap(lambda a: 0.84 if abs(a) < 1.15 else mix(0.84, -0.10, ez((abs(a) - 1.15) / 0.25)) if abs(a) < 1.8 else mix(-0.10, -0.55, ez((abs(a) - 1.8) / 0.4)), 0.055 * R, m, 0.08); n, k = 64, 18; vs = []; b = mat("#1b1a1d", 0.92, 0.15, bump=0.3, scale=220); z0 = 0.67 * s.Rz; f = s.ring(0.60)
             for j in range(k):
                 u = j / (k - 1); hx, hy = (s.Rx * f + 0.10 * R) * math.sqrt(max(0.0, 1 - (0.97 * u) ** 2.2)), (s.Ry * f + 0.12 * R) * mix(1, 1.12, u)
                 for i in range(n): t = 2 * PI * i / n; vs.append((hx * math.cos(t), hy * math.sin(t), z0 + 0.66 * R * u + 0.12 * R * u * math.sin(t) ** 2))

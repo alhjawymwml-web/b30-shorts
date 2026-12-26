@@ -92,9 +92,9 @@ def bakery():  # the samoon oven of the family on the ground floor
     lamp("AREA", (-1.6, -2.6, 2.9), 90, "#ffdca8", 1.2, (0, 0, 0.9)); lamp("AREA", (2.2, -2.0, 2.4), 36, "#ffb36b", 1.2, (0, 0, 0.9)); NOW[0] = None
 
 
-def bag(png=None, par=None, loc=(0, 0, 0), n=16):  # a cloth bag full of samoon
+def bag(png=None, par=None, loc=(0, 0, 0), n=16):  # a cloth bag full of samoon. Gives the bag and its breads
     e = empty(par, loc); m = mat("#f3ead6", 0.95, bump=0.35, scale=70); pro = [(0.02, 0.0), (0.14, 0.01), (0.18, 0.06), (0.185, 0.18), (0.165, 0.30), (0.155, 0.36), (0.175, 0.40)]; lathe(pro, m, e, sy=0.80, cap=False).modifiers.new("s", "SOLIDIFY").thickness = 0.008; rnd = random.Random(5); r = lambda z: float(np.interp(z, [b for _, b in pro], [a for a, _ in pro]))
     if png: sheet(lambda u, v: ((u - 0.5) * 0.235, -0.80 * math.sqrt(max(0, r(0.105 + v * 0.155) ** 2 - ((u - 0.5) * 0.235) ** 2)) - 0.0065, 0.105 + v * 0.155), 13, 7, picture(png), e)
-    e["n"] = n
-    for k in range(n): a = k * 2.4; q = 0.035 + 0.085 * ((k % 8) / 8); bread(e, (q * math.cos(a), q * 0.8 * math.sin(a), 0.33 + 0.035 * (k // 6) + 0.02 * rnd.random()), (rnd.uniform(-0.6, 0.6), rnd.uniform(0.5, 1.4) * (1 if math.cos(a) > 0 else -1), a), 1.0)
-    return e
+    e_, top = [], 0.33
+    for k in range(n): a = k * 2.4; q = 0.02 + 0.07 * ((k % 8) / 8); e_.append(bread(e, (q * math.cos(a), q * 0.7 * math.sin(a), top + 0.035 * (k // 6) + 0.02 * rnd.random()), (rnd.uniform(-0.5, 0.5), -PI / 2 + rnd.uniform(-0.45, 0.45), rnd.uniform(-1.2, 1.2)), 0.95))
+    return e, e_

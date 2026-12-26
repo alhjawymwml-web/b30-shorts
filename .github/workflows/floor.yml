@@ -1,0 +1,74 @@
+# A film of the floor series: sound and times, pictures on 20 free machines, then the film as a pre-release floor-ID-N. No secrets, posts nothing.
+# A change of floor/run.txt starts it: "sound e01 1" = only the sound, "film e01 2" = everything (the last number only makes the change)
+name: floor
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [floor/run.txt]
+permissions:
+  contents: read
+jobs:
+  sound:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      mode: ${{ steps.a.outputs.mode }}
+      id: ${{ steps.a.outputs.id }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: a
+        run: read M I N < floor/run.txt; case "$I" in *[!a-z0-9]*) exit 1;; esac; echo "mode=$M" >> $GITHUB_OUTPUT; echo "id=$I" >> $GITHUB_OUTPUT; echo "E=$I" >> $GITHUB_ENV; echo "M=$M" >> $GITHUB_ENV
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
+          python3 -m venv .venv; .venv/bin/pip install -q numpy; mkdir -p s /tmp/flash
+          python3 -c "import json,hashlib;e=json.load(open('floor/$E.json'));[print(e['id']+w,'voice-'+e['id']+w+'-'+hashlib.sha256(('gemini-3.8-flash-tts'+v+h+'\n\n'.join(l['say'] for l in e['lines'] if l['who']==w)).encode()).hexdigest()[:8]) for w,(v,h) in e['voices'].items()]" | while read I T; do gh release download $T -p "voice-$I.wav" -D /tmp/flash; done
+          .venv/bin/python floor/build.py floor/$E.json s
+          cd s; npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1
+          ../.venv/bin/pip install -q fonttools==4.69.1; curl -sSfL --retry 5 "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o var.ttf; ../.venv/bin/python -m fontTools.varLib.instancer var.ttf wght=800 -o bold.ttf > /dev/null 2>&1
+          node ../floor/plates.js bold.ttf .
+          if [ $M = sound ]; then gh release create "floor-$E-sound-${{ github.run_number }}" t.json audio.wav --prerelease --title "Sound of floor $E" --notes "Test. Not posted."; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NODE_PATH: ${{ github.workspace }}/s/node_modules
+      - uses: actions/upload-artifact@v4
+        with: {name: s, path: "s/t.json\ns/audio.wav\ns/*.png\ns/bold.ttf", retention-days: 5}
+  part:
+    needs: sound
+    if: needs.sound.outputs.mode == 'film'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      matrix:
+        p: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - uses: actions/download-artifact@v4
+        with: {name: s, path: s}
+      - run: pip install -q bpy==5.2.6 && sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libgl1 libxxf86vm1 libxfixes3 > /dev/null
+      - run: |
+          mkdir f; python floor/${{ needs.sound.outputs.id }}.py s f ${{ matrix.p }} 20 1080 5 2>&1 | grep -E "FRAME|Error|line [0-9]"; test $(ls f | wc -l) -gt 20
+      - uses: actions/upload-artifact@v4
+        with: {name: "f${{ matrix.p }}", path: f, retention-days: 5}
+  join:
+    needs: [sound, part]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with: {pattern: "f*", path: f, merge-multiple: true}
+      - uses: actions/download-artifact@v4
+        with: {name: s, path: s}
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; ls f | wc -l; cd s
+          npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1
+          node ../floor/cap.js ../floor/$E.json t.json ../f audio.wav film.mp4 bold.ttf
+          gh release create "floor-$E-${{ github.run_number }}" film.mp4 t.json audio.wav --prerelease --title "Floor story $E" --notes "Test. Not posted." -R ${{ github.repository }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          E: ${{ needs.sound.outputs.id }}
+          NODE_PATH: ${{ github.workspace }}/s/node_modules
