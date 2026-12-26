@@ -9,7 +9,7 @@ from pathlib import Path
 
 API = "https://generativelanguage.googleapis.com/v1beta/"
 WANT, VOICE = "gemini-3.8-flash-tts", "Puck"
-OUT = Path("/tmp/flash")
+OUT, MORE = Path("/tmp/flash"), []  # MORE: other free speech models, each has its own day limit. Only for a person of a comedy episode
 
 
 def stop(m):
@@ -34,12 +34,13 @@ def model():
         stop(f"Gemini refused the key: HTTP {c} {d['error']}")
     names = [m["name"].split("/")[-1] for m in d["models"]]
     hit = sorted((n for n in names if n.startswith(WANT)), key=len)
+    MORE.extend(sorted((n for n in names if "flash" in n and "tts" in n and not n.startswith(WANT)), reverse=True))
     print("Gemini key works. Speech models:", ", ".join(n for n in names if "tts" in n))
     return hit[0] if hit else stop("No model " + WANT)
 
 
-def make(name, text, f, voice=VOICE, how=""):
-    for k in range(3):
+def make(name, text, f, voice=VOICE, how=None):
+    for k in range(3 + len(MORE)):
         c, d = call(f"models/{name}:generateContent", {"contents": [{"parts": [{"text": (how + "\n\n" if how else "") + text}]}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}})
         part = next((p["inlineData"] for x in d.get("candidates", []) for p in x.get("content", {}).get("parts", []) if "inlineData" in p), None)
         if part:
@@ -50,6 +51,8 @@ def make(name, text, f, voice=VOICE, how=""):
                 with wave.open(str(f), "wb") as w:
                     w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(raw)
             return
+        if c in (404, 429) and how is not None and MORE and ("PerDay" in d["error"] or "per day" in d["error"] or c == 404):
+            name = MORE.pop(0); print("Day limit, next model:", name); continue
         if c == 429 and "PerDay" in d.get("error", ""):
             stop("The free day limit of Gemini is used up. It resets at about 11:00 Baghdad")
         print("Gemini HTTP", c, str(d.get("error") or d)[:500]); time.sleep(25)

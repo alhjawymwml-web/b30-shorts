@@ -3,8 +3,9 @@ Each person has one Gemini file, made by voices/gemini.py ("voice N h01"). --fak
 import json, subprocess, sys, wave
 import numpy as np
 
-SR, FPS = 44100, 30
+SR = 44100
 ep, out = json.load(open(sys.argv[1], encoding="utf-8")), sys.argv[2]
+FPS = ep.get("fps", 30)
 R = np.random.default_rng(5)
 
 
@@ -53,7 +54,7 @@ N = int(t * SR) + 1
 voice, fx = np.zeros(N), np.zeros(N)
 for b, a in V:
     i = int(b * SR); a = a[: N - i]; k = 300; a[:k] *= np.linspace(0, 1, k); a[-k:] *= np.linspace(1, 0, k); voice[i:i + len(a)] += a
-h = SR // FPS; rms = np.array([np.sqrt(np.mean(voice[k * h:(k + 1) * h] ** 2)) for k in range(N // h)]); m = np.clip((rms - 0.025) / 0.19, 0, 1) ** 0.75
+h = SR / FPS; rms = np.array([np.sqrt(np.mean(voice[int(k * h):int((k + 1) * h)] ** 2)) for k in range(int(N / h))]); m = np.clip((rms - 0.025) / 0.19, 0, 1) ** 0.75
 json.dump({"total": round(t, 3), "scenes": S, "words": W, "mouth": [round(float(v), 2) for v in m]}, open(f"{out}/t.json", "w"), ensure_ascii=False)
 
 tt = lambda d: np.arange(int(d * SR)) / SR
@@ -76,19 +77,26 @@ def wah():
 def cricket(): x = tt(1.6); return 0.09 * tone(x, 4300) * (np.sin(x * 190) > 0) * ((x * 1.9) % 1 < 0.35)
 def ring(): x = tt(0.5); return 0.12 * (tone(x, 880) + tone(x, 1109)) * (np.sin(x * 130) > 0) * np.minimum(1, (0.5 - x) * 9)
 def rev(): x = tt(0.45); return low(noise(x), 6) * 0.7 * (x / 0.45) ** 2
+def flash(): x = tt(0.35); return noise(x) * 0.5 * np.exp(-x * 90) + 0.05 * tone(x, 3000 + 5000 * x) * np.exp(-x * 8)
+def off(): x = tt(1.0); return 0.4 * tone(x, 170 * np.exp(-x * 3.2) + 28) * np.exp(-x * 2) + 0.8 * noise(x) * np.exp(-x * 120)
+def on(): x = tt(0.7); return 0.16 * np.sign(tone(x, 100)) * (np.sin(x * 60) > 0.2) * np.exp(-x * 3) + 0.6 * noise(x) * np.exp(-x * 120)
+def kettle(): x = tt(1.6); return 0.09 * tone(x, 1500 + 900 * x + 25 * np.sin(x * 40)) * (x / 1.6) ** 1.5 + low(noise(x), 5) * 0.12 * (x / 1.6)
+def zap(): x = tt(0.9); return 0.22 * np.sign(tone(x, 120 + 40 * np.sin(x * 77))) * (np.sin(x * 210 + 3 * np.sin(x * 37)) > 0.1) * np.exp(-x * 2.5) + low(noise(x), 2) * 0.2 * (np.sin(x * 160) > 0.5) * np.exp(-x * 3)
 
 
 def put(at, a, v=1.0):
     i = max(0, int(at * SR)); a = a[: max(0, N - i)]; fx[i:i + len(a)] += a * v
 
 
-kinds = dict(whistle=whistle, pop=pop, boing=boing, thud=thud, kick=kick, cheer=cheer, flutter=flutter, ta=ta, wah=wah, cricket=cricket, ring=ring, rev=rev)
+kinds = dict(whistle=whistle, pop=pop, boing=boing, thud=thud, kick=kick, cheer=cheer, flutter=flutter, ta=ta, wah=wah, cricket=cricket, ring=ring, rev=rev, flash=flash, off=off, on=on, kettle=kettle, zap=zap)
 field = {"hook", "hurt", "stamp", "six", "wall"}
+if not ep.get("music", True):  # a quiet room
+    fx += low(noise(np.arange(N)), 200) * 0.10
 for l, s in zip(ep["lines"], S):
     n = int(s["len"] * SR); i = int(s["t"] * SR); x = tt(s["len"])
     if s["name"] in field:
         put(s["t"], cheer(s["len"]), 0.30)
-    if s["name"] != "mom" and s["name"] not in ("who", "oops"):  # a light walking bass, 120 beats in a minute
+    if ep.get("music", True) and s["name"] != "mom" and s["name"] not in ("who", "oops"):  # a light walking bass, 120 beats in a minute
         q = (s["t"] + x) % 0.5; b = ((s["t"] + x) // 0.5).astype(int) % 8; f = np.array([98, 147, 98, 165, 110, 165, 123, 147])[b]
         put(s["t"], 0.13 * np.sin(2 * np.pi * f * q) * np.exp(-q * 7) + 0.03 * noise(x) * np.exp(-((q + 0.25) % 0.5) * 60))
     if s["name"] == "mom":
