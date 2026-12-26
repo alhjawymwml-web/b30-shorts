@@ -1,0 +1,15 @@
+{"id": "f02", "fps": 24, "music": false, "title": "أبو فرحان صرّاف الدولار 😂💵 #shorts",
+ "idea": "The rate board behind him (price of 100 dollars, invented numbers) climbs with his anger. The customer finds out and turns out to be a seller, so he makes him angry on purpose.",
+ "board": {"ask": 150, "calm": 150, "up": 155, "angry": 155, "no": 165, "red": 170, "boom": 200, "sell": 200, "again": 300},
+ "voices": {"f": ["Fenrir", ""], "j": ["Puck", ""]},
+ "lines": [
+ {"scene": "ask", "who": "j", "say": "حجي، بيش المية دولار اليوم؟", "after": 0.3},
+ {"scene": "calm", "who": "f", "say": "مية وخمسين عيني، والسوگ هادئ!", "after": 0.6},
+ {"scene": "up", "who": "j", "say": "بس هسه صارت مية وخمسة وخمسين!", "after": 0.3},
+ {"scene": "angry", "who": "j", "say": "حجي، إنت معصب؟", "after": 0.4},
+ {"scene": "no", "who": "f", "say": "منو، أني؟ لا عيني، أني مو عصبي.", "after": 0.3, "fx": [["kettle", 0, 0.35]]},
+ {"scene": "red", "who": "j", "say": "كل ما تعصب، الدولار يصعد!", "after": 0.2, "fx": [["kettle", 0, 0.7]]},
+ {"scene": "boom", "who": "f", "say": "گتلك أني مو عصبيييي!!", "after": 0.3, "fx": [["thud", 0, 1], ["pop", 0.15, 0.9]]},
+ {"scene": "sell", "who": "j", "say": "عاشت ايدك! أني جاي أبيع، عصّب بعد!", "after": 0.25, "mark": "أبيع", "fx": [["cheer", 0, 0.7]]},
+ {"scene": "again", "who": "f", "say": "ولك أني مو عصبيييي!!", "after": 1.3, "fx": [["thud", 0, 1], ["pop", "e+0.1", 0.8]]}
+]}
