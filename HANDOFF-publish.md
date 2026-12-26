@@ -97,6 +97,9 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Turned down as well: the family بيبي / علاوي / البزون. A channel opened on 2026-12-25 (Um 3liwi) already has a flying slipper, a naughty boy and a cat with a moustache.
 - Research, YouTube, 2026-12-26: يوميات كارتونية 5.14M subscribers, 1.52B views, 377 videos; كبسولات 1.12M, 594M, 296 videos (electricity 3.5M, gas 1.8M, conscription 1.7M views). SHAKO (11-13 s clips, no fixed hero) 22.5M views but 11.1K subscribers; عراق AI (a series with fixed characters) 9.6M views and 24.5K subscribers: about 5 times more subscribers per view (one comparison only). Top comment (2,310 likes) under "دولارات ام طيرة": bring back the old ideas, now it is only trends; others complain about adverts. People repeat small habits of a character (دايخ ريشة is always barefoot).
 - Third proposal: "حسوني الخريج", a graduate without an appointment who tries a new job in every episode. YouTube searches for videos on this theme came back empty, so demand for it is not measured. Waiting for the owner.
+- "حسوني الخريج" was drawn and a 60 s 2D pilot was built (hero/h01.json, film.js, build.py, hero.yml, pre-release hero-h01-1), then the owner said he does not like the character. Not sent, not posted. He wants a folksy, spontaneous character in 3D.
+- Fourth proposal: "فرحان", an old man who shouts "أني مو عصبي!!" over nothing; cap flies off, gold tooth. Blender: `python hero/farhan.py calm|angry OUT.png 720 22`.
+- Lesson: this Gemini voice model reads an instruction in front of the text aloud. Never put directions in `voices` of a comedy episode; use only the text.
 - Proposed lines for politics: laugh at situations and an invented minister; no real persons, parties, religions or sects.
 - Posting: the free Buffer plan is full (3 channels). Zernio's free plan has 2 accounts, one is used by Who Wins?. So the way for the new accounts is open.
 
