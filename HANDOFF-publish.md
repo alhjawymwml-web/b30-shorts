@@ -30,6 +30,11 @@
 - Yes, in two steps. First the 5 short episodes (1-1 to 9-1). Then one long test of 3 to 4 minutes, about 12-1: «أبو فرحان تدرّب 10 سنين حتى ما يعصّب» (each year a harder trial of his patience: queue, generator, traffic, neighbour's drill, in-laws; he comes back calm as a monk, and one small thing ends it).
 - Render time: 25 s took about 33 minutes on 20 free machines, so 4 minutes is about 5 to 6 hours: possible over night, not daily.
 
+**Accounts of أبو فرحان (opened by the owner on 26-12)**
+- YouTube `@abufarhan.t` = UCRTXszgSpxwFbynIBkyuRCA (picture and cover are in, description empty), Instagram `abufarhan.iq`, a Facebook page. No TikTok yet.
+- Posting: a separate free Buffer account with the new e-mail for these three. Buffer's terms (buffer.com/legal, read 26-12) have no rule against a second account; extra accounts are only forbidden to collect referral links, credit or trials, so take no trial. Its key goes only into the GitHub secret `BUFFER_API_KEY_FARHAN`. Then make b30/post.py work for a second state, queue and key, add Facebook, and test with drafts.
+- This session now uses the environment "b30-shorts" (buffer.com, support.buffer.com, support.google.com are open). support.buffer.com refuses automatic reading.
+
 **While the owner is away (from 26-12-2026, about a month)**
 - The owner is not there, follows the plan with us and leaves the work and new ideas to the manager. A scheduled task wakes the manager every day at 12:23 Baghdad. Two more check the posts at 16:21 and 17:58. The older ones (16:09, 17:49) are off: on 26-12 they opened new sessions without this repository and could do nothing. The new texts say how to add it. Posting itself runs on GitHub and does not need it.
 - Order of work: Who Wins? films from 29-12 (none is ready after 28-12: d04 China first), أبو فرحان f02, floor 9, the long "What If Every Country Took Back What It Invented?", the long أبو فرحان.
