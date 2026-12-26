@@ -13,7 +13,7 @@
 - Both YouTube pictures are the new ones (checked). The YouTube description and keywords of الطابق الجاي were changed through the API to the building with a strange rule on each floor. The name stays for good: this replaces the older notes about a name change in January.
 - Asked of the owner: new description of Who Wins? (it still promised a race every day), Instagram and TikTok name "الطابق الجاي", picture and bio without a flag; the user name `altabiq.aljay` only after the post of 17:47, then run b30.yml `mode=test`.
 - Done by the owner 26-12, 13:15: Who Wins? description (checked), Instagram and TikTok texts and pictures (his word, not checked). TikTok name still the old one (7-day limit): reminder set for 2027-01-02 19:10. User name on both: after 18:00 today. The two January reminders about a new channel name are switched off.
-- 26-12, 18:00: the owner changed the user name on Instagram and TikTok to `altabiq.aljay` (his word). Buffer still shows the old names, but its test drafts work on all three channels (run 51965021305).
+- 26-12, 18:00: the user name on Instagram is now `altabiq.aljay` (seen on the public page). TikTok did not take it and stays `b30sec`; try again on 2027-01-02 with the display name. Buffer still shows the old names, but its test drafts work on all three channels (run 51965021305).
 - أبو فرحان film for 1-1: pre-release `farhan-f01-2` (25.75 s, -14.2 LUFS, checked). The owner approved film and voice (Fenrir) on 26-12: use this voice in every episode. Accounts are opened with him on 27-12.
 
 **Posting on time (26-12, evening)**
