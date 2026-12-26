@@ -92,7 +92,8 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 
 ## Channel 3: a comic character with his own channel (owner's idea, 2026-12-26)
 - The owner opens a separate YouTube channel, Instagram and TikTok for ONE funny popular character who takes part in all kinds of stories: football, politics, jobs. This takes the place of the football series on channel 1.
-- First proposal sent: "أبو الحلول", big moustache, vest and pyjamas, red slippers in every role, always sure: "لا تخاف، عندي الحل!", and his solution makes it worse. Drawing: `node hero/look.js bold.ttf out.png`. The owner has not chosen the name or the look yet.
+- Turned down by the owner: "أبو الحلول" / "حجي ورطة" (man with a moustache) and the types taxi driver, generator man, mukhtar, tea man. He named أبو نعال and أبو علوش as examples: real people stand behind both names, so do not use them. He wants a character people love and that spreads fast.
+- Second proposal (picture sent): "بيبي" (grandmother, slipper), "علاوي" (trouble boy), "البزون" (cool street cat); my advice is all three as one family. Drawing: `node hero/look.js bold.ttf out.png`. He has not chosen yet.
 - Proposed lines for politics: laugh at situations and an invented minister; no real persons, parties, religions or sects.
 - Posting: the free Buffer plan is full (3 channels). Zernio's free plan has 2 accounts, one is used by Who Wins?. So the way for the new accounts is open.
 
