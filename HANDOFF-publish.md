@@ -9,6 +9,10 @@
 - Radar: YouTube answered 503 to most feeds in two runs on 26-12. `radar.py` now pauses and asks again; the table of 05:25 is the last good one.
 - The plan with all numbers is a private page of the owner (claude.ai). Decisions: Who Wins? after 5 dramas (middle at 48 h over 5K = daily), channel 1 after 3 floors, channel 3 waits for the owner's word on the pilot.
 
+**Look of the three channels (made 26-12, waits for the owner's yes; the channels still show the older pictures)**
+- Made from the people of the films. `brand/look.js` (الطابق الجاي, أبو فرحان) and `brand/who.js` make `next-floor-`, `farhan-`, `who-` + `avatar.png` (1080) and `banner.png` (2560x1440; phones show only the middle 1546x423); `brand/cut/` = people without background; `brand/sheet.js` = all in one picture.
+- الطابق الجاي: lift red #ff2f45 on steel #232a38, Alawi in the lift button. Who Wins?: purple #5a1fd1, yellow #ffd93b, the angry red ball with a crown. أبو فرحان: yellow #ffc414, red #e3201b, comic dots. Font: Alexandria 800.
+
 ## What we know now (research of 2026-12-26, own numbers + public YouTube data; read `radar/report.md` for the newest)
 - Shorts of the last 14 days in 73 watched channels (middle / share over 100K / share over 1M): ball dramas 505K / 70% / 36%; who has more 84K / 44% / 8%; Arabic stories with one strange rule 43K / 35% / 13%; marble races 31K / 20% / 2%; curiosity 29K / 34% / 3%; Iraqi comedy 27K / 21% / 4%; Iraqi stories 8K / 7% / 0%. Ours at that time: 0.9K to 2K a video.
 - New channels grow with ball dramas too: Madeography (opened 2026-12-05) had 31.45M views after 19 videos, Simply Countryballs 1.94M in 8 days, HanniBall 2.10M with its first drama. The form matters more than the topic: the first words insult somebody, one absurd object, the quiet one turns strong at 40 to 50% of the time, 20 to 36 s, title "They said X … Big mistake 💀".
