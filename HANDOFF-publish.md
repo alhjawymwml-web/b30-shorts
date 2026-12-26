@@ -30,6 +30,12 @@
 - Yes, in two steps. First the 5 short episodes (1-1 to 9-1). Then one long test of 3 to 4 minutes, about 12-1: «أبو فرحان تدرّب 10 سنين حتى ما يعصّب» (each year a harder trial of his patience: queue, generator, traffic, neighbour's drill, in-laws; he comes back calm as a monk, and one small thing ends it).
 - Render time: 25 s took about 33 minutes on 20 free machines, so 4 minutes is about 5 to 6 hours: possible over night, not daily.
 
+**While the owner is away (from 26-12-2026, about a month)**
+- The owner is not there, follows the plan with us and leaves the work and new ideas to the manager. A scheduled task wakes the manager every day at 12:23 Baghdad. Posting itself runs on GitHub and does not need it.
+- Order of work: Who Wins? films from 29-12 (none is ready after 28-12: d04 China first), أبو فرحان f02, floor 9, the long "What If Every Country Took Back What It Invented?", the long أبو فرحان.
+- Needs the owner, so it waits: opening the accounts of channel 3 (asked on 26-12, before they left), TikTok name, a new login at Buffer or Zernio. If channel 3 has no accounts by 1-1, its films are kept, not put on another channel.
+- Not without the owner: payment, deleting, renaming, comments about religion, politics or threats (left unanswered).
+
 **Look of the three channels (made 26-12, chosen on 26-12: the owner left the decision to the manager; he puts them in by phone)**
 - Made from the people of the films. `brand/look.js` (الطابق الجاي, أبو فرحان) and `brand/who.js` make `next-floor-`, `farhan-`, `who-` + `avatar.png` (1080) and `banner.png` (2560x1440; phones show only the middle 1546x423); `brand/cut/` = people without background; `brand/sheet.js` = all in one picture.
 - الطابق الجاي: lift red #ff2f45 on steel #232a38, Alawi in the lift button. Who Wins?: purple #5a1fd1, yellow #ffd93b, the angry red ball with a crown. أبو فرحان: yellow #ffc414, red #e3201b, comic dots. Font: Alexandria 800.
