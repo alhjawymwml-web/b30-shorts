@@ -1,0 +1,24 @@
+# Free radar: public view counts of our Shorts and of other channels, once a day after the comments run. Needs no key. Notes: HANDOFF-publish.md
+name: radar
+on:
+  push:
+    branches: [main]
+    paths: [radar/channels.txt]
+  workflow_run:
+    workflows: [comments]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: radar
+  cancel-in-progress: false
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: python3 radar/radar.py

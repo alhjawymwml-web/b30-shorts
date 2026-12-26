@@ -1,0 +1,62 @@
+# GROUP CHANNEL_ID NAME. Public channels only. Groups are formats, see HANDOFF-publish.md
+ours_b30 UCGuHTDHinfaEluz8n35FkOQ الطابق الجاي
+ours_who UCKcA8PkB3xUHkvoJ29kV42Q Who Wins?
+more UCNx2g7kqlCkof_QWtznxPEw Balls of the World
+more UCbY1ltb9k-_-pn5wcO4uI6g Battle of the Balls
+more UCvdcHmOPiT9dcFIJ_mVCHxg Borderballs
+more UCA0Lwd8tNkRVNmZ1nYUuxVQ Replay Mapping
+more UCxj3K6TEbgHBXj1l_9vJ5QA Geography Room
+more UC15gzmYSQKFj-misVqzZnZA Gosudarst
+more UCnLEujjDt92Q6HdUNHuUWtg Mr Glowbe
+more UCixFMKQyio-_G5yQIrzrvSw El Globo
+drama UCHKQntO0PLIPIMrnZIKksNA Thracian
+drama UC8A5Lj_HMspOWxWYjzmEBqA Vexorian
+drama UCQ-YFkoL4FiiRKKq_KDzjDg ImperialAnimationz
+drama UCVU_1feBvmxET9fxCX_PwYQ Spheroid
+drama UCUWSN1CLB3OJixHSX1S-HUw Realm Drama
+drama UCAEHiMN5w4JRPmmaBZAVQ-w SwordedNations
+drama UCYtwnxEn4VSbD9xenTYp2dA Border Bonk
+flags UC21BMMWCUdSKq7BwYunkfmA Flag Atlas
+flags UCoU27V1AJZu_GflU15WLopw Ballandia
+flags UC_EnTMAGFIUPLVA48BsbEAg MapBalls
+flags UCHScT83DFiAeQzcVe8A54bQ FlagBalls
+flags UCGVauWSuEpdr5iDdtLdrigA GlobeBonk
+race UCYVtwx0M6Gmzyeipl91UhGg USA FIELD
+race UCJ2kwcHKJpt9__nNHoSHjDQ Sim League
+race UCpCnKUDQbh4B52vCcOWTwvw Country Ball Race
+race UCRsReKuFVnMWfpG1R4Jog5Q Marble Ranger World
+race UCadPgmT-5HiWpB6yyfL6noA Max Marble Race
+planets UCDY2xM1IQXGlWCMk_DDYokA Skelix
+planets UCqd6nQcAI9ctJrt5NXS4a3g محمد المطيري
+planets UC-omex7ONu4K4BSPqBivkew عالم المعلومات
+planets UCmsWn9qsy567CZxZF91Hafw Neutrico
+planets UCykWKeimNBxmgnD72qNS7TQ خلف الحقيقة
+planets UClJWIKIDJFp91qzdLjaoFvA Susballs بالعربية
+planets UCXFGW2bE6VLMI45aw1Lhhlw Wonder Dose
+body UCFK6kfUsepFyPdBE7C8fG3w AbuSamra
+body UC0-6TQ6EYwK392zy6dv3Ujw خفايا الطب
+body UCcQtEjNwT9Jbp2_PrhL1yVg أبو المريلة
+body UChLVBsfcTdlKvjR3D2h9k5Q معلومة في دقيقة
+facts UCrvNBP2Fh1bcVhQTOQUhLyA OsMiX
+facts UCK6Grl4zDm0a15qk4fXNKIg Rom بالعربية
+facts UCLjk0nrwWb6vo2r8V0kNMLw أطلس متحرك
+facts UCmAfEOue64nJDnBZUjw_QBg مفتاح
+facts UCZmEG8Db-FrCIkQDf97fJRg نادي الستين ثانية
+facts UCkrFGAmayn0O56hz01V9Gaw مشع
+facts UCADsFl6vcvTTlBFCHItnVwA عوالم صغار
+facts UCGwXofU9s-RkEiFlg8ux6Jg أفاق حكاية
+iraq_story UCxV_niSMMWwI2qsq7aix1TQ سوالف عراقية
+iraq_story UCdx6WFBHB42hIJlfOlhQICA حكاوي
+iraq_story UCgCe-qSP8eomRM5HHEsl34g ربما قصة
+iraq_story UCWJ7svylO0_6in3nHU1wT6w أسرار الظل
+iraq_story UCMkTJyvejidOaRfaleAlFKA احمد السعدي
+iraq_story UCIlwoCSx0W5A56T9xJhDTAQ JUMRA
+iraq_fun UCwED2D6iIM8KOEuAUKsJjbw مرتضى الجياشي
+iraq_fun UCrjit29l8wm4JKH-rIBPREQ AI Comedy IQ
+iraq_fun UCPH7-5GYYU1pAkBmjm9JL3Q كوميديا الذكاء الاصطناعي
+iraq_fun UCLDk175BDrt-cZJi2E1yOSw karaza
+iraq_fun UCpj65sZupVOt6X6szTp6rwQ ألعاب وضحك
+iraq_fun UCvsShb2fH2b3ESTd_1xigkw حر العلوم
+iraq_fun UCuNiF-hF2cVZW4xyltYpQwg يوميات لفلوف
+iraq_fun UCobNna4z2Mb0I01VdMSug3A ناجي
+iraq_fun UCSt0qVrzRwdZylo_nyEn5rg عراق AI
