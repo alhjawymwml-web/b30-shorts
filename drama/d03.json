@@ -1,0 +1,40 @@
+{
+ "id": "d03",
+ "fps": 60,
+ "intro": "America told India it gave the world nothing. India agreed: nothing is a zero, and the zero is Indian. So India took it back.",
+ "true": "the zero as a number of its own, with rules for calculating, was first written down in India by Brahmagupta in the year 628. Babylon and the Maya also had a sign for an empty place. And Rome really never had a zero in its numbers. Just a joke between friends.",
+ "ask": "What would YOUR country take back?",
+ "hashtags": "#countryballs #india #zero #math #history #whowins #shorts",
+ "tags": ["countryballs", "country balls", "countryball animation", "india", "zero", "india invented zero", "roman empire", "history", "who wins", "shorts"],
+ "source": "https://en.wikipedia.org/wiki/Brahmagupta , https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+ "tempo": 1.2,
+ "gold": ["NOTHING", "ZERO", "MINE", "DOLLAR", "PERCENT", "ROME", "BACK", "WELCOME", "BAG"],
+ "voices": {
+  "us": ["Puck", "Say like a loud, bossy American guy:"],
+  "in": ["Sadaltager", "Say like a calm, clever professor with an Indian accent:"],
+  "id": ["Leda", "Say like a panicked young girl with an Indonesian accent:"],
+  "jp": ["Zubenelgenubi", "Say like an excited mission control officer with a Japanese accent:"],
+  "it": ["Fenrir", "Say like a loud, dramatic Italian with a strong Italian accent:"],
+  "cn": ["Gacrux", "Say in a calm, wise, slightly dangerous voice:"]
+ },
+ "lines": [
+  {"scene": "hook", "who": "us", "say": "India! You gave us NOTHING!", "after": 0.30, "mood": "fun", "fx": [["hit", 0.0, 1.0], ["boom", "w:nothing", 0.9]]},
+  {"scene": "zero", "who": "in", "say": "Correct. ZERO.", "after": 0.12, "mood": "sitar", "fx": [["scratch", -0.12, 0.6], ["star", "w:zero", 0.7]]},
+  {"scene": "mine", "who": "in", "say": "It's mine.", "after": 1.25, "mood": "sitar", "fx": [["pull", "e+0.0", 0.8], ["suck", "e+0.12", 1.0], ["thud", "e+1.08", 0.8]]},
+  {"scene": "dollar", "who": "us", "say": "ONE dollar?!", "after": 0.40, "mood": "stop", "fx": [["drip", 0.0, 0.5], ["down", "e+0.0", 0.8]]},
+  {"scene": "phone", "who": "id", "say": "My battery! One percent?!", "after": 0.62, "mood": "fun", "fx": [["blip", 0.0, 0.7], ["suck1", "w:one-0.30", 0.9], ["alarm", "w:one", 0.7], ["off", "e+0.12", 1.0]]},
+  {"scene": "rocket", "who": "jp", "say": "Three! Two! One! One? One...", "after": 0.75, "mood": "count", "fx": [["tick", "w:three", 0.9], ["tick", "w:two", 0.9], ["suck1", "w:one-0.05", 0.9], ["cricket", "e-0.25", 1.0]]},
+  {"scene": "year", "who": "it", "say": "Year two, two, six?", "after": 0.18, "mood": "stop", "fx": [["suck1", 0.05, 0.9], ["tick", 0.0, 0.6]]},
+  {"scene": "rome", "who": "it", "say": "ROME IS BACK!", "after": 1.15, "mood": "rome", "fx": [["boom", 0.0, 1.0], ["cheer", "e+0.0", 0.9], ["stomp", "e+0.1", 0.9]]},
+  {"scene": "please", "who": "us", "say": "India... please...", "after": 0.08, "mood": "sad"},
+  {"scene": "what", "who": "in", "say": "What did I give you?", "after": 0.10, "mood": "sitar", "fx": [["boom", 0.0, 0.8]]},
+  {"scene": "all", "who": "us", "say": "NOTHING!", "after": 0.10, "mood": "stop", "fx": [["hit", 0.0, 1.0]]},
+  {"scene": "all2", "who": "id", "say": "Nothing!", "with": "all"},
+  {"scene": "all3", "who": "jp", "say": "Nothing!", "with": "all"},
+  {"scene": "best", "who": "us", "say": "The best NOTHING ever!", "after": 0.15, "mood": "stop"},
+  {"scene": "back", "who": "in", "say": "You're welcome.", "after": 2.0, "mood": "dhol", "fx": [["whip", "e-0.1", 0.9], ["spit", "e+0.05", 1.0], ["launch", "e+0.55", 1.0], ["cheer", "e+0.6", 1.0], ["star", "e+0.3", 0.8]]},
+  {"scene": "butrome", "who": "it", "say": "But... Rome...", "tape": [0.95, 0.7], "after": 0.25, "mood": "stop", "fx": [["clank", "e-0.05", 0.9]]},
+  {"scene": "bag", "who": "cn", "say": "Nice bag.", "after": 0.12, "mood": "dark", "fx": [["gong", 0.0, 1.0]]},
+  {"scene": "ohno", "who": "in", "say": "Oh no.", "after": 1.3, "mood": "stop", "fx": [["clack", "e+0.0", 0.9], ["pull", "e+0.12", 0.9], ["boom", "e+0.5", 1.0]]}
+ ]
+}
