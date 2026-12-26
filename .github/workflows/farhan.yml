@@ -1,5 +1,5 @@
 # Farhan in Blender: sound and times, pictures on 20 free machines, then the film as a pre-release farhan-f01-N. No secrets, posts nothing.
-name: farhan  # a change of this file starts it. Version 1
+name: farhan  # a change of this file starts it. Version 2: voice of the owner's choice
 on:
   push:
     branches: [claude/wonderful-pascal-u19bq2]
@@ -14,7 +14,7 @@ jobs:
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
           python3 -m venv .venv; .venv/bin/pip install -q numpy; mkdir -p s /tmp/flash
-          python3 -c "import json,hashlib;e=json.load(open('hero/f01.json'));[print(e['id']+w,'voice-'+e['id']+w+'-'+hashlib.sha256(('gemini-3.8-flash-tts'+v+h+'\n\n'.join(l['say'] for l in e['lines'] if l['who']==w)).encode()).hexdigest()[:8]) for w,(v,h) in e['voices'].items()]" | while read I T; do gh release download $T -p "voice-$I.wav" -D /tmp/flash; done
+          python3 -c "import json,hashlib;e=json.load(open('hero/f01.json'));[print(e['id']+w,k[0] if k else 'voice-'+e['id']+w+'-'+hashlib.sha256(('gemini-3.8-flash-tts'+v+h+'\n\n'.join(l['say'] for l in e['lines'] if l['who']==w)).encode()).hexdigest()[:8]) for w,(v,h,*k) in e['voices'].items()]" | while read I T; do gh release download $T -p "voice-*.wav" -O /tmp/flash/voice-$I.wav; done  # a third item of a voice = the take that was chosen by ear
           .venv/bin/python hero/build.py hero/f01.json s
           cd s; npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1
           ../.venv/bin/pip install -q fonttools==4.69.1; curl -sSfL --retry 5 "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o var.ttf; ../.venv/bin/python -m fontTools.varLib.instancer var.ttf wght=800 -o bold.ttf > /dev/null 2>&1
