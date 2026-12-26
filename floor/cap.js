@@ -3,6 +3,14 @@ const { createCanvas, GlobalFonts, loadImage } = require("@napi-rs/canvas"), { s
 const [EP, TM, DIR, WAV, OUT, FONT] = process.argv.slice(2), ep = JSON.parse(fs.readFileSync(EP)), tm = JSON.parse(fs.readFileSync(TM)), W = 1080, H = 1920, FPS = ep.fps || 24, N = Math.floor(tm.total * FPS), COL = { n: "#ffe04a", ...ep.colors };
 GlobalFonts.registerFromPath(FONT, "S"); const cv = createCanvas(W, H), x = cv.getContext("2d"); x.lineJoin = "round"; x.imageSmoothingQuality = "high";
 const T = (s, X, Y, z, c) => { x.font = `${z}px S`; x.textAlign = "center"; x.textBaseline = "middle"; x.direction = "rtl"; x.lineWidth = z * .28; x.strokeStyle = "#0b0812"; x.strokeText(s, X, Y); x.fillStyle = c; x.fillText(s, X, Y); };
+// Words that do not fit in one big line are shown in two steps, not in small letters.
+const STICK = new Set("من على عن بس كل كم هاي عدد وين يا".split(" "));  // these words stay with the next one
+tm.words.forEach((q, i, W) => { const n = W[i + 1]; if (n && n.g !== q.g && STICK.has(q.w) && i && W[i - 1].g === q.g && n.t - q.e < 0.25) q.g = n.g; });
+const wide = (L) => { x.font = "90px S"; return L.reduce((a, q) => a + x.measureText(q.w).width + 24, -24); };
+for (let i = 0; i < tm.words.length; ) {
+  const L = tm.words.filter((q) => q.g === tm.words[i].g); if (L.length < 2 || wide(L) <= 940) { i += L.length; continue; }
+  const cost = (k) => Math.max(wide(L.slice(0, k)), wide(L.slice(k))) + (STICK.has(L[k - 1].w) ? 400 : 0), k = L.map((_, j) => j).slice(1).reduce((a, b) => (cost(b) < cost(a) ? b : a)); L.slice(k).forEach((q) => (q.g += 0.001 * (i + k)));
+}
 const back = (k) => { k = Math.min(1, Math.max(0, k)) - 1; return Math.max(0, 1 + 2.7 * k ** 3 + 1.7 * k * k); };
 const pop = (s, k, X, Y, z, c) => { if (k <= 0) return; const p = back(k); x.save(); x.translate(X, Y); x.scale(p, p); T(s, 0, 0, z, c); x.restore(); };
 const SEG = { 0: "abcdef", 1: "bc", 2: "abged", 3: "abgcd", 4: "fgbc", 5: "afgcd", 6: "afgedc", 7: "abc", 8: "abcdefg", 9: "abcdfg" };
@@ -17,7 +25,7 @@ async function frame(v) {
   if (t < tm.scenes[0].len) badge((t - .1) / .25);
   if (ask && e > .1) { pop(ask[0], (e - .1) / .2, 540, 1430, 100, "#ffe04a"); pop(ask[1], (e - .35) / .2, 540, 1560, 62, "#fff"); return; }
   if (i < 0) return; const L = w.filter((q) => q.g === w[i].g); if (t > L.at(-1).e + .35) return;
-  let z = 90, m; const sp = 24, tot = () => { x.font = `${z}px S`; m = L.map((q) => x.measureText(q.w).width); return m.reduce((a, b) => a + b) + sp * (L.length - 1); }; let q0 = tot(); while (q0 > 900) { z -= 3; q0 = tot(); }
+  let z = 90, m; const sp = 24, tot = () => { x.font = `${z}px S`; m = L.map((q) => x.measureText(q.w).width); return m.reduce((a, b) => a + b) + sp * (L.length - 1); }; let q0 = tot(); while (q0 > 940) { z -= 3; q0 = tot(); }
   let X = 540 + q0 / 2; L.forEach((q, k) => { const a = q === w[i], p = a ? 1 + .12 * Math.max(0, 1 - (t - q.t) / .12) : 1; x.save(); x.translate(X - m[k] / 2, 1490); x.scale(p, p); T(q.w, 0, 0, z, a ? COL[s.who] || COL.n : "#fff"); x.restore(); X -= m[k] + sp; });
 }
 (async () => {
