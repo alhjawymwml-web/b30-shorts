@@ -2,24 +2,24 @@
 // node drama/d01.js drama/d01.json t.json audio.wav OUT.mp4     (STILLS=0.5,3.2 writes pictures instead, SCALE=0.5 is a quick preview)
 // Needs in NODE_PATH: @napi-rs/canvas, flag-icons, @lobehub/fluent-emoji-flat (MIT). Map: Natural Earth (public domain). Font: bold.ttf (FONT=path).
 const { createCanvas, loadImage, GlobalFonts, Path2D } = require("@napi-rs/canvas"), fs = require("fs"), path = require("path"), { spawn } = require("child_process");
-const W = 1080, H = 1920, INK = "#0d0a12", GOLD = "#FFD93B", TAU = 6.283185;
+const WIDE = !!process.env.WIDE, W = WIDE ? 1920 : 1080, H = WIDE ? 1080 : 1920, MX = W / 2, MY = H / 2, INK = "#0d0a12", GOLD = "#FFD93B", TAU = 6.283185;
 // The owner's fixed rule: no flag with the name of God or a religious text, anywhere. Such a country is a plain ball with its name.
 const NO_FLAG = ["iq", "sa", "ir", "af", "bn", "sv", "do"];
 const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), mix = (a, b, k) => a + (b - a) * k, ease = (t) => { t = clamp(t); return t * t * (3 - 2 * t); }, out = (t) => 1 - (1 - clamp(t)) ** 3, inn = (t) => clamp(t) ** 3;
 const back = (t, c = 1.9) => { t = clamp(t); return 1 + (c + 1) * (t - 1) ** 3 + c * (t - 1) ** 2; }, wob = (t, f = 22, d = 7) => (t < 0 ? 0 : Math.sin(t * f) * Math.exp(-t * d)), hash = (n) => { const s = Math.sin(n * 127.1 + 11.7) * 43758.5453; return s - Math.floor(s); };
 const K = +(process.env.SCALE || 1), C = createCanvas(W * K, H * K), x = C.getContext("2d");
 const still = (c) => loadImage(c.toBuffer("image/png")); // a canvas drawn into another one again and again eats the memory, a picture does not
-const S = { cx: 540, cy: 960, z: 1, a: 0, T: 0 }, SKIN = {}, SPR = {}; let MAP, LAND, VIEW, MARK, EP, TL;
+const S = { cx: MX, cy: MY, z: 1, a: 0, T: 0 }, SKIN = {}, SPR = {}; let MAP, LAND, VIEW, MARK, EP, TL;
 
 // ---- the map: a plate in Web Mercator, 78 north to 58 south
 const PW = 8192, PS = PW / TAU, PT = Math.log(Math.tan(Math.PI / 4 + (78 * Math.PI) / 360)), plate = (lo, la) => [((lo + 180) / 360) * PW, (PT - Math.log(Math.tan(Math.PI / 4 + (la * Math.PI) / 360))) * PS];
-const onStage = (lo, la) => { const [a, b] = plate(lo, la), [c, d] = plate(VIEW[0], VIEW[1]), k = W / ((VIEW[2] / 360) * PW); return [540 + (a - c) * k, 960 + (b - d) * k]; };
+const onStage = (lo, la) => { const [a, b] = plate(lo, la), [c, d] = plate(VIEW[0], VIEW[1]), k = W / ((VIEW[2] / 360) * PW); return [MX + (a - c) * k, MY + (b - d) * k]; };
 function cam(cx, cy, z, o = {}) { // the middle of the action stands a little above the middle of the picture: below it are the captions
-  cy += o.dy ?? 125; z *= 1 + 0.075 * Math.exp(-S.u * 13); // each cut comes with a small push
+  cy += o.dy ?? (WIDE ? 40 : 125); z *= 1 + 0.075 * Math.exp(-S.u * 13); // each cut comes with a small push
   Object.assign(S, { cx, cy, z, a: o.a || 0 }); const sh = o.sh || 0, T = S.T, dx = Math.sin(T * 71) * sh, dy = Math.cos(T * 83) * sh;
-  x.setTransform(K, 0, 0, K, 0, 0); x.translate(540 + dx, 960 + dy); x.rotate(S.a); x.scale(z, z); x.translate(-cx, -cy);
+  x.setTransform(K, 0, 0, K, 0, 0); x.translate(MX + dx, MY + dy); x.rotate(S.a); x.scale(z, z); x.translate(-cx, -cy);
   const [px, py] = plate(VIEW[0], VIEW[1]), k = W / ((VIEW[2] / 360) * PW), m = 1.12, w = (W / z) * m, h = (H / z) * m, X = cx - w / 2, Y = cy - h / 2;
-  x.fillStyle = "#0b1c36"; x.fillRect(X - 200, Y - 200, w + 400, h + 400); const sx = px + (X - 540) / k, sy = py + (Y - 960) / k; x.imageSmoothingQuality = "medium"; x.drawImage(MAP, sx, sy, w / k, h / k, X, Y, w, h);
+  x.fillStyle = "#0b1c36"; x.fillRect(X - 200, Y - 200, w + 400, h + 400); const sx = px + (X - MX) / k, sy = py + (Y - MY) / k; x.imageSmoothingQuality = "medium"; x.drawImage(MAP, sx, sy, w / k, h / k, X, Y, w, h); if (sx + w / k > PW) x.drawImage(MAP, sx - PW, sy, w / k, h / k, X, Y, w, h); // over the date line
   x.fillStyle = "rgba(8,6,20,0.20)"; x.fillRect(X, Y, w, h);
   for (const m of MARK) if (m.x1 > X - 50 && m.x0 < X + w + 50 && m.y1 > Y - 50 && m.y0 < Y + h + 50) { x.fillStyle = m.col + "38"; x.fill(m.path); x.lineJoin = "round"; x.strokeStyle = "rgba(255,255,255,0.8)"; x.lineWidth = 4 / Math.sqrt(z); x.stroke(m.path); }
   if (o.dim) { x.fillStyle = `rgba(6,4,14,${o.dim})`; x.fillRect(X - 200, Y - 200, w + 400, h + 400); }
@@ -103,6 +103,10 @@ const HAT = { // in sizes of the ball
   headset(g) { g.lineCap = "round"; for (const [l, c] of [[0.17, INK], [0.09, "#4A5270"]]) { g.lineWidth = l; g.strokeStyle = c; g.beginPath(); g.arc(0, 0, 1.06, Math.PI * 1.08, Math.PI * 1.92); g.stroke(); g.beginPath(); g.moveTo(-1.0, 0.16); g.quadraticCurveTo(-0.92, 0.62, -0.50, 0.60); g.stroke(); } for (const e of [-1, 1]) { E(g, e * 1.02, -0.04, 0.17, 0.30, "#2F3654", 0.055); E(g, e * 1.06, -0.04, 0.07, 0.18, "#FF5A4E", 0); } E(g, -0.46, 0.60, 0.12, 0.085, "#2F3654", 0.045); },
   party(g) { poly(g, [[-0.46, -0.84], [0.06, -1.86], [0.46, -0.84], [0, -0.68, -0.46, -0.84]], "#FF4F9A", 0.055); g.save(); g.beginPath(); g.moveTo(-0.46, -0.84); g.lineTo(0.06, -1.86); g.lineTo(0.46, -0.84); g.quadraticCurveTo(0, -0.68, -0.46, -0.84); g.clip(); g.strokeStyle = "#FFD93B"; g.lineWidth = 0.13; for (const Y of [-0.86, -1.2, -1.54]) { g.beginPath(); g.moveTo(-0.6, Y + 0.12); g.lineTo(0.6, Y - 0.12); g.stroke(); } g.restore(); E(g, 0.06, -1.88, 0.15, 0.15, "#5BE0FF", 0.045); },
   sidara(g) { poly(g, [[-0.70, -0.72], [-0.74, -1.12, -0.52, -1.42], [0, -1.62, 0.52, -1.42], [0.74, -1.12, 0.70, -0.72], [0, -0.98, -0.70, -0.72]], "#1d1a26", 0.055); poly(g, [[-0.70, -0.72], [-0.40, -1.12, 0, -1.16], [0.40, -1.12, 0.70, -0.72], [0, -0.96, -0.70, -0.72]], "#34303f", 0.045); g.lineWidth = 0.035; g.strokeStyle = "rgba(255,255,255,0.30)"; g.beginPath(); g.moveTo(-0.46, -1.32); g.quadraticCurveTo(0, -1.50, 0.46, -1.32); g.stroke(); }, // the folded black cap of old Baghdad
+  fala(g) { const C = ["#FF5A7A", "#FFD23B", "#fff", "#FF8A3B", "#FF5A7A", "#fff", "#FFD23B"]; for (const e of [-1, 1]) for (let k = 0; k < 4; k++) { g.save(); g.translate(e * (0.16 + 0.24 * k), -0.93 + 0.045 * k * k); g.rotate(e * (0.5 + 0.2 * k)); E(g, 0, 0, 0.17, 0.08, "#2E9E4F", 0.035); g.restore(); } for (let k = -3; k <= 3; k++) { const X = k * 0.27, Y = -0.98 + 0.045 * k * k; for (let i = 0; i < 5; i++) { const a = (i / 5) * TAU + k; E(g, X + Math.cos(a) * 0.085, Y + Math.sin(a) * 0.085, 0.075, 0.075, C[k + 3], 0.028); } E(g, X, Y, 0.055, 0.055, k % 2 ? "#F2A91F" : "#C8283C", 0.02); } }, // the flower crown of Tuvalu
+  oranje(g) { poly(g, [[-0.78, -0.66], [-0.86, -1.30, -0.44, -1.56, 0, -1.58], [0.44, -1.56, 0.86, -1.30, 0.78, -0.66], [0, -0.92, -0.78, -0.66]], "#FF8A1F", 0.055); poly(g, [[-0.84, -0.80], [0, -1.08, 0.84, -0.80], [0.80, -0.56], [0, -0.84, -0.80, -0.56]], "#FFA648", 0.05); g.lineWidth = 0.03; g.strokeStyle = "rgba(120,50,0,0.45)"; for (let k = -3; k <= 3; k++) { g.beginPath(); g.moveTo(k * 0.2, -0.90 + 0.018 * k * k); g.lineTo(k * 0.15, -1.46 + 0.02 * k * k); g.stroke(); } E(g, 0, -1.62, 0.17, 0.17, "#FFC27A", 0.05); },
+  nemes(g) { poly(g, [[-0.92, -0.50], [-0.80, -1.30, 0, -1.34], [0.80, -1.30, 0.92, -0.50], [1.18, 0.10, 1.10, 0.62], [0.80, 0.66], [0.92, 0.0, 0.74, -0.56], [0, -0.96, -0.74, -0.56], [-0.92, 0.0, -0.80, 0.66], [-1.10, 0.62], [-1.18, 0.10, -0.92, -0.50]], "#E9B22F", 0.055); g.lineWidth = 0.07; g.strokeStyle = "#2B58B8"; for (const e of [-1, 1]) for (let k = 0; k < 5; k++) { g.beginPath(); g.moveTo(e * (0.95 + 0.03 * k), -0.28 + 0.2 * k); g.lineTo(e * (1.10 + 0.0 * k), -0.34 + 0.2 * k); g.stroke(); } for (const [w, y] of [[0.40, -1.20], [0.62, -1.02]]) { g.beginPath(); g.moveTo(-w, y + 0.10); g.quadraticCurveTo(0, y - 0.10, w, y + 0.10); g.stroke(); } E(g, 0, -0.98, 0.10, 0.13, "#2BB6A8", 0.04); },
+  salakot(g) { poly(g, [[-1.12, -0.62], [-0.50, -1.10, 0, -1.62], [0.50, -1.10, 1.12, -0.62], [0, -0.42, -1.12, -0.62]], "#D9A860", 0.055); g.lineWidth = 0.028; g.strokeStyle = "rgba(110,65,20,0.6)"; for (let k = -4; k <= 4; k++) { g.beginPath(); g.moveTo(0, -1.56); g.lineTo(k * 0.24, -0.55 - 0.004 * k * k); g.stroke(); } poly(g, [[-1.12, -0.62], [0, -0.42, 1.12, -0.62], [0, -0.60, -1.12, -0.62]], "#B47F3A", 0.03); E(g, 0, -1.62, 0.08, 0.08, "#C8283C", 0.035); },
   alpine(g) { poly(g, [[0.36, -1.1], [0.62, -1.5, 0.86, -1.82], [0.9, -1.4, 0.5, -0.98]], "#E9E2D0", 0.04); poly(g, [[-0.5, -0.86], [-0.48, -1.26, -0.2, -1.44], [0.05, -1.3, 0.24, -1.42], [0.5, -1.24, 0.5, -0.86], [0, -0.72, -0.5, -0.86]], "#3E7B4C", 0.05); poly(g, [[-0.5, -1.0], [0, -0.86, 0.5, -1.0], [0.5, -0.86], [0, -0.72, -0.5, -0.86]], "#2a2233", 0.03); poly(g, [[-0.86, -0.92], [0, -0.62, 0.86, -0.92], [0.8, -0.74], [0, -0.5, -0.8, -0.74]], "#356B41", 0.05); },
 };
 const FACE = { // things on the eyes
@@ -160,11 +164,11 @@ const spark = (X, Y, s, u) => { const k = Math.sin(clamp(u) * Math.PI); if (k <=
 // captions: the words of the line, three or four at a time
 function captions(T) {
   const w = TL.words.filter((q) => T >= q.t - 0.02), l = w[w.length - 1]; if (!l) return; const g = TL.words.filter((q) => q.g === l.g), end = g[g.length - 1].e + 0.32, nxt = TL.words.find((q) => q.g > l.g); if (T > Math.min(end, nxt ? nxt.t - 0.02 : 1e9)) return;
-  const t0 = g[0].t, k = back((T - t0 + 0.02) / 0.13, 2.2), Y = S.capY || 1425, big = (s) => EP.gold && EP.gold.includes(s.toUpperCase().replace(/[^A-Z]/g, "")); x.save(); x.translate(540, Y); x.scale(0.7 + 0.3 * k, 0.7 + 0.3 * k);
-  let z = 104; x.font = `${z}px Race`; const gap = 26, full = (l0) => l0.reduce((a, q) => a + x.measureText(q.w.toUpperCase()).width, 0) + gap * (l0.length - 1), rows = full(g) > 930 && g.length > 1 ? [g.slice(0, Math.ceil(g.length / 2)), g.slice(Math.ceil(g.length / 2))] : [g], m = Math.max(...rows.map(full)); if (m > 930) { z *= 930 / m; }
+  const t0 = g[0].t, k = back((T - t0 + 0.02) / 0.13, 2.2), Y = S.capY || (WIDE ? 965 : 1425), CW = WIDE ? 1500 : 930, big = (s) => EP.gold && EP.gold.includes(s.toUpperCase().replace(/[^A-Z]/g, "")); x.save(); x.translate(MX, Y); x.scale(0.7 + 0.3 * k, 0.7 + 0.3 * k);
+  let z = WIDE ? 78 : 104; x.font = `${z}px Race`; const gap = 26, full = (l0) => l0.reduce((a, q) => a + x.measureText(q.w.toUpperCase()).width, 0) + gap * (l0.length - 1), rows = full(g) > CW && g.length > 1 ? [g.slice(0, Math.ceil(g.length / 2)), g.slice(Math.ceil(g.length / 2))] : [g], m = Math.max(...rows.map(full)); if (m > CW) { z *= CW / m; }
   rows.forEach((r, i) => { x.font = `${z}px Race`; let X = -full(r) / 2; r.forEach((q) => { const s = q.w.toUpperCase(), ww = x.measureText(s).width, on = T >= q.t - 0.03, d = back((T - q.t + 0.03) / 0.12, 2.5); if (on) { x.save(); x.translate(X + ww / 2, (i - (rows.length - 1) / 2) * z * 1.16); x.scale(0.8 + 0.2 * d, 0.8 + 0.2 * d); text(s, 0, 0, z, { color: big(q.w) ? GOLD : "#fff", line: z * 0.24 }); x.restore(); } X += ww + gap; }); }); x.restore();
 }
-let VIG = createCanvas(W / 4, H / 4); { const g = VIG.getContext("2d"), q = g.createRadialGradient(135, 225, 120, 135, 240, 300); q.addColorStop(0, "rgba(5,2,14,0)"); q.addColorStop(1, "rgba(5,2,14,0.62)"); g.fillStyle = q; g.fillRect(0, 0, 270, 480); }
+let VIG = createCanvas(W / 4, H / 4); { const g = VIG.getContext("2d"), q = WIDE ? g.createRadialGradient(240, 125, 150, 240, 135, 330) : g.createRadialGradient(135, 225, 120, 135, 240, 300); q.addColorStop(0, "rgba(5,2,14,0)"); q.addColorStop(1, "rgba(5,2,14,0.62)"); g.fillStyle = q; g.fillRect(0, 0, W / 4, H / 4); }
 
 async function show(o) {
   const [, , ej, tj, audio, outf] = process.argv; EP = JSON.parse(fs.readFileSync(ej, "utf8")); TL = JSON.parse(fs.readFileSync(tj, "utf8"));
@@ -177,7 +181,7 @@ async function show(o) {
   S.talk = talk; S.u = 9; const frame = (i) => {
     const T = (S.T = i / FPS), s = scene(T), u = T - s.t, word = (w, d = 0) => { const q = s.w.find((e) => e[0].toLowerCase().startsWith(w)); return (q ? q[1] : 0) + d; }; S.capY = 0; S.u = u;
     x.setTransform(K, 0, 0, K, 0, 0); x.globalAlpha = 1; const f = o.shots[s.name]; if (!f) throw new Error("NO SHOT " + s.name); f(u, { ...s, word, at, T, talk });
-    screen(() => { x.drawImage(VIG, 0, 0, W, H); x.globalAlpha = 0.34; text("WHO WINS?", 540, 1582, 36, { line: 7 }); x.globalAlpha = 1; if (o.over) o.over(T, { at, total: TL.total }); captions(T); });
+    screen(() => { x.drawImage(VIG, 0, 0, W, H); x.globalAlpha = 0.34; WIDE ? text("WHO WINS?", 1770, 60, 34, { line: 7 }) : text("WHO WINS?", 540, 1582, 36, { line: 7 }); x.globalAlpha = 1; if (o.over) o.over(T, { at, total: TL.total }); captions(T); });
   };
   fs.writeFileSync(path.join(path.dirname(outf), "cast.json"), JSON.stringify({ flags: Object.values(o.cast).map((c) => c.flag || "").filter(Boolean) }));
   if (process.env.STILLS) { for (const q of process.env.STILLS.split(",")) { const [n, k] = q.split(":"), s = at(n), T = s ? s.t + (+k || 0) * s.len : +n; frame(Math.min(N - 1, Math.round(T * FPS))); fs.writeFileSync(`${outf}-${q.replace(":", "_")}.jpg`, C.toBuffer("image/jpeg", 90)); } return; }
@@ -188,4 +192,4 @@ async function show(o) {
   for (let i = i0; i < i1; i++) { frame(i); const d = x.getImageData(0, 0, W * K, H * K).data; if (!ff.stdin.write(Buffer.from(d.buffer, d.byteOffset, d.byteLength))) await new Promise((r) => ff.stdin.once("drain", r)); if (i % 20 === 0) { await new Promise((r) => setImmediate(r)); gc(); } }
   ff.stdin.end(); await fin; console.log("DRAMA_OK", ((i1 - i0) / FPS).toFixed(1), "s,", Math.round(process.memoryUsage().rss / 1e6), "MB");
 }
-module.exports = { x, S, goat, W, H, INK, GOLD, TAU, clamp, mix, ease, out, inn, back, wob, hash, cam, screen, prop, ball, hand, feel, pizza, toast, rope, text, pow, lines, flash, puff, vein, spark, shadow, E, poly, show, onStage, NO_FLAG };
+module.exports = { x, S, goat, hatOn: HAT, captions, WIDE, MX, MY, W, H, INK, GOLD, TAU, clamp, mix, ease, out, inn, back, wob, hash, cam, screen, prop, ball, hand, feel, pizza, toast, rope, text, pow, lines, flash, puff, vein, spark, shadow, E, poly, show, onStage, NO_FLAG };

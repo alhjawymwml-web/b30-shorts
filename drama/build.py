@@ -1,7 +1,7 @@
 """Voices, music, sounds and times of a ball drama: python3 drama/build.py drama/d01.json OUTDIR [--fake]   (pip install numpy pocketsphinx, ffmpeg; --fake = tones in place of the voices)
 Each ball has one Gemini file (voices/gemini.py, "voice N d01"), kept in a pre-release of this repository. pocketsphinx finds the words.
 "voices": who -> [voice, directions]. Some files read the directions aloud too: that is found and cut.
-Of a line: "after" = seconds of action behind the words, "with" = spoken together with that scene, "use" = only the words [first, last + 1] of it, "mood" = music from here on, "tape" = [speed at its start, at its end] (slow = deep, like a tape that runs down), "fx" = [sound, when, volume];
+Of a line: "after" = seconds of action behind the words, "with" = spoken together with that scene, "use" = only the words [first, last + 1] of it, "mood" = music from here on, "at", "cam", "f" = picture only (long films, drama/wide.js), "tape" = [speed at its start, at its end] (slow = deep, like a tape that runs down), "fx" = [sound, when, volume];
 when: seconds from the start of the scene, "e+0.2" from the end of the words, "w:tomato-0.1" from a word."""
 import hashlib, json, math, re, subprocess, sys, urllib.request, wave
 from pathlib import Path
@@ -10,6 +10,7 @@ from pocketsphinx import Decoder
 
 SR, R, REPO, WANT = 44100, np.random.default_rng(7), "https://github.com/alhjawymwml-web/b30-shorts/releases/download/", "gemini-3.8-flash-tts"
 ep, out = json.load(open(sys.argv[1], encoding="utf-8")), Path(sys.argv[2]); FPS, TEMPO = ep.get("fps", 60), ep.get("tempo", 1.08)
+SPELL = ep.get("spell", {})  # words that the aligner does not know: "tuvalu": "T UW V AH L UW"
 key = lambda w: re.sub(r"(.)\1{2,}", r"\1", re.sub(r"[^a-z']", "", w.lower()))
 
 
@@ -30,7 +31,7 @@ def lines(who):  # every line of one ball: its words with their times, and its s
     if not f.exists() or (out / f"{name}.tag").read_text() != tag: urllib.request.urlretrieve(f"{REPO}{tag}/voice-{name}.wav", f); (out / f"{name}.tag").write_text(tag)
     ws = [(i, w) for i, l in enumerate(say) for w in l.split() if key(w)]; b = pcm(f, 16000, 0, "apad=pad_dur=0.6").tobytes()
     def align(words):
-        d = Decoder(samprate=16000, bestpath=False, loglevel="ERROR"); bad = [w for w in words if d.lookup_word(w) is None]
+        d = Decoder(samprate=16000, bestpath=False, loglevel="ERROR"); [d.add_word(w, p, True) for w, p in SPELL.items() if d.lookup_word(w) is None]; bad = [w for w in words if d.lookup_word(w) is None]
         if bad: raise SystemExit(f"Words the aligner does not know: {bad}")
         d.set_align_text(" ".join(words)); d.start_utt(); d.process_raw(b, full_utt=True); d.end_utt(); g = [s for s in d.seg() or [] if not s.word.startswith(("<", "["))]
         return (d.hyp().score, [(s.start_frame / 100, (s.end_frame + 1) / 100) for s in g]) if len(g) == len(words) else (-1e18, [])
@@ -64,21 +65,28 @@ for l in ep["lines"]:
     if w8: s["with"] = w8; s["len"] = s["end"]; t = max(t, t0 + dur + 0.15)
     else:
         s["len"] = round(t0 - t + dur + l.get("after", 0.08), 3); base[l["scene"]] = t; k = 0
+        cap = {tuple(a.split()): b for a, b in {**ep.get("cap", {}), **l.get("cap", {})}.items()}; ws, o = [[re.sub(r"[.…]+$|^[.…]+", "", w) or w, b, d, w[-1]] for w, b, d in ws], 0
+        while o < len(ws):  # "cap": {"dot t v": ".TV"} = said in letters, written as one word
+            for a_, b_ in cap.items():
+                if tuple(re.sub(r"[^a-z']", "", q[0].lower()) for q in ws[o:o + len(a_)]) == a_: e = ws[o + len(a_) - 1]; ws[o:o + len(a_)] = [[b_ + re.sub(r"^.*?([,!?]*)$", r"\1", e[0]), ws[o][1], e[1] + e[2] - ws[o][1], e[3]]]; break
+            o += 1
         while k < len(ws):  # captions: a sentence in even groups of at most four words
-            j = next((i for i in range(k, len(ws)) if ws[i][0][-1] in ",.!?"), len(ws) - 1) + 1; m = -(-(j - k) // 4)
-            for i in range(k, j): w, b, d = ws[i]; W.append({"w": re.sub(r"[.…]+$|^[.…]+", "", w), "t": round(t0 + b, 3), "e": round(t0 + b + d, 3), "g": g + (i - k) * m // (j - k), "who": l["who"]})
+            j = next((i for i in range(k, len(ws)) if ws[i][3] in ",.!?"), len(ws) - 1) + 1; m = -(-(j - k) // 4)
+            for i in range(k, j): w, b, d, _ = ws[i]; W.append({"w": w, "t": round(t0 + b, 3), "e": round(t0 + b + d, 3), "g": g + (i - k) * m // (j - k), "who": l["who"]})
             g += m; k = j
         t += s["len"]
     S.append(s); V.append((t0, a, l["who"], 0.62 if w8 else 1.0))
 for a, b in zip([s for s in S if not s.get("with")], [s for s in S if not s.get("with")][1:]): a["len"] = round(b["t"] - a["t"], 3)
 N = int(t * SR) + 1; voice, fx, mus, each = np.zeros(N), np.zeros(N), np.zeros(N), {}
-for b, a, who, v in V: i = int(b * SR); a = a[: N - i] * v; voice[i:i + len(a)] += a; each.setdefault(who, np.zeros(N))[i:i + len(a)] += a / v
+for b, a, who, v in V: i = int(b * SR); a = a[: N - i] * v; voice[i:i + len(a)] += a; each.setdefault(who, np.zeros(N, np.float32))[i:i + len(a)] += a / v
 h = SR / FPS; F = int(round(t * FPS)) + 1
 def mouth(x): r = np.array([np.sqrt(np.mean(x[int(k * h):int((k + 1.6) * h)] ** 2)) if int(k * h) < N - 9 else 0 for k in range(F)]); return [round(float(v), 2) for v in np.convolve(np.clip((r - 0.02) / 0.2, 0, 1) ** 0.7, [0.25, 0.5, 0.25], "same")]
 json.dump({"id": ep["id"], "total": round(t, 3), "scenes": S, "words": W, "mouth": {w: mouth(x) for w, x in each.items()}}, open(out / "t.json", "w"), ensure_ascii=False)
 
 tt = lambda d: np.arange(int(d * SR)) / SR
-low = lambda a, k: np.convolve(a, np.ones(k) / k, "same")
+def low(a, k):
+    if len(a) < 3e6 or k < 64: return np.convolve(a, np.ones(k) / k, "same")
+    c = np.cumsum(np.concatenate([np.zeros(k // 2 + 1), a, np.zeros(k)])); return (c[k:k + len(a)] - c[:len(a)]) / k  # a long film
 noise = lambda x: R.standard_normal(len(x))
 tone = lambda x, f: np.sin(2 * np.pi * np.cumsum(np.broadcast_to(f, x.shape)) / SR)
 def lay(d, parts):
@@ -122,6 +130,7 @@ def trainslow():
     a, q, i = np.zeros(int(1.9 * SR)), 0.0, 0
     while q < 1.75: y = tt(0.13); z = low(noise(y), 8) * np.exp(-y * 28) * (0.9 - 0.3 * q); j = int(q * SR); a[j:j + len(z)] += z[: len(a) - j]; i += 1; q += 0.07 * 1.24 ** i
     x = tt(1.9); return a + 0.05 * (tone(x, 2350 - 420 * x) + 0.6 * tone(x, 3110 - 500 * x)) * np.minimum(1, x * 3) * np.clip((1.5 - x) * 3, 0, 1)
+def horn1(): x = tt(0.55); return sum(0.16 * tone(x, f * k) / k for f in (392, 494, 587) for k in (1, 2, 3)) * np.minimum(1, x * 40) * np.minimum(1, (0.55 - x) * 12)
 def tick(): x = tt(0.09); return 0.55 * tone(x, 2100) * np.exp(-x * 120) + 0.4 * tone(x, 820) * np.exp(-x * 80) + 0.3 * noise(x) * np.exp(-x * 260)
 def chomp(): c = lambda: (lambda x: (low(noise(x), 2) * 0.55 + low(noise(x), 10) * 0.8) * np.exp(-x * 30) * (0.5 + 0.5 * np.sin(x * 420)))(tt(0.13)); return lay(0.8, [(k * 0.15 + R.uniform(0, 0.02), c()) for k in range(5)])
 def zipp(): x = tt(0.34); k = x / 0.34; return (low(noise(x), 4) * 0.6 + 0.16 * tone(x, 500 + 1900 * np.sin(np.pi * k) ** 2)) * np.sin(np.pi * k) ** 1.4 + 0.25 * np.sin(np.pi * k) * low(noise(x), 3) * (np.sin(2 * np.pi * 34 * x) > 0.3)
@@ -140,7 +149,7 @@ def launch(): x = tt(1.7); k = np.minimum(1, x * 5) * np.minimum(1, (1.7 - x) * 
 def clank(): c = lambda v: (lambda x: v * sum(a * tone(x, f) * np.exp(-x * e) for f, a, e in ((743, 0.30, 9), (1287, 0.24, 11), (2110, 0.18, 15), (3370, 0.12, 22))) + v * 0.3 * noise(x) * np.exp(-x * 200))(tt(0.5)); return lay(1.0, [(0, c(1.0)), (0.21, c(0.6)), (0.36, c(0.35)), (0.46, c(0.2))])
 def magnet(): x = tt(1.25); f = 70 + 150 * (x / 1.25) ** 1.5; return (0.24 * np.tanh(3 * tone(x, f)) + 0.14 * tone(x, 3 * f) * (0.6 + 0.4 * np.sin(2 * np.pi * 13 * x)) + 0.35 * low(noise(x), 6) * (x / 1.25) ** 2) * np.minimum(1, x * 12) * np.minimum(1, (1.25 - x) * 9)
 def kaching(): b = lambda f: 0.26 * (tone(tt(0.7), f) + 0.5 * tone(tt(0.7), 2.76 * f)) * np.exp(-tt(0.7) * 8); return lay(0.95, [(0, 0.6 * tick()), (0.05, 0.6 * clank()[: int(0.2 * SR)]), (0.15, b(2093)), (0.22, b(2637))])
-kinds = dict(magnet=magnet, kaching=kaching, suck=suck, suck1=suck1, spit=spit, blip=blip, alarm=alarm, off=off, stomp=stomp, launch=launch, clank=clank, bleat1=lambda: bleat(1), bleat2=lambda: bleat(2), bleat3=lambda: bleat(3), bleat4=lambda: bleat(4), bleat5=lambda: bleat(5), gulp=gulp, sip=sip, down=down, thud=thud, snore=snore, train=train, trainslow=trainslow, tick=tick, chomp=chomp, zip=zipp, birds=birds, gong=gong, clack=clack, boom=boom, hit=hit, whip=whip, whoosh=whoosh, spin=spin, pull=pull, pop=pop, squish=squish, fire=fire, splash=splash, drip=drip, corn=corn, tink=tink, cricket=cricket, boing=boing, scratch=scratch, heart=heart, cheer=cheer, slurp=slurp, tumble=tumble, star=star)
+kinds = dict(horn1=horn1, magnet=magnet, kaching=kaching, suck=suck, suck1=suck1, spit=spit, blip=blip, alarm=alarm, off=off, stomp=stomp, launch=launch, clank=clank, bleat1=lambda: bleat(1), bleat2=lambda: bleat(2), bleat3=lambda: bleat(3), bleat4=lambda: bleat(4), bleat5=lambda: bleat(5), gulp=gulp, sip=sip, down=down, thud=thud, snore=snore, train=train, trainslow=trainslow, tick=tick, chomp=chomp, zip=zipp, birds=birds, gong=gong, clack=clack, boom=boom, hit=hit, whip=whip, whoosh=whoosh, spin=spin, pull=pull, pop=pop, squish=squish, fire=fire, splash=splash, drip=drip, corn=corn, tink=tink, cricket=cricket, boing=boing, scratch=scratch, heart=heart, cheer=cheer, slurp=slurp, tumble=tumble, star=star)
 
 
 def when(s, w):
@@ -183,6 +192,10 @@ TUNE = {  # one step in seconds, tune, bass, chords on the off-beat
     "zheng": (0.145, P("A4 - C5 D5 E5 - - G5 E5 - D5 - C5 - A4 - | G4 - A4 C5 D5 - - E5 D5 - C5 - A4 - - -"), P("A2 - - - E3 - - - A2 - - - E3 - - - | G2 - - - D3 - - - A2 - - - E2 - - -"), "K---C---K--sC---"),
     "lion": (0.112, P("A4 A4 C5 - D5 - E5 - G5 - E5 D5 C5 - D5 - | E5 E5 G5 - A5 - G5 - E5 - D5 C5 A4 - - - | C5 C5 D5 - E5 - G5 - A5 - G5 E5 D5 - E5 - | G5 - E5 - D5 - C5 - D5 C5 A4 G4 A4 - - -"), P("A2 - - - A2 - E3 - A2 - - - G2 - - - | A2 - - - A2 - E3 - A2 - - - A2 - - - | F2 - - - F2 - C3 - G2 - - - G2 - - - | A2 - - - E2 - - - A2 - - - A2 - - -"), "KsCKsKC-KKCKsKC-"),
     "andes": (0.112, P("A4 - - C5 D5 - E5 - - G5 E5 - D5 - C5 - | D5 - - E5 D5 - C5 - A4 - - - G4 - - - | A4 - - C5 D5 - E5 - - G5 A5 - G5 - E5 - | D5 - C5 - A4 - G4 - A4 - - - A4 - - -"), P("A2 - - - E3 - A2 - - - E3 - A2 - - - | G2 - - - D3 - G2 - A2 - - - E3 - - - | A2 - - - E3 - A2 - C3 - - - G3 - - - | G2 - - - D3 - G2 - A2 - - - A2 - - -"), "K--sC-s-K--sC-ss"),
+    "island": (0.150, P("G4 - E5 - D5 - C5 - - E5 - C5 A4 - G4 - | A4 - C5 - E5 - D5 - - C5 - A4 G4 - - - | G4 - E5 - G5 - E5 - - D5 - C5 A4 - C5 - | D5 - C5 - A4 - G4 - C5 - - - - - - -"), P("C3 - - - G2 - - - C3 - - - G2 - - - | F2 - - - C3 - - - F2 - - - C3 - - - | C3 - - - G2 - - - A2 - - - E3 - - - | G2 - - - D3 - - - C3 - - - G2 - - -"), "K--s--s-K--s--s-"),
+    "heart": (0.300, P("E4 - G4 - C5 - B4 - A4 - G4 - E4 - - - | F4 - A4 - C5 - A4 - G4 - E4 - D4 - - - | E4 - G4 - C5 - E5 - D5 - C5 - A4 - - - | F4 - A4 - G4 - E4 - C4 - - - - - - -"), P("C3 - G3 - - - G3 - A2 - E3 - - - E3 - | F2 - C3 - - - C3 - G2 - D3 - - - D3 - | C3 - G3 - - - G3 - A2 - E3 - - - E3 - | F2 - C3 - G2 - D3 - C3 - G3 - - - - -"), "----------------"),
+    "rise": (0.125, P("C5 - C5 - E5 - G5 - - - E5 - C5 - D5 - | E5 - E5 - G5 - A5 - - - G5 - E5 - - - | C5 - C5 - E5 - G5 - - - A5 - G5 - E5 - | D5 - D5 - E5 - D5 - C5 - - - - - G4 - | A4 - C5 - D5 - E5 - G5 - - - E5 - D5 - | C5 - D5 - E5 - G5 - A5 - - - - - G5 - | E5 - G5 - A5 - G5 - E5 - D5 - C5 - D5 - | G5 - - - G5 - - - C5 - - - - - - -"), P("C3 - C3 - G2 - C3 - C3 - C3 - G2 - C3 - | A2 - A2 - E3 - A2 - A2 - A2 - E3 - A2 - | F2 - F2 - C3 - F2 - F2 - F2 - C3 - F2 - | G2 - G2 - D3 - G2 - G2 - G2 - D3 - G2 -"), "K-s-C-s-K-sKC-ss"),
+    "sneak": (0.170, P("A3 - - C4 - - E4 - Eb4 - - D4 - - C4 - | A3 - - C4 - - E4 - F4 - E4 - Eb4 - - - | A3 - - C4 - - E4 - Eb4 - - D4 - - C4 - | B3 - - D4 - - Ab3 - A3 - - - - - - -"), P("A2 - - - - - E2 - A2 - - - - - E2 - | A2 - - - - - E2 - F2 - - - E2 - - - "), "s---s---s---s-s-"),
     "rome": (0.150, P("G4 - G4 G4 C5 - - - E5 - - D5 C5 - D5 - | G5 - - - - - E5 - C5 - - - - - - -"), P("C3 - - - G2 - - - C3 - - - G2 - - - | C3 - - - G2 - - - C3 - - - C3 - - -"), "K---K-K-K---KKKK")}
 DRUM = {"sitar": {"K": ge, "C": tin, "s": na}, "dhol": {"K": dha, "C": chak, "s": shake}, "rome": {"K": timp}, "zheng": {"K": kick, "C": tin, "s": shake}, "lion": {"K": dha, "C": lambda: clank()[: int(0.35 * SR)] * 0.55, "s": chak}}
 third = {"D5": "B4", "B4": "G4", "G5": "D5", "Gb5": "D5", "E5": "C5", "C5": "A4", "A4": "Gb4", "G4": "D4", "A5": "Gb5"}
@@ -206,10 +219,14 @@ while k < len(main):  # music: the same mood goes on until another one is named
                 elif mo == "andes": P1(at, pan(fq(n), d * 2.0), 0.9); P1(at, pluck(fq(n) * 2, 0.35, 0.05), 0.45); P1(at + int(0.035 * SR), pluck(fq(n) * 1.5, 0.3, 0.05), 0.25)  # pan pipes and a charango
                 elif mo == "rome": P1(at, horn(fq(n), d * 1.9 + 0.25), 0.9); P1(at, horn(fq(n) / 2, d * 1.9 + 0.25), 0.6); P1(at, horn(fq(n) * 0.75, d * 1.9 + 0.25), 0.45)
                 elif mo == "eskista": P1(at, horn(fq(n), d * 1.7), 0.75); P1(at, buzz(fq(n) * 2, 0.4), 0.45); P1(at, horn(fq(n) / 2, d * 1.7), 0.35)
+                elif mo == "island": P1(at, pluck(fq(n), 0.8, 0.45), 0.9); P1(at, pluck(fq(n) * 2, 0.4, 0.3), 0.35)  # a small guitar of the islands
+                elif mo == "heart": x = tt(1.9); f = fq(n); P1(at, (tone(x, f) + 0.35 * tone(x, 2 * f) * np.exp(-x * 3) + 0.12 * tone(x, 3 * f) * np.exp(-x * 6)) * np.exp(-x * 1.9) * np.minimum(1, x * 200) * 0.34, 1.0); P1(at, fiddle(f / 2, d * 2.0), 0.28)  # a soft piano
+                elif mo == "rise": P1(at, horn(fq(n), d * 1.8), 0.7); P1(at, pluck(fq(n), 0.5, 0.2), 0.6); P1(at, fiddle(fq(n), d * 2.0), 0.35)
+                elif mo == "sneak": P1(at, pluck(fq(n), 0.35, 0.7), 1.1); P1(at, pluck(fq(n) / 2, 0.35, 0.8), 0.6)
                 else: P1(at, horn(fq(n), d * 1.8), 0.85); P1(at, horn(fq(third.get(n, n)), d * 1.8), 0.55)
             if q != "-": P1(at, pluck(fq(q), 0.7, 0.9), 1.15); x = tt(0.3); P1(at, tone(x, fq(q)) * np.exp(-x * 9), 0.32)
             if c != "-": P1(at, DRUM.get(mo, {"K": kick, "C": clap, "s": shake})[c](), {"K": 0.55, "C": 0.5, "s": 0.8}[c])
-        e = int((b - a) * SR); piece[e:] *= np.linspace(1, 0, len(piece) - e) ** 3; put(mus, a, piece, {"fun": 0.33, "fiesta": 0.42, "krar": 0.46, "eskista": 0.42, "sitar": 0.46, "dhol": 0.42, "rome": 0.44, "zheng": 0.46, "lion": 0.42, "andes": 0.48}[mo])
+        e = int((b - a) * SR); piece[e:] *= np.linspace(1, 0, len(piece) - e) ** 3; put(mus, a, piece, {"fun": 0.33, "fiesta": 0.42, "krar": 0.46, "eskista": 0.42, "sitar": 0.46, "dhol": 0.42, "rome": 0.44, "zheng": 0.46, "lion": 0.42, "andes": 0.48, "island": 0.44, "heart": 0.50, "rise": 0.42, "sneak": 0.44}[mo])
     elif mo == "lull":  # Brahms' lullaby from a music box that runs down
         q = 0.0
         for i, (n, dd) in enumerate((("E5", 1), ("E5", 1), ("G5", 3), ("E5", 1), ("E5", 1), ("G5", 3), ("E5", 1), ("G5", 1), ("C6", 2), ("B5", 2), ("A5", 2), ("A5", 1), ("G5", 3))):
