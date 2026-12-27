@@ -67,9 +67,9 @@ def ghead(lev):  # the guest, a drawn caricature: hair combed back, brows that a
     hd = blend(hd, .017, SKIN, 14)
     for q in (-1, 1): cut(hd, ball((q * .225, -.60, Z + .075), (.145, .16, .125)))
     mw, mh, mz = .165 + .035 * f, .028 + .105 * f, Z - .455
-    cut(hd, ball((0, -.58, mz), (mw, .30, mh))); ball((0, -.44, mz), (mw * 1.08, .22, mh * 1.1), MOUTH); ob(hd, SKIN)
+    cut(hd, ball((0, -.58, mz), (mw, .30, mh))); ball((0, -.33, mz), (mw * 1.10, .20, mh * 1.25), MOUTH); ob(hd, SKIN)
     if f > .3:
-        ball((0, -.50, mz - mh * .55), (.11, .13, .045), TONG)
+        ball((0, -.46, mz - mh * .62), (.12, .13, .045), TONG)
         for X in (-.10, -.05, 0, .05, .10): bpy.ops.mesh.primitive_cube_add(size=1, location=(X, -.575 + abs(X) * .5, mz + mh * .72 - .012 - abs(X) * .15)); o = C.object; o.scale = (.047, .03, .040); a = o.modifiers.new("b", "BEVEL"); a.width = .012; a.segments = 4; ob(o, WHITE)
     for q in (-1, 1):
         e = Vector((q * .225, -.475, Z + .075)); r = .158
