@@ -78,7 +78,7 @@ def buzz(): x = tt(0.45); return 0.22 * np.sign(np.sin(2 * np.pi * 150 * x)) * (
 
 x = np.arange(N) / SR
 bed = sum(np.sin(2 * np.pi * f * x + p + 0.6 * np.sin(2 * np.pi * 0.11 * x + p)) for f, p in ((55, 0), (82.4, 1), (110.4, 2), (130.8, 3))) * 0.035 + low(R.standard_normal(N), 160) * 0.16
-fx += bed * np.minimum(1, (t - x) / 1.2)
+tune = bed * np.minimum(1, (t - x) / 1.2)
 sc = {l["scene"]: s for l, s in zip(ep["lines"], S)}
 
 
@@ -119,8 +119,10 @@ else:
     put(sc["end"]["t"] + sc["end"]["end"] + 0.35, boom(), 0.5); put(sc["end"]["t"] + sc["end"]["end"] + 0.5, ping(), 0.5)
 
 env = low(np.abs(voice), 6000); duck = 1 - 0.45 * np.clip(env / 0.05, 0, 1)
-mix = voice * 0.9 + fx * duck; mix = np.tanh(mix * 1.1); mix *= 0.95 / np.abs(mix).max()
-with wave.open(f"{out}/raw.wav", "wb") as f:
-    f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((mix * 32767).astype("<i2").tobytes())
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{out}/raw.wav", "-af", "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=140:makeup=2,loudnorm=I=-15:TP=-1.5:LRA=9,aresample=44100,alimiter=limit=0.75:level=false", "-ar", "44100", "-ac", "2", f"{out}/audio.wav"], check=True)
+# The owner, 27-12: the music is much too loud. New: the drone 1 -> 0.25, the sounds 1 -> 0.6. "old" stays for flash/remix.py, which must find the old sound again.
+for name, a, b in (("audio.wav", 0.25, 0.6), ("audio-old.wav", 1, 1)):
+    mix = voice * 0.9 + (tune * a + fx * b) * duck; mix = np.tanh(mix * 1.1); mix *= 0.95 / np.abs(mix).max()
+    with wave.open(f"{out}/raw.wav", "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((mix * 32767).astype("<i2").tobytes())
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{out}/raw.wav", "-af", "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=140:makeup=2,loudnorm=I=-15:TP=-1.5:LRA=9,aresample=44100,alimiter=limit=0.75:level=false", "-ar", "44100", "-ac", "2", f"{out}/{name}"], check=True)
 print(f"BUILD_OK {t:.1f} s", "" if 35 <= t <= 60 else "LENGTH IS NOT 35-60")

@@ -111,16 +111,18 @@ async def episode(e):
     voice *= 0.88 / max(1e-6, np.abs(voice).max())
     win = int(0.1 * SR)
     env = np.convolve(np.abs(voice), np.ones(win) / win, mode="same")
-    mix = voice + bed(total, int(e["id"]), r)[:n] * 0.3 * (1 - 0.5 * np.clip(env * 12, 0, 1))
-    w, dg, thump = whoosh(r), ding(), kick()
-    for i, (_, _, start) in enumerate(clips):
-        add(mix, thump, start, 0.5)
-        if i:
-            add(mix, w, start - 0.12, 0.4)
-        if "big" in scenes[i]:
-            add(mix, dg, start + 0.85, 0.16)
-    mix = np.tanh(mix * 1.1) * 0.92
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", "loudnorm=I=-14:TP=-1.2:LRA=9", "-ar", str(SR), "-ac", "2", f"public/flash/{e['id']}.wav"], input=(mix * 32767).astype(np.int16).tobytes(), check=True)
+    tune, w, dg, thump = bed(total, int(e["id"]), r)[:n], whoosh(r), ding(), kick()
+    # The owner, 27-12: the music is much too loud. New: music 0.3 -> 0.1 (about 10 dB less), low hits and whooshes about half. "old" stays for flash/remix.py, which must find the old sound again.
+    for path, music, hit, wind, bell in ((f"public/flash/{e['id']}.wav", 0.1, 0.22, 0.2, 0.12), (f"/tmp/flash/{e['id']}-old.wav", 0.3, 0.5, 0.4, 0.16)):
+        mix = voice + tune * music * (1 - 0.5 * np.clip(env * 12, 0, 1))
+        for i, (_, _, start) in enumerate(clips):
+            add(mix, thump, start, hit)
+            if i:
+                add(mix, w, start - 0.12, wind)
+            if "big" in scenes[i]:
+                add(mix, dg, start + 0.85, bell)
+        mix = np.tanh(mix * 1.1) * 0.92
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", "loudnorm=I=-14:TP=-1.2:LRA=9", "-ar", str(SR), "-ac", "2", path], input=(mix * 32767).astype(np.int16).tobytes(), check=True)
     json.dump({"id": e["id"], "frames": frames, "scenes": scenes, "pal": e["pal"]}, open(f"/tmp/flash/{e['id']}.json", "w", encoding="utf-8"), ensure_ascii=False)
     open(f"/tmp/flash/{e['id']}.title", "w", encoding="utf-8").write(e["title"] + " #shorts")
     notes = f"{e['desc']}\n\n{e['src']}\nالصوت مولّد بالذكاء الاصطناعي.\n{e['tags']} #معلومات #هل_تعلم\n"
@@ -135,6 +137,6 @@ async def all_eps():
         await episode(EPS[i])
 
 
-icons()
+if "SOUND_ONLY" not in os.environ: icons()
 asyncio.run(all_eps())
 open("/tmp/flash/ids", "w").write(" ".join(ids))

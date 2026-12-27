@@ -126,7 +126,7 @@ while k < len(S):  # one piece of music for neighbouring scenes of the same mood
         e = int((b - a) * SR); piece[e:] *= np.linspace(1, 0, len(piece) - e) ** 2; f = int(0.02 * SR); piece[:f] *= np.linspace(0, 1, f); put(mus, a, piece, {"play": 0.30, "soft": 0.42, "warm": 0.40, "rise": 0.34}[mo])
     elif mo == "still": x = tt(b - a); put(mus, a, 0.05 * (np.sin(2 * np.pi * 73.4 * x) + 0.6 * np.sin(2 * np.pi * 110 * x + np.sin(x * 2))) * np.minimum(1, x * 2) * np.minimum(1, (b - a - x) * 3))
     k = j + 1
-r = np.exp(-tt(1.1) * 4.5) * R.standard_normal(int(1.1 * SR)); r[: int(0.012 * SR)] = 0; r = low(r, 3); r /= np.sqrt(np.sum(r ** 2)); wet = np.fft.irfft(np.fft.rfft(mus, 2 * N) * np.fft.rfft(r, 2 * N), 2 * N)[:N]; mus = mus * 0.85 + wet * 0.35  # the air of a corridor
+r = np.exp(-tt(1.1) * 4.5) * R.standard_normal(int(1.1 * SR)); r[: int(0.012 * SR)] = 0; r = low(r, 3); r /= np.sqrt(np.sum(r ** 2)); wet = np.fft.irfft(np.fft.rfft(mus, 2 * N) * np.fft.rfft(r, 2 * N), 2 * N)[:N]; mus = (mus * 0.85 + wet * 0.35) * 0.3  # the air of a corridor; 0.3 since 27-12 (the owner: the music is much too loud)
 for l, s in zip(ep["lines"], S):
     for q, w, v in l.get("fx", []): at = when(s, w); put(fx, s["t"] + at, kinds[q](), v)
 env = low(np.abs(voice), 5000); duck = 1 - 0.45 * np.clip(env / 0.05, 0, 1); mixd = voice * 1.6 + (mus + fx * 0.55) * duck; mixd = np.tanh(mixd * 1.1); mixd *= 0.95 / np.abs(mixd).max()
