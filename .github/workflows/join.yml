@@ -1,0 +1,23 @@
+# Joins the moving drawings of an episode with its sound and captions, checks it and keeps it as a pre-release. Posts nothing.
+name: join  # draw/join.txt on the work branch: "f03 farhan-f03-2d" = episode (draw/f03.json and hero/f03.json) and name of the new release
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [draw/join.txt]
+permissions:
+  contents: write
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null; read -r EP TAG < draw/join.txt; mkdir -p w; python3 draw/join.py draw/$EP.json w
+          npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1; S=w/in/$(python3 -c "import json;print(json.load(open('draw/$EP.json'))['sound'])")
+          python3 -m venv v; v/bin/pip install -q fonttools==4.69.1; curl -sSfL --retry 5 "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o var.ttf; v/bin/python -m fontTools.varLib.instancer var.ttf wght=800 -o bold.ttf > /dev/null 2>&1
+          q() { python3 -c "import json;print(json.load(open('hero/$EP.json'))['end'][$1])"; }
+          node hero/cap.js $S/t.json w/f $S/audio.wav film.mp4 bold.ttf "$(q 0)" "$(q 1)"; python3 senses/gate.py film.mp4; cp $S/t.json $S/audio.wav .
+          gh release create "$TAG" film.mp4 t.json audio.wav --prerelease --title "Farhan $EP drawn" --notes "Test. Not posted."
+        env:
+          GH_TOKEN: ${{ github.token }}
