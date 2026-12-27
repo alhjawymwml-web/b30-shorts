@@ -1,90 +1,35 @@
 [
  {
-  "id": "hs-3d",
+  "id": "f07-01",
   "model": "klein4",
-  "prompt": "Modern 3D animated family film character, soft rounded shapes, big expressive head, smooth skin, soft studio light, gentle shadows, plain warm yellow background. Hamni, a lazy but clever young Iraqi man of about 23: thick curly black hair, sleepy half-closed eyes, thick black eyebrows, short thin black moustache, calm crooked smile, orange tracksuit jacket with a zip and two white stripes on the sleeves, plain black tracksuit trousers, green plastic slippers. He stands relaxed, one hand in his pocket, in the other hand a small glass of dark red tea on a white saucer. Full figure from head to feet, from the front, he looks at the viewer, alone, centred, much empty space around him. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Um Farhan, his sharp and clever Iraqi wife of about 60, drawn very simply: round face with smooth tanned skin, two thick dark eyebrows, small nose, plain black headscarf that covers all the hair, plain long purple house dress with small white dots (exactly the same person as in reference picture 1: same face, nose, eyebrows, headscarf and clothes, same drawing style) stands in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, a small round white kerosene stove that is switched off, she holds a plain blue metal fuel can upside down with one hand, one single last drop falls out of it, her other hand on her hip, annoyed face, mouth open, looking at the viewer. Medium shot from the front, she is alone in the picture. The thing in the hand has exactly the described shape, nothing is added to it.",
+  "w": 576,
+  "h": 1024,
   "seeds": [
    7,
-   11
+   11,
+   23
+  ],
+  "cure": [
+   "wrong thing"
+  ],
+  "refs": [
+   "draw/ref/W.jpg"
   ]
  },
  {
-  "id": "hs-clay",
+  "id": "f07-03",
   "model": "klein4",
-  "prompt": "Stop-motion plasticine figure, handmade clay with visible fingerprints and small dents, simple chunky shapes, big round head, real miniature set light, plain light blue background. Hamni, a lazy but clever young Iraqi man of about 23: thick curly black hair, sleepy half-closed eyes, thick black eyebrows, short thin black moustache, calm crooked smile, orange tracksuit jacket with a zip and two white stripes on the sleeves, plain black tracksuit trousers, green plastic slippers. He stands relaxed, one hand in his pocket, in the other hand a small glass of dark red tea on a white saucer. Full figure from head to feet, from the front, he looks at the viewer, alone, centred, much empty space around him. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Um Farhan, his sharp and clever Iraqi wife of about 60, drawn very simply: round face with smooth tanned skin, two thick dark eyebrows, small nose, plain black headscarf that covers all the hair, plain long purple house dress with small white dots (exactly the same person as in reference picture 1: same face, nose, eyebrows, headscarf and clothes, same drawing style) in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, a small round white kerosene stove that is switched off, close-up of her face, completely flat bored expression, half-closed eyes, one eyebrow raised, small straight mouth, looking straight at the viewer. She is alone in the picture.",
+  "w": 576,
+  "h": 1024,
   "seeds": [
    7,
-   11
-  ]
- },
- {
-  "id": "hs-felt",
-  "model": "klein4",
-  "prompt": "Handmade hand puppet of wool felt and knitted yarn, curly black yarn hair, button-like eyes with felt eyelids, visible stitches, photographed on a small stage, plain mint green background. Hamni, a lazy but clever young Iraqi man of about 23: thick curly black hair, sleepy half-closed eyes, thick black eyebrows, short thin black moustache, calm crooked smile, orange tracksuit jacket with a zip and two white stripes on the sleeves, plain black tracksuit trousers, green plastic slippers. He stands relaxed, one hand in his pocket, in the other hand a small glass of dark red tea on a white saucer. Full figure from head to feet, from the front, he looks at the viewer, alone, centred, much empty space around him. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   7,
-   11
-  ]
- },
- {
-  "id": "hs-paper",
-  "model": "klein4",
-  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain, plain pink paper background. Hamni, a lazy but clever young Iraqi man of about 23: thick curly black hair, sleepy half-closed eyes, thick black eyebrows, short thin black moustache, calm crooked smile, orange tracksuit jacket with a zip and two white stripes on the sleeves, plain black tracksuit trousers, green plastic slippers. He stands relaxed, one hand in his pocket, in the other hand a small glass of dark red tea on a white saucer. Full figure from head to feet, from the front, he looks at the viewer, alone, centred, much empty space around him. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   7,
-   11
-  ]
- },
- {
-  "id": "hs-pop",
-  "model": "klein4",
-  "prompt": "Bold comic book panel, thick black ink lines of uneven width, strong flat colours, printed halftone dots in the shadows, dramatic graphic shapes, bright turquoise background with halftone dots. Hamni, a lazy but clever young Iraqi man of about 23: thick curly black hair, sleepy half-closed eyes, thick black eyebrows, short thin black moustache, calm crooked smile, orange tracksuit jacket with a zip and two white stripes on the sleeves, plain black tracksuit trousers, green plastic slippers. He stands relaxed, one hand in his pocket, in the other hand a small glass of dark red tea on a white saucer. Full figure from head to feet, from the front, he looks at the viewer, alone, centred, much empty space around him. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   7,
-   11
-  ]
- },
- {
-  "id": "hs-pen",
-  "model": "klein4",
-  "prompt": "Funny doodle of a bored pupil in blue ballpoint pen on a white lined page of a school exercise book with a red margin line, wobbly hand-drawn lines, scribbled shading, only the jacket coloured in with an orange felt pen and the slippers with a green one. Hamni, a lazy but clever young Iraqi man of about 23: thick curly black hair, sleepy half-closed eyes, thick black eyebrows, short thin black moustache, calm crooked smile, orange tracksuit jacket with a zip and two white stripes on the sleeves, plain black tracksuit trousers, green plastic slippers. He stands relaxed, one hand in his pocket, in the other hand a small glass of dark red tea on a white saucer. Full figure from head to feet, from the front, he looks at the viewer, alone, centred, much empty space around him. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   7,
-   11
-  ]
- },
- {
-  "id": "hs-flat",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon, even clean dark outline, flat colours with one soft shadow tone, very big round head and very small body, very few details, plain warm orange background. Hamni, a lazy but clever young Iraqi man of about 23: thick curly black hair, sleepy half-closed eyes, thick black eyebrows, short thin black moustache, calm crooked smile, orange tracksuit jacket with a zip and two white stripes on the sleeves, plain black tracksuit trousers, green plastic slippers. He stands relaxed, one hand in his pocket, in the other hand a small glass of dark red tea on a white saucer. Full figure from head to feet, from the front, he looks at the viewer, alone, centred, much empty space around him. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   7,
-   11
-  ]
- },
- {
-  "id": "hs-pixel",
-  "model": "klein4",
-  "prompt": "Retro 16-bit video game character, clean large pixels, limited palette, strong dark outline, big head, simple shading, plain dark blue background with a few pixel stars. Hamni, a lazy but clever young Iraqi man of about 23: thick curly black hair, sleepy half-closed eyes, thick black eyebrows, short thin black moustache, calm crooked smile, orange tracksuit jacket with a zip and two white stripes on the sleeves, plain black tracksuit trousers, green plastic slippers. He stands relaxed, one hand in his pocket, in the other hand a small glass of dark red tea on a white saucer. Full figure from head to feet, from the front, he looks at the viewer, alone, centred, much empty space around him. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   7,
-   11
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/W.jpg"
   ]
  }
 ]

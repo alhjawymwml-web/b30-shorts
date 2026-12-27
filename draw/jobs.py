@@ -8,7 +8,8 @@ e = json.load(open(sys.argv[1], encoding="utf-8")); only = [int(x) for x in sys.
 for s in e["shots"]:
     if s.get("image") or (only and s["n"] not in only): continue
     who = [k for k in e["people"] if "{" + k + "}" in s["draw"]]; refs = s.get("ref") or [R[k] for k in who if k in R]; d = s["draw"].replace("{shop}", e.get("shop", "")); W, H = e.get("size", [720, 1280])
-    for k in who: d = d.replace("{" + k + "}", e["people"][k] if k not in R or s.get("ref") else e["people"][k] + f" (exactly the same person as in reference picture {refs.index(R[k]) + 1}: same face, nose, eyebrows, moustache, cap and clothes, same drawing style)")
+    same = lambda t: ", ".join(["same face", "nose", "eyebrows", *(w for w in ("moustache", "cap", "glasses", "headscarf") if w in t.lower() and "no " + w not in t.lower())]) + " and clothes"  # never name a part that this person does not have: the customer got a moustache that way
+    for k in who: d = d.replace("{" + k + "}", e["people"][k] if k not in R or s.get("ref") else e["people"][k] + f" (exactly the same person as in reference picture {refs.index(R[k]) + 1}: {same(e['people'][k])}, same drawing style)")
     c = s["cure"] if "cure" in s else TIP.get(s["n"], {}).get("cure", []); d = " ".join([d, *(studio.CURE[k] for k in c)])
     if TIP.get(s["n"], {}).get("like"): print("shot", s["n"], "we already have something like it:", TIP[s["n"]]["like"])
     out.append({"id": f"{e['id']}-{s['n']:02d}", "model": e.get("model", "klein3"), "prompt": f"{e['look']} {d}", "w": W, "h": H, "seeds": s.get("seeds", [7]), **({"cure": c} if c else {}), **({"refs": refs} if refs else {})})

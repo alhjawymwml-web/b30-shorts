@@ -154,9 +154,22 @@ def before(ep, load):
     return out, round(p[0] * px / 1e6 / 60, 1) if p else None
 
 
-EYE = """You check drawings for a cartoon before anybody chooses them. Picture %d follows after each text. For every picture the text says what was ordered. Look very carefully at faces (who must have a moustache and who must not), hands and fingers, sleeves, doubled or missing parts, things that nobody ordered, writing, the feeling in the face, and how well it fits the order.
-Faults may only be these words: moustache lost (somebody who must have a big moustache has none), wrong moustache (somebody who was not given a moustache has one), missing hand, weak face (the ordered feeling is not clear), wrong thing, double part, broken body, writing, other style, extra person.
-Answer only with JSON: {"NAME": {"mark": 0 to 10, "faults": [], "why": "at most 12 words"}, ...}, one entry for every picture name."""
+EYE = """You are a careful inspector of cartoon drawings. After each text with a NAME comes its picture; the text is what was ordered. First only say what you really SEE, do not guess from the order. Zoom in on every face, right under the nose: is there hair on the upper lip?
+Answer only with JSON, one entry for every NAME: {"NAME": {"faces": [{"who": "a few words", "moustache": "none" or "thin" or "big", "feeling": "what the face really shows, 1 to 3 words", "strong": 0 to 10}], "sleeves": how many sleeve ends are visible, "hands": how many complete hands are visible, "doubled": "a part that is there twice, or empty", "broken": "a part that is cut off, floats or ends in rags, or empty", "not_ordered": ["things that nobody ordered"], "missing": ["ordered things that are not there"], "writing": true or false, "fit": 0 to 10, "why": "at most 12 words"}}"""
+
+
+def verdict(a, order):
+    """What the inspector saw against the order: the code decides, not the model."""
+    o = re.sub(r"\(exactly the same person.*?\)", "", order).lower(); F = [f for f in a.get("faces") or [] if isinstance(f, dict)]; m = [f.get("moustache") for f in F]; bad = []
+    if "big grey moustache" in o and F and "big" not in m: bad.append("moustache lost")
+    if any(x in ("thin", "big") for x in m) and "moustache" not in o: bad.append("wrong moustache")
+    if (a.get("sleeves") or 0) > (a.get("hands") or 0) and "pocket" not in o and "sleeve" not in str(a.get("broken")): bad.append("missing hand")
+    if a.get("doubled"): bad.append("double part")
+    if a.get("broken"): bad.append("broken body")
+    if a.get("writing"): bad.append("writing")
+    if re.search(HAS["weak face"], o) and F and max((f.get("strong") or 0) for f in F) < 7: bad.append("weak face")
+    if a.get("missing"): bad.append("wrong thing")
+    return {"mark": max(0, (a.get("fit") or 0) - 2 * len(bad)), "faults": bad, "why": a.get("why"), "saw": {k: a.get(k) for k in ("faces", "sleeves", "hands", "doubled", "broken", "not_ordered", "missing")}}
 
 
 def look(jobs, folder, names=None):
@@ -165,13 +178,13 @@ def look(jobs, folder, names=None):
     from watch import models
     J = {j["id"]: j for j in jobs}; F = sorted(names or [p.name for p in Path(folder).glob("*.png")]); use = [m for m in models() if "flash" in m and not re.search("tts|image|live|audio", m)]; out = {}
     for i in range(0, len(F), 6):
-        part = [EYE.replace("%d", "number 1, 2, ...")]; p = [{"text": part[0]}]
+        p = [{"text": EYE}]
         for f in F[i:i + 6]:
             j = J.get(re.sub(r"-\d+\.png$", "", f), {}); img = subprocess.run(["ffmpeg", "-v", "error", "-i", str(Path(folder) / f), "-vf", "scale=576:-2", "-q:v", "3", "-f", "mjpeg", "-"], capture_output=True).stdout
             p += [{"text": f"NAME {f}. ORDER: {j.get('prompt', '')[-900:]}"}, {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(img).decode()}}]
         while use:
             a = ask(use[0], p, 0.1)
-            if isinstance(a, dict): out.update({k: v for k, v in a.items() if k in F and isinstance(v, dict)}); break
+            if isinstance(a, dict): out.update({k: verdict(v, J.get(re.sub(r"-\d+\.png$", "", k), {}).get("prompt", "")) for k, v in a.items() if k in F and isinstance(v, dict)}); break
             use.pop(0)
     return out
 
@@ -217,7 +230,7 @@ if __name__ == "__main__":
                 t = T.get(f"{d.name}/{f}")
                 if t is None: continue
                 says = v.get("mark", 0) < 6 or bool(v.get("faults")); real = t != "ok"; n += 1; same += says == real; bad += real; hit += says and real; clean += not real; calm += not real and not says
-                print("EXAM", "RIGHT" if says == real else "WRONG", f"{d.name}/{f}", "| I saw:", t, "| it says:", v.get("mark"), v.get("faults"), v.get("why"), flush=True)
+                print("EXAM", "RIGHT" if says == real else "WRONG", f"{d.name}/{f}", "| I saw:", t, "| it says:", v.get("mark"), v.get("faults"), json.dumps(v.get("saw"))[:330], flush=True)
         print(f"EXAM_RESULT right {same} of {n}; found {hit} of {bad} faulty; left {calm} of {clean} good ones alone")
     if c == "face":
         for f in sys.argv[2:]: print("FACE", f, json.dumps(face(f)), flush=True)
