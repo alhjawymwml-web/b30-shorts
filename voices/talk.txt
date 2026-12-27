@@ -1,0 +1,2 @@
+hero/f04.json 2
+hero/f03.json 2

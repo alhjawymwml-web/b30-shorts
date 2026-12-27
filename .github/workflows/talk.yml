@@ -1,0 +1,27 @@
+# Records an episode with a feeling for every line, listens to each take and names the best. Takes and report = pre-release talk-ID-N. Posts nothing.
+name: talk  # voices/talk.txt on the work branch: "hero/f04.json 2" = episode and number of takes, one episode per line
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [voices/talk.txt]
+permissions:
+  contents: write
+jobs:
+  talk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; python3 -m venv .venv; .venv/bin/pip install -q numpy
+          grep json voices/talk.txt | while read -r F N OLD; do
+            I=$(basename $F .json); rm -rf t; mkdir t; echo "== $I"
+            if [ -n "$OLD" ]; then gh release download "${OLD%%/*}" -p "${OLD##*/}" -O t/old.wav < /dev/null; fi
+            .venv/bin/python voices/talk.py $F t $N < /dev/null || true
+            ls t/*.wav > /dev/null 2>&1 || continue
+            .venv/bin/python senses/listen.py $F t/*.wav < /dev/null; cp listen.json t/
+            gh release create "talk-$I-${{ github.run_number }}" t/* --prerelease --title "Voices $I" --notes "Voice takes only. Not posted." --target ${{ github.sha }} < /dev/null
+          done
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

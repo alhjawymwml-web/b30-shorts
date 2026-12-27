@@ -1,15 +1,24 @@
-{"id": "f03", "fps": 24, "real": 1, "music": false, "plate": "مجوهرات أبو فرحان", "gold": 1, "title": "أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #shorts",
+{
+ "id": "f03",
+ "fps": 24,
+ "real": 1,
+ "music": false,
+ "plate": "مجوهرات أبو فرحان",
+ "gold": 1,
+ "title": "أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #shorts",
  "idea": "Trend of 27-12: a kilo of tomatoes at 2,500 to 3,000 dinars. He sells one tomato like gold. His anger makes his head round and red, and the customer takes it for the biggest tomato of the shop.",
  "voices": {"f": ["Fenrir", ""], "j": ["Puck", ""]},
  "end": ["بيش كيلو الطماطة يمكم؟", "اكتب السعر والمحافظة"],
  "lines": [
- {"scene": "ask", "who": "j", "say": "حجي، أريد كيلو طماطة!", "after": 0.25, "fx": [["glint", 0.1, 0.8]]},
- {"scene": "calm", "who": "f", "say": "كيلو مرة وحدة؟! عيني، إنت مليونير؟", "after": 0.2},
- {"scene": "show", "who": "f", "say": "هاي وحدة، عيار واحد وعشرين!", "after": 0.35, "fx": [["glint", 0, 1], ["glint", "e+0.02", 0.7]]},
- {"scene": "angry", "who": "j", "say": "شدعوة! حجي، إنت معصب؟", "after": 0.35},
- {"scene": "no", "who": "f", "say": "منو، أني؟ لا عيني، أني مو عصبي.", "after": 0.3, "fx": [["kettle", 0, 0.35]]},
- {"scene": "red", "who": "j", "say": "يابه! وهاي الطماطة الچبيرة بيش؟", "after": 0.45, "mark": "الطماطة", "fx": [["kettle", 0, 0.6], ["pop", "m", 1], ["boing", "m", 0.6]]},
- {"scene": "boom", "who": "f", "say": "هاي مو طماطة! هذا راسيييي!!", "after": 0.3, "fx": [["thud", 0, 1], ["pop", 0.15, 0.6]]},
- {"scene": "sell", "who": "j", "say": "زين، بس نصها! ما عندي فلوس للكل!", "after": 0.25, "fx": [["cricket", 0, 0.5]]},
- {"scene": "again", "who": "f", "say": "ولك أني مو طماااطة!!", "after": 1.5, "fx": [["thud", 0, 1], ["pop", "e+0.1", 0.8]]}
-]}
+  {"scene": "ask", "who": "j", "say": "حجي، أريد كيلو طماطة!", "after": 0.25, "fx": [["glint", 0.1, 0.8]], "act": "cheerful, friendly young customer, quick and light", "vol": 0},
+  {"scene": "calm", "who": "f", "say": "كيلو مرة وحدة؟! عيني، إنت مليونير؟", "after": 0.2, "act": "mocking, surprised, slow, laughing at him", "vol": 0},
+  {"scene": "show", "who": "f", "say": "هاي وحدة، عيار واحد وعشرين!", "after": 0.35, "fx": [["glint", 0, 1], ["glint", "e+0.02", 0.7]], "act": "proud whisper like a jeweller who shows a rare diamond", "vol": -2},
+  {"scene": "angry", "who": "j", "say": "شدعوة! حجي، إنت معصب؟", "after": 0.35, "act": "careful, a little afraid, voice goes up at the end", "vol": 0},
+  {"scene": "no", "who": "f", "say": "منو، أني؟ لا عيني، أني مو عصبي.", "after": 0.3, "fx": [["kettle", 0, 0.35]], "act": "fake sweet and calm through clenched teeth, the anger is near", "vol": -1},
+  {"scene": "red", "who": "j", "say": "يابه! وهاي الطماطة الچبيرة بيش؟", "after": 0.45, "mark": "الطماطة", "fx": [["kettle", 0, 0.6], ["pop", "m", 1], ["boing", "m", 0.6]], "act": "amazed and excited, like a child who saw a treasure", "vol": 1},
+  {"scene": "boom", "who": "f", "say": "هاي مو طماطة! هذا راسيييي!!", "after": 0.3, "fx": [["thud", 0, 1], ["pop", 0.15, 0.6]], "act": "EXPLODES: screams in rage at the top of his lungs, voice cracks, long stretched last word", "vol": 5},
+  {"scene": "sell", "who": "j", "say": "زين، بس نصها! ما عندي فلوس للكل!", "after": 0.25, "fx": [["cricket", 0, 0.5]], "act": "polite, innocent, bargaining, a little shy", "vol": -1},
+  {"scene": "again", "who": "f", "say": "ولك أني مو طماااطة!!", "after": 1.5, "fx": [["thud", 0, 1], ["pop", "e+0.1", 0.8]], "act": "screams furious, hoarse, close to crying with rage, long stretched word", "vol": 5}
+ ],
+ "acts": {"f": "He is an old, hot-tempered, funny Baghdad shopkeeper with a rough deep voice.", "j": "He is a cheerful, innocent, slightly silly young man from Baghdad."}
+}
