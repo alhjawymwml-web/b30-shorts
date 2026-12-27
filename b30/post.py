@@ -93,7 +93,7 @@ def video(tag):
     mp4 = [a["browser_download_url"] for a in r["assets"] if a["name"].endswith(".mp4")]
     own = load(QUEUE).get("texts", {}).get(tag)  # title and description can also stand in the queue file
     if own and mp4:
-        return {"title": own["title"][:100], "body": own["body"], "url": mp4[0], "category": own.get("category")}
+        return {"title": own["title"][:100], "body": own["body"], "url": mp4[0], "category": own.get("category"), "comment": own.get("comment")}
     if not mp4 or not r["name"]:
         raise Stop(f"The release {tag} has no video or no title")
     return {"title": r["name"].strip()[:100], "body": (r["body"] or "").strip(), "url": mp4[0]}
@@ -107,7 +107,10 @@ def content(service, v):
     text = "\n".join(l for l in text.split("\n") if l.strip() != AI_LINE)
     if service == "facebook":
         return text, {"facebook": {"type": "reel"}}
-    return text, {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}} if service == "instagram" else {"tiktok": {"isAiGenerated": True}}
+    if service == "instagram":
+        # Buffer can write our own first comment on Instagram only (not on YouTube or TikTok).
+        return text, {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True} | ({"firstComment": v["comment"]} if v.get("comment") else {})}
+    return text, {"tiktok": {"isAiGenerated": True}}
 
 
 def create(c, v, draft=False):
@@ -118,9 +121,15 @@ def create(c, v, draft=False):
     if draft:
         i.update(mode="addToQueue", saveToDraft=True)
     errors = " ".join(f"... on {e} {{ message }}" for e in ("NotFoundError", "UnauthorizedError", "UnexpectedError", "RestProxyError", "LimitReachedError", "InvalidInputError"))
-    r = gql("mutation CreatePost($input: CreatePostInput!) { createPost(input: $input) { __typename ... on PostActionSuccess { post { id status } } " + errors + " } }", input=i)["createPost"]
-    if not r.get("post"):
-        raise Stop(f"{r.get('__typename')}: {r.get('message')}")
+    try:
+        r = gql("mutation CreatePost($input: CreatePostInput!) { createPost(input: $input) { __typename ... on PostActionSuccess { post { id status } } " + errors + " } }", input=i)["createPost"]
+        if not r.get("post"):
+            raise Stop(f"{r.get('__typename')}: {r.get('message')}")
+    except Stop as e:
+        if not v.get("comment") or c["service"] != "instagram":
+            raise
+        print(f"instagram: again without the first comment ({e})")
+        return create(c, v | {"comment": ""}, draft)
     return r["post"]
 
 
@@ -146,7 +155,7 @@ def test():
     v = video((q["queue"] or q["posted"])[0])
     for s, c in good.items():
         try:
-            p = create(c, v, draft=True)
+            p = create(c, v | {"comment": "👇"}, draft=True)
             print(f"{s}: draft made ({p['status']})")
             find(c, v)
             look(p["id"])
@@ -223,7 +232,7 @@ def daily(now=time.time):
             p = find(good[s], v)
             if not p:
                 try:
-                    p = create(good[s], v)
+                    p = create(good[s], v | {"comment": ""} if old else v)  # a second try goes without the first comment
                 except Unknown as e:
                     print(f"{s}: {e}. Looking if it was posted.")
                     time.sleep(POLL_SECONDS)
