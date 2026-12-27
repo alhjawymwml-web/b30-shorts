@@ -1,0 +1,26 @@
+# The workshop's own exam: does its eye see the faults that I saw, does it find the mouth of a drawing? Posts nothing.
+name: studio
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [studio/exam.txt]
+permissions:
+  contents: read
+jobs:
+  exam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [eye, face]
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
+          if [ "$PART" = eye ]; then for t in $(grep -oE "draw-[0-9]+" studio/exam.txt); do mkdir -p e/$t; gh release download $t -p "*.png" -D e/$t; done; python3 studio/studio.py exam e
+          else python3 studio/studio.py face draw/pic/f03-09.png draw/pic/f03-10.png draw/pic/f03-08.png draw/pic/f03-04.png; fi
+        env:
+          PART: ${{ matrix.part }}
+          GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

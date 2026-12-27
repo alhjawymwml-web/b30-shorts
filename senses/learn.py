@@ -7,7 +7,7 @@ A forecast counts only when it was right more often than a coin on films it had 
 import collections, datetime as D, json, math, os, random, re, sys, urllib.request
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent; DB = HERE / "db"; sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE.parent / "radar"))
+HERE = Path(__file__).resolve().parent; DB = HERE / "db"; sys.path.insert(0, str(HERE)); sys.path.insert(0, str(HERE.parent / "radar")); sys.path.insert(0, str(HERE.parent / "studio"))
 NOW = D.datetime.now(D.timezone.utc); DAY = (NOW + D.timedelta(hours=3)).strftime("%Y-%m-%d"); AGES = (6, 12, 24, 48, 72, 168)
 OURS = {"UCGuHTDHinfaEluz8n35FkOQ": "altabiq", "UCKcA8PkB3xUHkvoJ29kV42Q": "whowins", "UCRTXszgSpxwFbynIBkyuRCA": "abufarhan"}
 when = lambda s: D.datetime.fromisoformat(s.replace("Z", "+00:00")).replace(tzinfo=D.timezone.utc) if "+" not in s and "Z" not in s else D.datetime.fromisoformat(s.replace("Z", "+00:00"))
@@ -38,6 +38,9 @@ def at_age(v, h):
 # ---------- collect ----------
 def collect():
     new = {}; put = lambda name, rows: new.__setitem__(name, save(name, rows))
+    if os.environ.get("GH_TOKEN"):
+        try: import studio; new.update(studio.collect(load, save))  # drawings, moved clips, machine runs
+        except Exception as e: print("studio:", type(e).__name__, str(e)[:120])
     hot = other("senses/hot.json"); t = load("trends")
     if hot:
         d = (when(hot["at"]) + D.timedelta(hours=3)).strftime("%Y-%m-%d")
@@ -290,6 +293,10 @@ def learn():
     g = [(k, v) for k, v in L["judge"].items() if v["weight"] > 0]; les.append(f"Judge marks better than a coin ({max([v['seen'] for v in L['judge'].values()], default=0)} pairs; under 30 pairs this is a guess): " + (", ".join(f"{k} {v['right']} of {v['seen']}" for k, v in sorted(g, key=lambda q: -q[1]["weight"])[:6]) or "none"))
     if L["voices"]["lines"]: les.append(f"Voices: {L['voices']['lines']} lines heard, middle {L['voices']['middle']} of 10; feelings that come out best: " + ", ".join(f"{k} {v[0]}" for k, v in sorted(L["voices"]["feelings"].items(), key=lambda q: -q[1][0])[:6]) + "; worst: " + ", ".join(f"{k} {v[0]}" for k, v in sorted(L["voices"]["feelings"].items(), key=lambda q: q[1][0])[:4]))
     les.append("Followers: " + "; ".join(f"{c}: {v['subs']} ({v['gain']:+} in {v['days']} days" + (f", {v['for_1000_views']} for 1,000 views)" if v["for_1000_views"] is not None else ")") for c, v in L["followers"].items())); L["lessons"] = les
+    try:
+        import studio; L["studio"], x = studio.lessons(load, L["ours"]); les += x
+        if L["studio"]["eye"]["made"]: L["school"]["picture eye"] = L["studio"]["eye"]
+    except Exception as e: print("studio:", type(e).__name__, str(e)[:120])
     md = [f"# What our tools have learned, {DAY}", "", "Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only grows. A forecast is written down before the result is known and checked later.", "", "## Lessons now", ""] + [f"- {x}" for x in les] + ["", "## School report", ""] + [f"- {k}: {v['made']} forecasts, {v['checked']} checked" + (f", {100 * v['right']:.0f} of 100 right" if v["right"] is not None else ", no result yet") for k, v in L["school"].items()] + ["", "## Data bases", ""] + [f"- {k}: {n:,}" for k, n in L["db"].items()] + ["", "## Day by day", "", "| day | films known | film forecast right | judge pairs | lines in all data bases |", "|---|---|---|---|---|"] + [f"| {x['d']} | {x['films']} | {x['film_skill']} | {x['judge_pairs']} | {x['db']:,} |" for x in L["history"][-30:]]
     (HERE / "learned.json").write_text(json.dumps(L, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8"); (HERE / "learned.md").write_text("\n".join(md) + "\n", encoding="utf-8"); print("LEARN_OK", L["db"]); print("\n".join(md))
 

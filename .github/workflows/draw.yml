@@ -44,6 +44,11 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with: {pattern: "d-*", path: d, merge-multiple: true}
+      - uses: actions/checkout@v5
+        with: {path: r}
+      - run: sudo apt-get install -y -qq ffmpeg > /dev/null; cd r && python3 studio/studio.py look x ../d || true  # the eye marks the pictures before I look (studio/studio.py)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - run: ls -la d; gh release create draw-${{ github.run_number }} d/* -R ${{ github.repository }} --prerelease --title "draw ${{ github.run_number }}" --notes "Test pictures"
         env:
           GH_TOKEN: ${{ github.token }}

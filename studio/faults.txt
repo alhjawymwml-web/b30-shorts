@@ -1,0 +1,34 @@
+# What was wrong with a drawing, seen by eye. One line: TAG/NAME.png fault[, fault]. "ok" = looked at, nothing wrong. Read by studio/studio.py.
+# Names of faults: moustache lost, wrong moustache, missing hand, weak face, wrong thing, double part, broken body, writing, other style, extra person
+draw-5/f03-01-7.png ok
+draw-5/f03-02-7.png ok
+draw-5/f03-03-7.png ok
+draw-5/f03-05-7.png weak face
+draw-5/f03-07-7.png missing hand
+draw-5/f03-08-7.png weak face
+draw-5/f03-10-7.png weak face
+draw-6/f05-01-7.png wrong thing
+draw-6/f05-02-7.png ok
+draw-6/f05-03-7.png wrong thing
+draw-6/f05-04-7.png ok
+draw-6/f05-05-7.png ok
+draw-6/f05-06-7.png ok
+draw-6/f05-07-7.png ok
+draw-6/f05-08-7.png ok
+draw-6/f05-09-7.png ok
+draw-6/f05-10-7.png ok
+draw-6/f05-11-7.png ok
+draw-6/f05-12-7.png double part
+draw-7/f06-01-7.png ok
+draw-7/f06-02-7.png ok
+draw-7/f06-03-7.png ok
+draw-7/f06-04-7.png ok
+draw-8/f03-04-7.png wrong moustache
+draw-8/f03-05-11.png ok
+draw-8/f03-06-7.png wrong moustache
+draw-8/f03-08-11.png moustache lost
+draw-8/f03-09-7.png wrong moustache, broken body
+draw-8/f03-10-11.png moustache lost
+draw-9/f05-01-11.png ok
+draw-9/f05-03-11.png ok
+draw-9/f05-12-11.png ok

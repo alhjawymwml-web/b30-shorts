@@ -1,0 +1,31 @@
+{"id":"draw/pic/f03-07.mp4","how":"code","ok":true,"used":true}
+{"id":"draw/pic/f03-09.mp4","how":"code","ok":true,"used":true}
+{"id":"draw/pic/f03-10.mp4","how":"code","ok":true,"used":true}
+{"id":"move-1/t1.mp4","run":1,"how":"model","len":3.45,"ok":true}
+{"id":"move-3/f03-01.mp4","run":3,"how":"model","len":2.15,"ok":true,"used":true}
+{"id":"move-3/f03-02.mp4","run":3,"how":"model","len":3.4,"ok":true,"used":true}
+{"id":"move-3/f03-03.mp4","run":3,"how":"model","len":3.38,"ok":true,"used":true}
+{"id":"move-3/f03-04.mp4","run":3,"how":"model","len":3.17,"ok":true,"used":true}
+{"id":"move-3/f03-05.mp4","run":3,"how":"model","len":4.35,"ok":true,"used":true}
+{"id":"move-3/f03-06.mp4","run":3,"how":"model","len":0.78,"ok":false}
+{"id":"move-3/f03-07.mp4","run":3,"how":"model","len":2.1,"ok":false}
+{"id":"move-3/f03-08.mp4","run":3,"how":"model","len":2.6,"ok":false}
+{"id":"move-3/f03-09.mp4","run":3,"how":"model","len":2.83,"ok":false}
+{"id":"move-3/f03-10.mp4","run":3,"how":"model","len":3.26,"ok":false}
+{"id":"move-4/f03-06.mp4","run":4,"how":"model","len":0.78,"ok":true,"used":true}
+{"id":"move-4/f03-07.mp4","run":4,"how":"model","len":2.1,"ok":true}
+{"id":"move-4/f03-08.mp4","run":4,"how":"model","len":2.6,"ok":true,"used":true}
+{"id":"move-4/f03-09.mp4","run":4,"how":"model","len":2.83,"ok":false}
+{"id":"move-4/f03-10.mp4","run":4,"how":"model","len":3.26,"ok":false}
+{"id":"move-5/f03-07.mp4","run":5,"how":"model","len":2.1,"ok":false}
+{"id":"move-5/f03-09.mp4","run":5,"how":"model","len":2.83,"ok":false}
+{"id":"move-5/f03-10.mp4","run":5,"how":"model","len":3.26,"ok":false}
+{"id":"move-6/f03-07.mp4","run":6,"how":"model","len":2.1,"ok":false}
+{"id":"move-6/f03-09.mp4","run":6,"how":"model","len":2.83,"ok":false}
+{"id":"move-6/f03-10.mp4","run":6,"how":"model","len":3.26,"ok":false}
+{"id":"run 1","run":1,"d":"2026-12-27","asked":1,"got":1}
+{"id":"run 2","run":2,"d":"2026-12-27","asked":0,"got":0}
+{"id":"run 3","run":3,"d":"2026-12-27","asked":10,"got":5}
+{"id":"run 4","run":4,"d":"2026-12-27","asked":5,"got":3}
+{"id":"run 5","run":5,"d":"2026-12-27","asked":3,"got":0}
+{"id":"run 6","run":6,"d":"2026-12-27","asked":3,"got":0}

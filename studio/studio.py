@@ -1,0 +1,223 @@
+"""The workshop: learns from everything we draw, move and produce, and helps with the next film. Its data bases (senses/db: art, moves, steps) only grow; senses/learn.py runs it three times a day.
+
+  python3 studio/studio.py collect            every drawing, every moved clip and every machine run into the data bases
+  python3 studio/studio.py lessons            what it knows now
+  python3 studio/studio.py before draw/f07.json   before drawing: what we already have, what will go wrong, how long it takes
+  python3 studio/studio.py look TAG DIR       the eye: marks new pictures and names their faults (needs GEMINI_API_KEY) -> DIR/eye.json
+How it learns: a fault that comes back (studio/faults.txt, seen by eye) puts a sentence into the next prompt; the sentence stays only while it helps. The marks of the eye are written down before I choose and are checked against my choice."""
+import collections, json, math, os, re, statistics as st, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent; REPO = "repos/" + os.environ.get("GITHUB_REPOSITORY", "alhjawymwml-web/b30-shorts"); sys.path.insert(0, str(ROOT / "senses")); sys.path.insert(0, str(ROOT / "radar"))
+CURE = {"moustache lost": "The big grey moustache is complete and clearly visible under the nose, also above an open mouth.", "wrong moustache": "The young man is clean-shaven: no moustache and no beard at all.", "missing hand": "Every sleeve ends in one complete hand with five fingers.", "weak face": "The feeling is extreme and clear at first sight, much stronger than in real life.",
+        "wrong thing": "The thing in the hand has exactly the described shape, nothing is added to it.", "double part": "One single head with one single cap, nothing is doubled.", "broken body": "The body is complete, with clean edges behind the table.", "extra person": "Nobody else is in the picture."}
+HAS = {"moustache lost": r"big grey moustache", "wrong moustache": r"young|nephew|customer", "missing hand": r"\bhands?\b|finger|fist|holds", "weak face": r"explod|scream|shout|furious|angry|crying", "wrong thing": r"\bholds?\b|holding|glass|\bcup\b", "double part": r"close-up", "broken body": r"counter|table", "extra person": r"alone"}
+
+
+def gh(path, raw=False):
+    r = subprocess.run(["gh", "api", f"{REPO}/{path}", *(["-H", "Accept: application/octet-stream"] if raw == "bytes" else ["-H", "Accept: application/vnd.github.raw+json"] if raw else [])], capture_output=True, timeout=90)
+    if r.returncode: return None
+    return r.stdout if raw == "bytes" else r.stdout.decode("utf-8", "replace") if raw else json.loads(r.stdout or b"null")
+
+
+def runs(flow, pages=1): return [r for p in range(1, pages + 1) for r in (gh(f"actions/workflows/{flow}.yml/runs?per_page=100&page={p}") or {}).get("workflow_runs", [])]
+
+
+def secs(run, word):
+    """NAME -> seconds from the logs of a finished run: lines "DREW out/x.png 512 s", "MOVED x.mp4 63 s"."""
+    j = (gh(f"actions/runs/{run}/jobs?per_page=100") or {}).get("jobs", []); out = {}
+    for t in ThreadPoolExecutor(8).map(lambda x: gh(f"actions/jobs/{x['id']}/logs", True) or "", [x for x in j if x["status"] == "completed"]):
+        for m in re.finditer(word + r" \S*?([\w.-]+\.(?:png|mp4)) (\d+) s", t): out[m[1]] = int(m[2])
+    return out
+
+
+def chosen():
+    """What the episodes use now: (episode, shot) -> picture and clip."""
+    c = {}
+    for f in sorted((ROOT / "draw").glob("f[0-9][0-9].json")):
+        e = json.loads(f.read_text(encoding="utf-8"))
+        for s in e["shots"]: c[(e["id"], s["n"])] = (s.get("pic"), s.get("clip"))
+    return c
+
+
+def feats(p):
+    q = p.lower(); return [k for k, r in {"close-up": r"close-up", "strong feeling": HAS["weak face"], "something in the hand": HAS["wrong thing"], "talk of hands": HAS["missing hand"], "long text": r"(?s)^.{1100,}"}.items() if re.search(r, q)]
+
+
+def collect(load, save):
+    A, M, T, C = load("art"), load("moves"), load("steps"), chosen(); new = {}
+    for r in runs("draw"):
+        n = r["run_number"]; tag = f"draw-{n}"
+        if r["status"] != "completed" or any(x["run"] == n for x in A.values()): continue
+        rel = gh(f"releases/tags/{tag}"); jobs = gh(f"contents/draw/jobs.json?ref={r['head_sha']}", True)
+        if not rel or not jobs: continue
+        J, S = {j["id"]: j for j in json.loads(jobs)}, secs(r["id"], "DREW"); E = next((json.loads(gh(f"releases/assets/{a['id']}", "bytes")) for a in rel["assets"] if a["name"] == "eye.json"), {})
+        for a in rel["assets"]:
+            m = re.fullmatch(r"(.+)-(\d+)\.png", a["name"]); j = J.get(m[1]) if m else None
+            if not j: continue
+            q = re.fullmatch(r"([a-z]\d\d)-(\d\d)", m[1]); k = f"{tag}/{a['name']}"
+            A[k] = {"id": k, "run": n, "d": r["created_at"][:10], "ep": q[1] if q else None, "shot": int(q[2]) if q else None, "seed": int(m[2]), "model": j["model"], "px": j.get("w", 720) * j.get("h", 1280), "refs": len(j.get("refs", [])), "secs": S.get(a["name"]), "feats": feats(j["prompt"]), "cure": j.get("cure", []), "prompt": j["prompt"][-700:], **({"eye": E[a["name"]]} if a["name"] in E else {})}
+    seen = {}
+    for l in (ROOT / "studio/faults.txt").read_text(encoding="utf-8").splitlines():
+        if l and l[0] != "#": k, f = l.split(" ", 1); seen[k] = [] if f.strip() == "ok" else [x.strip() for x in f.split(",")]
+    last = collections.defaultdict(int)
+    for x in A.values(): last[(x["ep"], x["shot"])] = max(last[(x["ep"], x["shot"])], x["run"])
+    for k, x in A.items():
+        if k in seen: x["faults"] = seen[k]
+        p = C.get((x["ep"], x["shot"]), (None,))[0]
+        if p: x["used"] = "yes" if p == k else "fixed" if p.startswith("draw/pic") and x["run"] == last[(x["ep"], x["shot"])] else "no"
+    for r in runs("move"):
+        n = r["run_number"]
+        if r["status"] != "completed" or f"run {n}" in M: continue
+        rel, jobs = gh(f"releases/tags/move-{n}"), gh(f"contents/draw/clips.json?ref={r['head_sha']}", True); J = json.loads(jobs) if jobs else []; got = {a["name"] for a in (rel or {}).get("assets", [])}
+        M[f"run {n}"] = {"id": f"run {n}", "run": n, "d": r["created_at"][:10], "asked": len(J), "got": sum(j["id"] + ".mp4" in got for j in J)}
+        for j in J: k = f"move-{n}/{j['id']}.mp4"; M[k] = {"id": k, "run": n, "how": "model", "len": round(j["to"] - j["from"], 2) if "to" in j else None, "ok": j["id"] + ".mp4" in got}
+    for (e, n), (p, c) in C.items():
+        if not c: continue
+        if c.startswith("draw/pic"): M[c] = {"id": c, "how": "code", "ok": True, "used": True}
+        elif c in M: M[c]["used"] = True
+    for r in [q for p in range(1, 11 if len(T) < 200 else 3) for q in (gh(f"actions/runs?per_page=100&page={p}") or {}).get("workflow_runs", [])]:
+        if r["status"] == "completed" and r["conclusion"] in ("success", "failure"):
+            s = lambda t: sum(a * int(b) for a, b in zip((86400, 3600, 60, 1), (t[8:10], t[11:13], t[14:16], t[17:19]))); m = (s(r["updated_at"]) - s(r["run_started_at"])) / 60
+            if 0 <= m < 400: T[str(r["id"])] = {"id": str(r["id"]), "n": r["name"], "at": r["created_at"][:16], "min": round(m, 1), "ok": r["conclusion"] == "success"}
+    for name, x in (("art", A), ("moves", M), ("steps", T)): new[name] = save(name, x)
+    return new
+
+
+def rate(rows, bad): return (sum(bad(x) for x in rows) / len(rows), len(rows)) if rows else (0, 0)
+
+
+def known(A):
+    """Faults: how often, with and without the sentence against it, and whether the sentence goes into the next prompt."""
+    J = [x for x in A.values() if "faults" in x]; out = {}
+    for f, cure in CURE.items():
+        fit = [x for x in J if re.search(HAS[f], x["prompt"], re.I)]; a, b = [x for x in fit if f not in x.get("cure", [])], [x for x in fit if f in x.get("cure", [])]; hit = lambda x: f in x["faults"]
+        (ra, na), (rb, nb) = rate(a, hit), rate(b, hit); n = sum(map(hit, J))
+        if n: out[f] = {"times": n, "without": [round(ra, 2), na], "with": [round(rb, 2), nb], "say": n >= 2 and ra >= 0.1 and not (nb >= 8 and rb >= ra)}
+    return out
+
+
+def pace(A):
+    """Seconds for one million pixels, by the number of pictures to keep to."""
+    q = collections.defaultdict(list)
+    for x in A.values():
+        if x.get("secs"): q[(x["model"], min(2, x["refs"]))].append(x["secs"] / x["px"] * 1e6)
+    return {k: (st.median(v), len(v)) for k, v in q.items()}
+
+
+def lessons(load, ours=()):
+    A, M, T = load("art"), load("moves"), load("steps"); J = [x for x in A.values() if x.get("used")]; good = lambda x: x["used"] == "yes"; r, n = rate(J, good); F = known(A); out, les = {"drawings": len(A), "judged": n, "usable": round(r, 2), "faults": F}, []
+    if n: les.append(f"Drawings: {100 * r:.0f} of 100 are used as they are ({n} judged), {sum(x['used'] == 'fixed' for x in J)} were corrected, {sum(x['used'] == 'no' for x in J)} drawn again. One shot needs about {max(1, math.ceil(math.log(0.1) / math.log(max(0.02, 1 - r)))) if r < 1 else 1} tries to be 90% sure.")
+    if F: les.append("Faults that come back: " + ", ".join(f"{k} {v['times']}x" + (f" ({100 * v['with'][0]:.0f}% with our sentence against {100 * v['without'][0]:.0f}% without)" if v["with"][1] >= 4 else "") for k, v in sorted(F.items(), key=lambda q: -q[1]["times"])))
+    by = []
+    for f in ("close-up", "strong feeling", "something in the hand", "talk of hands", "long text"):
+        a, b = rate([x for x in J if f in x["feats"]], good), rate([x for x in J if f not in x["feats"]], good)
+        if a[1] >= 5 and b[1] >= 5: by.append((a[0] - b[0], f, a, b))
+    if by: les.append("Used at once: " + ", ".join(f"{f} {100 * a[0]:.0f}% ({a[1]}) against {100 * b[0]:.0f}% ({b[1]})" for d, f, a, b in sorted(by)))
+    P = pace(A); out["pace"] = {f"{a} {b} refs": [round(s), k] for (a, b), (s, k) in P.items()}
+    if P: les.append("Drawing time of one 576x1024 picture: " + ", ".join(f"{a} with {b} model picture(s) {s * 0.59 / 60:.0f} min ({k})" for (a, b), (s, k) in sorted(P.items(), key=lambda q: q[1][0])))
+    e = [x for x in A.values() if x.get("eye") and "faults" in x]; ok = [(x["eye"].get("mark", 0) >= 6 and not x["eye"].get("faults")) == (not x["faults"]) for x in e]; out["eye"] = {"made": sum("eye" in x for x in A.values()), "checked": len(ok), "right": round(sum(ok) / len(ok), 2) if ok else None}
+    m = [x for x in M.values() if x.get("how") == "model"]; c = [x for x in M.values() if x.get("how") == "code"]
+    if m: out["moves"] = [sum(x["ok"] for x in m), len(m), len(c)]; les.append(f"Moving: the free model gave {sum(x['ok'] for x in m)} of {len(m)} clips that were asked for (its minutes run out), our own code moved {len(c)}.")
+    q = collections.defaultdict(list)
+    for x in T.values(): q[x["n"]].append(x)
+    top = sorted(q.items(), key=lambda z: -sum(x["min"] for x in z[1]))[:5]; out["steps"] = {k: {"runs": len(v), "middle": round(st.median(x["min"] for x in v), 1), "failed": sum(not x["ok"] for x in v)} for k, v in q.items()}
+    if top: les.append("Machine time goes to: " + ", ".join(f"{k} {sum(x['min'] for x in v) / 60:.1f} h (middle {st.median(x['min'] for x in v):.0f} min)" for k, v in top) + "; fails most: " + ", ".join(f"{k} {sum(not x['ok'] for x in v)} of {len(v)}" for k, v in sorted(q.items(), key=lambda z: -sum(not x["ok"] for x in z[1]) / len(z[1]))[:4] if len(v) >= 3 and any(not x["ok"] for x in v)))
+    s = style(ours); out["styles"] = s
+    if len(s) > 1: les.append("Views at 48 h by kind of picture (1.0 = middle of the channel): " + ", ".join(f"{k} x{v[0]} ({v[1]})" for k, v in s.items()))
+    return out, les
+
+
+def style(ours):
+    """Posted film -> the kind of picture it was made with, from the name of its release."""
+    tag = {}
+    for f in ("farhan/state.json", "b30/state.json"):
+        if not (ROOT / f).exists(): continue
+        for x in json.loads((ROOT / f).read_text(encoding="utf-8")).get("log", []):
+            m = re.search(r"(?:v=|shorts/|youtu\.be/)([\w-]{11})", json.dumps(x)); t = x.get("tag", "")
+            if m: tag[m[1]] = "farhan 2D" if t.endswith("2d") else "farhan 3D" if t.startswith("farhan") else "hamni" if "hamni" in t else re.split(r"[-\d]", t)[0]
+    q = collections.defaultdict(list)
+    for r in ours:
+        if r.get("measured") and r["id"] in tag: q[tag[r["id"]]].append(r["x"])
+    return {k: [round(st.median(v), 2), len(v)] for k, v in q.items()}
+
+
+def before(ep, load):
+    A = load("art"); e = json.loads(Path(ep).read_text(encoding="utf-8")); K, P = known(A), pace(A); W = lambda t: set(re.findall(r"[a-z]{4,}", re.sub(r"\{\w+\}", "", t.lower()))) - {"with", "from", "this", "that", "picture", "medium", "shot", "front", "alone", "shop"}
+    bank = [(x, W(x["prompt"])) for x in A.values() if x.get("used") == "yes"]; out = {}
+    for s in e["shots"]:
+        if s.get("pic"): continue
+        d = s["draw"]; w = W(d); names = [e["people"][k].split(",")[0].lower() for k in e["people"] if "{" + k + "}" in d]; full = d + " " + " ".join(v for k, v in e["people"].items() if "{" + k + "}" in d); like = sorted(((len(w & b) / max(1, len(w)), x["id"]) for x, b in bank if all(n in x["prompt"].lower() for n in names)), reverse=True)[:1]
+        out[s["n"]] = {"cure": [f for f, v in K.items() if v["say"] and re.search(HAS[f], full, re.I)], "like": like[0] if like and like[0][0] >= 0.45 else None}
+    px = math.prod(e.get("size", [720, 1280])); r = 1 if e.get("refs") else 0; p = P.get((e.get("model", "klein3"), r)) or P.get((e.get("model", "klein3"), 0))
+    return out, round(p[0] * px / 1e6 / 60, 1) if p else None
+
+
+EYE = """You check drawings for a cartoon before anybody chooses them. Picture %d follows after each text. For every picture the text says what was ordered. Look very carefully at faces (who must have a moustache and who must not), hands and fingers, sleeves, doubled or missing parts, things that nobody ordered, writing, the feeling in the face, and how well it fits the order.
+Faults may only be these words: moustache lost (somebody who must have a big moustache has none), wrong moustache (somebody who was not given a moustache has one), missing hand, weak face (the ordered feeling is not clear), wrong thing, double part, broken body, writing, other style, extra person.
+Answer only with JSON: {"NAME": {"mark": 0 to 10, "faults": [], "why": "at most 12 words"}, ...}, one entry for every picture name."""
+
+
+def look(jobs, folder, names=None):
+    import base64
+    from judge import ask
+    from watch import models
+    J = {j["id"]: j for j in jobs}; F = sorted(names or [p.name for p in Path(folder).glob("*.png")]); use = [m for m in models() if "flash" in m and not re.search("tts|image|live|audio", m)]; out = {}
+    for i in range(0, len(F), 6):
+        part = [EYE.replace("%d", "number 1, 2, ...")]; p = [{"text": part[0]}]
+        for f in F[i:i + 6]:
+            j = J.get(re.sub(r"-\d+\.png$", "", f), {}); img = subprocess.run(["ffmpeg", "-v", "error", "-i", str(Path(folder) / f), "-vf", "scale=576:-2", "-q:v", "3", "-f", "mjpeg", "-"], capture_output=True).stdout
+            p += [{"text": f"NAME {f}. ORDER: {j.get('prompt', '')[-900:]}"}, {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(img).decode()}}]
+        while use:
+            a = ask(use[0], p, 0.1)
+            if isinstance(a, dict): out.update({k: v for k, v in a.items() if k in F and isinstance(v, dict)}); break
+            use.pop(0)
+    return out
+
+
+FACE = """In this cartoon picture one person (or a thing with a face) speaks. Find the parts of the face of the biggest face. Boxes are [ymin, xmin, ymax, xmax], 0 to 1000 of the whole picture.
+Answer only with JSON: {"mouth": box of the mouth opening or of the mouth line (without the moustache), "mouth_open": true or false, "moustache": box or null, "eyes": [box of each eyeball with its lid], "chin_skin": [y, x] a point of plain skin between the mouth and the chin}"""
+
+
+def face(pic):
+    """A drawing -> the numbers that draw/puppet.js needs to let it speak."""
+    import base64
+    from judge import ask
+    from watch import models
+    w, h = map(int, subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(pic)], capture_output=True, text=True).stdout.strip().split(",")[:2])
+    img = subprocess.run(["ffmpeg", "-v", "error", "-i", str(pic), "-q:v", "2", "-f", "mjpeg", "-"], capture_output=True).stdout; a = None
+    for m in [m for m in models() if "flash" in m and not re.search("tts|image|live|audio", m)]:
+        a = ask(m, [{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(img).decode()}}, {"text": FACE}], 0.1)
+        if isinstance(a, dict) and a.get("mouth"): break
+    if not a or not a.get("mouth"): return None
+    B = lambda b: (b[1] * w / 1000, b[0] * h / 1000, b[3] * w / 1000, b[2] * h / 1000); x0, y0, x1, y1 = B(a["mouth"]); W, H, cx, cy = x1 - x0, y1 - y0, (x0 + x1) / 2, (y0 + y1) / 2; big = W > 90; n = lambda *v: [round(q) for q in v]
+    p = {"mouth": n(cx, y0 if a.get("mouth_open") else cy - 2, W, max(H, W * 0.55)), "cover": n(cx, cy + H * 0.06, W * 0.62 + 4, H * 0.62 + 5), "skin": n(a["chin_skin"][1] * w / 1000, a["chin_skin"][0] * h / 1000), "eyes": [n((q[0] + q[2]) / 2, (q[1] + q[3]) / 2, max(q[2] - q[0], q[3] - q[1]) / 2 + 2) for q in map(B, a.get("eyes") or [])], "zoom": [1, 1.06, round(cx), round(cy)]}
+    if big: p["big"] = 1
+    if a.get("moustache"): q = B(a["moustache"]); p["stache"] = n((q[0] + q[2]) / 2, q[1], q[2] - q[0])
+    return p
+
+
+if __name__ == "__main__":
+    from learn import load, save
+    c = sys.argv[1] if len(sys.argv) > 1 else "lessons"
+    if c == "collect": print("STUDIO", collect(load, save))
+    if c in ("collect", "lessons"): print("\n".join("- " + x for x in lessons(load)[1]))
+    if c == "before":
+        o, m = before(sys.argv[2], load); print("minutes for one picture:", m)
+        for n, x in o.items(): print("shot", n, "| already have:", x["like"], "| against:", x["cure"])
+    if c == "look":
+        d = sys.argv[3]; r = look(json.loads((ROOT / "draw/jobs.json").read_text(encoding="utf-8")), d); Path(d, "eye.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
+        for k, v in sorted(r.items()): print("EYE", k, v.get("mark"), v.get("faults"), v.get("why"))
+    if c == "exam":  # the eye against what I saw myself: DIR/draw-N/*.png
+        A = load("art"); T = {l.split(" ", 1)[0]: l.split(" ", 1)[1].strip() for l in (ROOT / "studio/faults.txt").read_text(encoding="utf-8").splitlines() if l and l[0] != "#"}; n = same = hit = bad = calm = clean = 0
+        for d in sorted(Path(sys.argv[2]).iterdir()):
+            r = look([{"id": re.sub(r"-\d+$", "", k.split("/")[1][:-4]), "prompt": x["prompt"]} for k, x in A.items() if k.startswith(d.name + "/")], d)
+            for f, v in sorted(r.items()):
+                t = T.get(f"{d.name}/{f}")
+                if t is None: continue
+                says = v.get("mark", 0) < 6 or bool(v.get("faults")); real = t != "ok"; n += 1; same += says == real; bad += real; hit += says and real; clean += not real; calm += not real and not says
+                print("EXAM", "RIGHT" if says == real else "WRONG", f"{d.name}/{f}", "| I saw:", t, "| it says:", v.get("mark"), v.get("faults"), v.get("why"), flush=True)
+        print(f"EXAM_RESULT right {same} of {n}; found {hit} of {bad} faulty; left {calm} of {clean} good ones alone")
+    if c == "face":
+        for f in sys.argv[2:]: print("FACE", f, json.dumps(face(f)), flush=True)

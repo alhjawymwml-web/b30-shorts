@@ -9,24 +9,34 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - Judge marks better than a coin (14 pairs; under 30 pairs this is a guess): drawing 0.68 of 14, surprise 0.64 of 14, laughs 0.61 of 14, funny 0.61 of 14, comments 0.57 of 14, tags 0.54 of 14
 - Voices: 47 lines heard, middle 7.9 of 10; feelings that come out best: rage 8.4, screams 8.4, stretched 8.2, slow 8.0; worst: slow 8.0, stretched 8.2, rage 8.4, screams 8.4
 - Followers: Who Wins?: 9 (+0 in 1 days); أبو فرحان: 0 (+0 in 1 days); الطابق الجاي: 14 (+0 in 1 days)
+- Drawings: 62 of 100 are used as they are (32 judged), 6 were corrected, 6 drawn again. One shot needs about 3 tries to be 90% sure.
+- Faults that come back: wrong moustache 3x, weak face 3x, moustache lost 2x, wrong thing 2x, missing hand 1x, double part 1x, broken body 1x
+- Used at once: strong feeling 20% (5) against 70% (27), close-up 54% (13) against 68% (19), talk of hands 56% (16) against 69% (16), long text 60% (10) against 64% (22), something in the hand 62% (13) against 63% (19)
+- Drawing time of one 576x1024 picture: klein4 with 0 model picture(s) 16 min (15), klein3 with 0 model picture(s) 24 min (2), klein4 with 1 model picture(s) 25 min (23)
+- Moving: the free model gave 9 of 22 clips that were asked for (its minutes run out), our own code moved 3.
+- Machine time goes to: render 5.5 h (middle 2 min), farhan 5.2 h (middle 34 min), draw 4.6 h (middle 41 min), race 2.5 h (middle 2 min), floor 2.1 h (middle 21 min); fails most: remix 3 of 3, talk 1 of 3, render 13 of 73, move 1 of 6
 
 ## School report
 
-- trend stays 2 days: 25 forecasts, 0 checked, no result yet
-- growth forecast: 4 forecasts, 0 checked, no result yet
 - film forecast: 2 forecasts, 0 checked, no result yet
+- growth forecast: 4 forecasts, 0 checked, no result yet
+- trend stays 2 days: 25 forecasts, 0 checked, no result yet
 
 ## Data bases
 
+- art: 42
 - films: 2,906
 - followers: 3
 - forecasts: 31
 - ideas: 6
 - judge: 14
+- moves: 31
 - other-platforms: 56
 - ours: 10
 - profiles: 4
 - speed: 440
+- stay: 5
+- steps: 238
 - trends: 35
 - voices: 47
 - watched: 15
@@ -35,4 +45,4 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 
 | day | films known | film forecast right | judge pairs | lines in all data bases |
 |---|---|---|---|---|
-| 2026-12-28 | 2906 | 0.517 | 14 | 3,567 |
+| 2026-12-28 | 2906 | 0.517 | 14 | 3,883 |
