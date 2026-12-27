@@ -1,58 +1,58 @@
-# Eye, 2026-12-27 19:38 Baghdad
+# Eye, 2026-12-27 20:04 Baghdad
 
 Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.
 
 ## Searched today in Iraq (Google)
 
-- تشيلسي (100+): ليلة الأرقام القياسية تتحول إلى كابوس.. ماذا حدث لجواو بيدرو؟
-- مان يونايتد ضد نوتينغهام فورست (5000+): Why Matheus Cunha Is Not Playing for Man Utd vs. Nottingham Forest
+- مانشستر يونايتد (200+): "خصم الهبوط" في عقود لاعبي مانشستر يونايتد.. تفاصيل مالية جديدة
+- جواو بيدرو (200+): فيديو: تشيلسي يقهر أسطورته.. جواو بيدرو يضرب ويترك البلوز في حالة ترقب!
+- مان يونايتد ضد نوتينغهام فورست (5000+): Manchester United vs Nottingham Forest: Team News and Confirmed Lineups for December 27
 - al-nassr vs al wasl (1000+): Kingsley Coman leads Al Nassr's reserves against Al Wasl
 - النصر ضد الوصل (10000+): باستثناء لاعبين.. النصر يتخلى عن الأجانب في موقعة الوصل الآسيوية
 - هاري بوتر (100+): مسلسل هاري بوتر الجديد: آراء متباينة من المعجبين والنُقاد
 - منحة دراسية (500+): التعليم تعلن توفر منح دراسية إيطالية
 - مبادرة (200+): محافظ بغداد يعلن توقيع عقد جديد ضمن مبادرة وطن لإنشاء 14 ألف قطعة مخدومة
 - india vs sri lanka (500+): India bat and bring in Brar and Siraj; Sri Lanka also make two changes
-- coventry vs chelsea (1000+): Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;
-- كمال أبو رية (500+): كمال أبو رية يكشف سراً عن ماجدة زكي: تطبخ لي رغم الطلاق
+- كمال أبو رية (500+): بعد سنواتٍ من الانفصال.. كمال أبو رية يحسم مصير علاقته بماجدة زكي
 
 ## Searched today in Saudi Arabia
 
+- بث مباشر (500+): "خصم الهبوط" في عقود لاعبي مانشستر يونايتد.. تفاصيل مالية جديدة
+- يلا كورة (500+): الأهلي يكسب الزمالك في قضية "نادي القرن" الأفريقي
 - janith liyanage (200+): Fours galore in no time! Rohit-Gill in the mood
-- النصر والهلال (1000+): لم يقد فريقًا منذ 12 عامًا.. من هو بديل إنزاجي في الهلال؟
-- شكوى (200+): 62.890 شكوى سياحية.. الضيافة ووكالات السفر تتصدران
+- النصر والهلال (1000+): "إنزاغي" يخضع لعملية جراحية.. والجهاز الفني المساعد يقود مران الغد
+- coventry city fc vs chelsea f.c. standings (2000+): Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;
+- pathum nissanka (200+): IND vs SL 2026, 3rd T20I: Pathum Nissanka Wicket
 - dasun shanaka (500+): Licensable picture: A basketball player during an FEB league game in Spain between Estudiantes and Fuenlabrada at the Movistar Arena in Madrid.
-- mohammed siraj (500+): IND vs SL 2026, 3rd T20I: Pathum Nissanka Wicket
-- سالم الدوسري (200+): نبوءة محمد نور؟.. الهلال يفجر قنبلة بشأن سالم الدوسري
-- تشيلسي (200+): جواو بيدرو يسجل "هاتريك" في فوز تشيلسي على كوفنتري.. ويخرج مصاباً
-- man utd vs nottm forest (5000+): Manchester United vs Nottingham Forest: Premier League preview, team news, stats & head-to-head
-- ⚠ ديوان المظالم (500+): عام / خادم الحرمين الشريفين يُصدر أمرًا ملكيًا بتسمية خمسة أعضاء في المحكمة الإدارية العليا بديوان المظالم
-- joão pedro (200+): Emiliano Martínez é titular do Chelsea contra o Coventry fora
+- ⚠ شكوى (500+): «الموارد البشرية»: تصعيد شكاوى الأفراد والمنشآت ضد المنصات الإلكترونية إلى الوزير
+- varun chakaravarthy (100+): IND vs SL 2026, 3rd T20I: Varun Chakaravarthy Interview
+- سالم الدوسري (500+): نبوءة محمد نور؟.. الهلال يفجر قنبلة بشأن سالم الدوسري
 
 ## Searched today in Egypt
 
-- هيفاء وهبي (100+): هيفاء وهبى تتألّق فى حفل كامل العدد بأبوظبى
-- زينة (200+): زينة تشعل مدرجات الإسماعيلية تشجيعاً لابنها.. وتثير انتقادات
-- مان يونايتد ضد نوتينغهام فورست (5000+): Manchester United vs Nottingham Forest: Premier League preview, team news, stats & head-to-head
-- حسام عبد المجيد (200+): حسام عبد المجيد يوافق مبدئيًا على الانتقال لـ بيراميدز والحسم خلال أيام (خاص)
-- الدولار مقابل الجنيه المصري (500+): سعر الدولار في مصر يواصل التراجع
-- يورو (100+): اليورو يتراجع بمنتصف تعاملات أمام الجنيه اليوم الأحد 27 ديسمبر 2026 بالبنوك المصرية
-- عام دراسي (1000+): موعد إجازة نصف العام لطلاب المدارس.. تفاصيل
-- شيكو (100+): بعد "حملة فريزر".. شيكو ونسرين أمين في عش الزوجية
-- النصر ضد الوصل (10000+): فرحة «السوبر» لم تكتمل.. إصابة رونالدو تبعده عن مواجهة النصر والوصل
-- al-nassr vs al wasl (2000+): Kingsley Coman leads Al Nassr's reserves against Al Wasl
+- maldives (100+): Maldives reassures tourists over Christmas celebrations after ban drew criticism
+- نادي فنربخشه (100+): السوبر التركي ينتظر الملك المصري.. موقف محمد صلاح من المشاركة ضد فنربخشة
+- موعد اذان العشاء (5000+): مواقيت الصلاة اليوم الأحد 27 ديسمبر 2026 بمحافظات الجمهورية
+- هيفاء وهبي (100+): تامر عاشور وهيفاء وهبي وسانت ليفانت يحيون حفل رأس السنة بالعاصمة الجديدة
+- زينة (500+): زينة تشعل مدرجات الإسماعيلية تشجيعاً لابنها.. وتثير انتقادات
+- مان يونايتد ضد نوتينغهام فورست (10000+): Premier League: Bottom side Man Utd still pushing for opener against Nottm Forest
+- حسام عبد المجيد (500+): حسام عبد المجيد يوافق مبدئيًا على الانتقال لـ بيراميدز والحسم خلال أيام (خاص)
+- الدولار مقابل الجنيه المصري (2000+): سعر الدولار في مصر يواصل التراجع
+- وزارة التربية والتعليم والتعليم الفني (100+): التعليم تعلن إتاحة التسجيل الإلكتروني لرؤساء لجان امتحانات ومراقبين الثانوية
+- يورو (100+): اليورو يختتم تعاملات اليوم الأحد 27 ديسمبر 2026 على ارتفاع أمام الجنيه
 
 ## Searched today in the USA
 
-- marcus rashford (200+): Bayern Munich weighing up move for Marcus Rashford from Manchester United - The Athletic
-- liga de campeones de la afc (200+): Al Nassr FC vs Al-Wasl SC en vivo: horario, alineaciones y marcador
-- fp-5 flamingo (200+): Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says
-- is amon ra st brown playing (500+): NOTEBOOK: St. Brown questionable for Lions-Giants
-- ⚠ marketwatch (200+): Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.
-- ⚠ sineth jayawardena (200+): Sri Lanka's 'aggressive' batter names MS Dhoni as his role model, backs attacking game
-- mmff 2026 winners (200+): BINI Community Post - THE CELEBRATION OF
-- ⚠ atomic energy organization of iran (200+): Iran's nuclear activities are 'stronger than before,' atomic energy chief says
-- canadian traveler stopped us customs (1000+): U.S. Customs And Border Protection Stops Canadian Passenger Over Perfectly Legal Item Entry Denial From 16 Years Ago
-- melissa gilbert (200+): Melissa Gilbert Reveals Hilarious Note She Gave Katherine MacGregor to Quit Smoking
+- bruno fernandes (200+): Bruno joins 350-club in Forest fixture
+- titans vs raiders (200+): Why Tony Pollard is a must-start in Week 16
+- chicago bears football (2000+): Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab
+- palantir ceo alex karp (200+): Palantir CEO Links AI Acceptance to Shared Wealth
+- vbl codes (200+)
+- cardinals vs saints (200+): Cardinals vs Saints Prediction, Picks & Odds: NFL Week 16 Today
+- is tommy devito playing (200+): Ex-Bills Reliable Contributor Onto Injured Reserve With Patriots
+- ⚠ chambersburg (200+): One dead following police pursuit crash in Chambersburg
+- mark ingram (200+): Paul Finebaum gives caller blunt answer when asked to apologize for Big Ten prediction
+- princess (200+): Princess Cruises Sweeps 2026 With Major Awards and New AI Tools
 
 ## Most read, English Wikipedia
 
@@ -81,14 +81,14 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 
 - بعد اعتذار الأهلي.. هل يتم نقل السوبر المصري من قطر؟ - Kooora
 - 5 تساؤلات مهمة عن مواجهة الزمالك وبيراميدز فى الدوري المصري الليلة - اليوم السابع
-- ⚠ إعلامي سعودي يحذر التعاون من إمام عاشور: لاعب متعالٍ وسيسبب متاعب - Kooora
-- محمد هاني خارج حسابات الأهلي أمام الاتحاد السكندري.. وأحمد عيد أساسيًا - اليوم السابع
 - ⚠ بقرار من المحكمة الإدارية.. الأهلي يعلن رفض طعن الزمالك في لقب نادي القرن - يلاكورة
+- ⚠ إعلامي سعودي يحذر التعاون من إمام عاشور: لاعب متعالٍ وسيسبب متاعب - Kooora
+- فرحة «السوبر» لم تكتمل.. إصابة رونالدو تبعده عن مواجهة النصر والوصل - عكاظ
 - بعد جدل انتقاده لاحتفال محمد صلاح بـ"الكريسماس" .. مسعود أوزيل يوضح: يحاولون تضليل الجمهور! - Goal.com
+- محمد هاني خارج حسابات الأهلي أمام الاتحاد السكندري.. وأحمد عيد أساسيًا - اليوم السابع
+- من المركز الـ20 إلى منطقة الأمان.. ماذا لو فاز يونايتد أو تعثر أمام نوتنجهام في بريميرليج؟ - يلاكورة
 - علي ماهر يلتقي بـ حمزة عبد الكريم في مقر اتحاد الكرة - FilGoal
 - بعد خطأ جديد.. تصريح مفاجئ من ماريسكا بشأن دوناروما - سكاي نيوز عربية
-- الأسوأ منذ سنوات.. يايسله يعيد نيوكاسل إلى رقم كارثي - Kooora
-- شوبير: حسم مصير بقرار وبن جديدة.. وثنائي محلي في الطريق للأهلي - Kooora
 
 ## Science, world
 
@@ -96,12 +96,12 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 - We made some big predictions for 2026 in spaceflight. How did we do? - Ars Technica
 - How to watch the last supermoon of the year - AP News
 - The Biggest Scientific Discoveries of the Year - Newser
+- Scientists may be close to the biggest planetary discovery in nearly 200 years - BBC Science Focus Magazine
 - What Came Before the Big Bang? And 10 More Cosmic Mysteries. - The New York Times
 - Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight - Space
 - NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images - SciTechDaily
 - Astronauts need armed guards in space, NASA says: ‘Threatening assets’ - AL.com
 - MIT finds adults can strengthen brain connections after just one experience - Yahoo
-- ⚠ Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968? - Gizmodo
 
 ## Public holidays of the next 7 days
 

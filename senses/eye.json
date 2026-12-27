@@ -1,15 +1,20 @@
 {
- "at": "2026-12-27T16:38:53.455958+00:00",
+ "at": "2026-12-27T17:04:35.981795+00:00",
  "trends IQ": [
   {
-   "t": "تشيلسي",
-   "n": "100+",
-   "why": "ليلة الأرقام القياسية تتحول إلى كابوس.. ماذا حدث لجواو بيدرو؟"
+   "t": "مانشستر يونايتد",
+   "n": "200+",
+   "why": "\"خصم الهبوط\" في عقود لاعبي مانشستر يونايتد.. تفاصيل مالية جديدة"
+  },
+  {
+   "t": "جواو بيدرو",
+   "n": "200+",
+   "why": "فيديو: تشيلسي يقهر أسطورته.. جواو بيدرو يضرب ويترك البلوز في حالة ترقب!"
   },
   {
    "t": "مان يونايتد ضد نوتينغهام فورست",
    "n": "5000+",
-   "why": "Why Matheus Cunha Is Not Playing for Man Utd vs. Nottingham Forest"
+   "why": "Manchester United vs Nottingham Forest: Team News and Confirmed Lineups for December 27"
   },
   {
    "t": "al-nassr vs al wasl",
@@ -42,17 +47,22 @@
    "why": "India bat and bring in Brar and Siraj; Sri Lanka also make two changes"
   },
   {
-   "t": "coventry vs chelsea",
-   "n": "1000+",
-   "why": "Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;"
-  },
-  {
    "t": "كمال أبو رية",
    "n": "500+",
-   "why": "كمال أبو رية يكشف سراً عن ماجدة زكي: تطبخ لي رغم الطلاق"
+   "why": "بعد سنواتٍ من الانفصال.. كمال أبو رية يحسم مصير علاقته بماجدة زكي"
   }
  ],
  "trends SA": [
+  {
+   "t": "بث مباشر",
+   "n": "500+",
+   "why": "\"خصم الهبوط\" في عقود لاعبي مانشستر يونايتد.. تفاصيل مالية جديدة"
+  },
+  {
+   "t": "يلا كورة",
+   "n": "500+",
+   "why": "الأهلي يكسب الزمالك في قضية \"نادي القرن\" الأفريقي"
+  },
   {
    "t": "janith liyanage",
    "n": "200+",
@@ -61,12 +71,17 @@
   {
    "t": "النصر والهلال",
    "n": "1000+",
-   "why": "لم يقد فريقًا منذ 12 عامًا.. من هو بديل إنزاجي في الهلال؟"
+   "why": "\"إنزاغي\" يخضع لعملية جراحية.. والجهاز الفني المساعد يقود مران الغد"
   },
   {
-   "t": "شكوى",
+   "t": "coventry city fc vs chelsea f.c. standings",
+   "n": "2000+",
+   "why": "Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;"
+  },
+  {
+   "t": "pathum nissanka",
    "n": "200+",
-   "why": "62.890 شكوى سياحية.. الضيافة ووكالات السفر تتصدران"
+   "why": "IND vs SL 2026, 3rd T20I: Pathum Nissanka Wicket"
   },
   {
    "t": "dasun shanaka",
@@ -74,138 +89,123 @@
    "why": "Licensable picture: A basketball player during an FEB league game in Spain between Estudiantes and Fuenlabrada at the Movistar Arena in Madrid."
   },
   {
-   "t": "mohammed siraj",
+   "t": "شكوى",
    "n": "500+",
-   "why": "IND vs SL 2026, 3rd T20I: Pathum Nissanka Wicket"
+   "why": "«الموارد البشرية»: تصعيد شكاوى الأفراد والمنشآت ضد المنصات الإلكترونية إلى الوزير"
+  },
+  {
+   "t": "varun chakaravarthy",
+   "n": "100+",
+   "why": "IND vs SL 2026, 3rd T20I: Varun Chakaravarthy Interview"
   },
   {
    "t": "سالم الدوسري",
-   "n": "200+",
-   "why": "نبوءة محمد نور؟.. الهلال يفجر قنبلة بشأن سالم الدوسري"
-  },
-  {
-   "t": "تشيلسي",
-   "n": "200+",
-   "why": "جواو بيدرو يسجل \"هاتريك\" في فوز تشيلسي على كوفنتري.. ويخرج مصاباً"
-  },
-  {
-   "t": "man utd vs nottm forest",
-   "n": "5000+",
-   "why": "Manchester United vs Nottingham Forest: Premier League preview, team news, stats & head-to-head"
-  },
-  {
-   "t": "ديوان المظالم",
    "n": "500+",
-   "why": "عام / خادم الحرمين الشريفين يُصدر أمرًا ملكيًا بتسمية خمسة أعضاء في المحكمة الإدارية العليا بديوان المظالم"
-  },
-  {
-   "t": "joão pedro",
-   "n": "200+",
-   "why": "Emiliano Martínez é titular do Chelsea contra o Coventry fora"
+   "why": "نبوءة محمد نور؟.. الهلال يفجر قنبلة بشأن سالم الدوسري"
   }
  ],
  "trends EG": [
   {
+   "t": "maldives",
+   "n": "100+",
+   "why": "Maldives reassures tourists over Christmas celebrations after ban drew criticism"
+  },
+  {
+   "t": "نادي فنربخشه",
+   "n": "100+",
+   "why": "السوبر التركي ينتظر الملك المصري.. موقف محمد صلاح من المشاركة ضد فنربخشة"
+  },
+  {
+   "t": "موعد اذان العشاء",
+   "n": "5000+",
+   "why": "مواقيت الصلاة اليوم الأحد 27 ديسمبر 2026 بمحافظات الجمهورية"
+  },
+  {
    "t": "هيفاء وهبي",
    "n": "100+",
-   "why": "هيفاء وهبى تتألّق فى حفل كامل العدد بأبوظبى"
+   "why": "تامر عاشور وهيفاء وهبي وسانت ليفانت يحيون حفل رأس السنة بالعاصمة الجديدة"
   },
   {
    "t": "زينة",
-   "n": "200+",
+   "n": "500+",
    "why": "زينة تشعل مدرجات الإسماعيلية تشجيعاً لابنها.. وتثير انتقادات"
   },
   {
    "t": "مان يونايتد ضد نوتينغهام فورست",
-   "n": "5000+",
-   "why": "Manchester United vs Nottingham Forest: Premier League preview, team news, stats & head-to-head"
+   "n": "10000+",
+   "why": "Premier League: Bottom side Man Utd still pushing for opener against Nottm Forest"
   },
   {
    "t": "حسام عبد المجيد",
-   "n": "200+",
+   "n": "500+",
    "why": "حسام عبد المجيد يوافق مبدئيًا على الانتقال لـ بيراميدز والحسم خلال أيام (خاص)"
   },
   {
    "t": "الدولار مقابل الجنيه المصري",
-   "n": "500+",
+   "n": "2000+",
    "why": "سعر الدولار في مصر يواصل التراجع"
+  },
+  {
+   "t": "وزارة التربية والتعليم والتعليم الفني",
+   "n": "100+",
+   "why": "التعليم تعلن إتاحة التسجيل الإلكتروني لرؤساء لجان امتحانات ومراقبين الثانوية"
   },
   {
    "t": "يورو",
    "n": "100+",
-   "why": "اليورو يتراجع بمنتصف تعاملات أمام الجنيه اليوم الأحد 27 ديسمبر 2026 بالبنوك المصرية"
-  },
-  {
-   "t": "عام دراسي",
-   "n": "1000+",
-   "why": "موعد إجازة نصف العام لطلاب المدارس.. تفاصيل"
-  },
-  {
-   "t": "شيكو",
-   "n": "100+",
-   "why": "بعد \"حملة فريزر\".. شيكو ونسرين أمين في عش الزوجية"
-  },
-  {
-   "t": "النصر ضد الوصل",
-   "n": "10000+",
-   "why": "فرحة «السوبر» لم تكتمل.. إصابة رونالدو تبعده عن مواجهة النصر والوصل"
-  },
-  {
-   "t": "al-nassr vs al wasl",
-   "n": "2000+",
-   "why": "Kingsley Coman leads Al Nassr's reserves against Al Wasl"
+   "why": "اليورو يختتم تعاملات اليوم الأحد 27 ديسمبر 2026 على ارتفاع أمام الجنيه"
   }
  ],
  "trends US": [
   {
-   "t": "marcus rashford",
+   "t": "bruno fernandes",
    "n": "200+",
-   "why": "Bayern Munich weighing up move for Marcus Rashford from Manchester United - The Athletic"
+   "why": "Bruno joins 350-club in Forest fixture"
   },
   {
-   "t": "liga de campeones de la afc",
+   "t": "titans vs raiders",
    "n": "200+",
-   "why": "Al Nassr FC vs Al-Wasl SC en vivo: horario, alineaciones y marcador"
+   "why": "Why Tony Pollard is a must-start in Week 16"
   },
   {
-   "t": "fp-5 flamingo",
+   "t": "chicago bears football",
+   "n": "2000+",
+   "why": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab"
+  },
+  {
+   "t": "palantir ceo alex karp",
    "n": "200+",
-   "why": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says"
+   "why": "Palantir CEO Links AI Acceptance to Shared Wealth"
   },
   {
-   "t": "is amon ra st brown playing",
-   "n": "500+",
-   "why": "NOTEBOOK: St. Brown questionable for Lions-Giants"
-  },
-  {
-   "t": "marketwatch",
+   "t": "vbl codes",
    "n": "200+",
-   "why": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story."
+   "why": ""
   },
   {
-   "t": "sineth jayawardena",
+   "t": "cardinals vs saints",
    "n": "200+",
-   "why": "Sri Lanka's 'aggressive' batter names MS Dhoni as his role model, backs attacking game"
+   "why": "Cardinals vs Saints Prediction, Picks & Odds: NFL Week 16 Today"
   },
   {
-   "t": "mmff 2026 winners",
+   "t": "is tommy devito playing",
    "n": "200+",
-   "why": "BINI Community Post - THE CELEBRATION OF"
+   "why": "Ex-Bills Reliable Contributor Onto Injured Reserve With Patriots"
   },
   {
-   "t": "atomic energy organization of iran",
+   "t": "chambersburg",
    "n": "200+",
-   "why": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says"
+   "why": "One dead following police pursuit crash in Chambersburg"
   },
   {
-   "t": "canadian traveler stopped us customs",
-   "n": "1000+",
-   "why": "U.S. Customs And Border Protection Stops Canadian Passenger Over Perfectly Legal Item Entry Denial From 16 Years Ago"
-  },
-  {
-   "t": "melissa gilbert",
+   "t": "mark ingram",
    "n": "200+",
-   "why": "Melissa Gilbert Reveals Hilarious Note She Gave Katherine MacGregor to Quit Smoking"
+   "why": "Paul Finebaum gives caller blunt answer when asked to apologize for Big Ten prediction"
+  },
+  {
+   "t": "princess",
+   "n": "200+",
+   "why": "Princess Cruises Sweeps 2026 With Major Awards and New AI Tools"
   }
  ],
  "wiki en": [
@@ -298,28 +298,28 @@
    "t": "5 تساؤلات مهمة عن مواجهة الزمالك وبيراميدز فى الدوري المصري الليلة - اليوم السابع"
   },
   {
+   "t": "بقرار من المحكمة الإدارية.. الأهلي يعلن رفض طعن الزمالك في لقب نادي القرن - يلاكورة"
+  },
+  {
    "t": "إعلامي سعودي يحذر التعاون من إمام عاشور: لاعب متعالٍ وسيسبب متاعب - Kooora"
+  },
+  {
+   "t": "فرحة «السوبر» لم تكتمل.. إصابة رونالدو تبعده عن مواجهة النصر والوصل - عكاظ"
+  },
+  {
+   "t": "بعد جدل انتقاده لاحتفال محمد صلاح بـ\"الكريسماس\" .. مسعود أوزيل يوضح: يحاولون تضليل الجمهور! - Goal.com"
   },
   {
    "t": "محمد هاني خارج حسابات الأهلي أمام الاتحاد السكندري.. وأحمد عيد أساسيًا - اليوم السابع"
   },
   {
-   "t": "بقرار من المحكمة الإدارية.. الأهلي يعلن رفض طعن الزمالك في لقب نادي القرن - يلاكورة"
-  },
-  {
-   "t": "بعد جدل انتقاده لاحتفال محمد صلاح بـ\"الكريسماس\" .. مسعود أوزيل يوضح: يحاولون تضليل الجمهور! - Goal.com"
+   "t": "من المركز الـ20 إلى منطقة الأمان.. ماذا لو فاز يونايتد أو تعثر أمام نوتنجهام في بريميرليج؟ - يلاكورة"
   },
   {
    "t": "علي ماهر يلتقي بـ حمزة عبد الكريم في مقر اتحاد الكرة - FilGoal"
   },
   {
    "t": "بعد خطأ جديد.. تصريح مفاجئ من ماريسكا بشأن دوناروما - سكاي نيوز عربية"
-  },
-  {
-   "t": "الأسوأ منذ سنوات.. يايسله يعيد نيوكاسل إلى رقم كارثي - Kooora"
-  },
-  {
-   "t": "شوبير: حسم مصير بقرار وبن جديدة.. وثنائي محلي في الطريق للأهلي - Kooora"
   }
  ],
  "science": [
@@ -336,6 +336,9 @@
    "t": "The Biggest Scientific Discoveries of the Year - Newser"
   },
   {
+   "t": "Scientists may be close to the biggest planetary discovery in nearly 200 years - BBC Science Focus Magazine"
+  },
+  {
    "t": "What Came Before the Big Bang? And 10 More Cosmic Mysteries. - The New York Times"
   },
   {
@@ -349,9 +352,6 @@
   },
   {
    "t": "MIT finds adults can strengthen brain connections after just one experience - Yahoo"
-  },
-  {
-   "t": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968? - Gizmodo"
   }
  ],
  "holidays": [
