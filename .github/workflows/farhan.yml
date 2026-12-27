@@ -18,7 +18,8 @@ jobs:
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
           python3 -m venv .venv; .venv/bin/pip install -q numpy; mkdir -p s /tmp/flash
-          python3 -c "import json,hashlib;e=json.load(open('hero/$EP.json'));[print(e['id']+w,k[0] if k else 'voice-'+e['id']+w+'-'+hashlib.sha256(('gemini-3.8-flash-tts'+v+h+'\n\n'.join(l['say'] for l in e['lines'] if l['who']==w)).encode()).hexdigest()[:8]) for w,(v,h,*k) in e['voices'].items()]" | while read I T; do gh release download $T -p "voice-*.wav" -O /tmp/flash/voice-$I.wav; done  # a third item of a voice = the take that was chosen by ear
+          T=$(python3 -c "import json;print(json.load(open('hero/$EP.json')).get('take',''))"); [ -z "$T" ] || gh release download "${T%%/*}" -p "${T##*/}" -O /tmp/flash/voice-$EP.wav  # the whole talk in one file
+          [ -n "$T" ] || python3 -c "import json,hashlib;e=json.load(open('hero/$EP.json'));[print(e['id']+w,k[0] if k else 'voice-'+e['id']+w+'-'+hashlib.sha256(('gemini-3.8-flash-tts'+v+h+'\n\n'.join(l['say'] for l in e['lines'] if l['who']==w)).encode()).hexdigest()[:8]) for w,(v,h,*k) in e['voices'].items()]" | while read I T; do gh release download $T -p "voice-*.wav" -O /tmp/flash/voice-$I.wav; done  # a third item of a voice = the take that was chosen by ear
           .venv/bin/python hero/build.py hero/$EP.json s
           cd s; npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1
           ../.venv/bin/pip install -q fonttools==4.69.1; curl -sSfL --retry 5 "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o var.ttf; ../.venv/bin/python -m fontTools.varLib.instancer var.ttf wght=800 -o bold.ttf > /dev/null 2>&1

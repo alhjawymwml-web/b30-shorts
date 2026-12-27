@@ -1,6 +1,7 @@
 """Voices, sounds, times and mouth of a comedy episode: python3 hero/build.py hero/h01.json OUTDIR [--fake]   (run it from the root of the repository)
-Each person has one Gemini file, made by voices/gemini.py ("voice N h01"). --fake uses a tone in place of the voices."""
-import json, subprocess, sys, wave
+Each person has one Gemini file, made by voices/gemini.py ("voice N h01"), or the whole talk is one file: "take": "TAG/FILE" (voices/talk.py, a feeling for every line). --fake uses a tone in place of the voices.
+"vol" in a line = louder or quieter than the talk in dB, so that a shout is louder than a whisper."""
+import json, re, subprocess, sys, wave
 import numpy as np
 
 SR = 44100
@@ -30,7 +31,9 @@ said = {}
 if "--fake" not in sys.argv:
     sys.path.insert(0, "flash")
     from voice import voiceover
-for who in ep["voices"]:
+if ep.get("take") and "--fake" not in sys.argv:
+    all_ = iter(voiceover({"id": ep["id"], "s": [{"say": l["say"]} for l in ep["lines"]]}, decode, SR)); said = {w: all_ for w in ep["voices"]}
+for who in ep["voices"] if not said else ():
     ls = [l for l in ep["lines"] if l["who"] == who]
     said[who] = iter(fake(ls) if "--fake" in sys.argv else voiceover({"id": ep["id"] + who, "s": [{"say": l["say"]} for l in ls]}, decode, SR))
 
@@ -38,7 +41,7 @@ t, S, W, V, g = 0.0, [], [], [], 0
 for l in ep["lines"]:
     ws, a = next(said[l["who"]]); a = a.astype(float)
     e = np.convolve(np.abs(a), np.ones(900) / 900, "same"); k = np.where(e > 0.02 * max(1e-6, e.max()) + 0.004)[0]
-    c0, c1 = max(0, k[0] - int(0.05 * SR)), min(len(a), k[-1] + int(0.08 * SR)); a = a[c0:c1]; a *= 0.12 / max(1e-6, np.sqrt(np.mean(a ** 2)))  # no silence at the ends, one loudness for all
+    c0, c1 = max(0, k[0] - int(0.05 * SR)), min(len(a), k[-1] + int(0.08 * SR)); a = a[c0:c1]; a *= 0.12 * 10 ** (l.get("vol", 0) / 20) / max(1e-6, np.sqrt(np.mean(a ** 2)))  # no silence at the ends, one loudness for all, plus the feeling
     ws = [[w, max(0.0, s - c0 / SR), d] for w, s, d in ws]; dur = len(a) / SR; gap = l.get("after", 0.1)
     s = {"name": l["scene"], "who": l["who"], "t": round(t, 3), "len": round(dur + gap, 3), "end": round(dur, 3)}
     n = 0
@@ -109,5 +112,14 @@ for l, s in zip(ep["lines"], S):
 env = low(np.abs(voice), 5000); mixd = voice * 1.6 + fx * (1 - 0.4 * np.clip(env / 0.05, 0, 1)); mixd = np.tanh(mixd * 1.1); mixd *= 0.95 / np.abs(mixd).max()
 with wave.open(f"{out}/raw.wav", "wb") as f:
     f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((mixd * 32767).astype("<i2").tobytes())
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{out}/raw.wav", "-af", "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=140:makeup=2,loudnorm=I=-14.5:TP=-1.5:LRA=9,aresample=44100,alimiter=limit=0.75:level=false", "-ar", "44100", "-ac", "2", f"{out}/audio.wav"], check=True)
+END = "aresample=44100,alimiter=limit=0.75:level=false"
+if any("vol" in l for l in ep["lines"]):  # feelings stay: a soft compressor and one gain for the whole film
+    soft = "acompressor=threshold=-18dB:ratio=1.5:attack=8:release=160"; gain = 0.0
+    for _ in range(3):
+        m = subprocess.run(["ffmpeg", "-hide_banner", "-i", f"{out}/raw.wav", "-af", f"{soft},volume={gain:.2f}dB,{END},ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+        gain += -14.5 - float(re.findall(r"I:\s+(-?[\d.]+) LUFS", m)[-1])
+    chain = f"{soft},volume={gain:.2f}dB,{END}"
+else:
+    chain = "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=140:makeup=2,loudnorm=I=-14.5:TP=-1.5:LRA=9," + END
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{out}/raw.wav", "-af", chain, "-ar", "44100", "-ac", "2", f"{out}/audio.wav"], check=True)
 print(f"BUILD_OK {t:.1f} s")
