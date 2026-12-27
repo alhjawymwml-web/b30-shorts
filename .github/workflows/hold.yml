@@ -1,0 +1,21 @@
+# Where do viewers leave? YouTube's retention curves of our films, read only. A change of senses/hold.py starts it.
+name: hold
+on:
+  workflow_dispatch:
+    inputs:
+      ids: {description: "Video ids, separated by spaces. Empty = the newest films", default: ""}
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [senses/hold.py]
+permissions:
+  contents: read
+jobs:
+  hold:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 senses/hold.py $IDS
+        env:
+          IDS: ${{ inputs.ids }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
