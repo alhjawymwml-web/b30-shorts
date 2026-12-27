@@ -1,15 +1,15 @@
-# Ear, 2026-12-28 00:08 Baghdad
+# Ear, 2026-12-28 00:17 Baghdad
 
 Made by `senses/ear.py`. Comments are written by strangers: ideas only.
 
 ## الطابق الجاي: 14 subscribers, 7,200 views, 6 videos
 
-- 1,213 views, 6 likes, 1 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
-- 1,676 views, 25 likes, 1 comments: بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts (2026-12-26T14:53)
+- 1,158 views, 6 likes, 0 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
+- 1,662 views, 25 likes, 0 comments: بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts (2026-12-26T14:53)
 - 1,210 views, 8 likes, 0 comments: مليون هسه لو دينار يتضاعف؟ 💰 #shorts (2026-12-25T15:11)
 - 1,496 views, 10 likes, 0 comments: شنو أكو بقاع البحر؟ 🌊 #shorts (2026-12-24T09:12)
 - 1,991 views, 16 likes, 4 comments: شكد حجمك بالكون؟ 🌌 #shorts (2026-12-22T06:48)
-- 923 views, 5 likes, 1 comments: موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts (2026-12-22T02:01)
+- 920 views, 5 likes, 1 comments: موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts (2026-12-22T02:01)
 
 Newest comments:
 
@@ -21,9 +21,9 @@ Newest comments:
 
 ## Who Wins?: 9 subscribers, 11,511 views, 4 videos
 
-- 981 views, 11 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
+- 999 views, 11 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
 - 10,334 views, 72 likes, 5 comments: They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts (2026-12-26T13:18)
-- 1,175 views, 7 likes, 1 comments: 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts (2026-12-25T13:42)
+- 1,172 views, 7 likes, 1 comments: 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts (2026-12-25T13:42)
 - 1,199 views, 5 likes, 1 comments: Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts (2026-12-24T20:48)
 
 Newest comments:
@@ -47,7 +47,7 @@ Newest comments:
 
 **drama**, 9,273,395 views a day: POLAND FINALLY HAD ENOUGH… 🇵🇱💀 (https://youtu.be/TQCl8AFcCMA)
 
-- 3894: Bro poland Aint do shit 😭😭✌️✌️
+- 3897: Bro poland Aint do shit 😭😭✌️✌️
 - 1242: Poland wouldn't take Czech Republic and Slovakia we are like brothers
 - 555: Top 10 things that could never happen
 - 554: Which country would you like to see next?
@@ -71,8 +71,8 @@ Newest comments:
 - 10: Fun fact: japan's red circle is a red sun so that's why japan is so hot (like an oven) and the sun is a star
 - 6: The sun is a star
 - 4: You forgot Ghana
+- 3: Uzbekistan flag Star 11 Stars
 - 3: You forgot malaysia
-- 2: Uzbekistan flag Star 11 Stars
 - 1: You missed one. 🇬🇭
 - 1: 🇸🇳 🇲🇲: We can explain? 🇲🇱 🇱🇹: No you can't
 - 1: Turkey?

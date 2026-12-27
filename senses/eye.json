@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T21:08:07.736740+00:00",
+ "at": "2026-12-27T21:17:00.771718+00:00",
  "trends IQ": [
   {
    "t": "ترتيب الدوري الانجليزي",
@@ -19,7 +19,7 @@
   {
    "t": "palace vs arsenal",
    "n": "1000+",
-   "why": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea"
+   "why": "Crystal Palace 1-1 Arsenal: Gunners frustrated by struggling Eagles"
   },
   {
    "t": "طماطم",
@@ -29,7 +29,7 @@
   {
    "t": "الأهرام ضد الزمالك",
    "n": "500+",
-   "why": "بقيادة علي ماهر.. الجهاز الفني لمنتخب مصر يراقب 6 دوليين في مباراة بيراميدز ضد الزمالك"
+   "why": "فيديو: \"الأبيض فاجأ الجميع\".. بيراميدز يخطف فوزا بشق الأنفس من الزمالك"
   },
   {
    "t": "كريستال بالاس ضد آرسنال",
@@ -66,7 +66,7 @@
   {
    "t": "ترتيب الدوري المصري",
    "n": "500+",
-   "why": "ترتيب الدوري المصري بعد فوز بيراميدز على الزمالك"
+   "why": "جدول ترتيب الدوري المصري بعد فوز بيراميدز على الزمالك اليوم"
   },
   {
    "t": "الوداد الرياضي ضد حسنية أكادير",
@@ -106,9 +106,9 @@
  ],
  "trends EG": [
   {
-   "t": "نادي أرسنال",
-   "n": "100+",
-   "why": "انقلاب في موقف فينيسيوس.. آرسنال وباريس سان جيرمان يجهزان ضربة مدوية لريال مدريد"
+   "t": "ترتيب الدوري الانجليزي",
+   "n": "500+",
+   "why": "مفاجآت وصدمات وكسر عقدة.. لحظات لا تنسى صنعت عام أرسنال في 2026"
   },
   {
    "t": "سعر الدولار مقابل الجنيه",
@@ -118,7 +118,7 @@
   {
    "t": "ترتيب الدوري المصري الان",
    "n": "200+",
-   "why": "استعدادات أمنية مكثفة لتأمين مباراة الزمالك وبيراميدز الليلة"
+   "why": "جدول ترتيب الدوري المصري بعد فوز بيراميدز على الزمالك اليوم"
   },
   {
    "t": "كريستال بالاس ضد آرسنال",
@@ -158,9 +158,14 @@
  ],
  "trends US": [
   {
+   "t": "nfl mock draft",
+   "n": "500+",
+   "why": "How Jeremiah Smith returning to school reshapes the 2027 NFL mock draft"
+  },
+  {
    "t": "denzel ward",
-   "n": "1000+",
-   "why": "How Denzel Ward aims to return to his All-Pro and NFL Defensive Player of the Year form vs. the Ravens: Mary Kay Cabot"
+   "n": "2000+",
+   "why": "Ja’Kobi Lane Could Make A Statement Against Denzel Ward"
   },
   {
    "t": "kaytron allen",
@@ -168,29 +173,24 @@
    "why": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss"
   },
   {
-   "t": "ravens game today",
-   "n": "1000+",
-   "why": "Ravens Place Mike Green on Season-Ending Injured Reserve"
-  },
-  {
    "t": "mike tomlin",
    "n": "500+",
-   "why": "‘Fire Mike!’: Steelers Fans Chant For Change During Sunday’s Game"
-  },
-  {
-   "t": "49ers injury report",
-   "n": "200+",
-   "why": "Dre Greenlaw is active for the 49ers"
+   "why": "Bill Simmons thinks Mike Tomlin's TV persona is a hint that he isn’t coming back to coach the Steelers"
   },
   {
    "t": "nfl draft order 2027",
-   "n": "500+",
+   "n": "1000+",
    "why": "2027 NFL mock draft: Jeremiah Smith makes history, Mahomes gets a playmaker, Browns replace Shedeur Sanders"
   },
   {
-   "t": "the take movie",
-   "n": "500+",
+   "t": "the take netflix",
+   "n": "1000+",
    "why": "New on Netflix in January 2027: 5 best movies and shows to stream, plus full release list"
+  },
+  {
+   "t": "deshaun watson",
+   "n": "200+",
+   "why": "Browns Have Several Paths To Finding Their Franchise Quarterback"
   },
   {
    "t": "michael pittman jr",
@@ -204,8 +204,8 @@
   },
   {
    "t": "behren morton",
-   "n": "2000+",
-   "why": "Patriots’ Quarterback Injury Concerns Could Create Incredible Opportunity For Seventh-Round Pick"
+   "n": "5000+",
+   "why": "Tommy DeVito, multiple Patriots starters benched during blowout vs. Jets"
   }
  ],
  "wiki en": [
@@ -301,25 +301,25 @@
    "t": "عودة إمام عاشور و4 تعديلات على قائمة الأهلي لمواجهة الاتحاد السكندري - يلاكورة"
   },
   {
-   "t": "هدايا الكريسماس.. مانشستر يونايتد يفوز على نوتنجهام ويبتعد مؤقتا عن الهبوط - FilGoal"
-  },
-  {
    "t": "فرحة «السوبر» لم تكتمل.. إصابة رونالدو تبعده عن مواجهة النصر والوصل - عكاظ"
   },
   {
-   "t": "من لافتة ميت عقبة إلى حكم الإدارية العليا.. 25 عاما من الصراع بين الأهلي والزمالك على لقب القرن - يلاكورة"
+   "t": "هدايا الكريسماس.. مانشستر يونايتد يفوز على نوتنجهام ويبتعد مؤقتا عن الهبوط - FilGoal"
   },
   {
    "t": "زوجة إنزاجي تكشف موعد عودته لقيادة الهلال - FilGoal"
   },
   {
-   "t": "بعد جدل انتقاده لاحتفال محمد صلاح بـ\"الكريسماس\" .. مسعود أوزيل يوضح: يحاولون تضليل الجمهور! - Goal.com"
-  },
-  {
    "t": "لامبارد يعترف بالحقيقة المرة.. ونجم تشيلسي يكشف سر تألق جواو بيدرو - Kooora"
   },
   {
+   "t": "بعد جدل انتقاده لاحتفال محمد صلاح بـ\"الكريسماس\" .. مسعود أوزيل يوضح: يحاولون تضليل الجمهور! - Goal.com"
+  },
+  {
    "t": "إبراهيم صلاح: التحكيم كان جيدًا ضد بيراميدز.. وعدي الدباغ الخيار الأول لركلات الترجيح - 365Scores"
+  },
+  {
+   "t": "الأهلى ينفى التفاوض مع التعاون السعودى لضم إمام عاشور ويؤكد بقاء اللاعب - اليوم السابع"
   }
  ],
  "science": [
@@ -336,13 +336,13 @@
    "t": "We made some big predictions for 2026 in spaceflight. How did we do? - Ars Technica"
   },
   {
+   "t": "A new AI find in a 1968 photo from space: The flash of a nuclear test - The Seattle Times"
+  },
+  {
    "t": "The Biggest Scientific Discoveries of the Year - Newser"
   },
   {
    "t": "Has Planet 9 finally shown up? Why astronomers may have fresh evidence of a new world in our Solar System - BBC Sky at Night Magazine"
-  },
-  {
-   "t": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968? - Gizmodo"
   },
   {
    "t": "What Came Before the Big Bang? And 10 More Cosmic Mysteries. - The New York Times"
