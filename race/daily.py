@@ -314,6 +314,8 @@ def upload(f):
 def post(job, f, acc, ext, tries):
     title, text = texts(job)
     yt = {"title": title, "visibility": "public", "madeForKids": False, "containsSyntheticMedia": False, "categoryId": "24"}
+    if job["theme"].get("engine") == "drama":  # the question for the viewers as our own first comment: nobody opens the description of a Short
+        yt |= {"firstComment": story(job["theme"])["ask"] + " 👇", "defaultLanguage": "en", "defaultAudioLanguage": "en"}
     tags = story(job["theme"])["tags"] if job["theme"].get("engine") == "drama" else ["countryballs", "geography", "country comparison", "who has more", "who wins", "shorts"] if job["theme"].get("engine") == "duel" else ["marble race", "countries", "country flags", "elimination", "who wins", "shorts"]
     body = {"content": text, "tags": tags, "externalId": ext, "publishNow": True,
             "mediaItems": [{"type": "video", "url": upload(f)}],
@@ -321,6 +323,12 @@ def post(job, f, acc, ext, tries):
     # The same key gives back the same post, so a repeated request cannot make a second video.
     c, d = call("POST", "/posts", body, {"Idempotency-Key": f"{ext}-{tries}"})
     print("Zernio HTTP", c)
+    if c == 400 and "firstComment" in yt:  # nothing was made: once more without the extras
+        print("without the first comment:", str(d.get("error"))[:200])
+        for k in ("firstComment", "defaultLanguage", "defaultAudioLanguage"):
+            del yt[k]
+        c, d = call("POST", "/posts", body, {"Idempotency-Key": f"{ext}-{tries}-b"})
+        print("Zernio HTTP", c)
     p = d.get("post") or {}
     if p.get("_id"):
         return settle(p["_id"])
