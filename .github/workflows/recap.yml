@@ -1,0 +1,35 @@
+# New captions on the pictures of an earlier farhan run (they are kept for 5 days), without drawing them again. No secrets, posts nothing.
+name: recap  # hero/recap.txt on the work branch: "f04 52161018112 b" = episode, number of the farhan run, letter behind the new release name
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [hero/recap.txt]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  recap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - id: r
+        run: read E R L < hero/recap.txt; echo "ep=$E" >> $GITHUB_OUTPUT; echo "run=$R" >> $GITHUB_OUTPUT; echo "l=$L" >> $GITHUB_OUTPUT
+      - uses: actions/download-artifact@v4
+        with: {pattern: "f*", path: f, merge-multiple: true, run-id: "${{ steps.r.outputs.run }}", github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v4
+        with: {name: s, path: s, run-id: "${{ steps.r.outputs.run }}", github-token: "${{ github.token }}"}
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; ls f | wc -l; cd s
+          npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1
+          q() { python3 -c "import json;print(json.load(open('../hero/$EP.json'))['end'][$1])"; }
+          export NOTE="$(python3 -c "import json;print(json.load(open('../hero/$EP.json')).get('note',''))")"
+          node ../hero/cap.js t.json ../f audio.wav film.mp4 bold.ttf "$(q 0)" "$(q 1)"
+          N=$(gh api repos/${{ github.repository }}/actions/runs/$RUN --jq .run_number)
+          gh release create "farhan-$EP-$N$L" film.mp4 t.json audio.wav --prerelease --title "Farhan $EP" --notes "Test. Not posted." -R ${{ github.repository }}
+        env:
+          EP: ${{ steps.r.outputs.ep }}
+          RUN: ${{ steps.r.outputs.run }}
+          L: ${{ steps.r.outputs.l }}
+          GH_TOKEN: ${{ github.token }}
+          NODE_PATH: ${{ github.workspace }}/s/node_modules

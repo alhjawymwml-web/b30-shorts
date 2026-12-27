@@ -6,7 +6,7 @@ const T = (s, X, Y, z, c) => { x.font = `${z}px S`; x.textAlign = "center"; x.te
 const pop = (s, k, X, Y, z, c) => { if (k <= 0) return; k = Math.min(1, k) - 1; const p = 1 + 2.7 * k ** 3 + 1.7 * k * k; if (p <= 0) return; x.save(); x.translate(X, Y); x.scale(p, p); T(s, 0, 0, z, c); x.restore(); };
 async function frame(v) {
   const t = v / FPS, w = tm.words, i = w.findLastIndex((q) => q.t <= t + .03), s = tm.scenes[Math.max(0, tm.scenes.findLastIndex((q) => q.t <= t + 1e-6))], last = tm.scenes.at(-1), e = t - last.t - last.end; x.drawImage(await loadImage(`${DIR}/${String(v).padStart(5, "0")}.jpg`), 0, 0, W, H);
-  if (process.env.NOTE) T(process.env.NOTE, 540, 170, 38, "#ffffffd0");
+  if (process.env.NOTE) { x.font = "34px S"; const nw = x.measureText(process.env.NOTE).width + 44; x.fillStyle = "#0b0812c8"; x.beginPath(); x.roundRect(540 - nw / 2, 46, nw, 58, 18); x.fill(); x.textAlign = "center"; x.textBaseline = "middle"; x.direction = "rtl"; x.fillStyle = "#fff"; x.fillText(process.env.NOTE, 540, 76); }  // above the board, never on its words
   if (e > .15) { pop(Q1, (e - .15) / .2, 540, 1420, 92, "#ffe04a"); pop(Q2, (e - .4) / .2, 540, 1545, 60, "#fff"); return; }
   if (i < 0) return; const L = w.filter((q) => q.g === w[i].g); if (t > L.at(-1).e + .35) return;
   const loud = s.name === "boom" || s.name === "again", on = s.who === "f" ? (loud ? "#ff5340" : "#ffe04a") : "#6fd6ff"; let z = loud ? 124 : 90, m; const sp = 24, tot = () => { x.font = `${z}px S`; m = L.map((q) => x.measureText(q.w).width); return m.reduce((a, b) => a + b) + sp * (L.length - 1); }; let q0 = tot(); while (q0 > 900) { z -= 3; q0 = tot(); }
