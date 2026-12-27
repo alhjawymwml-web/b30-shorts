@@ -247,9 +247,15 @@ def grown(pic, box, skin, w, h):
     face = [[y, *edge(y)] for y in range(max(0, y0 - H), min(h, end + 12), 6) if y in span]; return X0, y0, X1, Y1, end, face, q
 
 
-def tache(q, box, eyes, w, h, out):
+def tache(q, box, eyes, w, h, out, skin=None):
     """The moustache and the eyebrows of the picture itself as a cut-out, to lie over the new mouth and the closed eyes. False if there is no moustache in the box."""
-    px = lambda x, y: q[(y * w + x) * 3:(y * w + x) * 3 + 3]; grey = lambda c: max(c) - min(c) < 26 and 80 < sum(c) / 3 < 205; done = set()
+    px = lambda x, y: q[(y * w + x) * 3:(y * w + x) * 3 + 3]; done = set(); bins = collections.Counter(); k = skin and px(*skin)
+    for y in range(int(box[1]), int(box[3]), 2):
+        for x in range(int(box[0]), int(box[2]), 2):
+            c = px(min(x, w - 1), min(y, h - 1))
+            if not k or sum(abs(a - b) for a, b in zip(c, k)) > 110: bins[tuple(v // 20 for v in c)] += 1
+    if not bins: return False
+    hair = [v * 20 + 10 for v in bins.most_common(1)[0][0]]; grey = lambda c: sum(abs(a - b) for a, b in zip(c, hair)) < 80  # the colour of this moustache, grey or black
 
     def parts(x0, y0, x1, y1, most):
         out = []
@@ -283,7 +289,7 @@ def fit(a, pic, w, h):
     if line: p["face"] = line
     if ok(a.get("moustache")):
         b = B(a["moustache"]); f = str(pic).rsplit(".", 1)[0] + "-over.png"
-        if tache(q, b, eyes, w, h, f):
+        if tache(q, b, eyes, w, h, f, skin):
             p["over"] = f; top = min(top, (b[1] + b[3]) / 2); p["cover"][1], p["cover"][3] = n((top + low) / 2, (low - top) / 2)  # the moustache lies on top, so the cover may reach under it
         else: p["stache"] = n((b[0] + b[2]) / 2, b[1], b[2] - b[0])
     return p
