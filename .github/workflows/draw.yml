@@ -1,0 +1,49 @@
+# Pictures drawn by an open model on free machines, as a pre-release draw-N. No secrets, posts nothing.
+name: draw  # a change of draw/run.txt on the work branch starts it (any new number); the pictures are listed in draw/jobs.json
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [draw/run.txt]
+permissions:
+  contents: read
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.l.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: l
+        run: python3 -c "import json;print('ids='+json.dumps([x['id'] for x in json.load(open('draw/jobs.json'))]))" >> $GITHUB_OUTPUT
+  draw:
+    needs: list
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJson(needs.list.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          lscpu | grep -E "Model name|^CPU\(s\)"; free -g | sed -n 2p; df -h . | tail -1
+          mkdir sd; gh release download -R leejet/stable-diffusion.cpp -p "sd-*-bin-Linux-Ubuntu-24.04-x86_64.zip" -O sd.zip; unzip -q sd.zip -d sd; chmod +x sd/sd-cli; ls sd; sudo apt-get install -y -qq libgomp1 > /dev/null
+          LD_LIBRARY_PATH=$PWD/sd timeout 6600 python3 draw/draw.py "$ID" out 2>&1 | tr '\r' '\n' | grep -vE "^\s*$" | tail -150
+        env:
+          ID: ${{ matrix.id }}
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "d-${{ matrix.id }}", path: out, retention-days: 5}
+  post:
+    needs: draw
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {pattern: "d-*", path: d, merge-multiple: true}
+      - run: ls -la d; gh release create draw-${{ github.run_number }} d/* -R ${{ github.repository }} --prerelease --title "draw ${{ github.run_number }}" --notes "Test pictures" --target ${{ github.sha }}
+        env:
+          GH_TOKEN: ${{ github.token }}

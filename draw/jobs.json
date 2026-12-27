@@ -1,0 +1,35 @@
+[
+ {
+  "id": "klein3",
+  "model": "klein3",
+  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, warm golden afternoon light, realistic adult body proportions, rich detailed background. A grumpy but lovable Iraqi grandfather of about 65: tanned wrinkled skin, very thick bushy grey eyebrows, big grey moustache, short grey stubble, large round reddish nose, tired half-closed brown eyes, plain white knitted skullcap, white long dishdasha shirt with a chest pocket holding a pen. He sits behind the wooden counter of a small old jewellery shop in Baghdad and holds up one shiny red tomato between two fingers like a precious jewel, looking proudly at the viewer, one eyebrow raised, mouth closed. On the counter: a small golden balance scale with tomatoes and a dark red velvet cushion. Behind him: a glass cabinet with tomatoes displayed on velvet stands, and a window with a palm tree in warm blurred sunlight. Vertical phone frame, waist-up shot, the man centred. No writing anywhere, no signs, no flags.",
+  "w": 720,
+  "h": 1280,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "klein4",
+  "model": "klein4",
+  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, warm golden afternoon light, realistic adult body proportions, rich detailed background. A grumpy but lovable Iraqi grandfather of about 65: tanned wrinkled skin, very thick bushy grey eyebrows, big grey moustache, short grey stubble, large round reddish nose, tired half-closed brown eyes, plain white knitted skullcap, white long dishdasha shirt with a chest pocket holding a pen. He sits behind the wooden counter of a small old jewellery shop in Baghdad and holds up one shiny red tomato between two fingers like a precious jewel, looking proudly at the viewer, one eyebrow raised, mouth closed. On the counter: a small golden balance scale with tomatoes and a dark red velvet cushion. Behind him: a glass cabinet with tomatoes displayed on velvet stands, and a window with a palm tree in warm blurred sunlight. Vertical phone frame, waist-up shot, the man centred. No writing anywhere, no signs, no flags.",
+  "w": 720,
+  "h": 1280,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "zimage",
+  "model": "zimage",
+  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, warm golden afternoon light, realistic adult body proportions, rich detailed background. A grumpy but lovable Iraqi grandfather of about 65: tanned wrinkled skin, very thick bushy grey eyebrows, big grey moustache, short grey stubble, large round reddish nose, tired half-closed brown eyes, plain white knitted skullcap, white long dishdasha shirt with a chest pocket holding a pen. He sits behind the wooden counter of a small old jewellery shop in Baghdad and holds up one shiny red tomato between two fingers like a precious jewel, looking proudly at the viewer, one eyebrow raised, mouth closed. On the counter: a small golden balance scale with tomatoes and a dark red velvet cushion. Behind him: a glass cabinet with tomatoes displayed on velvet stands, and a window with a palm tree in warm blurred sunlight. Vertical phone frame, waist-up shot, the man centred. No writing anywhere, no signs, no flags.",
+  "w": 720,
+  "h": 1280,
+  "seeds": [
+   7,
+   21
+  ]
+ }
+]
