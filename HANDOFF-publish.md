@@ -300,3 +300,9 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 3. Automatic replies with Manychat.
 
 - Story 2, version 2 = pre-release `story-s02-2` (44.4 s, checked, sent to the owner on 2026-12-26). In queue.json for Saturday 2027-01-09.
+
+## ستيك مان للطابق الجاي (فكرة المالك، 27-12)
+- المالك گال: «نسوي قناة الطابق الجاي ل stick man». القرار: تجربة 3 أفلام طويلة (16:9) بقصص الطوابق وعلاوي بستايل stick، فيلم بالأسبوع، والشورتات اليومية تبقى مثل ما هي. الأرقام والحكم بـ `senses/brain.md`.
+- `stick/kit.js` = الشخصية (أيدين ورجلين تتحرك، وجوه، شعر علاوي) والعمارة بالليل والمصعد والضوء والكلام العربي. `stick/look.js` = أول مشهد تجربة 13 ثانية: `node stick/look.js OUT.mp4 audio.wav`، أو `STILLS=1.7,5.2` لصور بس.
+- ممنوع: جن ودين وويجا. الرعب خفيف: قانون غريب، ونهاية إلها معنى.
+- الخطوة الجاية: قصة الفيلم الأول، الأصوات من 30-12 (بعد راس السنة وتوفالو)، وفحص شلون ينزل فيديو طويل من Buffer.

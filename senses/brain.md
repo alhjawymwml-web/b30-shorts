@@ -52,6 +52,17 @@ News of the day: only football, food, weather, space, films, school, prices, hol
   Weak places in them: the same joke with country after country in the middle (so: at most four in a row, then a turn), one place for too long.
 - 7 to 14 minutes, mostly 8 to 10. Viewers correct wrong facts: every fact is checked and listed under the film.
 
+## Stick figures in Arabic (YouTube API, 27-12-2026)
+| Channel (opened) | Subs, views | Long films in the order of posting |
+|---|---|---|
+| قصص ستيكمان (4-11) | 3.5K, 711K | zombies 404K, 36K, 175K, 21K, then 5K, 49K, 2K, 1K, 11K, 0.6K |
+| ميموستيك (20-11) | 3.2K, 871K | "rules of grandmother's house" 196K, 72K, 48K, 47K, 41K, 41K, 16K, 11K, 11K, 8K, 7K, 4K, 2K, 1K (in 18 days) |
+| Nobody Gets In (1-10, English) | 77K, 14.6M in 48 films | first one 5.2M |
+- The first film of an idea carries the channel, the same idea again every day dies in two weeks. So: every film a new idea, one a week.
+- Zombies in December from new channels: 2 to 2,000 views. That wave is over, and every how-to channel teaches it. The drawing is no advantage, the story is.
+- "A house with rules" is what our floors already are. Iraqi stick figures: mostly 1K to 12K, one short soldier story 132K in 5 days with 4.6K likes. Long Iraqi ones: we found one, 72 views.
+- Only 0.3% likes on the 404K and 196K films (ours 0.7%): part of these views may be advertising, so not a promise.
+
 ## Decisions with a date to look again
 | Made | We think | Look | Result |
 |---|---|---|---|
@@ -59,6 +70,7 @@ News of the day: only football, food, weather, space, films, school, prices, hol
 | 27-12 | Floor stories beat facts: then two a week | 28-12, 18:00 | |
 | 27-12 | Dramas get a middle of 5K after 48 h | 2-1 | Mexico 10K; Ethiopia slower at the start (420 against 755 at 3 h) |
 | 27-12 | First long film (Tuvalu, 2-1): 2K views after 7 days would be good for us, watched 35% or more | 9-1 | |
+| 27-12 | Owner's idea: channel 1 as stick figures. Trial: long floor stories (16:9) once a week next to the daily Shorts, three films. Middle over 5K after 7 days: the channel turns to them. Under 1K: back | after film 3 | |
 | 27-12 | One film a day is enough; two only after the drama rule holds and 7 films wait | 10-1 | |
 
 ## Learned
