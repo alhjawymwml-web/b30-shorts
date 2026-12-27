@@ -1,0 +1,17 @@
+# Puts the files of an earlier run into a pre-release when its last step failed. draw/grab.txt on the work branch: "RUN_ID PATTERN TAG". Posts nothing.
+name: grab
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [draw/grab.txt]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  grab:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: read -r I P T < draw/grab.txt; gh run download "$I" -p "$P" -D d; find d -type f | head -50; gh release create "$T" $(find d -type f) --prerelease --title "$T" --notes "Test files. Not posted."
+        env:
+          GH_TOKEN: ${{ github.token }}

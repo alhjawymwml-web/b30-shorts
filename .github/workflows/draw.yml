@@ -44,6 +44,6 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with: {pattern: "d-*", path: d, merge-multiple: true}
-      - run: ls -la d; gh release create draw-${{ github.run_number }} d/* -R ${{ github.repository }} --prerelease --title "draw ${{ github.run_number }}" --notes "Test pictures" --target ${{ github.sha }}
+      - run: ls -la d; gh release create draw-${{ github.run_number }} d/* -R ${{ github.repository }} --prerelease --title "draw ${{ github.run_number }}" --notes "Test pictures"
         env:
           GH_TOKEN: ${{ github.token }}

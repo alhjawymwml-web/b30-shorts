@@ -20,7 +20,7 @@ jobs:
             .venv/bin/python voices/talk.py $F t $N < /dev/null || true
             ls t/*.wav > /dev/null 2>&1 || continue
             .venv/bin/python senses/listen.py $F t/*.wav < /dev/null; cp listen.json t/
-            gh release create "talk-$I-${{ github.run_number }}" t/* --prerelease --title "Voices $I" --notes "Voice takes only. Not posted." --target ${{ github.sha }} < /dev/null
+            gh release create "talk-$I-${{ github.run_number }}" t/* --prerelease --title "Voices $I" --notes "Voice takes only. Not posted." < /dev/null
           done
         env:
           GH_TOKEN: ${{ github.token }}
