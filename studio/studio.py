@@ -73,6 +73,12 @@ def collect(load, save):
         rel, jobs = gh(f"releases/tags/move-{n}"), gh(f"contents/draw/clips.json?ref={r['head_sha']}", True); J = json.loads(jobs) if jobs else []; got = {a["name"] for a in (rel or {}).get("assets", [])}
         M[f"run {n}"] = {"id": f"run {n}", "run": n, "d": r["created_at"][:10], "asked": len(J), "got": sum(j["id"] + ".mp4" in got for j in J)}
         for j in J: k = f"move-{n}/{j['id']}.mp4"; M[k] = {"id": k, "run": n, "how": "model", "len": round(j["to"] - j["from"], 2) if "to" in j else None, "ok": j["id"] + ".mp4" in got}
+    for r in runs("make"):  # films of the one button: which shots moved by themselves, which stayed still
+        k = f"make {r['run_number']}"
+        if r["status"] != "completed" or k in M: continue
+        line = (gh(f"contents/studio/make.txt?ref={r['head_sha']}", True) or "").split(); rel = gh(f"releases/tags/{line[2]}") if len(line) > 2 else None; d = next((json.loads(gh(f"releases/assets/{a['id']}", "bytes")) for a in (rel or {}).get("assets", []) if a["name"] == "made.json"), None)
+        M[k] = {"id": k, "d": r["created_at"][:10], "film": line[2] if len(line) > 2 else None, "gate": "PASS" in (d or {}).get("gate", ""), "secs": (d or {}).get("steps")}
+        for n, how in (d or {}).get("shots", {}).items(): M[f"{line[2]}/{n}"] = {"id": f"{line[2]}/{n}", "how": "code" if how == "code" else how, "ok": how != "still"}
     for (e, n), (p, c) in C.items():
         if not c: continue
         if c.startswith("draw/pic"): M[c] = {"id": c, "how": "code", "ok": True, "used": True}
@@ -119,7 +125,7 @@ def lessons(load, ours=()):
     if P: les.append("Drawing time of one 576x1024 picture: " + ", ".join(f"{a} with {b} model picture(s) {s * 0.59 / 60:.0f} min ({k})" for (a, b), (s, k) in sorted(P.items(), key=lambda q: q[1][0])))
     e = [x for x in A.values() if x.get("eye") and "faults" in x]; ok = [(not x["eye"].get("faults")) == (not x["faults"]) for x in e]; out["eye"] = {"made": sum("eye" in x for x in A.values()), "checked": len(ok), "right": round(sum(ok) / len(ok), 2) if ok else None}
     m = [x for x in M.values() if x.get("how") == "model"]; c = [x for x in M.values() if x.get("how") == "code"]
-    if m: out["moves"] = [sum(x["ok"] for x in m), len(m), len(c)]; les.append(f"Moving: the free model gave {sum(x['ok'] for x in m)} of {len(m)} clips that were asked for (its minutes run out), our own code moved {len(c)}.")
+    if m: out["moves"] = [sum(x["ok"] for x in m), len(m), len(c)]; les.append(f"Moving: the free model gave {sum(x['ok'] for x in m)} of {len(m)} clips that were asked for (its minutes run out), our own code moved {sum(x['ok'] for x in c)} of {len(c) + sum(x.get('how') == 'still' for x in M.values())}.")
     q = collections.defaultdict(list)
     for x in T.values(): q[x["n"]].append(x)
     top = sorted(q.items(), key=lambda z: -sum(x["min"] for x in z[1]))[:5]; out["steps"] = {k: {"runs": len(v), "middle": round(st.median(x["min"] for x in v), 1), "failed": sum(not x["ok"] for x in v)} for k, v in q.items()}
@@ -202,6 +208,17 @@ def alive():
     return LIVE
 
 
+def flesh(pic, box, w, h):
+    """A point with the colour of the skin around the mouth: the commonest colour there. The point that the model names often lies on the outline."""
+    q = subprocess.run(["ffmpeg", "-v", "error", "-i", str(pic), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout; x0, y0, x1, y1 = box; W, H = max(30, x1 - x0), max(14, y1 - y0); bins = collections.defaultdict(list)
+    for y in range(int(y0 + H * 0.3), min(h, int(y1 + H * 0.35 + 6))):
+        for x in range(max(0, int(x0 - W * 0.3)), min(w, int(x1 + W * 0.3))):
+            c = q[(y * w + x) * 3:(y * w + x) * 3 + 3]
+            if not (x0 - 2 < x < x1 + 2 and y < y1 + 2) and max(c) > 110 and min(c) < 215 and max(c) - min(c) > 25: bins[tuple(v // 12 for v in c)].append((x, y))
+    if not bins: return None
+    b = max(bins.values(), key=len); cx = (x0 + x1) / 2; return min(b, key=lambda p: abs(p[0] - cx) + abs(p[1] - y1 - 6))
+
+
 def grown(pic, box, skin, w, h):
     """The whole drawn mouth with its lips (the model often names only a part), and where the chin ends: from the box outward until real skin comes."""
     x0, y0, x1, y1 = (int(round(v)) for v in box); W, H = x1 - x0, y1 - y0; q = subprocess.run(["ffmpeg", "-v", "error", "-i", str(pic), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout; px = lambda x, y: q[(y * w + x) * 3:(y * w + x) * 3 + 3]; k = px(*skin); tol = round(w * 0.028); dark = lambda c: max(c) < 110
@@ -258,7 +275,8 @@ def tache(q, box, eyes, w, h, out):
 def fit(a, pic, w, h):
     """The boxes the model named -> the numbers of draw/puppet.js."""
     n = lambda *v: [round(q) for q in v]; ok = lambda b: isinstance(b, list) and len(b) == 4; B = lambda b: (b[1] * w / 1000, b[0] * h / 1000, b[3] * w / 1000, b[2] * h / 1000); m = B(a["mouth"]); sk = a.get("chin_skin") or []; eyes = [B(e) for e in a.get("eyes") or [] if ok(e)]
-    skin = n(sk[1] * w / 1000, sk[0] * h / 1000) if len(sk) == 2 else n((m[0] + m[2]) / 2, m[3] + (m[3] - m[1]) * 0.4 + 6); x0, y0, x1, y1, chin, line, q = grown(pic, m, skin, w, h)
+    skin = list(flesh(pic, m, w, h) or ()) or n(sk[1] * w / 1000, sk[0] * h / 1000) if len(sk) == 2 else n((m[0] + m[2]) / 2, m[3] + (m[3] - m[1]) * 0.4 + 6); x0, y0, x1, y1, chin, line, q = grown(pic, m, skin, w, h)
+    white = lambda x, r: 0 <= x < w and any(min(q[(y * w + x) * 3:(y * w + x) * 3 + 3]) > 205 for y in range(int(r[1]), int(r[3]) + 1, 2)); wide = lambda r: (r[0] - next((k for k in range(1, 40) if not white(int(r[0]) - k, r)), 0) + 1, r[1], r[2] + next((k for k in range(1, 40) if not white(int(r[2]) + k, r)), 0) - 1, r[3]); eyes = [wide(r) for r in eyes]  # the whole white of the eye
     W, H, cx = x1 - x0, y1 - y0, (x0 + x1) / 2; gap = abs(eyes[0][0] + eyes[0][2] - eyes[1][0] - eyes[1][2]) / 2 if len(eyes) == 2 else 0; op = a.get("mouth_open"); M = max(W * (0.86 if op else 1), gap * 0.4); top, low = y0 - H * 0.12 - 4, min(y1 + H * 0.12 + 5, chin - 3); Y = y0 if op else (y0 + y1) / 2 - 2
     p = {"mouth": n(cx, Y, M, min(max(H * 0.85, M * 0.55), chin - Y - 6)), "cover": n(cx, (top + low) / 2, W * 0.6 + 6, (low - top) / 2), "skin": skin, "eyes": [] if a.get("glasses") or any(q[2] - q[0] > w * 0.13 for q in eyes) else [n((q[0] + q[2]) / 2, (q[1] + q[3]) / 2, max(q[2] - q[0], q[3] - q[1]) * 0.55 + 3) for q in eyes], "zoom": [1, 1.06, round(cx), round((y0 + y1) / 2)]}
     if W > 90: p["big"] = 1
