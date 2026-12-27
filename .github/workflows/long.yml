@@ -1,0 +1,59 @@
+# Long films (16:9) of Who Wins?. race/long.py says how. test = make and check, posts nothing. post = the film of race/long.json whose day has come.
+name: long
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {type: choice, options: [test, post], default: test}
+      id: {description: "Film for test, like l01", default: ""}
+  schedule:
+    # 18:37 Baghdad = 10:37 New York. Early and late timers: see race.yml. A posted film is never posted again.
+    - cron: "21 8 * * *"
+    - cron: "21 11 * * *"
+    - cron: "37 15 * * *"
+    - cron: "7 18 * * *"
+permissions:
+  contents: write
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    outputs:
+      go: ${{ steps.w.outputs.go }}
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - id: w
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != schedule ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; exit; fi
+          python3 - <<'P' && bash .github/wait.sh 15:37 || echo "No long film for today"
+          import json, sys, datetime as d
+          s = json.load(open("race/long.json")); t = (d.datetime.now(d.timezone.utc) + d.timedelta(hours=3)).strftime("%Y-%m-%d")
+          sys.exit(not any(p.get("ok") and p["date"] <= t and p["id"] not in {q["id"] for q in s["posted"]} for p in s["plan"]))
+          P
+  film:
+    needs: look
+    if: needs.look.outputs.go == 'yes'
+    runs-on: ubuntu-latest
+    concurrency: {group: long, cancel-in-progress: false}
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - name: Make, check or post
+        run: |
+          set -eo pipefail
+          export RACE_WORK=/tmp/race; mkdir -p $RACE_WORK
+          command -v ffmpeg > /dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; }
+          if [ "$MODE" = test ]; then
+            pip install --break-system-packages -q fonttools==4.69.1 numpy pocketsphinx
+            ( cd $RACE_WORK
+              curl -sSfL --retry 5 --retry-all-errors "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o var.ttf
+              python3 -m fontTools.varLib.instancer var.ttf wght=800 -o bold.ttf > /dev/null 2>&1
+              npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1 flag-icons@7.9.0 @lobehub/fluent-emoji-flat@1.1.0 )
+            python3 race/long.py test "$ID"
+          else python3 race/long.py post; fi
+        env:
+          MODE: ${{ inputs.mode || 'post' }}
+          ID: ${{ inputs.id }}
+          GH_TOKEN: ${{ github.token }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}

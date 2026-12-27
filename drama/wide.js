@@ -42,6 +42,6 @@ function film(o) { // o: cast, props, places, cams, over
       place.draw(st, u, s); if (l.card && u < l.card[2]) card(u, l.card[0], l.card[1]); if (st.cam === "x" && st.f[l.who] === "rage") lines(MX, MY, 0.28);
     };
   }
-  const say = o.shots || {}; return P.show({ view: o.view || [0, 20, 200], mark: [], cast: o.cast, props: o.props, over: o.over, shots: { ...shots, ...say } });
+  const say = o.shots || {}; return P.show({ view: o.view || [0, 20, 200], mark: [], cast: o.cast, props: o.props, over: o.over, thumb: o.thumb, shots: { ...shots, ...say } });
 }
 module.exports = { ...P, K, look, fill, grad, glow, box, line, cord, cloud, sea, stars, palm, sign, screenOf, paper, card, crowd, film };

@@ -11,14 +11,14 @@ HERE = Path(__file__).resolve().parent
 DATA, REPORT = HERE / "data.json", HERE / "report.md"
 NS = {"a": "http://www.w3.org/2005/Atom", "y": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
 KEEP_DAYS = 45
-KIND = {"ours_b30": "قناة الطابق الجاي", "ours_who": "Who Wins?", "more": "Who has more (balls on a scale)", "drama": "Small history dramas with balls", "flags": "Tricks with flags", "race": "Marble races",
+KIND = {"ours_b30": "قناة الطابق الجاي", "ours_who": "Who Wins?", "more": "Who has more (balls on a scale)", "drama": "Small history dramas with balls", "long": "Long country-ball films", "flags": "Tricks with flags", "race": "Marble races",
         "planets": "One thing on every planet (Arabic)", "body": "A small thing in the body (Arabic)", "facts": "Curiosity (Arabic)", "rule": "Stories with one strange rule (Arabic)", "iraq_story": "Iraqi stories", "iraq_fun": "Iraqi comedy"}
 
 
 def feed(cid):
     """The 15 newest Shorts of a channel. UUSH... is YouTube's own list of its Shorts; the normal feed is the spare one. None: YouTube is busy, ask again later."""
-    err = "empty"
-    for q in ("playlist_id=UUSH" + cid[2:], "channel_id=" + cid):
+    err, kind, cid = "empty", "UULF" if cid.endswith("/long") else "UUSH", cid[:24]  # UULF... is the list of the long videos
+    for q in ("playlist_id=" + kind + cid[2:], "channel_id=" + cid):
         for k in range(2):
             try:
                 with urllib.request.urlopen(urllib.request.Request("https://www.youtube.com/feeds/videos.xml?" + q, headers={"User-Agent": "Mozilla/5.0"}), timeout=25) as r:
@@ -68,7 +68,7 @@ def main():
     now = time.time()
     chans = [l.split(None, 2) for l in (HERE / "channels.txt").read_text(encoding="utf-8").splitlines() if l.strip() and l[0] != "#"]
     old = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {}
-    feeds = feeds_of([c[1] for c in chans])
+    feeds = feeds_of([c[1] + ("/long" if c[0] == "long" else "") for c in chans])
     missing = [c[2].strip() for c, f in zip(chans, feeds) if not f]
     if len(missing) > len(chans) / 2:
         sys.exit(f"YouTube gave no feed for {len(missing)} of {len(chans)} channels: nothing saved")

@@ -184,6 +184,7 @@ async function show(o) {
     screen(() => { x.drawImage(VIG, 0, 0, W, H); x.globalAlpha = 0.34; WIDE ? text("WHO WINS?", 1770, 60, 34, { line: 7 }) : text("WHO WINS?", 540, 1582, 36, { line: 7 }); x.globalAlpha = 1; if (o.over) o.over(T, { at, total: TL.total }); captions(T); });
   };
   fs.writeFileSync(path.join(path.dirname(outf), "cast.json"), JSON.stringify({ flags: Object.values(o.cast).map((c) => c.flag || "").filter(Boolean) }));
+  if (process.env.THUMB) { S.T = S.u = 2.3; S.talk = () => 0; x.setTransform(K, 0, 0, K, 0, 0); o.thumb[process.env.THUMB](); fs.writeFileSync(outf, C.toBuffer("image/jpeg", 92)); return; } // THUMB=a: the picture on the outside of the film
   if (process.env.STILLS) { for (const q of process.env.STILLS.split(",")) { const [n, k] = q.split(":"), s = at(n), T = s ? s.t + (+k || 0) * s.len : +n; frame(Math.min(N - 1, Math.round(T * FPS))); fs.writeFileSync(`${outf}-${q.replace(":", "_")}.jpg`, C.toBuffer("image/jpeg", 90)); } return; }
   // PART=2/4 makes the third of four pieces without sound: make.sh runs one for each core and joins them
   const [pk, pn] = (process.env.PART || "0/1").split("/").map(Number), i0 = Math.round((N * pk) / pn), i1 = Math.round((N * (pk + 1)) / pn), v = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p"];

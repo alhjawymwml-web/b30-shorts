@@ -31,15 +31,29 @@ News of the day: only football, food, weather, space, films, school, prices, hol
 - What that means: 20 million in 90 days = 222,000 views a day. 8,000 hours = 160,000 views of 3 minutes each. So Shorts bring the people, long videos open the door. The first long film is due in the first week of January, not "later". Sponsors do not need any of these numbers.
 - **Never the same story twice.** Not allowed: "characters are put in the same situation over and over again with the same outcome", templates, mass production. Allowed: a series where each video has its own storyline, and own characters made with AI. d01 to d05 all go "you gave us nothing, take back, sorry". From d06 on every drama gets another shape, and nobody says sorry in two films in a row. The same check for the floors and for أبو فرحان.
 
+## Long films: what works (YouTube API, 27-12-2026, channels opened in the last 3 months)
+| Channel (opened) | Subs | Best long films | Middle, weak ones |
+|---|---|---|---|
+| joe flags (10-12) | 1.6K, 24 long films | 481K "Nobody Wanted to Sit Next to USA on the Plane… Except One", 195K | middle 12 to 13K, lowest 340 |
+| MrBallyENG (28-11) | 7.1K | 814K (USA leaves the world alone for 24 h), 117K, 82K, 76K | |
+| Signal & Nonsense (10-10) | 31K, 121 videos | 1.52M "Nobody Came to USA's Birthday", 785K, 413K, 395K | many 5 to 60K |
+| MapChronica (20-11) | 1.2K | 353K (USA laughed at a flag, then tried to draw it), 182K | "Took back UK / Russia" 1.5K and 1.1K |
+- A two-week-old channel can reach 480K with a long film, so long films are not only for big channels. The luck is large: most films stay under 20K. So: one good long film a week, judged after five, not after one.
+- Titles that work: "Nobody … except one", "USA laughed at … then …", survival with rules. "Took back" alone does not carry a long film.
+- Outside picture: one huge crying or shocked ball with shiny eyes, 1 to 3 big words, one clear question. Ours: a huge crying USA, tiny Tuvalu with the plug, "OOPS.".
+- 7 to 14 minutes, mostly 8 to 10. Viewers correct wrong facts: every fact is checked and listed under the film.
+
 ## Decisions with a date to look again
 | Made | We think | Look | Result |
 |---|---|---|---|
 | 27-12 | Shorter floor stories (47 instead of 82 s) are watched longer | 29-12 | first hour: 52% against 36%, YouTube 677 against 188 at the same age |
 | 27-12 | Floor stories beat facts: then two a week | 28-12, 18:00 | |
 | 27-12 | Dramas get a middle of 5K after 48 h | 2-1 | Mexico 10K; Ethiopia slower at the start (420 against 755 at 3 h) |
+| 27-12 | First long film (Tuvalu, 2-1): 2K views after 7 days would be good for us, watched 35% or more | 9-1 | |
 | 27-12 | One film a day is enough; two only after the drama rule holds and 7 films wait | 10-1 | |
 
 ## Learned
+- 27-12: **We can see at which second people leave**, free: `senses/hold.py` (workflow `hold`, input ids) reads YouTube's own retention curve through Zernio, for Who Wins? only, 2 to 3 days after posting. First curve, "Which food wins?" (40 s race): 108% at 3 s, 93% at 5 s, **66% at 8 s, 50% at 12 s**, 28% at 30 s; 0.45 against films of the same length (0.5 = middle). So the hole is between second 4 and 8: the first joke or turn must stand there. Read Mexico and Ethiopia on 29-12 and 30-12 and write their numbers here.
 - 27-12: Studio screenshot of the places (29-11 to 26-12, probably Who Wins?): Algeria 3.9, UK 2.6, Saudi Arabia 2.0, Iraq 1.3, Peru 0.7, Syria 0.6, Indonesia, Egypt, Spain 0.5, India 0.4 %. Only 13% of the views are named and Mexico is hardly in it: no decision from this. The owner sends the places of Mexico alone on 28-12 in the evening; then choose the next countries by it.
 - 27-12: Under country-ball hits people defend their own country (Poland, 5.9M a day). Our last four films of الطابق الجاي have no comment on YouTube: end each story with one easy question.
 - 27-12: People write the name of their own country or dish under a drama. So: every drama ends with a question for the viewer's country, and names from the comments go into the ideas.
