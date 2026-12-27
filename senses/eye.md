@@ -1,10 +1,10 @@
-# Eye, 2026-12-27 22:03 Baghdad
+# Eye, 2026-12-27 22:05 Baghdad
 
 Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.
 
 ## Searched today in Iraq (Google)
 
-- palace vs arsenal (500+): Arsenal could make club history at Selhurst Park tonight
+- palace vs arsenal (500+): Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea
 - الأهرام ضد الزمالك (200+): وهنا بث مباشر لمباراة الزمالك ضد بيراميدز في الدوري المصري
 - كريستال بالاس ضد آرسنال (5000+): تشيلسي ومانشستر يونايتد وأرسنال .. 3 مبارايات قوية اليوم في الدوري الإنجليزي
 - الطقس غدًا (100000+)
@@ -19,7 +19,7 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 
 - palace vs arsenal (2000+): Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea
 - كريستال بالاس ضد آرسنال (2000+): تغطية مباشرة لمباراة كريستال بالاس وأرسنال في الدوري الإنجليزي الممتاز
-- pyramids vs zamalek (1000+): Pyramids v Zamalek: head-to-head record and referee Bassiouni
+- pyramids vs zamalek (1000+): Dabbagh misses from the spot as Pyramids lead Zamalek
 - الأهرام ضد الزمالك (10000+): بث مباشر مباراة الزمالك وبيراميدز فى قمة الجولة 13 للدورى المصرى
 - ⚠ المحكمة الإدارية العليا (2000+): عام / خادم الحرمين الشريفين يُصدر أمرًا ملكيًا بتسمية خمسة أعضاء في المحكمة الإدارية العليا بديوان المظالم
 - حركة حماس (500+): خوفا من اغتياله.. تركيا تنقل خليل الحية لمقر شديد التحصين
@@ -85,9 +85,9 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 - ⚠ الأهلي: المحكمة الإدارية ترفض طعن الزمالك بشأن لقب نادي القرن - FilGoal
 - فرحة «السوبر» لم تكتمل.. إصابة رونالدو تبعده عن مواجهة النصر والوصل - عكاظ
 - بعد جدل انتقاده لاحتفال محمد صلاح بـ"الكريسماس" .. مسعود أوزيل يوضح: يحاولون تضليل الجمهور! - Goal.com
-- زوجة إنزاجي تكشف موعد عودته لقيادة الهلال - FilGoal
 - تشابي ألونسو يثير القلق بشأن جواو بيدرو.. ويصدم مانشستر سيتي - Kooora
 - ⚠ الأهلى ينفى التفاوض مع التعاون السعودى لضم إمام عاشور ويؤكد بقاء اللاعب - اليوم السابع
+- تشكيل مانشستر يونايتد - مبومو يقود الهجوم أمام نوتنجهام.. وراشفورد أساسي - FilGoal
 - بعد خطأ جديد.. تصريح مفاجئ من ماريسكا بشأن دوناروما - سكاي نيوز عربية
 
 ## Science, world
@@ -95,9 +95,9 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 - Spacewalkers free jammed ammonia line, successfully remove failed coolant pump - CBS News
 - How to watch the last supermoon of the year - AP News
 - We made some big predictions for 2026 in spaceflight. How did we do? - Ars Technica
+- A new AI find in a 1968 photo from space: The flash of a nuclear test - The Seattle Times
 - The Biggest Scientific Discoveries of the Year - Newser
 - Scientists may be close to the biggest planetary discovery in nearly 200 years - BBC Science Focus Magazine
-- ⚠ Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968? - Gizmodo
 - What Came Before the Big Bang? And 10 More Cosmic Mysteries. - The New York Times
 - Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight - Space
 - NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images - SciTechDaily
