@@ -3,6 +3,8 @@
 # START HERE: state on 2026-12-26 (this part replaces older parts below where they differ)
 
 **Update 26-12, noon Baghdad**
+- **27-12, 11:35 Baghdad:** drama 4 "China takes everything back" is ready for 29-12 (race test OK, viewer understood the joke, funny 6/10). أبو فرحان 2 (dollar shop, `hero/f02.json`) renders in run 52080791370: check it, then add its release tag to `farhan/queue.json` with day 2027-01-03, title, text. Floor 9 (بيبي, `floor/e02.json`, about 48 s) renders after it (`floor/run.txt` "film e02 2"): check sound and picture, then put its tag at the front of `queue.json`. Next: drama 5 for 30-12.
+- `hero/film.txt` ("f02 1") starts farhan.yml for any episode; the plate and the rates come from the episode's json. `floor/play.py` holds what all floor stories share (stage, camera, seats, tears); a new story copies the form of `floor/e02.py`.
 - Channel 1: floor 8 (`floor-e01-4`, 82 s) is first in `queue.json` for today 17:47. Then the facts again until floor 9 (بيبي: ممنوع تگول شبعت) is made.
 - Who Wins?: Mexico 26-12, Ethiopia 27-12 (d02), India 28-12 (d03) are rendered and stored in `race-DATE`, QUALITY OK. Next idea: d04, China takes back everything "Made in China". `drama/kit.js` holds parts that episodes share.
 - `race/daily.py`: if a film cannot be made, two other topics are tried, so no day is lost.

@@ -13,14 +13,16 @@ SCENES = [Sc(d) for d in tm["scenes"]]; ST = {s.name: s for s in SCENES}
 FR = list(range(N * PART // PARTS, N * (PART + 1) // PARTS))
 if len(sys.argv) > 7: FR = [int((ST[a].t + ST[a].len * float(b)) * FPS) if b else int(a) for a, _, b in (q.partition(":") for q in sys.argv[7].split(","))]
 F = bpy.data.fonts.load(f"{DIR}/bold.ttf"); ALL, PROPS, LIT = [], {}, []
-cam = camera(); sky = world("#ffeedb", 0.55); render(WID, SAM); key = lamp("AREA", (0, 0, 2), 0, "#fff0dc", 0.9)
+cam = camera(); sky = world("#ffeedb", 0.55); render(WID, SAM); key = lamp("AREA", (0, 0, 2), 0, "#fff0dc", 0.9); key.visible_glossy = False
 
 
 def stage(rooms, people, props=(), signs=False, dim=1.0, air=0.55):  # who and what is in the picture. The rest is hidden
     if stage.last != (rooms, people, props, signs):
         show(*rooms); stage.last = (rooms, people, props, signs)
         for p in ALL: p.hide(p not in people)
-        for p in people: p.sign.hide(not signs)
+        for p in people:
+            p.sign.hide(not signs)
+            for o in getattr(p, "knees", []): o.hide_render = True  # who does not sit has no lap; seated() turns it on
         for n, os_ in PROPS.items():
             for o in os_: o.hide_render = n not in props
     for o, e in LIT: o.data.energy = e * dim
