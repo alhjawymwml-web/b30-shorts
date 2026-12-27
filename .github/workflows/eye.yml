@@ -39,8 +39,11 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-      - run: |
+      - env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
           python3 senses/grow.py || true
+          sudo apt-get install -y -qq python3-pil python3-numpy > /dev/null && /usr/bin/python3 senses/face.py || true
           git config user.name b30-bot; git config user.email b30-bot@users.noreply.github.com
           git add senses/*.md senses/*.json; git diff --cached --quiet && exit 0
           git commit -q -m "senses: today"
