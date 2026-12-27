@@ -117,7 +117,7 @@ def lessons(load, ours=()):
     if by: les.append("Used at once: " + ", ".join(f"{f} {100 * a[0]:.0f}% ({a[1]}) against {100 * b[0]:.0f}% ({b[1]})" for d, f, a, b in sorted(by)))
     P = pace(A); out["pace"] = {f"{a} {b} refs": [round(s), k] for (a, b), (s, k) in P.items()}
     if P: les.append("Drawing time of one 576x1024 picture: " + ", ".join(f"{a} with {b} model picture(s) {s * 0.59 / 60:.0f} min ({k})" for (a, b), (s, k) in sorted(P.items(), key=lambda q: q[1][0])))
-    e = [x for x in A.values() if x.get("eye") and "faults" in x]; ok = [(x["eye"].get("mark", 0) >= 6 and not x["eye"].get("faults")) == (not x["faults"]) for x in e]; out["eye"] = {"made": sum("eye" in x for x in A.values()), "checked": len(ok), "right": round(sum(ok) / len(ok), 2) if ok else None}
+    e = [x for x in A.values() if x.get("eye") and "faults" in x]; ok = [(not x["eye"].get("faults")) == (not x["faults"]) for x in e]; out["eye"] = {"made": sum("eye" in x for x in A.values()), "checked": len(ok), "right": round(sum(ok) / len(ok), 2) if ok else None}
     m = [x for x in M.values() if x.get("how") == "model"]; c = [x for x in M.values() if x.get("how") == "code"]
     if m: out["moves"] = [sum(x["ok"] for x in m), len(m), len(c)]; les.append(f"Moving: the free model gave {sum(x['ok'] for x in m)} of {len(m)} clips that were asked for (its minutes run out), our own code moved {len(c)}.")
     q = collections.defaultdict(list)
@@ -163,26 +163,25 @@ def verdict(a, order):
     o = re.sub(r"\(exactly the same person.*?\)", "", order).lower(); F = [f for f in a.get("faces") or [] if isinstance(f, dict)]; m = [f.get("moustache") for f in F]; bad = []
     if "big grey moustache" in o and F and "big" not in m: bad.append("moustache lost")
     if any(x in ("thin", "big") for x in m) and "moustache" not in o: bad.append("wrong moustache")
-    if (a.get("sleeves") or 0) > (a.get("hands") or 0) and "pocket" not in o and "sleeve" not in str(a.get("broken")): bad.append("missing hand")
-    if a.get("doubled"): bad.append("double part")
-    if a.get("broken"): bad.append("broken body")
+    if (a.get("sleeves") or 0) > (a.get("hands") or 0) and "pocket" not in o and "hand" not in str(a.get("broken")).lower() and (a.get("hands") or 0) == 0: bad.append("missing hand")
+    real = lambda t: str(t or "").strip().lower() not in ("", "empty", "none", "no", "null")
+    if real(a.get("doubled")): bad.append("double part")
+    if real(a.get("broken")): bad.append("missing hand" if "hand" in str(a["broken"]).lower() else "broken body")
     if a.get("writing"): bad.append("writing")
     if re.search(HAS["weak face"], o) and F and max((f.get("strong") or 0) for f in F) < 7: bad.append("weak face")
-    if a.get("missing"): bad.append("wrong thing")
-    return {"mark": max(0, (a.get("fit") or 0) - 2 * len(bad)), "faults": bad, "why": a.get("why"), "saw": {k: a.get(k) for k in ("faces", "sleeves", "hands", "doubled", "broken", "not_ordered", "missing")}}
+    return {"mark": max(0, (a.get("fit") or 0) - 2 * len(bad)), "faults": sorted(set(bad)), "ask": a.get("missing") or [], "why": a.get("why"), "saw": {k: a.get(k) for k in ("faces", "sleeves", "hands", "doubled", "broken", "not_ordered", "missing")}}
 
 
 def look(jobs, folder, names=None):
     import base64
     from judge import ask
-    from watch import models
-    J = {j["id"]: j for j in jobs}; F = sorted(names or [p.name for p in Path(folder).glob("*.png")]); use = [m for m in models() if "flash" in m and not re.search("tts|image|live|audio", m)]; out = {}
+    J = {j["id"]: j for j in jobs}; F = sorted(names or [p.name for p in Path(folder).glob("*.png")]); use = alive(); out = {}
     for i in range(0, len(F), 6):
         p = [{"text": EYE}]
         for f in F[i:i + 6]:
             j = J.get(re.sub(r"-\d+\.png$", "", f), {}); img = subprocess.run(["ffmpeg", "-v", "error", "-i", str(Path(folder) / f), "-vf", "scale=576:-2", "-q:v", "3", "-f", "mjpeg", "-"], capture_output=True).stdout
             p += [{"text": f"NAME {f}. ORDER: {j.get('prompt', '')[-900:]}"}, {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(img).decode()}}]
-        while use:
+        while use[0] != "END":
             a = ask(use[0], p, 0.1)
             if isinstance(a, dict): out.update({k: verdict(v, J.get(re.sub(r"-\d+\.png$", "", k), {}).get("prompt", "")) for k, v in a.items() if k in F and isinstance(v, dict)}); break
             use.pop(0)
@@ -190,25 +189,97 @@ def look(jobs, folder, names=None):
 
 
 FACE = """In this cartoon picture one person (or a thing with a face) speaks. Find the parts of the face of the biggest face. Boxes are [ymin, xmin, ymax, xmax], 0 to 1000 of the whole picture.
-Answer only with JSON: {"mouth": box of the mouth opening or of the mouth line (without the moustache), "mouth_open": true or false, "moustache": box or null, "eyes": [box of each eyeball with its lid], "chin_skin": [y, x] a point of plain skin between the mouth and the chin}"""
+Answer only with JSON: {"mouth": box around the WHOLE mouth from corner to corner with lips, teeth and tongue, or around the mouth line (without the moustache), "mouth_open": true or false, "moustache": box or null, "eyes": [box of each eyeball with its lid], "glasses": true if an eye is behind glasses or any lens, "chin_skin": [y, x] a point of plain skin between the mouth and the chin}"""
+
+
+LIVE = []
+
+
+def alive():
+    """The models that still answer today; a model that said no is not asked again in this run."""
+    from watch import models
+    if not LIVE: LIVE.extend([m for m in models() if "flash" in m and not re.search("tts|image|live|audio", m)] + ["END"])
+    return LIVE
+
+
+def grown(pic, box, skin, w, h):
+    """The whole drawn mouth with its lips (the model often names only a part), and where the chin ends: from the box outward until real skin comes."""
+    x0, y0, x1, y1 = (int(round(v)) for v in box); W, H = x1 - x0, y1 - y0; q = subprocess.run(["ffmpeg", "-v", "error", "-i", str(pic), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout; px = lambda x, y: q[(y * w + x) * 3:(y * w + x) * 3 + 3]; k = px(*skin); tol = round(w * 0.028); dark = lambda c: max(c) < 110
+    seen, todo = {tuple(skin)}, [tuple(skin)]  # the face: everything up to its black outline
+    while todo and len(seen) < w * h * 0.4:
+        x, y = todo.pop()
+        for a, b in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
+            if 0 <= a < w and 0 <= b < h and (a, b) not in seen and not dark(px(a, b)): seen.add((a, b)); todo.append((a, b))
+    span = {}
+    for x, y in seen: l, r = span.get(y, (x, x)); span[y] = (min(l, x), max(r, x))
+    if len(seen) >= w * h * 0.4: span = {}  # the outline has a hole: no edge is known
+    edge = lambda y: span.get(y, (0, w))
+
+    def go(x, y, dx, dy, most):
+        last = 0
+        for n in range(1, most):
+            a, b = x + dx * n, y + dy * n
+            if not (0 <= a < w and 0 <= b < h): return None
+            if dx and not edge(b)[0] + 5 < a < edge(b)[1] - 5: return last if n - last > 6 else None  # the outline of the face is no mouth
+            c = px(a, b)
+            if (dark(c) or min(c) > 200) and sum(abs(c - d) for c, d in zip(c, k)) > 110: last = n  # an outline, the dark inside or teeth; red cheeks are skin
+            elif n - last > tol: return last
+        return None  # never came to skin: that is the edge of the face
+    rows, cols = range(y0 + int(H * 0.5), y1 + 1, 2), range(x0 + W // 3, x1 - W // 3 + 1, 2); far = lambda v: max([x for x in v if x is not None], default=0); L, R, D = far(go(x0, y, -1, 0, int(W * 0.6) + tol) for y in rows), far(go(x1, y, 1, 0, int(W * 0.6) + tol) for y in rows), far(go(x, y1, 0, 1, int(H * 0.4) + tol) for x in cols)
+    end = min((next((y for y in range(y1 + D + 4, min(h, y1 + D + H + 90)) if dark(px(x, y))), h) for x in cols), default=h); X0, X1, Y1 = x0 - L, x1 + R, y1 + D; c = (X0 + X1) / 2
+    face = [[y, *edge(y)] for y in range(max(0, y0 - H), min(h, end + 12), 6) if y in span]; return X0, y0, X1, Y1, end, face, q
+
+
+def tache(q, box, eyes, w, h, out):
+    """The moustache and the eyebrows of the picture itself as a cut-out, to lie over the new mouth and the closed eyes. False if there is no moustache in the box."""
+    px = lambda x, y: q[(y * w + x) * 3:(y * w + x) * 3 + 3]; grey = lambda c: max(c) - min(c) < 26 and 80 < sum(c) / 3 < 205; done = set()
+
+    def parts(x0, y0, x1, y1, most):
+        out = []
+        for y in range(max(0, int(y0)), min(h, int(y1)), 3):
+            for x in range(max(0, int(x0)), min(w, int(x1)), 3):
+                if (x, y) in done or not grey(px(x, y)): continue
+                part, todo = {(x, y)}, [(x, y)]
+                while todo and len(part) < most:
+                    X, Y = todo.pop()
+                    for a, b in ((X + 1, Y), (X - 1, Y), (X, Y + 1), (X, Y - 1)):
+                        if 0 <= a < w and 0 <= b < h and (a, b) not in part and grey(px(a, b)): part.add((a, b)); todo.append((a, b))
+                done.update(part)
+                if 40 < len(part) < most: out.append(part)
+        return out
+    x0, y0, x1, y1 = box; W, H = x1 - x0, y1 - y0; best = max(parts(x0, y0 - H * 0.3, x1, y1 + H * 0.6, W * H * 3 + 400), key=len, default=set())
+    if len(best) < W * H * 0.2: return False
+    for a, b, c, d in eyes: best = best.union(*[g for g in parts(a - (c - a) * 0.3, b - (d - b) * 0.9, c + (c - a) * 0.3, (b + d) / 2, W * H * 2 + 400) if not any(a + (c - a) * 0.2 < x < c - (c - a) * 0.2 and y > b + (d - b) * 0.3 for x, y in g)])
+    r = max(2, round(w / 200)); big = {(x + a, y + b) for x, y in best for a in range(-r, r + 1) for b in range(-r, r + 1) if 0 <= x + a < w and 0 <= y + b < h}; im = bytearray(w * h * 4)
+    for x, y in big: k = (y * w + x) * 4; im[k:k + 3] = px(x, y); im[k + 3] = 255
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{w}x{h}", "-i", "-", str(out)], input=bytes(im), check=True); return True
+
+
+def fit(a, pic, w, h):
+    """The boxes the model named -> the numbers of draw/puppet.js."""
+    n = lambda *v: [round(q) for q in v]; ok = lambda b: isinstance(b, list) and len(b) == 4; B = lambda b: (b[1] * w / 1000, b[0] * h / 1000, b[3] * w / 1000, b[2] * h / 1000); m = B(a["mouth"]); sk = a.get("chin_skin") or []; eyes = [B(e) for e in a.get("eyes") or [] if ok(e)]
+    skin = n(sk[1] * w / 1000, sk[0] * h / 1000) if len(sk) == 2 else n((m[0] + m[2]) / 2, m[3] + (m[3] - m[1]) * 0.4 + 6); x0, y0, x1, y1, chin, line, q = grown(pic, m, skin, w, h)
+    W, H, cx = x1 - x0, y1 - y0, (x0 + x1) / 2; gap = abs(eyes[0][0] + eyes[0][2] - eyes[1][0] - eyes[1][2]) / 2 if len(eyes) == 2 else 0; op = a.get("mouth_open"); M = max(W * (0.86 if op else 1), gap * 0.4); top, low = y0 - H * 0.12 - 4, min(y1 + H * 0.12 + 5, chin - 3); Y = y0 if op else (y0 + y1) / 2 - 2
+    p = {"mouth": n(cx, Y, M, min(max(H * 0.85, M * 0.55), chin - Y - 6)), "cover": n(cx, (top + low) / 2, W * 0.6 + 6, (low - top) / 2), "skin": skin, "eyes": [] if a.get("glasses") or any(q[2] - q[0] > w * 0.13 for q in eyes) else [n((q[0] + q[2]) / 2, (q[1] + q[3]) / 2, max(q[2] - q[0], q[3] - q[1]) * 0.55 + 3) for q in eyes], "zoom": [1, 1.06, round(cx), round((y0 + y1) / 2)]}
+    if W > 90: p["big"] = 1
+    if line: p["face"] = line
+    if ok(a.get("moustache")):
+        b = B(a["moustache"]); f = str(pic).rsplit(".", 1)[0] + "-over.png"
+        if tache(q, b, eyes, w, h, f): p["over"] = f
+        else: p["stache"] = n((b[0] + b[2]) / 2, b[1], b[2] - b[0])
+    return p
 
 
 def face(pic):
     """A drawing -> the numbers that draw/puppet.js needs to let it speak."""
     import base64
     from judge import ask
-    from watch import models
     w, h = map(int, subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(pic)], capture_output=True, text=True).stdout.strip().split(",")[:2])
-    img = subprocess.run(["ffmpeg", "-v", "error", "-i", str(pic), "-q:v", "2", "-f", "mjpeg", "-"], capture_output=True).stdout; a = None
-    for m in [m for m in models() if "flash" in m and not re.search("tts|image|live|audio", m)]:
-        a = ask(m, [{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(img).decode()}}, {"text": FACE}], 0.1)
-        if isinstance(a, dict) and len(a.get("mouth") or []) == 4: break
-    if not isinstance(a, dict) or len(a.get("mouth") or []) != 4: return None
-    B = lambda b: (b[1] * w / 1000, b[0] * h / 1000, b[3] * w / 1000, b[2] * h / 1000); x0, y0, x1, y1 = B(a["mouth"]); W, H, cx, cy = x1 - x0, y1 - y0, (x0 + x1) / 2, (y0 + y1) / 2; big = W > 90; sk = a.get("chin_skin") or []; n = lambda *v: [round(q) for q in v]
-    p = {"mouth": n(cx, y0 if a.get("mouth_open") else cy - 2, W, max(H, W * 0.55)), "cover": n(cx, cy + H * 0.06, W * 0.62 + 4, H * 0.62 + 5), "skin": n(sk[1] * w / 1000, sk[0] * h / 1000) if len(sk) == 2 else n(cx, y1 + H * 0.4 + 6), "eyes": [n((q[0] + q[2]) / 2, (q[1] + q[3]) / 2, max(q[2] - q[0], q[3] - q[1]) / 2 + 2) for q in map(B, [e for e in a.get("eyes") or [] if isinstance(e, list) and len(e) == 4])], "zoom": [1, 1.06, round(cx), round(cy)]}
-    if big: p["big"] = 1
-    if isinstance(a.get("moustache"), list) and len(a["moustache"]) == 4: q = B(a["moustache"]); p["stache"] = n((q[0] + q[2]) / 2, q[1], q[2] - q[0])
-    return p
+    img = subprocess.run(["ffmpeg", "-v", "error", "-i", str(pic), "-q:v", "2", "-f", "mjpeg", "-"], capture_output=True).stdout; use = alive()
+    while use[0] != "END":
+        a = ask(use[0], [{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(img).decode()}}, {"text": FACE}], 0.1)
+        if isinstance(a, dict) and len(a.get("mouth") or []) == 4: return {**fit(a, pic, w, h), "said": a}
+        use.pop(0)
 
 
 if __name__ == "__main__":
@@ -229,7 +300,7 @@ if __name__ == "__main__":
             for f, v in sorted(r.items()):
                 t = T.get(f"{d.name}/{f}")
                 if t is None: continue
-                says = v.get("mark", 0) < 6 or bool(v.get("faults")); real = t != "ok"; n += 1; same += says == real; bad += real; hit += says and real; clean += not real; calm += not real and not says
+                says = bool(v.get("faults")); real = t != "ok"; n += 1; same += says == real; bad += real; hit += says and real; clean += not real; calm += not real and not says
                 print("EXAM", "RIGHT" if says == real else "WRONG", f"{d.name}/{f}", "| I saw:", t, "| it says:", v.get("mark"), v.get("faults"), json.dumps(v.get("saw"))[:330], flush=True)
         print(f"EXAM_RESULT right {same} of {n}; found {hit} of {bad} faulty; left {calm} of {clean} good ones alone")
     if c == "face":
