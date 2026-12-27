@@ -358,3 +358,15 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - **حمني، شلون تنصنع حلقة:** `stick/hamni/hNN.json` (الكلام) -> `python3 hero/build.py stick/hamni/hNN.json OUT` (الصوت و t.json؛ `--fake` للتجربة بدون صوت) -> `node stick/hamni/hNN.js t.json PICTURES` (9 ثواني رندر) -> `node hero/cap.js ...` -> `senses/gate.py`. h01 مرسومة كاملة وراحت للمالك بدون صوت. الأصوات بعد 11:00 يوم 28-12: سطر `stick/hamni/h01.json 2` بـ voices/talk.txt.
 - تجربة «الطابق 11» الطويلة بالستيك مان توقفت: حمني أخذ مكانها. أفلام حمني الطويلة نقررها بعد أرقام h01 إلى h03.
 - `hero/cap.js`: السؤال الطويل بالنهاية يصغر وحده حتى ما ينقص. الإيموجي ما ينكتب بـ `end` (الخط ما بي إيموجي ويطلع مربع).
+
+## محرك التعلم (طلب المالك 28-12): كل أداة إلها قاعدة بيانات
+- `senses/learn.py`، يشتغل بنهاية eye.yml ثلاث مرات باليوم، ووحده بـ learn.yml. القواعد بـ `senses/db/*.jsonl`، تزيد بس وما تنمسح (الكود يرفض الحفظ إذا العدد نقص).
+- القواعد: films (أفلام القنوات العراقية) ، ours، speed (سرعة صعود المشاهدات)، trends، watched، ideas، judge، voices، followers، profiles، other-platforms، forecasts، ومن أداة الضحك: laugh، jokes، dictionary.
+- كل توقع ينكتب قبل النتيجة، وبعد 48 ساعة يتقارن بالصار. النتيجة بـ `senses/learned.md` (تقرير مدرسي لكل أداة) و `senses/learned.json` (الأوزان).
+- منو يقرا المتعلم: people.py (الدروس)، hot.py (فرصة بقاء الكلمة، بعد 20 فحص)، judge.py (وزن كل علامة، بعد 30 زوج).
+- أول نتيجة 28-12: التوقع من العنوان والطول والساعة صح بـ 52 من 100 (رمية عملة 50)، المدى 48 إلى 56. **لا تقرر بيه.** المعنى: المضمون يقرر، مو العنوان.
+- فكرة من people.py تصير فيلم: `python3 senses/learn.py --made اسم_الفكرة YOUTUBE_ID`. تجربة عناوين: `--film "العنوان" ثواني ساعة`.
+
+## الرسم المتحرك بدون دقايق المجاني
+- إذا دقايق Hugging Face خلصت (الخطأ: Something went wrong): `node draw/puppet.js draw/fNN.json N t.json draw/pic/fNN-0N.mp4` يحرك الحلگ والعيون من الصوت. الإعدادات بـ `puppet` داخل اللقطة.
+- التجميع: `draw/join.txt` = "f03 farhan-f03-2d" (join.yml).
