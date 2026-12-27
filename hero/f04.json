@@ -24,5 +24,6 @@
   {"scene": "flip", "who": "g", "say": "حجي، إيحاء وجهك يدل على العنف.", "after": 0.35, "fx": [["cricket", 0, 0.4]], "act": "almost a whisper, very calm and slow, secretly amused", "vol": -3},
   {"scene": "again", "who": "f", "say": "ولك هاي أني مبتسسسم!!", "after": 1.6, "fx": [["thud", 0, 1], ["pop", "e+0.1", 0.8]], "act": "screams with clenched teeth, a forced smile in the voice, close to crying with rage", "vol": 5}
  ],
+ "take": "talk-f04-1/f04-take2.wav",
  "acts": {"f": "He is an old, hot-tempered, funny Baghdad shopkeeper with a rough deep voice. He teaches a course in staying calm but he is the angriest man in Iraq.", "g": "He is a stiff, serious man in a suit with a deep tired voice who never smiles."}
 }
