@@ -1,0 +1,39 @@
+{
+ "id": "d05",
+ "fps": 60,
+ "intro": "America said Peru only has llamas. So Peru sent the llama to take back every potato in the world. Yes, your fries too.",
+ "true": "The potato comes from the Andes: farmers near Lake Titicaca grew it about 8,000 years ago. Peru still grows more than 3,000 kinds. No llama was hurt, but a lot of fries were.",
+ "ask": "Fries, chips or mashed: which one can you NOT live without? And what would YOUR country take back?",
+ "hashtags": "#countryballs #peru #potato #llama #usa #geography #whowins #shorts",
+ "tags": ["countryballs", "country balls", "countryball animation", "peru", "potato", "llama", "fries", "usa", "belgium", "who wins", "shorts"],
+ "source": "https://cipotato.org/potato/native-potato-varieties/ , https://www.nbcnews.com/id/wbna9584420 , https://www.potatopro.com/potato-markets/peru",
+ "tempo": 1.2,
+ "gold": ["LLAMAS", "POTATOES", "FRIES", "CHIPS", "FISH", "EMPTY", "SALAD", "SAD", "LLAMA", "THOUSAND", "TULIPS"],
+ "voices": {
+  "us": ["Puck", "Say like a loud, bossy American guy who later gets scared:"],
+  "pe": ["Charon", "Say in a deep, dry, very calm voice with a Peruvian Spanish accent, never excited:"],
+  "be": ["Zephyr", "Say like a proud, dramatic Belgian lady with a French accent:"],
+  "uk": ["Algieba", "Say like a posh English gentleman, first very sure of himself, then heartbroken:"],
+  "de": ["Orus", "Say like a proud, strict German man with a German accent, later very sad:"],
+  "tr": ["Gacrux", "Say in a calm, wise, slightly dangerous voice:"]
+ },
+ "lines": [
+  {"scene": "hook", "who": "us", "say": "Peru! You only have LLAMAS!", "after": 0.2, "mood": "fun", "fx": [["hit", 0.0, 1.0], ["boom", "w:llamas", 0.9]]},
+  {"scene": "only", "who": "pe", "say": "Only... llamas.", "after": 0.35, "mood": "duel", "fx": [["chomp", 0.1, 0.5], ["chomp", "e+0.0", 0.5]]},
+  {"scene": "go", "who": "pe", "say": "Llama. Take back my potatoes.", "after": 0.75, "mood": "dark", "fx": [["gong", 0.0, 0.8], ["boing", "e+0.05", 0.7], ["whoosh", "e+0.3", 1.0]]},
+  {"scene": "fries", "who": "be", "say": "My fries! They are Belgian!", "after": 0.75, "mood": "andes", "fx": [["whoosh", "e-0.1", 0.9], ["slurp", "e+0.15", 1.0], ["gulp", "e+0.4", 0.9]]},
+  {"scene": "potato", "who": "pe", "say": "My potato.", "after": 0.15, "fx": [["boom", 0.0, 0.8]]},
+  {"scene": "fish", "who": "uk", "say": "Fish and chips! Very British.", "after": 0.7, "fx": [["tink", 0.05, 0.5], ["whoosh", "e-0.05", 0.9], ["chomp", "e+0.15", 1.0]]},
+  {"scene": "justfish", "who": "uk", "say": "It is just... fish.", "after": 0.4, "mood": "stop", "fx": [["cricket", 0.0, 0.6], ["squish", "e+0.05", 0.6]]},
+  {"scene": "air", "who": "us", "say": "Ha! My chips are safe!", "after": 0.6, "mood": "andes", "fx": [["hit", 0.0, 0.7], ["pop", "e+0.08", 1.0], ["down", "e+0.15", 0.8]]},
+  {"scene": "empty", "who": "pe", "say": "That bag was always empty.", "after": 0.35, "mood": "stop", "fx": [["cricket", 0.0, 0.5]]},
+  {"scene": "salad", "who": "de", "say": "Not my potato salad!", "after": 0.75, "mood": "andes", "fx": [["whoosh", "e-0.05", 0.9], ["chomp", "e+0.1", 1.0], ["pop", "e+0.5", 0.9], ["pop", "e+0.6", 0.9]]},
+  {"scene": "sad", "who": "de", "say": "Now it is just... sad.", "after": 0.3, "mood": "sad", "fx": [["tink", "w:sad", 0.7]]},
+  {"scene": "sorry", "who": "us", "say": "Sorry, Peru! Please!", "after": 0.05, "mood": "sad"},
+  {"scene": "tell", "who": "pe", "say": "Do not tell me. Tell the llama.", "after": 0.2, "mood": "duel", "fx": [["boom", "w:llama", 1.0]]},
+  {"scene": "mister", "who": "us", "say": "Sorry... Mister Llama.", "after": 0.95, "mood": "stop", "fx": [["heart", 0.0, 0.8], ["chomp", "e+0.0", 0.4], ["spit", "e+0.42", 0.9], ["splash", "e+0.55", 1.0]]},
+  {"scene": "accept", "who": "pe", "say": "He said yes.", "after": 0.05, "mood": "stop", "fx": [["drip", 0.1, 0.8]]},
+  {"scene": "party", "who": "pe", "say": "We have three thousand kinds!", "after": 1.2, "mood": "fiesta", "fx": [["hit", 0.0, 0.8], ["cheer", "e-0.5", 0.9], ["star", "e-0.2", 0.8]]},
+  {"scene": "tulips", "who": "tr", "say": "Netherlands. Who gave you... tulips?", "after": 1.1, "mood": "dark", "fx": [["gong", 0.0, 0.9], ["heart", "w:who", 1.0], ["boom", "e+0.4", 1.0]]}
+ ]
+}
