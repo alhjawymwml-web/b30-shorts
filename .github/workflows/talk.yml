@@ -14,14 +14,17 @@ jobs:
       - uses: actions/checkout@v5
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; python3 -m venv .venv; .venv/bin/pip install -q numpy
-          grep json voices/talk.txt | while read -r F N OLD; do
+          mkdir -p keep; grep json voices/talk.txt | while read -r F N OLD; do
             I=$(basename $F .json); rm -rf t; mkdir t; echo "== $I"
             if [ -n "$OLD" ]; then gh release download "${OLD%%/*}" -p "${OLD##*/}" -O t/old.wav < /dev/null; fi
             .venv/bin/python voices/talk.py $F t $N < /dev/null || true
             ls t/*.wav > /dev/null 2>&1 || continue
-            .venv/bin/python senses/listen.py $F t/*.wav < /dev/null; cp listen.json t/
-            gh release create "talk-$I-${{ github.run_number }}" t/* --prerelease --title "Voices $I" --notes "Voice takes only. Not posted." < /dev/null
+            .venv/bin/python senses/listen.py $F t/*.wav < /dev/null && cp listen.json t/ || echo "no listener today"
+            cp t/* keep/; gh release create "talk-$I-${{ github.run_number }}" t/* --prerelease --title "Voices $I" --notes "Voice takes only. Not posted." < /dev/null
           done
         env:
           GH_TOKEN: ${{ github.token }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: takes, path: keep, retention-days: 5, if-no-files-found: ignore}

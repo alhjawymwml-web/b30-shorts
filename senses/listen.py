@@ -51,7 +51,7 @@ def gemini(parts, names):
 
 def blind(f, lines, names, table):
     mp3 = subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-vn", "-ac", "1", "-b:a", "96k", "-f", "mp3", "-"], check=True, capture_output=True).stdout
-    h = gemini([{"inlineData": {"mimeType": "audio/mp3", "data": base64.b64encode(mp3).decode()}}, {"text": BLIND}], names)
+    h = gemini([{"inlineData": {"mimeType": "audio/mp3", "data": base64.b64encode(mp3).decode()}}, {"text": BLIND + f"\nThe sketch has exactly {len(lines)} lines, one after the other between {len({l['who'] for l in lines})} persons: give exactly {len(lines)} entries, a line can hold two short sentences."}], names)
     if not h: return None, None
     return h, gemini([{"text": MATCH + json.dumps({"wanted_and_measured": [{"n": i + 1, **t} for i, t in enumerate(table)], "heard": h["lines"]}, ensure_ascii=False)}], names)
 
