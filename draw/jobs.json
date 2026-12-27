@@ -1,21 +1,8 @@
 [
  {
-  "id": "f03-04",
+  "id": "f05-01",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) leans back from the counter in a small jewellery shop: a plain orange wall, one brown shelf with three tomatoes on small red cushions, one window, a plain brown wooden counter with raised eyebrows and an unsure crooked smile, both palms up, the empty basket on his arm. Medium close-up, alone in the picture.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/J.jpg"
-  ]
- },
- {
-  "id": "f03-05",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) behind the counter of a small jewellery shop: a plain orange wall, one brown shelf with three tomatoes on small red cushions, one window, a plain brown wooden counter, he forces a very wide fake smile with clenched white teeth under the moustache, both eyes squeezed into angry slits, the thick eyebrows pressed down hard in a V shape, his cheeks and nose turning red, thin steam from both ears. Close-up of the face, alone in the picture.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. his grandson, a slim Iraqi man of about 22, drawn very simply, with short curly black hair as one shape, a thin moustache and a plain green T-shirt leans in from the left side with a careful worried smile toward Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style), who sits cross-legged on the red cushions in the middle of a simple cosy Iraqi living room: plain warm wall, two floor cushions, one patterned rug, one lamp, one hand around a very small plain glass of dark red tea on a white saucer, no flowers, staring straight ahead with sleepy eyes.",
   "w": 576,
   "h": 1024,
   "seeds": [
@@ -26,55 +13,26 @@
   ]
  },
  {
-  "id": "f03-06",
+  "id": "f05-03",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in a small jewellery shop: a plain orange wall, one brown shelf with three tomatoes on small red cushions, one window, a plain brown wooden counter with big amazed eyes and an excited open smile, pointing with his finger straight past the viewer at something huge. Medium close-up, alone in the picture.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Close-up of the tanned hand of an old man in a cream-white sleeve holding a small Iraqi tea glass (istikan: narrow waist, no handle, dark red tea) on a small white saucer, plain warm orange background, thin cracks run up the glass, the tea makes rings.",
   "w": 576,
   "h": 1024,
   "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/J.jpg"
+   11
   ]
  },
  {
-  "id": "f03-08",
+  "id": "f05-12",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. The same old man with the red tomato head and green leaves as in the reference picture, same drawing style, same shop, but now he EXPLODES with anger: huge round wide open white eyes with tiny pupils, thick grey eyebrows pressed down in a sharp V shape, the mouth torn wide open in a scream with teeth and tongue, both hands grab his own tomato head, big steam clouds shoot out of both ears, three tomatoes jump up from the counter. Medium shot, alone in the picture.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. The same old man as in the reference picture, same drawing style, but the camera is extremely close: only his forehead with the lower edge of the white cap, his two eyes, the thick grey eyebrows and the top of the red nose fill the whole picture. One eyebrow is raised very high, the other is pulled down hard, and both eyes are now wide open and stare at the viewer.",
   "w": 576,
   "h": 1024,
   "seeds": [
    11
   ],
   "refs": [
-   "draw/ref/T.jpg"
-  ]
- },
- {
-  "id": "f03-09",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in a small jewellery shop: a plain orange wall, one brown shelf with three tomatoes on small red cushions, one window, a plain brown wooden counter with an embarrassed polite smile, one empty trouser pocket pulled inside out with one hand, the other hand making a small cutting gesture. Medium shot, alone in the picture.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/J.jpg"
-  ]
- },
- {
-  "id": "f03-10",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. The same old man with the red tomato head and green leaves as in the reference picture, same drawing style, same shop, but now very close to the viewer: he leans far over the counter and screams, huge round wide open eyes with tiny pupils and small tears of rage, thick grey eyebrows in a sharp V shape, gigantic open mouth with teeth, one clenched fist raised high. Big close-up, the red head fills most of the picture, alone in the picture.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   11
-  ],
-  "refs": [
-   "draw/ref/T.jpg"
+   "draw/ref/F.jpg"
   ]
  }
 ]
