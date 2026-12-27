@@ -1,0 +1,593 @@
+{
+ "at": "2026-12-27T16:36:53.543858+00:00",
+ "trends IQ": [
+  {
+   "t": "تشيلسي",
+   "n": "100+",
+   "why": "ليلة الأرقام القياسية تتحول إلى كابوس.. ماذا حدث لجواو بيدرو؟"
+  },
+  {
+   "t": "مان يونايتد ضد نوتينغهام فورست",
+   "n": "2000+",
+   "why": "Why Matheus Cunha Is Not Playing for Man Utd vs. Nottingham Forest"
+  },
+  {
+   "t": "al-nassr vs al wasl",
+   "n": "1000+",
+   "why": "Kingsley Coman leads Al Nassr's reserves against Al Wasl"
+  },
+  {
+   "t": "النصر ضد الوصل",
+   "n": "10000+",
+   "why": "باستثناء لاعبين.. النصر يتخلى عن الأجانب في موقعة الوصل الآسيوية"
+  },
+  {
+   "t": "هاري بوتر",
+   "n": "100+",
+   "why": "مسلسل هاري بوتر الجديد: آراء متباينة من المعجبين والنُقاد"
+  },
+  {
+   "t": "منحة دراسية",
+   "n": "500+",
+   "why": "التعليم تعلن توفر منح دراسية إيطالية"
+  },
+  {
+   "t": "مبادرة",
+   "n": "200+",
+   "why": "محافظ بغداد يعلن توقيع عقد جديد ضمن مبادرة وطن لإنشاء 14 ألف قطعة مخدومة"
+  },
+  {
+   "t": "india vs sri lanka",
+   "n": "500+",
+   "why": "India bat and bring in Brar and Siraj; Sri Lanka also make two changes"
+  },
+  {
+   "t": "coventry vs chelsea",
+   "n": "1000+",
+   "why": "João Pedro scores for Chelsea against Coventry"
+  },
+  {
+   "t": "كمال أبو رية",
+   "n": "500+",
+   "why": "كمال أبو رية يكشف سراً عن ماجدة زكي: تطبخ لي رغم الطلاق"
+  }
+ ],
+ "trends SA": [
+  {
+   "t": "pathum nissanka",
+   "n": "500+",
+   "why": "IND vs SL 2026, 3rd T20I: Pathum Nissanka Wicket"
+  },
+  {
+   "t": "شكوى",
+   "n": "200+",
+   "why": "«الموارد البشرية»: تصعيد شكاوى الأفراد والمنشآت ضد المنصات الإلكترونية إلى الوزير"
+  },
+  {
+   "t": "dasun shanaka",
+   "n": "500+",
+   "why": "Licensable picture: A basketball player during an FEB league game in Spain between Estudiantes and Fuenlabrada at the Movistar Arena in Madrid."
+  },
+  {
+   "t": "سالم الدوسري",
+   "n": "200+",
+   "why": "نبوءة محمد نور؟.. الهلال يفجر قنبلة بشأن سالم الدوسري"
+  },
+  {
+   "t": "تشيلسي",
+   "n": "200+",
+   "why": "جواو بيدرو يسجل \"هاتريك\" في فوز تشيلسي على كوفنتري.. ويخرج مصاباً"
+  },
+  {
+   "t": "man utd vs nottm forest",
+   "n": "5000+",
+   "why": "Manchester United vs Nottingham Forest: Premier League preview, team news, stats & head-to-head"
+  },
+  {
+   "t": "ديوان المظالم",
+   "n": "500+",
+   "why": "عام / خادم الحرمين الشريفين يُصدر أمرًا ملكيًا بتسمية خمسة أعضاء في المحكمة الإدارية العليا بديوان المظالم"
+  },
+  {
+   "t": "joão pedro",
+   "n": "200+",
+   "why": "Emiliano Martínez é titular do Chelsea contra o Coventry fora"
+  },
+  {
+   "t": "al-nassr vs al wasl",
+   "n": "10000+",
+   "why": "Kingsley Coman leads Al Nassr's reserves against Al Wasl"
+  },
+  {
+   "t": "tilak varma",
+   "n": "200+",
+   "why": "Ishan Kishan and Tilak Varma achieve major milestone, join Rohit Sharma and Virat Kohli in elite T20I clu"
+  }
+ ],
+ "trends EG": [
+  {
+   "t": "هيفاء وهبي",
+   "n": "100+",
+   "why": "هيفاء وهبى تتألّق فى حفل كامل العدد بأبوظبى"
+  },
+  {
+   "t": "زينة",
+   "n": "200+",
+   "why": "زينة تشعل مدرجات الإسماعيلية تشجيعاً لابنها.. وتثير انتقادات"
+  },
+  {
+   "t": "مان يونايتد ضد نوتينغهام فورست",
+   "n": "5000+",
+   "why": "Manchester United vs Nottingham Forest: Premier League preview, team news, stats & head-to-head"
+  },
+  {
+   "t": "حسام عبد المجيد",
+   "n": "200+",
+   "why": "حسام عبد المجيد يوافق مبدئيًا على الانتقال لـ بيراميدز والحسم خلال أيام (خاص)"
+  },
+  {
+   "t": "الدولار مقابل الجنيه المصري",
+   "n": "500+",
+   "why": "سعر الدولار في مصر يواصل التراجع"
+  },
+  {
+   "t": "يورو",
+   "n": "100+",
+   "why": "اليورو يتراجع بمنتصف تعاملات أمام الجنيه اليوم الأحد 27 ديسمبر 2026 بالبنوك المصرية"
+  },
+  {
+   "t": "عام دراسي",
+   "n": "1000+",
+   "why": "موعد إجازة نصف العام لطلاب المدارس.. تفاصيل"
+  },
+  {
+   "t": "شيكو",
+   "n": "100+",
+   "why": "بعد \"حملة فريزر\".. شيكو ونسرين أمين في عش الزوجية"
+  },
+  {
+   "t": "النصر ضد الوصل",
+   "n": "10000+",
+   "why": "النصر يبحث التأهل لدور الـ 16 أمام الوصل بدوري أبطال آسيا للنخبة"
+  },
+  {
+   "t": "al-nassr vs al wasl",
+   "n": "2000+",
+   "why": "Kingsley Coman leads Al Nassr's reserves against Al Wasl"
+  }
+ ],
+ "trends US": [
+  {
+   "t": "marcus rashford",
+   "n": "200+",
+   "why": "Bayern Munich weighing up move for Marcus Rashford from Manchester United - The Athletic"
+  },
+  {
+   "t": "liga de campeones de la afc",
+   "n": "200+",
+   "why": "Al Nassr FC vs Al-Wasl SC en vivo: horario, alineaciones y marcador"
+  },
+  {
+   "t": "fp-5 flamingo",
+   "n": "200+",
+   "why": "Ukraine takes out first Russian target with homegrown ballistic missile"
+  },
+  {
+   "t": "is amon ra st brown playing",
+   "n": "500+",
+   "why": "NOTEBOOK: St. Brown questionable for Lions-Giants"
+  },
+  {
+   "t": "marketwatch",
+   "n": "200+",
+   "why": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story."
+  },
+  {
+   "t": "sineth jayawardena",
+   "n": "200+",
+   "why": "Sri Lanka's 'aggressive' batter names MS Dhoni as his role model, backs attacking game"
+  },
+  {
+   "t": "mmff 2026 winners",
+   "n": "200+",
+   "why": "BINI Community Post - THE CELEBRATION OF"
+  },
+  {
+   "t": "atomic energy organization of iran",
+   "n": "200+",
+   "why": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says"
+  },
+  {
+   "t": "canadian traveler stopped us customs",
+   "n": "1000+",
+   "why": "U.S. Customs And Border Protection Stops Canadian Passenger Over Perfectly Legal Item Entry Denial From 16 Years Ago"
+  },
+  {
+   "t": "melissa gilbert",
+   "n": "200+",
+   "why": "Melissa Gilbert Reveals Hilarious Note She Gave Katherine MacGregor to Quit Smoking"
+  }
+ ],
+ "wiki ar": [
+  {
+   "t": "سكس بستلس",
+   "n": "58,635"
+  },
+  {
+   "t": "الصفحة الرئيسة",
+   "n": "38,884"
+  },
+  {
+   "t": "كلب (جنس)",
+   "n": "9,755"
+  },
+  {
+   "t": "علي فالح الزيدي",
+   "n": "9,429"
+  },
+  {
+   "t": "محمد منير",
+   "n": "9,048"
+  },
+  {
+   "t": "المثلية الجنسية في الحيوان",
+   "n": "4,160"
+  },
+  {
+   "t": "ميا خليفة",
+   "n": "3,489"
+  },
+  {
+   "t": "خيل (جنس)",
+   "n": "3,216"
+  },
+  {
+   "t": "سعيدة ميرزيوييفا",
+   "n": "3,061"
+  },
+  {
+   "t": "فلم إباحي",
+   "n": "2,674"
+  },
+  {
+   "t": "أصالة نصري",
+   "n": "2,380"
+  },
+  {
+   "t": "هيثم طبطبائي",
+   "n": "2,379"
+  },
+  {
+   "t": "جنات (مغنية)",
+   "n": "2,286"
+  },
+  {
+   "t": "منصة مدرستي",
+   "n": "2,259"
+  },
+  {
+   "t": "قائمة الأفلام المصرية سنة 2026",
+   "n": "2,176"
+  },
+  {
+   "t": "الاحتباس الحراري",
+   "n": "2,080"
+  },
+  {
+   "t": "مواقع إباحية",
+   "n": "2,018"
+  },
+  {
+   "t": "محمد أمين مدني",
+   "n": "1,957"
+  },
+  {
+   "t": "ناريمان عبد الكريم",
+   "n": "1,937"
+  },
+  {
+   "t": "إباحية",
+   "n": "1,920"
+  }
+ ],
+ "wiki en": [
+  {
+   "t": "King (2026 film)",
+   "n": "539,928"
+  },
+  {
+   "t": "Harry Potter (TV series)",
+   "n": "534,810"
+  },
+  {
+   "t": "Werwulf",
+   "n": "423,713"
+  },
+  {
+   "t": "Clint Eastwood",
+   "n": "258,215"
+  },
+  {
+   "t": "The Further Mis-Adventures of Cliff Booth",
+   "n": "186,628"
+  },
+  {
+   "t": "Bel Powley",
+   "n": "164,862"
+  },
+  {
+   "t": "Boxing Day",
+   "n": "159,207"
+  },
+  {
+   "t": "Deaths in 2026",
+   "n": "140,747"
+  },
+  {
+   "t": "Aakasamlo Oka Tara",
+   "n": "139,537"
+  },
+  {
+   "t": "Arabella Stanton",
+   "n": "137,024"
+  },
+  {
+   "t": "John Lithgow",
+   "n": "124,475"
+  },
+  {
+   "t": "Zakk Wylde",
+   "n": "123,245"
+  },
+  {
+   "t": "Ah Meng",
+   "n": "121,993"
+  },
+  {
+   "t": "Dominic McLaughlin",
+   "n": "118,825"
+  },
+  {
+   "t": "National Payments Corporation of India",
+   "n": "117,303"
+  },
+  {
+   "t": "Irandu Vaanam",
+   "n": "116,525"
+  },
+  {
+   "t": "Janet McTeer",
+   "n": "114,112"
+  },
+  {
+   "t": "Nick Frost",
+   "n": "112,525"
+  },
+  {
+   "t": "Paapa Essiedu",
+   "n": "111,913"
+  },
+  {
+   "t": "USS Hershel \"Woody\" Williams",
+   "n": "101,469"
+  }
+ ],
+ "sport IQ": [
+  {
+   "t": "بعد اعتذار الأهلي.. هل يتم نقل السوبر المصري من قطر؟ - Kooora"
+  },
+  {
+   "t": "5 تساؤلات مهمة عن مواجهة الزمالك وبيراميدز فى الدوري المصري الليلة - اليوم السابع"
+  },
+  {
+   "t": "محمد هاني خارج حسابات الأهلي أمام الاتحاد السكندري.. وأحمد عيد أساسيًا - اليوم السابع"
+  },
+  {
+   "t": "إعلامي سعودي يحذر التعاون من إمام عاشور: لاعب متعالٍ وسيسبب متاعب - Kooora"
+  },
+  {
+   "t": "بقرار من المحكمة الإدارية.. الأهلي يعلن رفض طعن الزمالك في لقب نادي القرن - يلاكورة"
+  },
+  {
+   "t": "بعد جدل انتقاده لاحتفال محمد صلاح بـ\"الكريسماس\" .. مسعود أوزيل يوضح: يحاولون تضليل الجمهور! - Goal.com"
+  },
+  {
+   "t": "علي ماهر يلتقي بـ حمزة عبد الكريم في مقر اتحاد الكرة - FilGoal"
+  },
+  {
+   "t": "بعد خطأ جديد.. تصريح مفاجئ من ماريسكا بشأن دوناروما - سكاي نيوز عربية"
+  },
+  {
+   "t": "شوبير: حسم مصير بقرار وبن جديدة.. وثنائي محلي في الطريق للأهلي - Kooora"
+  },
+  {
+   "t": "مانشستر سيتي يحسم المواجهة أمام نيوكاسل يونايتد - beIN SPORTS"
+  }
+ ],
+ "science": [
+  {
+   "t": "Spacewalk begins in bid to remove stuck coolant line from critical pump so replacement can be installed - CBS News"
+  },
+  {
+   "t": "We made some big predictions for 2026 in spaceflight. How did we do? - Ars Technica"
+  },
+  {
+   "t": "How to watch the last supermoon of the year - AP News"
+  },
+  {
+   "t": "The Biggest Scientific Discoveries of the Year - Newser"
+  },
+  {
+   "t": "What Came Before the Big Bang? And 10 More Cosmic Mysteries. - The New York Times"
+  },
+  {
+   "t": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight - Space"
+  },
+  {
+   "t": "NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images - SciTechDaily"
+  },
+  {
+   "t": "Astronauts need armed guards in space, NASA says: ‘Threatening assets’ - AL.com"
+  },
+  {
+   "t": "MIT finds adults can strengthen brain connections after just one experience - Yahoo"
+  },
+  {
+   "t": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968? - Gizmodo"
+  }
+ ],
+ "holidays": [
+  {
+   "t": "2026-12-27 Christmas Holiday",
+   "n": "1 countries: FK"
+  },
+  {
+   "t": "2026-12-29 Cambodia Peace Day",
+   "n": "1 countries: KH"
+  },
+  {
+   "t": "2026-12-29 Independence Day",
+   "n": "1 countries: MN"
+  },
+  {
+   "t": "2026-12-30 Government Holiday",
+   "n": "1 countries: FK"
+  },
+  {
+   "t": "2026-12-30 Rizal Day",
+   "n": "1 countries: PH"
+  },
+  {
+   "t": "2026-12-31 New Year's Eve",
+   "n": "15 countries: AM CW DK FO GL GT IS LI"
+  },
+  {
+   "t": "2026-12-31 Restoration Day",
+   "n": "1 countries: CH"
+  },
+  {
+   "t": "2026-12-31 Government Holiday",
+   "n": "1 countries: FK"
+  },
+  {
+   "t": "2026-12-31 New Year's Evey",
+   "n": "1 countries: GW"
+  },
+  {
+   "t": "2026-12-31 Festival Day",
+   "n": "1 countries: MS"
+  },
+  {
+   "t": "2026-12-31 Last Day of The Year",
+   "n": "1 countries: PH"
+  },
+  {
+   "t": "2027-01-01 New Year's Day",
+   "n": "196 countries: AD AG AI AL AM AO AR AT"
+  },
+  {
+   "t": "2027-01-01 Triumph of the Revolution",
+   "n": "1 countries: CU"
+  },
+  {
+   "t": "2027-01-01 Independence Day",
+   "n": "1 countries: SD"
+  },
+  {
+   "t": "2027-01-01 Day of the Establishment of the Slovak Republic",
+   "n": "1 countries: SK"
+  },
+  {
+   "t": "2027-01-01 Solemnity of Mary, Mother of God",
+   "n": "1 countries: VA"
+  },
+  {
+   "t": "2027-01-02 New Year's Day",
+   "n": "11 countries: AM BA BY CK GE KZ ME RS"
+  },
+  {
+   "t": "2027-01-02 St. Berchtold's Day",
+   "n": "2 countries: CH LI"
+  },
+  {
+   "t": "2027-01-02 Victory of Fidel Castro",
+   "n": "1 countries: CU"
+  },
+  {
+   "t": "2027-01-02 2 January",
+   "n": "1 countries: GB"
+  },
+  {
+   "t": "2027-01-02 Ancestry Day",
+   "n": "1 countries: HT"
+  },
+  {
+   "t": "2027-01-02 Carnival Day",
+   "n": "1 countries: KN"
+  },
+  {
+   "t": "2027-01-02 Takai Commission Holiday",
+   "n": "1 countries: NU"
+  },
+  {
+   "t": "2027-01-02 Day after New Year's Day",
+   "n": "1 countries: RO"
+  },
+  {
+   "t": "2027-01-02 New Year holiday",
+   "n": "1 countries: RU"
+  }
+ ],
+ "day+3": [
+  {
+   "t": "30 Dec 2013: Supporters of Congolese religious leader Paul-Joseph Mukungubila carried out a series of attacks on television studios, the airport and a military bas"
+  },
+  {
+   "t": "30 Dec 2009: Due to a rupture of the Lanzhou–Zhengzhou–Changsha pipeline in Shaanxi, China, caused approximately 150,000 l (40,000 US gal) of diesel oil flowed dow"
+  },
+  {
+   "t": "30 Dec 2009: Pro-government counter-demonstrators held rallies (pictured) in several Iranian cities in response to recent anti-government protests on the holy day "
+  },
+  {
+   "t": "30 Dec 2006: The Indonesian ferry MV Senopati Nusantara sank in the Java Sea during a storm, killing at least 400 people."
+  },
+  {
+   "t": "30 Dec 2006: Basque nationalist group ETA detonated a van bomb at Madrid–Barajas Airport in Spain, ending a nine-month ceasefire."
+  },
+  {
+   "t": "30 Dec 2006: Saddam Hussein, the former president of Iraq, was executed after being found guilty of crimes against humanity by the Iraqi High Tribunal."
+  },
+  {
+   "t": "30 Dec 2005: Tropical Storm Zeta (pictured) became a tropical depression, making it the record-breaking 28th tropical cyclone of the 2005 Atlantic hurricane season"
+  },
+  {
+   "t": "30 Dec 2000: A series of bombings around Metro Manila in the Philippines, killed 22 people and injured around 100 others."
+  }
+ ],
+ "day+7": [
+  {
+   "t": "03 Jan 2026: The United States launches a military operation in Venezuela, capturing president Nicolás Maduro (pictured) and his wife."
+  },
+  {
+   "t": "03 Jan 2009: The cryptocurrency network of bitcoin was created when Satoshi Nakamoto mined the first block of the chain."
+  },
+  {
+   "t": "03 Jan 2004: Flash Airlines Flight 604 crashed shortly after departure from Sharm El Sheikh International Airport which killed all 148 occupants on board."
+  },
+  {
+   "t": "03 Jan 2002: Second Intifada: Israeli forces seized MV Karine A, which was carrying 50 tons of smuggled weapons on behalf of the Palestinian Authority."
+  },
+  {
+   "t": "03 Jan 1990: United States invasion of Panama: Manuel Noriega (pictured), the deposed strongman of Panama, surrendered outside the apostolic nunciature in Panama C"
+  },
+  {
+   "t": "03 Jan 1973: CBS announced the sale of the New York Yankees professional baseball team to a group of investors headed by American businessman George Steinbrenner."
+  },
+  {
+   "t": "03 Jan 1961: All 25 people on board Aero Flight 311 died in Finland's worst civilian air accident when the aircraft crashed near Kvevlax."
+  },
+  {
+   "t": "03 Jan 1941: Second World War: As part of Operation Compass, Australian and United Kingdom forces attacked Italian forces at the Battle of Bardia in Egypt."
+  }
+ ]
+}
