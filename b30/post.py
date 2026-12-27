@@ -193,6 +193,9 @@ def daily(now=time.time):
         finish(st, q, cur["tag"], cur["since"])
         cur = None
     first = (q["queue"] or [""])[0]
+    if not cur and os.environ.get("GITHUB_EVENT_NAME") == "schedule" and time.gmtime(now() + 3 * 3600).tm_hour < 12:
+        print("LATE_TIMER: a timer from yesterday started after midnight in Baghdad. Today's timer comes later")
+        return
     if not cur and q.get("dates", {}).get(first, "") > time.strftime("%Y-%m-%d", time.gmtime(now() + 3 * 3600)):
         print(f"NOT_TODAY: {first} is planned for {q['dates'][first]}")
         return
