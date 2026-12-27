@@ -1,29 +1,101 @@
 [
  {
-  "id": "sp-b",
+  "id": "hp-posea",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) stands very straight in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, a small round white kerosene stove that is switched off, chest out, one finger raised high like a man who gives a big speech, chin up, eyes closed with pride, mouth open. Medium shot from the front, he is alone in the picture.",
-  "w": 432,
-  "h": 768,
+  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. Exactly the same paper man as in reference picture 1: same tall black curly paper hair, cream face, thick black eyebrows, short thin black moustache, orange tracksuit jacket with zip and two white stripes on the sleeves, black trousers, green slippers. He stands straight, seen from the front, both arms stretched out straight to the left and right, both hands open with five fingers, legs a little apart, eyes wide open looking at the viewer, mouth closed. The hands are empty, nothing covers the jacket. Plain pink paper background. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
   "seeds": [
    7
   ],
+  "up": 1,
   "refs": [
-   "draw/ref/F-face.jpg"
+   "draw/ref/H.jpg"
+  ]
+ },
+ {
+  "id": "hp-poseb",
+  "model": "klein4",
+  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. Exactly the same paper man as in reference picture 1: same tall black curly paper hair, cream face, thick black eyebrows, short thin black moustache, orange tracksuit jacket with zip and two white stripes on the sleeves, black trousers, green slippers. He stands straight, seen from the front, both arms stretched out straight to the left and right, both hands open with five fingers, legs a little apart, eyes wide open looking at the viewer, mouth closed. The hands are empty, nothing covers the jacket. Plain pink paper background. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
+  "seeds": [
+   11
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/H.jpg"
+  ]
+ },
+ {
+  "id": "hp-headsa",
+  "model": "klein4",
+  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. A sheet with six separate paper heads of the same man in two columns and three rows, only heads and necks, no bodies, same hair and moustache as in reference picture 1: 1 sleepy and bored with half-closed eyes, 2 very surprised with huge round eyes, 3 furious with frowning eyebrows, 4 laughing out loud, 5 sly sideways look with one raised eyebrow, 6 sad. Plain pink paper background with much space between the heads. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/H.jpg"
+  ]
+ },
+ {
+  "id": "hp-headsb",
+  "model": "klein4",
+  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. A sheet with six separate paper heads of the same man in two columns and three rows, only heads and necks, no bodies, same hair and moustache as in reference picture 1: 1 sleepy and bored with half-closed eyes, 2 very surprised with huge round eyes, 3 furious with frowning eyebrows, 4 laughing out loud, 5 sly sideways look with one raised eyebrow, 6 sad. Plain pink paper background with much space between the heads. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
+  "seeds": [
+   11
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/H.jpg"
+  ]
+ },
+ {
+  "id": "hp-bossa",
+  "model": "klein4",
+  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. A pompous Iraqi office manager of about 50 made of cut paper: bald with a little black hair at the sides, thick black moustache, round glasses, round belly, dark blue suit, white shirt, golden yellow tie. He stands straight, seen from the front, both arms hanging a little away from the body, empty open hands, eyes open, proud smile, full body visible from head to shoes. Plain light blue paper background. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
+  "seeds": [
+   7
   ],
   "up": 1
  },
  {
-  "id": "sp-c",
+  "id": "hp-bossb",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) stands very straight in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, a small round white kerosene stove that is switched off, chest out, one finger raised high like a man who gives a big speech, chin up, eyes closed with pride, mouth open. Medium shot from the front, he is alone in the picture.",
-  "w": 576,
-  "h": 1024,
+  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. A pompous Iraqi office manager of about 50 made of cut paper: bald with a little black hair at the sides, thick black moustache, round glasses, round belly, dark blue suit, white shirt, golden yellow tie. He stands straight, seen from the front, both arms hanging a little away from the body, empty open hands, eyes open, proud smile, full body visible from head to shoes. Plain light blue paper background. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
+  "seeds": [
+   11
+  ],
+  "up": 1
+ },
+ {
+  "id": "hp-office",
+  "model": "klein4",
+  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. Empty office room of a manager seen from the front, everything made of cut paper: light blue wall, a brown framed picture with a green paper landscape, a green paper plant in an orange pot at the right side, a grey filing cabinet at the left side, empty wall in the middle, floor of darker blue paper. Nobody is there. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 1136,
   "seeds": [
    7
   ],
-  "refs": [
-   "draw/ref/F-face.jpg"
+  "up": 1
+ },
+ {
+  "id": "hp-street",
+  "model": "klein4",
+  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. Empty street of an old Baghdad quarter seen from the front, everything made of cut paper: sand-coloured houses with wooden balconies, tangled black electric wires between the houses, two date palms, a small shop with a striped awning, a warm orange sky, an empty pavement in front. Nobody is there. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 1136,
+  "seeds": [
+   7
   ],
   "up": 1
  }
