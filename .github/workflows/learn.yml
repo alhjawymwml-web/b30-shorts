@@ -1,0 +1,29 @@
+# The memory of all tools, run alone (senses/learn.py). It also runs inside eye.yml three times a day. Posts nothing.
+name: learn
+on:
+  push:
+    branches: [main]
+    paths: [senses/learn.py]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: eye
+  cancel-in-progress: false
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: |
+          python3 senses/learn.py --collect
+          git config user.name b30-bot; git config user.email b30-bot@users.noreply.github.com
+          git add senses/db senses/learned.json senses/learned.md; git diff --cached --quiet && exit 0
+          git commit -q -m "senses: learned"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 4; done; exit 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
