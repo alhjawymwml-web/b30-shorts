@@ -2,7 +2,7 @@
 import bpy, sys, math, random, json, os
 from mathutils import Vector, Euler
 from mathutils.bvhtree import BVHTree
-tm, PLATE, OUT, PART, PARTS, WID, SAM = json.load(open(sys.argv[1])), os.path.abspath(sys.argv[2]), os.path.abspath(sys.argv[3]), *map(int, sys.argv[4:8]); FPS = 24; TOM = os.environ.get("EP") == "f03"; COURSE = os.environ.get("EP") == "f04"; EX = TOM or COURSE or os.environ.get("EP") == "f02"; N = int(tm["total"] * FPS)
+tm, PLATE, OUT, PART, PARTS, WID, SAM = json.load(open(sys.argv[1])), os.path.abspath(sys.argv[2]), os.path.abspath(sys.argv[3]), *map(int, sys.argv[4:8]); FPS = 24; TOM = os.environ.get("EP") == "f03"; COURSE = os.environ.get("EP") == "f04"; EX = TOM or COURSE or os.environ.get("EP") == "f02"; N = int(tm["total"] * FPS); REAL = bool(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), os.environ.get("EP", "f01") + ".json"))).get("real")); ER = .132 if REAL else .158; K = ER / .158; HM = 3 if REAL else 1; HT = .42 if REAL else 1  # "real": 1 in the json: closer to a real man (skin, fine hair, smaller eyes, folds in the cloth)
 FR = [int(v) for v in sys.argv[8].split(",")] if len(sys.argv) > 8 else list(range(N * PART // PARTS, N * (PART + 1) // PARTS))
 bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; C = bpy.context
 def mat(n, col, rough=.6, sss=0, bump=0, scale=80, spec=.4, coat=0, tint=None):
@@ -14,9 +14,29 @@ def mat(n, col, rough=.6, sss=0, bump=0, scale=80, spec=.4, coat=0, tint=None):
         if tint: r = t.nodes.new("ShaderNodeValToRGB"); r.color_ramp.elements[0].color = (*tint, 1); r.color_ramp.elements[1].color = (*col, 1); r.color_ramp.elements[0].position = .35; r.color_ramp.elements[1].position = .62; z2 = t.nodes.new("ShaderNodeTexNoise"); z2.inputs["Scale"].default_value = 3; t.links.new(c.outputs["Object"], z2.inputs["Vector"]); t.links.new(z2.outputs["Fac"], r.inputs["Fac"]); t.links.new(r.outputs["Color"], b.inputs["Base Color"])
     return m
 SKIN = mat("skin", (.46, .22, .115), .48, .25, .25, 60, tint=(.40, .15, .075)); LID = SKIN
+def real_skin(m):  # red nose and cheeks, dark under the eyes, pores, lines on the forehead and beside the eyes; coordinates of the head
+    t = m.node_tree; b = t.nodes["Principled BSDF"]; L = t.links.new; c = t.nodes.new("ShaderNodeTexCoord"); src = b.inputs["Base Color"].links[0].from_socket; nn = lambda k, **a: [n := t.nodes.new(k), [setattr(n, x, y) for x, y in a.items()]][0]
+    def spot(p, r0, r1, col, amt, src):
+        d = nn("ShaderNodeVectorMath", operation="DISTANCE"); L(c.outputs["Object"], d.inputs[0]); d.inputs[1].default_value = p; q = nn("ShaderNodeMapRange", interpolation_type="SMOOTHSTEP"); L(d.outputs["Value"], q.inputs["Value"]); q.inputs["From Min"].default_value = r0; q.inputs["From Max"].default_value = r1; q.inputs["To Min"].default_value = amt; q.inputs["To Max"].default_value = 0
+        x = nn("ShaderNodeMix", data_type="RGBA", blend_type="MULTIPLY"); L(q.outputs["Result"], x.inputs["Factor"]); L(src, x.inputs[6]); x.inputs[7].default_value = (*col, 1); return x.outputs[2]
+    src = spot((0, -.80, 1.88), .06, .24, (1.0, .56, .50), .75, src)
+    for q in (-1, 1): src = spot((q * .36, -.52, 1.80), .05, .26, (1.0, .66, .58), .6, src); src = spot((q * .225, -.60, 1.96), .06, .17, (.66, .50, .50), .7, src); src = spot((q * .62, .04, 1.95), .05, .22, (1, .62, .55), .6, src)
+    v = nn("ShaderNodeTexNoise"); v.inputs["Scale"].default_value = 26; v.inputs["Detail"].default_value = 8; L(c.outputs["Object"], v.inputs["Vector"]); a = nn("ShaderNodeValToRGB"); a.color_ramp.elements[0].position = .36; a.color_ramp.elements[1].position = .60; a.color_ramp.elements[0].color = (.72, .62, .58, 1); a.color_ramp.elements[1].color = (1.06, 1.03, 1, 1); L(v.outputs["Fac"], a.inputs["Fac"]); x = nn("ShaderNodeMix", data_type="RGBA", blend_type="MULTIPLY"); x.inputs["Factor"].default_value = .75; L(src, x.inputs[6]); L(a.outputs["Color"], x.inputs[7]); L(x.outputs[2], b.inputs["Base Color"])
+    ro = nn("ShaderNodeMapRange"); L(v.outputs["Fac"], ro.inputs["Value"]); ro.inputs["To Min"].default_value = .36; ro.inputs["To Max"].default_value = .62; L(ro.outputs["Result"], b.inputs["Roughness"])
+    po = nn("ShaderNodeTexVoronoi"); po.inputs["Scale"].default_value = 75; L(c.outputs["Object"], po.inputs["Vector"]); b1 = nn("ShaderNodeBump"); b1.inputs["Strength"].default_value = .34; b1.inputs["Distance"].default_value = .010; L(po.outputs["Distance"], b1.inputs["Height"])
+    mp = nn("ShaderNodeMapping"); mp.inputs["Scale"].default_value = (2.2, 2.2, 17); L(c.outputs["Object"], mp.inputs["Vector"]); w = nn("ShaderNodeTexNoise"); w.inputs["Scale"].default_value = 1.7; w.inputs["Detail"].default_value = 3; L(mp.outputs["Vector"], w.inputs["Vector"]); b2 = nn("ShaderNodeBump"); zz = nn("ShaderNodeSeparateXYZ"); L(c.outputs["Object"], zz.inputs[0]); zm = nn("ShaderNodeMapRange"); L(zz.outputs["Z"], zm.inputs["Value"]); zm.inputs["From Min"].default_value = 2.12; zm.inputs["From Max"].default_value = 2.32; zm.inputs["To Min"].default_value = .13; zm.inputs["To Max"].default_value = .46; L(zm.outputs["Result"], b2.inputs["Strength"]); b2.inputs["Distance"].default_value = .045; L(w.outputs["Fac"], b2.inputs["Height"]); L(b1.outputs["Normal"], b2.inputs["Normal"]); L(b2.outputs["Normal"], b.inputs["Normal"])
+    b.inputs["Subsurface Weight"].default_value = .32; b.inputs["Subsurface Scale"].default_value = .045; b.inputs["Specular IOR Level"].default_value = .45
+if REAL: real_skin(SKIN)
 CLOTH = mat("cloth", (.52, .50, .44) if EX else (.36, .33, .27), .9, 0, .35, 220); JACK = mat("jacket", (.018, .024, .055), .75, 0, .3, 260); TIE = mat("tie", (.42, .012, .015), .45); CAP = mat("cap", (.86, .84, .78), .95, 0, .6, 130); HAIR = mat("hair", (.10, .095, .09), .55); GREY = mat("grey", (.42, .40, .38), .6); WHITE = mat("w", (.9, .88, .84), .12, .1, coat=1); IRIS = mat("i", (.10, .04, .015), .15, coat=1); BLK = mat("b", (.004, .004, .004), .1, coat=1); MOUTH = mat("m", (.16, .015, .015), .4); TONG = mat("t", (.55, .09, .08), .35, .3); TEETH = mat("te", (.82, .74, .52), .25, .1); GOLD = mat("g", (.9, .55, .12), .2)
-WOOD = mat("wood", (.20, .075, .028), .35, 0, .15, 12, tint=(.11, .035, .014), coat=.4); WALL = mat("wall", (.10, .21, .27), .9, 0, .2, 30); MET = mat("met", (.05, .05, .055), .35); SHIRT = mat("shirt", (.75, .75, .72), .85); PUFF = mat("puff", (.9, .9, .9), 1)
+WOOD = mat("wood", (.20, .075, .028), .35, 0, .15, 12, tint=(.11, .035, .014), coat=.4); WALL = mat("wall", (.10, .21, .27), .9, 0, .28, 14, tint=(.085, .175, .225)) if REAL else mat("wall", (.10, .21, .27), .9, 0, .2, 30); MET = mat("met", (.05, .05, .055), .35); SHIRT = mat("shirt", (.75, .75, .72), .85); PUFF = mat("puff", (.9, .9, .9), 1)
 def glow(n, col, st): m = bpy.data.materials.new(n); m.use_nodes = True; b = m.node_tree.nodes["Principled BSDF"]; b.inputs["Emission Color"].default_value = (*col, 1); b.inputs["Emission Strength"].default_value = st; b.inputs["Base Color"].default_value = (*col, 1); return m
+if REAL:  # an iris with rays and a dark ring, a white that is not white, cloth with folds
+    t = IRIS.node_tree; b = t.nodes["Principled BSDF"]; c = t.nodes.new("ShaderNodeTexCoord"); x_ = t.nodes.new("ShaderNodeSeparateXYZ"); t.links.new(c.outputs["Object"], x_.inputs[0]); at = t.nodes.new("ShaderNodeMath"); at.operation = "ARCTAN2"; t.links.new(x_.outputs["X"], at.inputs[0]); t.links.new(x_.outputs["Z"], at.inputs[1]); nz = t.nodes.new("ShaderNodeTexNoise"); nz.noise_dimensions = "1D"; nz.inputs["Scale"].default_value = 9; nz.inputs["Detail"].default_value = 5; t.links.new(at.outputs[0], nz.inputs["W"]); rr_ = t.nodes.new("ShaderNodeValToRGB"); rr_.color_ramp.elements[0].color = (.035, .012, .004, 1); rr_.color_ramp.elements[1].color = (.30, .12, .035, 1); rr_.color_ramp.elements[0].position = .32; rr_.color_ramp.elements[1].position = .68; t.links.new(nz.outputs["Fac"], rr_.inputs["Fac"]); t.links.new(rr_.outputs["Color"], b.inputs["Base Color"])
+    t = WHITE.node_tree; b = t.nodes["Principled BSDF"]; b.inputs["Base Color"].default_value = (.80, .74, .66, 1); b.inputs["Roughness"].default_value = .08
+FOLD = bpy.data.textures.new("fold", "CLOUDS"); FOLD.noise_scale = .22; FOLD.noise_depth = 2
+def folds(o, k):  # soft creases of worn cloth
+    if REAL: a = o.modifiers.new("f", "DISPLACE"); a.texture = FOLD; a.strength = k; a.mid_level = .5; a.texture_coords = "GLOBAL"
+    return o
 BULB = glow("bulb", (1, .72, .32), 0); ARC = glow("arc", (.25, .55, 1), 14)
 def ob(o, m, smooth=True):
     o.data.materials.clear(); o.data.materials.append(m)
@@ -38,7 +58,7 @@ def blend(os, vox, m, it=8):
 def cut(o, k, f="DIFFERENCE"):
     a = o.modifiers.new("b", "BOOLEAN"); a.object = k; a.operation = f; a.solver = "EXACT"; mesh(o); bpy.data.objects.remove(k)
 def hairs(pts, m, th):
-    cu = bpy.data.curves.new("h", "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = th; cu.bevel_resolution = 1; cu.resolution_u = 3
+    cu = bpy.data.curves.new("h", "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = th * HT; cu.bevel_resolution = 1; cu.resolution_u = 3
     for a, b, c in pts:
         s = cu.splines.new("NURBS"); s.points.add(2); s.order_u = 3; s.use_endpoint_u = True
         for p, v, r in zip(s.points, (a, b, c), (1, .8, .15)): p.co = (*v, 1); p.radius = r
@@ -65,24 +85,24 @@ def ghead(lev):  # the guest, a drawn caricature: hair combed back, brows that a
     for q in (-1, 1): hd += [ball((q * .31, -.38, Z - .16), (.17, .15, .16)), ball((q * .20, -.52, Z + .20), (.21, .09, .075), SKIN, (0, 0, q * -.25)), ball((q * .105, -.62, Z - .12), (.085, .10, .075)), ball((q * .585, .06, Z - .02), (.06, .11, .17), SKIN, (0, 0, q * .45)), ball((q * .34, -.02, Z - .50), (.17, .28, .20))]
     hd += [ball((0, -.70, Z - .10), (.145, .18, .135)), ball((0, -.57, Z + .07), (.080, .14, .24))]
     hd = blend(hd, .017, SKIN, 14)
-    for q in (-1, 1): cut(hd, ball((q * .225, -.60, Z + .075), (.145, .16, .125)))
+    for q in (-1, 1): cut(hd, ball((q * .225, -.60, Z + .075), (.145 * K, .16, .125 * K)))
     mw, mh, mz = .165 + .035 * f, .028 + .105 * f, Z - .455
     cut(hd, ball((0, -.58, mz), (mw, .30, mh))); ball((0, -.33, mz), (mw * 1.10, .20, mh * 1.25), MOUTH); ob(hd, SKIN)
     if f > .3:
         ball((0, -.46, mz - mh * .62), (.12, .13, .045), TONG)
         for X in (-.10, -.05, 0, .05, .10): bpy.ops.mesh.primitive_cube_add(size=1, location=(X, -.575 + abs(X) * .5, mz + mh * .72 - .012 - abs(X) * .15)); o = C.object; o.scale = (.047, .03, .040); a = o.modifiers.new("b", "BEVEL"); a.width = .012; a.segments = 4; ob(o, WHITE)
     for q in (-1, 1):
-        e = Vector((q * .225, -.475, Z + .075)); r = .158
-        for up in (1, -1): l = ball(e, r * 1.09, SKIN, seg=40); h = .034 if up == 1 else .075; bpy.ops.mesh.primitive_cube_add(size=1, location=e + Vector((0, 0, -up * (.5 - h)))); k = C.object; k.rotation_euler = (0, q * .30 * (1 if up == 1 else -.15), 0); cut(l, k); ob(l, SKIN)
-    hr = ball((0, .06, Z + .17), (.605, .605, .655), BLACK); k = box((0, -.62, Z - .02), (3, 1.0, 1.02), BLACK); k.rotation_euler = (-.16, 0, 0); cut(hr, k); k = box((0, 0, Z - .62), (3, 3, 1.0), BLACK); cut(hr, k)  # the dark ground under the hair
+        e = Vector((q * .225, -.475 - (.158 - ER) * .8, Z + .075)); r = ER
+        for up in (1, -1): l = ball(e, r * 1.09, SKIN, seg=40); h = (.034 if up == 1 else .075) * K; bpy.ops.mesh.primitive_cube_add(size=1, location=e + Vector((0, 0, -up * (.5 - h)))); k = C.object; k.rotation_euler = (0, q * .30 * (1 if up == 1 else -.15), 0); cut(l, k); ob(l, SKIN)
+    hr = ball((0, .06, Z + .17), (.588, .600, .648), BLACK); k = box((0, -.62, Z - .02), (3, 1.0, 1.02), BLACK); k.rotation_euler = (-.16, 0, 0); cut(hr, k); k = box((0, 0, Z - .62), (3, 3, 1.0), BLACK); cut(hr, k)  # the dark ground under the hair
     C.view_layer.update(); bv = BVHTree.FromObject(hd, C.evaluated_depsgraph_get()); bh = BVHTree.FromObject(hr, C.evaluated_depsgraph_get())
     def on(p, d=Vector((0, 1, 0))): h = bv.ray_cast(p, d); return h[0], h[1]
     br, mu, be, tp = [], [], [], []
     for q in (-1, 1):
-        for i in range(1100):
+        for i in range(1100 * (2 if REAL else 1)):
             u = random.random(); p, n = on(Vector((q * (.03 + .37 * u), -2, Z + .215 + .16 * u - .05 * u * u * 2 + random.gauss(0, .027) * (1.3 - u * .6))))
             if p: d = Vector((q * (.6 + u * .5), -.12, .55 - u * .7 + random.gauss(0, .15))).normalized(); L = random.uniform(.07, .12); br.append((p - n * .005, p + n * .032 + d * L * .5, p + n * .026 + d * L))
-    for i in range(2600):
+    for i in range(2600 * (2 if REAL else 1)):
         X = random.uniform(-.235, .235); p, n = on(Vector((X, -2, Z - .285 - abs(X) * .26 + random.uniform(-.05, .05) * (1.2 - abs(X) * 2))))
         if p: d = Vector((X * 3.2, -.25, -1 + abs(X) * 1.4)).normalized(); L = random.uniform(.055, .095); mu.append((p, p + n * .045 + d * L * .4, p + n * .034 + d * L))
     for i in range(11000):
@@ -90,20 +110,23 @@ def ghead(lev):  # the guest, a drawn caricature: hair combed back, brows that a
         if not p or (abs(p.x) < mw + .02 and abs(p.z - mz) < mh + .03): continue
         edge = Z - .43 - .16 * max(0, 1 - abs(p.x) / .34) + .42 * max(0, abs(p.x) - .38) / .2
         if p.z < edge and not (abs(p.x) < .20 and p.z > mz - .05): be.append((p, p + n * .006 + Vector((0, 0, -.006)), p + n * .007 + Vector((p.x * .02, 0, -.018))))
-    for i in range(9000):  # combed back, a little wave at the front
+    for i in range(9000 * (2 if REAL else 1)):  # combed back, a little wave at the front
         a, b = random.uniform(-math.pi, math.pi), random.uniform(-.1, 1.5); o_ = Vector((math.sin(a) * math.cos(b), -math.cos(a) * math.cos(b), math.sin(b))); h = bh.ray_cast(o_ * 3, -o_)
         if h[0] is None or h[1].dot(o_) < .3: continue
         p, n = h[0] + hr.location, h[1]; fr = max(0, -p.y) * max(0, p.z - Z - .3); d = (Vector((p.x * .25, 1, .15 - max(0, p.y) * 1.6)) - n * n.dot(Vector((p.x * .25, 1, .15 - max(0, p.y) * 1.6)))).normalized(); L = random.uniform(.17, .28); tp.append((p - n * .01, p + n * (.030 + .10 * fr) + d * L * .45, p + n * (.012 + .03 * fr) + d * L))
     hairs(br, BLACK, .0075); hairs(mu, BLACK, .0070); hairs(be, BLACK, .0030); hairs(tp, BLACK, .0085); return [o for o in sc.objects if o not in had]
 def head(A, lev):  # one replaceable head: A = angry, lev = 0..3 how open the mouth is
-    global HEAD_BV, on; random.seed(4); had = set(sc.objects); f = lev / 3; op = f * (1 if A else .6); hd = [ball((0, 0, Z + .10), (.60, .60, .62)), ball((0, -.06, Z - .28), (.60, .54, .42)), ball((0, -.13, Z - .55 - .08 * op), (.40, .38, .24)), ball((0, .02, Z - .62), (.52, .44, .22))]
-    for q in (-1, 1): hd += [ball((q * .33, -.38, Z - .20), (.21, .18, .19)), ball((q * .20, -.50, Z + .19), (.21, .09, .07), SKIN, (0, 0, q * -.25)), ball((q * .135, -.61, Z - .13), (.10, .11, .085)), ball((q * .62, .04, Z - .03), (.075, .13, .19), SKIN, (0, 0, q * .45)), ball((q * .60, .02, Z - .19), (.07, .08, .08))]
-    hd += [ball((0, -.70, Z - .10), (.185, .19, .155)), ball((0, -.56, Z + .06), (.09, .14, .22))]
-    head = blend(hd, .017, SKIN, 14)
-    for q in (-1, 1): cut(head, ball((q * .225, -.60, Z + .075), (.145, .16, .135)))
+    global HEAD_BV, on; random.seed(4); had = set(sc.objects); f = lev / 3; op = f * (1 if A else .6); hd = [ball((0, 0, Z + .10), (.575 if REAL else .60, .60, .62)), ball((0, -.06, Z - .28), (.545 if REAL else .60, .54, .42)), ball((0, -.13, Z - .55 - .08 * op), (.40, .38, .24)), ball((0, .02, Z - .62), (.52, .44, .22))]
+    for q in (-1, 1): hd += [ball((q * .33, -.38, Z - .20), (.18, .165, .18) if REAL else (.21, .18, .19)), ball((q * .20, -.50, Z + .19), (.21, .09, .07), SKIN, (0, 0, q * -.25)), ball((q * (.120 if REAL else .135), -.61, Z - .13), (.080, .105, .070) if REAL else (.10, .11, .085)), ball((q * .62, .04, Z - .03), (.075, .13, .19), SKIN, (0, 0, q * .45)), ball((q * .60, .02, Z - .19), (.07, .08, .08))]
+    hd += [ball((0, -.70, Z - .10), (.148, .18, .128) if REAL else (.185, .19, .155)), ball((0, -.56, Z + .06), (.09, .14, .22))]
+    if REAL:
+        for k, z in enumerate((.34, .41, .48)): hd.append(mesh(tube([(X, -math.sqrt(max(0, 1 - (X / .60) ** 2 - ((z - .10) / .62) ** 2)) * .60 + .004, Z + z + .012 * math.cos(X * 9 + k)) for X in (-.30, -.15, 0, .15, .30)], [.004, .020, .022, .020, .004], SKIN)))
+        for q in (-1, 1): hd.append(mesh(tube([(q * .15, -.66, Z - .17), (q * .27, -.60, Z - .28), (q * .33, -.53, Z - .42), (q * .32, -.46, Z - .55)], [.022, .036, .034, .010], SKIN)))
+    head = blend(hd, .0125 if REAL else .017, SKIN, 9 if REAL else 14)
+    for q in (-1, 1): cut(head, ball((q * .225, -.60, Z + .075), (.145 * K, .16, .135 * K)))
     mw, mh = (.21 + .06 * f, .045 + .15 * f) if A else (.235, .055)
     g = .045 + .062 * f; sm = [(X, y, Z - .455 - .055 * f + abs(X) ** 1.7 * 1.5) for X, y in ((-.25, -.50), (-.13, -.56), (0, -.58), (.13, -.56), (.25, -.50))]; ra = [.02, g * .85, g, g * .85, .02]
-    if A: cut(head, ball((0, -.56, Z - .43), (mw, .30, mh))); ball((0, -.42, Z - .43), (mw * 1.08, .24, mh * 1.1), MOUTH)
+    if A: cut(head, ball((0, -.56, Z - .43), (mw, .30, mh))); ball((0, -.33 if REAL else -.42, Z - .43), (mw * 1.1, .21, mh * 1.2) if REAL else (mw * 1.08, .24, mh * 1.1), MOUTH)
     else:
         for y in (0, -.05, -.10): cut(head, mesh(tube([(a, b + y, c) for a, b, c in sm], ra, SKIN)))
         tube([(a * 1.03, b + .055, c) for a, b, c in sm], [v + .012 for v in ra], MOUTH)
@@ -114,29 +137,29 @@ def head(A, lev):  # one replaceable head: A = angry, lev = 0..3 how open the mo
     if A and f > .3:
         for X in (-.09, -.03, .09): tooth(X, Z - .43 - mh * .74, (.05, .03, .06), TEETH)
     for q in (-1, 1):
-        e = Vector((q * .225, -.475, Z + .075)); r = .158
+        e = Vector((q * .225, -.475 - (.158 - ER) * .8, Z + .075)); r = ER
         for up in (1, -1):
-            l = ball(e, r * 1.09, SKIN, seg=40); h = (.050 if A else .015) if up == 1 else (.105 if A else .06); bpy.ops.mesh.primitive_cube_add(size=1, location=e + Vector((0, 0, -up * (.5 - h)))); k = C.object; k.rotation_euler = (0, (q * .42 if A else -q * .10) * (1 if up == 1 else -.15), 0); cut(l, k); ob(l, SKIN)
+            l = ball(e, r * 1.09, SKIN, seg=40); h = ((.050 if A else .015) if up == 1 else (.105 if A else .06)) * K; bpy.ops.mesh.primitive_cube_add(size=1, location=e + Vector((0, 0, -up * (.5 - h)))); k = C.object; k.rotation_euler = (0, (q * .42 if A else -q * .10) * (1 if up == 1 else -.15), 0); cut(l, k); ob(l, SKIN)
     C.view_layer.update(); bv = BVHTree.FromObject(head, C.evaluated_depsgraph_get())
     def on(p, d=Vector((0, 1, 0))): h = bv.ray_cast(p, d); return h[0], h[1]
     br, br2 = [], []
     for q in (-1, 1):
-        for i in range(620):
+        for i in range(620 * HM):
             u = random.random(); X = q * (.035 + .36 * u); zz = Z + (.245 + (.16 * u - .06 if A else .06 * math.sin(u * 3) + .035)) + random.gauss(0, .024) * (1.25 - u * .5); p, n = on(Vector((X, -2, zz)))
             if not p: continue
             d = Vector((q * (.35 + u * .6), -.15, .75 - u * .75 + random.gauss(0, .2))).normalized(); L = random.uniform(.07, .13); (br if random.random() > .25 else br2).append((p - n * .005, p + n * .035 + d * L * .5, p + n * .03 + d * L))
     hairs(br, HAIR, .0065); hairs(br2, GREY, .0065)
     mu = [[], []]; st = [[], []]
-    for i in range(800):  # moustache under the nose only, short like a brush
+    for i in range(800 * HM):  # moustache under the nose only, short like a brush
         X = random.uniform(-.20, .20); p, n = on(Vector((X, -2, Z - .285 - abs(X) * .16 + random.uniform(-.035, .035))))
         if p: d = Vector((X * 1.6, -.2, -1)).normalized(); L = random.uniform(.05, .085); mu[random.random() > .45].append((p, p + n * .03 + d * L * .4, p + n * .022 + d * L))
     hairs(mu[0], HAIR, .006); hairs(mu[1], GREY, .006)
-    for i in range(7000):  # three days without a razor
+    for i in range(7000 * (2 if REAL else 1)):  # three days without a razor
         a = random.uniform(-1.75, 1.75); p, n = on(Vector((math.sin(a) * 2, -math.cos(a) * 2, Z - random.uniform(.22, .84))), Vector((-math.sin(a), math.cos(a), 0)))
         if p and not (abs(p.x) < mw + .02 and abs(p.z - (Z - .43)) < mh + (.03 if A else .06)) and p.z < Z - .24 - .14 * max(0, 1 - abs(p.x) / .42): st[random.random() > .5].append((p, p + n * .005, p + n * .007 + Vector((0, 0, -.007))))
     hairs(st[0], HAIR, .0026); hairs(st[1], GREY, .0026)
     sd = [[], []]
-    for i in range(1500):
+    for i in range(1500 * HM):
         q = random.choice((-1, 1)); a = random.uniform(1.15, 2.9) * q; p, n = on(Vector((math.sin(a) * 2, -math.cos(a) * 2, Z + random.uniform(-.12, .30))), Vector((-math.sin(a), math.cos(a), 0)))
         if p and n.dot(Vector((math.sin(a), -math.cos(a), 0))) > .4: d = Vector((math.sin(a) * .5, .5, -.7)); sd[random.random() > .4].append((p, p + n * .03 + d * .03, p + n * .035 + d * .09))
     hairs(sd[0], HAIR, .006); hairs(sd[1], GREY, .006)
@@ -157,13 +180,13 @@ for v in FR:
     q = state(v); k = (q[5], q[8])
     if k not in heads: heads[k] = child(ghead(k[1]) if k[0] == "G" else head(*k)); print("HEAD", k, flush=True)
 EY = []
-for q in (-1, 1): e = Vector((q * .225, -.475, Z + .075)); w = ball(e, .158, WHITE); i_ = ball(e, .070, IRIS); p_ = ball(e, .040, BLK); lid = ball(e, (.176, .176, .176), SKIN); child([w, i_, p_, lid]); EY.append((e, i_, p_, lid, i_.location.copy()))
+for q in (-1, 1): e = Vector((q * .225, -.475 - (.158 - ER) * .8, Z + .075)); w = ball(e, ER, WHITE); i_ = ball(e, .070 * K, IRIS); p_ = ball(e, .040 * K, BLK); lid = ball(e, (.176 * K,) * 3, SKIN); child([w, i_, p_, lid]); EY.append((e, i_, p_, lid, i_.location.copy()))
 cp = lathe([(.615, .0), (.625, .03), (.62, .10), (.60, .21), (.54, .30), (.38, .37), (.18, .395), (.01, .40)], CAP); cp.parent = H
 for k in range(3): rr = lathe([(.629, .035 + k * .04), (.638, .045 + k * .04), (.629, .055 + k * .04)], GREY); rr.parent = cp
 # ---- body: a jacket and a tie on the dishdasha
 tube([(0, .02, 1.05), (0, 0, 1.5)], [.24, .23], SKIN)
 pro = [(.20, 1.36), (.27, 1.35), (.42, 1.29), (.53, 1.16), (.60, .98), (.68, .76), (.72, .52), (.70, .25), (.68, -.1), (.70, -.5)]
-bd = lathe(pro, CLOTH, .03, sy=.88); bd.location = (0, .04, 0); ONLY_F, ONLY_G = [bd, cp, *cp.children], []
+bd = lathe(pro, CLOTH, .03, sy=.88); bd.location = (0, .04, 0); ONLY_F, ONLY_G = [bd, cp, *cp.children], []; folds(bd, .11)
 if COURSE: b2 = lathe(pro, SHIRT, .0, sy=.88); b2.location = (0, .04, 0); ONLY_G.append(b2)
 vs, fs, jp, n_ = [], [], [(r * 1.055 + .012, z + .012) for r, z in pro[1:]], 72
 for a_, (r, z) in enumerate(jp):
@@ -176,12 +199,14 @@ ONLY_G.append(jk)
 for q in (0, n_) if not EX or COURSE else (): ONLY_G.append(tube([Vector(vs[a_ * (n_ + 1) + q]) + Vector((0, .02, 0)) for a_ in range(len(jp) - 3)], [.03, .05, .062, .062, .052, .035, .03][: len(jp) - 3], JACK))  # the collar
 C.view_layer.update(); bb = BVHTree.FromObject(bd, C.evaluated_depsgraph_get()); pt = lambda z, x_=0: (bb.ray_cast(Vector((x_, -3, z)), Vector((0, 1, 0)))[0] or Vector((x_, -.5, z)))
 co = lathe([(.262, 1.31), (.275, 1.36), (.268, 1.42), (.25, 1.43)], SHIRT); co.location = (0, .03, 0)
+if REAL:  # the strip with the buttons, a pocket and the pen
+    had = set(sc.objects); tube([pt(z) + Vector((0, .012, 0)) for z in (1.27, 1.1, .9, .7, .5)], [.030, .034, .034, .034, .034], CLOTH); PX = pt(.86, .30); o = box(PX + Vector((0, .012, 0)), (.26, .035, .27), CLOTH, .012); o.rotation_euler = (-.10, 0, .42); tube([PX + Vector((.03, -.045, .05)), PX + Vector((.03, -.030, .24))], [.012, .012], JACK); tube([PX + Vector((.045, -.058, .12)), PX + Vector((.045, -.045, .235))], [.005, .005], GOLD); ONLY_F += [o for o in sc.objects if o not in had]
 if EX:  # buttons of the dishdasha
     for z in (1.16, 1.02, .88): ball(pt(z) + Vector((0, -.012, 0)), (.022, .014, .022), WHITE, seg=16)
 else: ball(pt(1.24) + Vector((0, -.05, .02)), (.075, .05, .06), TIE); ti = tube([pt(z) + Vector((0, -.03, 0)) for z in (1.20, 1.0, .8, .6, .42)], [.045, .062, .078, .092, .02], TIE); ti.data.bevel_resolution = 4
 TMP = []
 def arm(q, el, ha, fist, rot, cl=CLOTH if EX else JACK, sh=None):
-    had = set(sc.objects); sh = Vector(sh) if sh else Vector((q * .44, .02, 1.10)); el, ha = Vector(el), Vector(ha); tube([sh, el, ha], [.185, .172, .150], cl); d = (ha - el).normalized(); tube([ha - d * .05, ha + d * .035], [.125, .122], SHIRT); tube([ha - d * .05, ha + d * .11], [.082, .078], SKIN); w = ha + d * .20; e = Euler(rot).to_quaternion()
+    had = set(sc.objects); sh = Vector(sh) if sh else Vector((q * .44, .02, 1.10)); el, ha = Vector(el), Vector(ha); folds(mesh(tube([sh, el, ha], [.185, .172, .150], cl)) if REAL else tube([sh, el, ha], [.185, .172, .150], cl), .055); d = (ha - el).normalized(); tube([ha - d * (.14 if REAL else .05), ha + d * .035], [.140 if REAL else .125, .128 if REAL else .122], SHIRT); tube([ha - d * .05, ha + d * .11], [.082, .078], SKIN); w = ha + d * .20; e = Euler(rot).to_quaternion()
     if fist: ps = [ball(w, (.125, .115, .125))] + [mesh(tube([w + e @ Vector((X, -.085, .075)), w + e @ Vector((X, -.155, .02)), w + e @ Vector((X, -.10, -.05))], [.036, .038, .034], SKIN)) for X in (-.085, -.03, .028, .082)] + [mesh(tube([w + e @ Vector((-q * .10, -.02, -.03)), w + e @ Vector((-q * .10, -.12, -.06)), w + e @ Vector((0, -.17, -.05))], [.042, .042, .036], SKIN))]
     else: ps = [ball(w, (.115, .075, .125), rot=rot)] + [mesh(tube([w + e @ Vector((X, 0, .06)), w + e @ Vector((X * 1.25, -.02, .17)), w + e @ Vector((X * 1.4, -.05, L))], [.036, .034, .028], SKIN)) for X, L in ((-.082, .23), (-.028, .27), (.028, .265), (.08, .22))] + [mesh(tube([w + e @ Vector((-q * .07, 0, -.03)), w + e @ Vector((-q * .16, -.03, .03)), w + e @ Vector((-q * .20, -.05, .10))], [.044, .038, .032], SKIN))]
     blend(ps, .011, SKIN, 5); return [o for o in sc.objects if o not in had]
@@ -282,8 +307,8 @@ for v in FR:
     for k, os_ in heads.items():
         for o in os_: o.hide_render = k != (mad, lev)
     j = [0.0, 0.0] if not shout else [R.uniform(-1, 1), R.uniform(-1, 1)]
-    look = {"ask": (-.45, .10), "dark": (.5 * math.sin(t * 5), .02), "rest": (-.4, -.04), "angry": (-.45, .05), "up": (-.1, .55) if T > .5 else (-.45, .05), "sell": (-.6, -.12), "show": (.0, -.62), "red": (-.5, .02), "back": (-.6, .5) if T < .9 else (-.4, .05), "calm": (-.25, .10), "ask": (-.10, .05) if COURSE else (-.45, .10), "smile": (0, .03), "why": (.30, .16), "flip": (0, .02), "what": (-.4, .06), "teach": (0, .06)}.get(n, (-.05, .03)); d = Vector((look[0], -1, look[1])).normalized(); ir = .055 if mad else .072; blink = (t % 2.3) > 2.2 or (n == "red" and 0 < math.sin(t * 38) * (T > .2) and False)
-    for e, i_, p_, lid, _ in EY: off_ = e; i_.location = e + d * (.158 - .012 + .070 - ir); i_.scale = (ir / .070,) * 3; i_.location = e + d * .146; p_.location = e + d * (.158 + ir * .48 - (.0)); p_.scale = (ir / .070,) * 3; lid.hide_render = not blink
+    look = {"ask": (-.45, .10), "dark": (.5 * math.sin(t * 5), .02), "rest": (-.4, -.04), "angry": (-.45, .05), "up": (-.1, .55) if T > .5 else (-.45, .05), "sell": (-.6, -.12), "show": (.0, -.62), "red": (-.5, .02), "back": (-.6, .5) if T < .9 else (-.4, .05), "calm": (-.25, .10), "ask": (-.10, .05) if COURSE else (-.45, .10), "smile": (0, .03), "why": (.30, .16), "flip": (0, .02), "what": (-.4, .06), "teach": (0, .06)}.get(n, (-.05, .03)); d = Vector((look[0], -1, look[1])).normalized(); ir = (.055 if mad else .072) * K; blink = (t % 2.3) > 2.2 or (n == "red" and 0 < math.sin(t * 38) * (T > .2) and False)
+    for e, i_, p_, lid, _ in EY: off_ = e; i_.scale = (ir / .070 / K,) * 3; i_.location = e + d * (ER - .012 * K); p_.location = e + d * (ER + ir * .48); p_.scale = (ir / .070 / K,) * 3; lid.hide_render = not blink
     H.rotation_euler = (m * -.07 + .02 * math.sin(t * 2) + j[0] * .035 + (-.16 if n == "again" else 0) + (.10 if n in ("no", "red") else 0), (.05 * math.sin(t * 1.7) + j[1] * .04 + (.06 if n == "rest" else 0)), -.10 + .10 * math.sin(t * 1.3) + (.18 * math.sin(t * 9) * ease(T * 4) * (1 - ease((T - 1.1) * 4)) if n == "rest" else 0) + (-.12 if n in ("ask", "dark", "angry", "red", "back", "up", "sell") else 0)); H.location = (j[0] * .02, .02, 1.40 + (.012 * math.sin(t * 60) if n == "red" else 0) + (.05 * ease(T * 8) if shout else 0) + m * .012); G = mad == "G"; H.rotation_euler = (m * -.05 + .03, .02 * math.sin(t * 1.3), .04 * math.sin(t * 1.1)) if G else H.rotation_euler
     for o in ONLY_F if COURSE else (): o.hide_render = G
     for o in ONLY_G if COURSE else (): o.hide_render = not G

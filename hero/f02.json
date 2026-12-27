@@ -1,4 +1,4 @@
-{"id": "f02", "fps": 24, "music": false, "plate": "صيرفة أبو فرحان", "rates": "150-300", "title": "أبو فرحان صرّاف الدولار 😂💵 #shorts",
+{"id": "f02", "fps": 24, "real": 1, "music": false, "plate": "صيرفة أبو فرحان", "rates": "150-300", "title": "أبو فرحان صرّاف الدولار 😂💵 #shorts",
  "idea": "The rate board behind him (price of 100 dollars, invented numbers) climbs with his anger. The customer finds out and turns out to be a seller, so he makes him angry on purpose.",
  "board": {"ask": 150, "calm": 150, "up": 155, "angry": 155, "no": 165, "red": 170, "boom": 200, "sell": 200, "again": 300},
  "voices": {"f": ["Fenrir", ""], "j": ["Puck", ""]},
