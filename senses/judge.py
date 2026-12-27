@@ -1,7 +1,8 @@
 """The judge: five Iraqis watch a film they have never seen. Would it run in Iraq or not, and what must change?
   python3 senses/judge.py film.mp4 [more.mp4 or YouTube ids]   -> JUDGE lines, senses-judge.json (verdict, where they swipe, the message, the fixes)
   python3 senses/judge.py --calibrate [pairs]                  -> tests the judge on real hits and flops of the same small Iraqi channels (senses/iraq.txt) -> senses/judge.json with its real hit rate
-It is a test, not a promise: the hit rate stands in senses/judge.json and in every verdict. Needs GEMINI_API_KEY (free); --calibrate also YOUTUBE_API_KEY."""
+  python3 senses/judge.py --duel [pairs]               -> second test: both films side by side, which one ran? -> "duel" in senses/judge.json
+27-12: the marks picked the real hit in only 39% of 14 pairs (a coin gives 50%). So the marks are NO forecast. Use what it understood, what is unclear and the fixes; the numbers at 48 h and senses/facts.md decide. Needs GEMINI_API_KEY (free); --calibrate also YOUTUBE_API_KEY."""
 import base64, datetime as D, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
@@ -114,13 +115,29 @@ def calibrate(want):
     (HERE / "judge.json").write_text(json.dumps(r, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"); print("CALIBRATED", json.dumps({k: r[k] for k in list(r)[:9]}, ensure_ascii=False))
 
 
+DUEL = """Film 1 and film 2 are from the same small Iraqi channel, published close together. One of them got many times more views than the other. You know Iraqi people. What usually wins with them: one small human trick or lie from home, school or work that everybody has done, and it is exposed or turns against him; clear in the first two seconds; told with the picture. What usually loses: a lesson, a sad sermon, a story from history, nostalgia without a surprise.
+Answer only with JSON: {"winner": 1 or 2, "sure": 50-100, "why": "at most 15 words"}"""
+
+
+def duel(want):
+    import random
+    j = json.loads((HERE / "judge.json").read_text(encoding="utf-8")) if (HERE / "judge.json").exists() else {}; used = {p[k]["id"] for p in j.get("list", []) for k in ("hit", "flop")}; R, names, out = random.Random(7), models(), []
+    ps = [p for p in pairs() if p[1][2] not in used and p[2][2] not in used]; print(len(ps), "new pairs that the lessons were not learned from")
+    for name, h, f in ps[:want]:
+        first = R.random() < 0.5; a = None
+        while names and not (a := ask(names[0], [{"text": "Film 1:"}, part((h if first else f)[2]), {"text": "Film 2:"}, part((f if first else h)[2]), {"text": DUEL}])): names.pop(0)
+        if not a: break
+        ok = (a.get("winner") == 1) == first; out.append({"channel": name, "model": names[0], "hit": h[2], "hit_views": h[0], "flop": f[2], "flop_views": f[0], "right": ok, **a}); print("DUEL", "RIGHT" if ok else "WRONG", name, h[0], h[4], "|", f[0], f[4], "|", a, flush=True)
+    j["duel"] = {"at": D.date.today().isoformat(), "pairs": len(out), "right": round(sum(o["right"] for o in out) / max(1, len(out)), 2), "list": out}; (HERE / "judge.json").write_text(json.dumps(j, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"); print("DUEL_DONE", j["duel"]["pairs"], j["duel"]["right"])
+
+
 def judge(films):
     names, out = models(), []; j = json.loads((HERE / "judge.json").read_text(encoding="utf-8")) if (HERE / "judge.json").exists() else {"use": ["stays", "simple", "funny", "tags", "first_2_seconds"], "hit_middle": 7, "flop_middle": 5, "right": None, "pairs": 0}
     for f in films:
         p, a = part(f), None
         while names and not (a := ask(names[0], [p, {"text": SEE}])): names.pop(0)
         if not a: print("NO_JUDGE", f); continue
-        s = total(marks(a), j["use"]); mid = (j["hit_middle"] + j["flop_middle"]) / 2; v = "RUNS" if s >= j["hit_middle"] else "MAYBE" if s >= mid else "REDO"
+        s = total(marks(a), j["use"]); mid = (j["hit_middle"] + j["flop_middle"]) / 2; v = "NO FORECAST" if (j.get("right") or 0) < 0.65 else "RUNS" if s >= j["hit_middle"] else "MAYBE" if s >= mid else "REDO"
         fix = ask(names[0], [p, {"text": FIX % json.dumps(a, ensure_ascii=False)}], 0.5); out.append({"film": Path(f).name, "score": round(s, 1), "verdict": v, "saw": a, "fix": fix, "model": names[0]})
         print("JUDGE", f, v, round(s, 1), f"(hits {j['hit_middle']}, flops {j['flop_middle']}; the judge was right in {j['right']} of {j['pairs']} real pairs)", names[0]); print("SAW", json.dumps(a, ensure_ascii=False)); print("FIX", json.dumps(fix, ensure_ascii=False), flush=True)
     Path("senses-judge.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -128,4 +145,5 @@ def judge(films):
 
 if __name__ == "__main__":
     if not KEY: sys.exit("The secret GEMINI_API_KEY is missing")
-    calibrate(int(sys.argv[2]) if len(sys.argv) > 2 else 10) if sys.argv[1:2] == ["--calibrate"] else judge(sys.argv[1:])
+    n = int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2].isdigit() else 12
+    calibrate(n) if sys.argv[1:2] == ["--calibrate"] else duel(n) if sys.argv[1:2] == ["--duel"] else judge(sys.argv[1:])

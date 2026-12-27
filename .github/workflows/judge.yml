@@ -14,8 +14,8 @@ jobs:
       - uses: actions/checkout@v5
       - run: |
           read -r A N < senses/judge.txt
-          if [ "$A" = calibrate ]; then
-            python3 senses/judge.py --calibrate ${N:-10}; gh release upload senses senses/judge.json --clobber || gh release create senses senses/judge.json --prerelease --title "Senses" --notes "Results of the judge. Not a film."; exit 0
+          if [ "$A" = calibrate ] || [ "$A" = duel ]; then
+            python3 senses/judge.py --$A ${N:-12}; gh release upload senses senses/judge.json --clobber || gh release create senses senses/judge.json --prerelease --title "Senses" --notes "Results of the judge. Not a film."; exit 0
           fi
           if [ "$A" = facts ]; then python3 senses/facts.py; gh release upload senses senses/facts.json senses/facts.md --clobber; exit 0; fi
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; F=()
