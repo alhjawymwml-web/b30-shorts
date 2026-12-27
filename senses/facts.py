@@ -10,7 +10,8 @@ TOPIC = {"mother/father/grandma": r"(?:^|\W)(?:ال)?(?:ام|أم|أمي|امي|
          "known cartoon or game": r"توم|جيري|سبونج|كلارنس|ماينكرافت|ببجي|pubg|gta|روبلوكس|باتمان|سبايدر", "animal": r"قطة|بزون|كلب|حمار|اسد|أسد|قرد|دجاج|ديچ|ديج|خروف|طلي", "scary": r"رعب|مخيف|جن|وحش|شبح", "lesson/fact/history": r"معلومة|معلومات|تاريخ|قبل|حقيقة|هل تعلم|لماذا|ليش|شلون چانوا|تراث", "sad/moving": r"💔|😭|🥹|مؤثر|حزين|أبكاني", "laughing sign": r"😂|🤣", "question in the title": r"؟"}
 
 
-def main():
+def films():
+    """Every short film of the Iraqi comedy channels with r = how far over (or under) its own channel it ran, as a power of 2."""
     ch = {l.split()[0]: l.split(None, 1)[1] for l in (HERE / "iraq.txt").read_text(encoding="utf-8").splitlines() if l.startswith("UC")}; hot = json.loads((HERE / "hot.json").read_text(encoding="utf-8")); cnt = collections.Counter(f["c"] for h in hot["hot"] for f in h["films"]) + collections.Counter(f["c"] for f in hot.get("top", []))
     for c, _ in cnt.most_common(45): ch.setdefault(c, "")
     rows = []
@@ -32,6 +33,11 @@ def main():
                 near = sorted(logs[max(0, i - 10):i] + logs[i + 1:i + 11]); x["r"] = round(logs[i] - near[len(near) // 2], 2)
             rows += v; print("channel", name, len(v), flush=True)
         except Exception as e: print("skip", c, name, type(e).__name__, str(e)[:60], flush=True)
+    return rows
+
+
+def main():
+    rows = films()
     R = random.Random(4); by = collections.defaultdict(list)
     for x in rows: by[x["c"]].append(x)
     def effect(f):  # middle advantage inside a channel, then over channels, with a 90% range by drawing channels again

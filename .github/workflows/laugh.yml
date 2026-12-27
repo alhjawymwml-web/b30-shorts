@@ -1,0 +1,31 @@
+# What makes Iraqis laugh and which words they really use (senses/laugh.py). Every Thursday before the weekly review, or a new line in senses/laugh.txt on the work branch. Posts nothing.
+name: laugh
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [senses/laugh.txt]
+  schedule:
+    - cron: "23 13 * * 4"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: laugh
+  cancel-in-progress: false
+jobs:
+  laugh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - run: PYTHONPATH=radar:senses python3 senses/laugh.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - run: |
+          mkdir /tmp/keep; cp senses/laugh.md senses/laugh.json senses/words.json /tmp/keep/
+          git config user.name b30-bot; git config user.email b30-bot@users.noreply.github.com
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main; git checkout -q -f -B keep origin/main; cp /tmp/keep/* senses/; git add senses/laugh.md senses/laugh.json senses/words.json; git diff --cached --quiet && exit 0
+            git commit -q -m "senses: what makes Iraqis laugh"; git push -q origin HEAD:main && exit 0; sleep 4
+          done; exit 1
