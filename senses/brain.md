@@ -42,6 +42,14 @@ News of the day: only football, food, weather, space, films, school, prices, hol
 - A two-week-old channel can reach 480K with a long film, so long films are not only for big channels. The luck is large: most films stay under 20K. So: one good long film a week, judged after five, not after one.
 - Titles that work: "Nobody … except one", "USA laughed at … then …", survival with rules. "Took back" alone does not carry a long film.
 - Outside picture: one huge crying or shocked ball with shiny eyes, 1 to 3 big words, one clear question. Ours: a huge crying USA, tiny Tuvalu with the plug, "OOPS.".
+- Watched with Gemini on 27-12: five long films with 353K to 1.5M views (V1SInkmSjOY, LqKNYG8cG44, Q6Fx-4JwcRY, wRR0MgI_-qY, mNJ7IAOb98Q). What all five have:
+  1. The question of the whole film stands within 30 to 60 seconds, as a sentence and as a picture.
+  2. Somebody tells the story between the talking balls (30 to 80% of the words). Ours: the hero of the film tells it, no strange voice.
+  3. Something is counted on the screen until the end (hours left, percent, kilos of snow, rule 1 to 5).
+  4. The viewer is asked inside the film, 3 to 8 times, always about the viewer ("What would YOU miss first?"), as text, without a pause.
+  5. A new picture every 3.5 to 6.5 seconds, 1 to 4 real gags a minute, 5 or 6 true facts that belong to the story.
+  6. The proud one becomes small, somebody quiet helps, all come together near the end, then one last gag.
+  Weak places in them: the same joke with country after country in the middle (so: at most four in a row, then a turn), one place for too long.
 - 7 to 14 minutes, mostly 8 to 10. Viewers correct wrong facts: every fact is checked and listed under the film.
 
 ## Decisions with a date to look again
