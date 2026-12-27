@@ -22,14 +22,18 @@ if kind == "flash":
     os.makedirs("public/flash", exist_ok=True); run(sys.executable, "flash/prepare.py", ID, env={**os.environ, "SOUND_ONLY": "1"}); new, old = f"public/flash/{ID}.wav", f"/tmp/flash/{ID}-old.wav"
 else:
     p = next(p for p in glob.glob("story/ep*.json") if json.load(open(p, encoding="utf-8"))["id"] == ID); e = json.load(open(p, encoding="utf-8"))
-    voice(ID, " ".join(l["say"] for l in e["lines"])); run(sys.executable, "story/build.py", p, D); new, old = D + "/audio.wav", D + "/audio-old.wav"
+    voice(ID, " ".join(l["say"] for l in e["lines"])); was = json.load(open(D + "/t.json")); run(sys.executable, "story/build.py", p, D); new, old = D + "/audio.wav", D + "/audio-old.wav"
+if kind == "story":  # full of random noise, so here the times of the words are compared, not the waves
+    now = json.load(open(D + "/t.json")); off = [abs(x["t"] - y["t"]) for x, y in zip(was["words"], now["words"])]
+    print(f"WORDS {TAG} {len(was['words'])} and {len(now['words'])}, largest difference {max(off):.3f} s")
+    if len(was["words"]) != len(now["words"]) or max(off) > 0.08 or abs(was["total"] - now["total"]) > 0.08: sys.exit("REMIX_STOP the words stand at other times " + TAG)
 a, b = pcm(film), pcm(old); worst = 1; hop = 2 * SR; lag = int(0.05 * SR); lags = []
 for i in range(SR if hook else 0, min(len(a), len(b)) - hop - lag, hop):
     x = a[i:i + hop]; best = (-1, 0)
     y = b[max(0, i - lag):i + hop + lag]; n = 1 << int(np.ceil(np.log2(len(x) + len(y)))); c = np.fft.irfft(np.fft.rfft(y, n) * np.conj(np.fft.rfft(x, n)), n)[: len(y) - len(x) + 1]
     k = int(np.argmax(c)); z = y[k:k + hop]; q = float(np.sum(x * z) / np.sqrt(np.sum(x * x) * np.sum(z * z) + 1e-12)); worst = min(worst, q); lags.append((k - min(i, lag)) / SR * 1000)
 print(f"MATCH {TAG} worst {worst:.3f} shift {min(lags):.0f} to {max(lags):.0f} ms, film {len(a) / SR:.2f} s, sound {len(b) / SR:.2f} s")
-if worst < 0.93 or max(map(abs, lags)) > 30 or abs(len(a) - len(b)) > 0.12 * SR: sys.exit("REMIX_STOP the old sound does not match " + TAG)
+if (worst < 0.93 and kind == "flash") or max(map(abs, lags)) > 30 or abs(len(a) - len(b)) > 0.12 * SR: sys.exit("REMIX_STOP the old sound does not match " + TAG)
 if hook:  # the low hit of scripts/modes/hook.sh, at a third of its strength
     run("ffmpeg", "-v", "error", "-y", "-i", new, "-f", "lavfi", "-i", "aevalsrc='0.17*sin(2*PI*(58*t+4*(1-exp(-t*18))))*exp(-t*9)+0.03*(random(0)-0.5)*exp(-t*14)':s=44100:d=0.6", "-filter_complex", "[0:a][1:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.8:level=0:latency=1", "-ac", "2", D + "/h.wav"); new = D + "/h.wav"
 out = f"{D}/{TAG}m.mp4"; run("ffmpeg", "-v", "error", "-y", "-i", film, "-i", new, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out)
