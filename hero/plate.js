@@ -3,7 +3,10 @@
 const { createCanvas, GlobalFonts } = require("@napi-rs/canvas"), fs = require("fs"), path = require("path"); GlobalFonts.registerFromPath(process.argv[2], "S");
 const save = (cv, f) => fs.writeFileSync(f, cv.toBuffer("image/png")), next = (f) => path.join(path.dirname(process.argv[3]), f);
 { const cv = createCanvas(1000, 240), x = cv.getContext("2d"); x.fillStyle = "#14101c"; x.fillRect(0, 0, 1000, 240); let z = 128; x.font = `${z}px S`; while (x.measureText(process.argv[4]).width > 920) x.font = `${(z -= 4)}px S`; x.direction = "rtl"; x.textAlign = "center"; x.textBaseline = "middle"; x.fillStyle = "#ffd36a"; x.fillText(process.argv[4], 500, 122); save(cv, process.argv[3]); }
-if (process.argv[5]) {
+if (process.argv[5] === "gold") { // the shop of f03: board-1.png and a note with no real design
+  const cv = createCanvas(930, 360), x = cv.getContext("2d"); x.fillStyle = "#070a10"; x.fillRect(0, 0, 930, 360); x.textAlign = "center"; x.textBaseline = "middle"; x.direction = "rtl"; x.font = "104px S"; x.fillStyle = "#ffc93a"; x.fillText("طماطة عيار 21", 465, 112); x.fillStyle = "#ff3b22"; x.font = "88px S"; x.fillText("الحبة بـ 750", 465, 256); save(cv, next("board-1.png"));
+  const c2 = createCanvas(560, 256), y = c2.getContext("2d"); y.fillStyle = "#b98a4e"; y.fillRect(0, 0, 560, 256); y.strokeStyle = "#f4e6c8"; y.lineWidth = 12; y.strokeRect(18, 18, 524, 220); y.fillStyle = "#d9b27a"; y.beginPath(); y.arc(280, 128, 92, 0, 7); y.fill(); y.textAlign = "center"; y.textBaseline = "middle"; y.fillStyle = "#4a2c10"; y.font = "84px S"; y.fillText("250", 280, 124); save(c2, next("bill.png"));
+} else if (process.argv[5]) {
   const [a, b] = process.argv[5].split("-").map(Number);
   for (let n = a; n <= b; n++) { const cv = createCanvas(930, 360), x = cv.getContext("2d"), k = (n - a) / (b - a), c = n === a ? "#12e04a" : n < 165 ? "#ffae00" : "#ff1e08"; x.fillStyle = "#070a10"; x.fillRect(0, 0, 930, 360); x.textAlign = "center"; x.textBaseline = "middle"; x.direction = "rtl"; x.font = "72px S"; x.fillStyle = "#e8eefc"; x.fillText("سعر الـ 100 دولار", 465, 66); x.direction = "ltr"; x.font = "172px S"; x.fillStyle = c; x.fillText(`${n},000`, n === a ? 465 : 400, 232);
     if (n > a) { x.beginPath(); x.moveTo(842, 160); x.lineTo(900, 246); x.lineTo(784, 246); x.fill(); x.fillRect(824, 242, 36, 48); } save(cv, next(`board-${n}.png`)); }
