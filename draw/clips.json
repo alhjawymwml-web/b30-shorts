@@ -1,17 +1,7 @@
 [
  {
-  "id": "f03-06",
-  "image": "draw/pic/f03-06.png",
-  "audio": "farhan-f03-12/audio.wav",
-  "from": 16.448,
-  "to": 17.231,
-  "res": "768p",
-  "seed": 7,
-  "prompt": "2D animated cartoon, clean ink outlines, warm light. The young man is amazed and points, lips in precise sync with the voice. Camera almost still. The drawing style, the face and the clothes stay the same. No text."
- },
- {
   "id": "f03-07",
-  "image": "draw-5/f03-07-7.png",
+  "image": "draw/pic/f03-07.png",
   "audio": "farhan-f03-12/audio.wav",
   "from": 17.231,
   "to": 19.331,
@@ -19,16 +9,6 @@
   "res": "768p",
   "seed": 7,
   "prompt": "2D animated cartoon, clean ink outlines, warm light. He does not speak, mouth shut. His red head swells a little, one eyebrow twitches, the green leaves tremble. Camera slowly closer. The drawing style, the face and the clothes stay the same. No text."
- },
- {
-  "id": "f03-08",
-  "image": "draw/pic/f03-08.png",
-  "audio": "farhan-f03-12/audio.wav",
-  "from": 19.331,
-  "to": 21.935,
-  "res": "768p",
-  "seed": 7,
-  "prompt": "2D animated cartoon, clean ink outlines, warm light. He shouts with a wide open mouth, lips in precise sync with the voice, shaking both hands beside his head, steam shoots from his ears, tomatoes jump. Strong small shake of the picture. The drawing style, the face and the clothes stay the same. No text."
  },
  {
   "id": "f03-09",
