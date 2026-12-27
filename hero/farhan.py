@@ -191,7 +191,7 @@ if TOM:  # the jeweller of tomatoes: one on a gold foot with red velvet, a ring 
     box((0, 1.70, 3.88), (1.98, .10, .84), MET, .03); BOARD, BIM = pic("board-1.png", (0, 1.64, 3.88), (1.86, .72), em=.9)
     CAL = leaves((0, 0, .415), .60, drop=.62, th=.035, seed=4)
     for o in CAL: o.parent = cp
-    capb = CAP.node_tree.nodes["Principled BSDF"]
+    SKIN2 = SKIN.copy(); capb = CAP.node_tree.nodes["Principled BSDF"]
     def star(p, k):  # a glint, faces the camera
         if k <= 0: return
         vs, L = [], .30 * k
@@ -254,6 +254,8 @@ for v in FR:
             o.location.z = o["z0"] + hop
         if s["who"] == "j":
             pay = n == "sell"; bx = Vector((-.70 if pay else -.92, -1.52, 1.10 + .035 * math.sin(t * 7) * (1 + jj))); arm(-1, tuple(bx + Vector((-.55, -.30, -.42))), tuple(bx + Vector((-.14, -.03, -.06))), pay, (0, .5, .8) if pay else (.3, .2, .6), BLU, tuple(bx + Vector((-1.0, -.5, -.9))))
+            for o in sc.objects:  # his own colour, not the red one
+                if o not in had and o.type in ("MESH", "CURVE") and o.data.materials and o.data.materials[0] == SKIN: o.data.materials[0] = SKIN2
             if pay: pic("bill.png", tuple(bx + Vector((.20, -.04, .24))), (.36, .165), (math.pi / 2 - .15, -.5 + .06 * math.sin(t * 8), .1))
         if n in ("boom", "again"):
             for i in range(14):
