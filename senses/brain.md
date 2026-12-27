@@ -10,14 +10,15 @@
 ## Points of an idea (0 to 3 each, 10 or more is made)
 Evidence (did this form get views somewhere?) · Date (is the world talking about it on that day?) · First 3 seconds (is it clear and strange without words?) · People can add their own country or story in a comment · Can be made in one day for free.
 
-News of the day: only football, food, weather, space, films, school, prices, holidays. Never politics, faith, war, crime, death or illness, no real persons' faces or voices, no match footage or club logos. Every fact needs a source.
+News of the day: only football, food, weather, space, films, school, prices, holidays. Politics only as satire on أبو فرحان (see the trend rule). Never faith, war, crime, death or illness, no real persons' faces or voices, no match footage or club logos. Every fact needs a source.
 
 ## The trend rule (the owner, 27-12: "think and change with what is trending")
-- A trend = the same everyday thing with 5 or more Iraqi channels and one film over 200K in 4 days (`senses/hot.md`), and not politics, faith, war, crime or death.
+- A trend = the same everyday thing with 5 or more Iraqi channels and one film over 200K in 4 days (`senses/hot.md`), and not faith, war, crime or death. Politics: see the next point.
 - Then it goes **before** the planned film and is out within a day, the planned one moves back. أبو فرحان is the channel for it: he can have any shop and any job. If the thing is falling already (price down, match over), leave it.
 - Never the joke that all others tell. First count what they do, then look for the twist that only our figure can do.
 - Ask the viewers for something short that everybody has: a number and a place.
 - First case: tomatoes. 15 s of memes 779K in 3 days, 481K, 243K in 1 day; news reports only 5K to 90K, jokes "like gold" by small channels under 100. A kilo is 2,500 to 3,000 dinars (news, 15 to 25-12); on 26 and 27-12 titles speak of imports without duty and 1,750 in Basra: the wave has days, not weeks. Ours: he sells one tomato like a jewel, and when he gets angry his head is the biggest tomato of the shop. Expected on 28-12: over 5K in 48 h on YouTube (a new channel with 0 subscribers).
+- **Politics too** (the owner, 27-12: "go into politics as well"): satire of the situation on أبو فرحان only. Allowed: committees, promises, papers and stamps, electricity, salaries, prices, streets, a minister or candidate we invented. Not: names, faces or voices of real politicians, parties, armed groups, sect, faith, other countries' wars, calls to do something, a number or news as if it were true. The joke must be right for every Iraqi, whoever they vote for. In the text: "شخصية كارتونية خيالية". The other two channels stay out of politics.
 - **Nobody has to say it** (the owner, 27-12: "use such trends without me telling you"). Two looks a day: 12:23 and 20:52. A trend found in the evening is written and voiced the same night and posted the next day at 14:17. Tell the owner afterwards, in one line with the link.
 - Look first in what is finished: a film that fits the talk of the day goes forward (the dollar shop from 3-1 to 30-12, because the price of the dollar is a daily film in Iraq now).
 
@@ -35,6 +36,7 @@ News of the day: only football, food, weather, space, films, school, prices, hol
 | 11 | Nepal: everybody stands on its head (the highest mountain) and it stands up | Who Wins?, January | a viewer of Mexico wrote only "nepal"; people name their own country |
 | 11 | Turkey and the tulips: not as another "take back". The true story is funnier: the Dutch paid the price of a house for one bulb (check it), Turkey sells and laughs | Who Wins? 2-1 | promised at the end of Peru; check the history first |
 | 10 | Floor 10 "باچر" | الطابق الجاي, about 3-1 | floor 9 watched 52% on Instagram, floor 8 36% |
+| 13 | أبو فرحان رئيس اللجنة: a hole in the street. He makes a committee, then a committee that looks after the committee, all of them come to look and stand in the hole; at the end the hole gets a committee too | أبو فرحان 5-1 | politics leads the hot list of 27-12 (clips of 469K and 468K in 4 days); everybody knows "we make a committee"; no persons needed |
 
 ## Earning: the official rules (support.google.com 12843009, 72851, 7101720, 13429240, 7636690, 9277801, read 27-12-2026)
 - Ads: 1,000 subscribers and, for everybody who gets in from 2027-02-01, **8,000 public watch hours of long videos in 365 days or 20 million qualified Shorts views in 90 days** (until then 4,000 or 10 million: out of reach for us in January). Iraq is on this list.
