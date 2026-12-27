@@ -22,7 +22,7 @@ jobs:
           .venv/bin/python hero/build.py hero/$EP.json s
           cd s; npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1
           ../.venv/bin/pip install -q fonttools==4.69.1; curl -sSfL --retry 5 "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o var.ttf; ../.venv/bin/python -m fontTools.varLib.instancer var.ttf wght=800 -o bold.ttf > /dev/null 2>&1
-          node ../hero/plate.js bold.ttf name.png "$(python3 -c "import json;print(json.load(open('../hero/$EP.json'))['plate'])")" $(python3 -c "import json;e=json.load(open('../hero/$EP.json'));print(e.get('rates','gold' if e.get('gold') else ''))")
+          node ../hero/plate.js bold.ttf name.png "$(python3 -c "import json;print(json.load(open('../hero/$EP.json'))['plate'])")" $(python3 -c "import json;e=json.load(open('../hero/$EP.json'));print(e.get('rates','gold' if e.get('gold') else 'course' if e.get('course') else ''))")
         env:
           EP: ${{ steps.e.outputs.ep }}
           GH_TOKEN: ${{ github.token }}
@@ -64,6 +64,7 @@ jobs:
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; ls f | wc -l; cd s
           npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1
           q() { python3 -c "import json;print(json.load(open('../hero/$EP.json')).get('end',['شنو نعصّبه بيه باچر؟','اكتبها بالتعليقات'])[$1])"; }
+          export NOTE="$(python3 -c "import json;print(json.load(open('../hero/$EP.json')).get('note',''))")"
           node ../hero/cap.js t.json ../f audio.wav film.mp4 bold.ttf "$(q 0)" "$(q 1)"
           gh release create "farhan-$EP-${{ github.run_number }}" film.mp4 t.json audio.wav --prerelease --title "Farhan $EP" --notes "Test. Not posted." -R ${{ github.repository }}
         env:
