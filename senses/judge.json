@@ -1,0 +1,720 @@
+{
+ "at": "2026-12-27",
+ "pairs": 14,
+ "right": 0.39,
+ "use": [
+  "drawing",
+  "surprise",
+  "laughs",
+  "funny",
+  "comments"
+ ],
+ "hit_middle": 8.1,
+ "flop_middle": 7.0,
+ "right_by_mark": {
+  "stays": 0.43,
+  "stay_count": 0.43,
+  "tags": 0.54,
+  "laughs": 0.61,
+  "comments": 0.57,
+  "first_2_seconds": 0.54,
+  "everyday": 0.54,
+  "simple": 0.43,
+  "surprise": 0.64,
+  "funny": 0.61,
+  "ending": 0.46,
+  "voice_fits": 0.5,
+  "drawing": 0.68,
+  "few_things": 0.54
+ },
+ "gap_by_mark": {
+  "stays": -0.56,
+  "stay_count": -0.57,
+  "tags": 0.0,
+  "laughs": 0.73,
+  "comments": 0.29,
+  "first_2_seconds": 0.0,
+  "everyday": 0.79,
+  "simple": -0.36,
+  "surprise": 0.29,
+  "funny": 0.93,
+  "ending": 0.14,
+  "voice_fits": 0.0,
+  "drawing": 0.21,
+  "few_things": 0.0
+ },
+ "list": [
+  {
+   "channel": "ستوديو ٦٨",
+   "model": "gemini-3.6-flash",
+   "hit": {
+    "id": "ttIS2ulSgO0",
+    "views": 684240,
+    "t": "هلا بالماخذ عشرة #عسطح #كارتون #عراقي",
+    "m": {
+     "stays": 4.0,
+     "stay_count": 4.0,
+     "tags": 4.0,
+     "laughs": 3.6,
+     "comments": 4.0,
+     "first_2_seconds": 5.0,
+     "everyday": 4.0,
+     "simple": 9.0,
+     "surprise": 3.0,
+     "funny": 5.0,
+     "ending": 4.0,
+     "voice_fits": 8.0,
+     "drawing": 6.0,
+     "few_things": 9.0
+    },
+    "message": "شخصيات كارتونية ترقص على أغنية عراقية شعبية"
+   },
+   "flop": {
+    "id": "ZvCEo7fjaxI",
+    "views": 450,
+    "t": "مطاردة ابو طبر بالشارع #عسطح #كارتون #كارتون_عراقي",
+    "m": {
+     "stays": 6.8,
+     "stay_count": 6.0,
+     "tags": 4.0,
+     "laughs": 2.4,
+     "comments": 8.0,
+     "first_2_seconds": 7.0,
+     "everyday": 6.0,
+     "simple": 8.0,
+     "surprise": 6.0,
+     "funny": 4.0,
+     "ending": 5.0,
+     "voice_fits": 8.0,
+     "drawing": 8.0,
+     "few_things": 7.0
+    },
+    "message": "قصة أبو طبر وتفاصيل إلقاء القبض عليه سنة 1974"
+   }
+  },
+  {
+   "channel": "خوش حچي",
+   "model": "gemini-3.6-flash",
+   "hit": {
+    "id": "3tpQ7MlQ7NI",
+    "views": 21287,
+    "t": "الأريل فوگ السطح 😂 «وگّف لا تتحرّك!»",
+    "m": {
+     "stays": 8.2,
+     "stay_count": 10.0,
+     "tags": 6.0,
+     "laughs": 7.8,
+     "comments": 10.0,
+     "first_2_seconds": 8.0,
+     "everyday": 9.0,
+     "simple": 9.0,
+     "surprise": 8.0,
+     "funny": 8.0,
+     "ending": 8.0,
+     "voice_fits": 9.0,
+     "drawing": 8.0,
+     "few_things": 7.0
+    },
+    "message": "سالفة تحريك الأريل مالت التلفزيون القديم ولمن يخلص المسلسل يطلع النت فاصل"
+   },
+   "flop": {
+    "id": "X9TX6Oqo1ls",
+    "views": 18,
+    "t": "«بزماننا نمشي عشر كيلو» 😂 وبيبي فضحته!",
+    "m": {
+     "stays": 8.8,
+     "stay_count": 10.0,
+     "tags": 6.0,
+     "laughs": 8.4,
+     "comments": 10.0,
+     "first_2_seconds": 8.0,
+     "everyday": 9.0,
+     "simple": 9.0,
+     "surprise": 8.0,
+     "funny": 9.0,
+     "ending": 8.0,
+     "voice_fits": 9.0,
+     "drawing": 7.0,
+     "few_things": 7.0
+    },
+    "message": "الأب يبالغ بمعاناة طفولته حتى ما يشتري تلفون لابنه والبيبية تفضحه"
+   }
+  },
+  {
+   "channel": "شقاوة أولادي",
+   "model": "gemini-3.6-flash",
+   "hit": {
+    "id": "BTT1vuoYH3c",
+    "views": 355490,
+    "t": "الأسد الشرطي ضد القرد المشاغب 😂🦁🐒 | The Lion Cop v",
+    "m": {
+     "stays": 1.8,
+     "stay_count": 2.0,
+     "tags": 2.0,
+     "laughs": 1.0,
+     "comments": 2.0,
+     "first_2_seconds": 4.0,
+     "everyday": 1.0,
+     "simple": 9.0,
+     "surprise": 2.0,
+     "funny": 2.0,
+     "ending": 3.0,
+     "voice_fits": 6.0,
+     "drawing": 7.0,
+     "few_things": 9.0
+    },
+    "message": "أسد شرطي يدور على قرد مشاغب والقرد يضحك عليه ويروح."
+   },
+   "flop": {
+    "id": "4bzHxsLLnu8",
+    "views": 526,
+    "t": "وحش داخل الحقيبة؟! 😱🎒 | IS THERE A MONSTER INSIDE ",
+    "m": {
+     "stays": 1.8,
+     "stay_count": 2.0,
+     "tags": 2.0,
+     "laughs": 1.0,
+     "comments": 2.0,
+     "first_2_seconds": 4.0,
+     "everyday": 2.0,
+     "simple": 9.0,
+     "surprise": 4.0,
+     "funny": 3.0,
+     "ending": 3.0,
+     "voice_fits": 6.0,
+     "drawing": 6.0,
+     "few_things": 9.0
+    },
+    "message": "جهال خايفين من حقيبة مدرسية تتلألأ وتتحرك حسبالهم بيها وحش."
+   }
+  },
+  {
+   "channel": "مرتضى الجياشي",
+   "model": "gemini-3-flash-preview",
+   "hit": {
+    "id": "5-4NLGtHgrs",
+    "views": 5464905,
+    "t": "توم وجيري و ابو صابر #shorts #توم_وجيري #تحشيش #اب",
+    "m": {
+     "stays": 8.8,
+     "stay_count": 8.0,
+     "tags": 6.0,
+     "laughs": 8.0,
+     "comments": 10.0,
+     "first_2_seconds": 9.0,
+     "everyday": 4.0,
+     "simple": 8.0,
+     "surprise": 8.0,
+     "funny": 9.0,
+     "ending": 9.0,
+     "voice_fits": 9.0,
+     "drawing": 8.0,
+     "few_things": 5.0
+    },
+    "message": "الحمار عباله جنطة المدرسة مظلة وطفر من الطيارة وورط نفسه."
+   },
+   "flop": {
+    "id": "25E_IwQyjiI",
+    "views": 13055,
+    "t": "ابو صابر و توم وجيري #shorts #reels #توم_وجيري #أب",
+    "m": {
+     "stays": 8.5,
+     "stay_count": 8.0,
+     "tags": 8.0,
+     "laughs": 7.6,
+     "comments": 8.0,
+     "first_2_seconds": 8.0,
+     "everyday": 9.0,
+     "simple": 9.0,
+     "surprise": 7.0,
+     "funny": 8.0,
+     "ending": 6.0,
+     "voice_fits": 9.0,
+     "drawing": 8.0,
+     "few_things": 7.0
+    },
+    "message": "حمار يغش بالامتحان ومن يصيده المعلم يسوي نفسه ركبته توجعه"
+   }
+  },
+  {
+   "channel": "هاني",
+   "model": "gemini-3-flash-preview",
+   "hit": {
+    "id": "PeyyfyLV-RA",
+    "views": 14106,
+    "t": "قصة معاملة تبدأ من الصبح وتنتهي بـ \"تعالوا باجر\" ب",
+    "m": {
+     "stays": 9.2,
+     "stay_count": 8.0,
+     "tags": 8.0,
+     "laughs": 8.6,
+     "comments": 10.0,
+     "first_2_seconds": 8.0,
+     "everyday": 10.0,
+     "simple": 9.0,
+     "surprise": 8.0,
+     "funny": 9.0,
+     "ending": 10.0,
+     "voice_fits": 10.0,
+     "drawing": 8.0,
+     "few_things": 9.0
+    },
+    "message": "قصة المعاملات والروتين القاتل بالدوائر الحكومية العراقية."
+   },
+   "flop": {
+    "id": "AYPdbgbMbhY",
+    "views": 45,
+    "t": "أغرب موضة بالمطاعم الراقية: استكان شاي بخاشوقة خشب",
+    "m": {
+     "stays": 8.5,
+     "stay_count": 10.0,
+     "tags": 8.0,
+     "laughs": 7.8,
+     "comments": 10.0,
+     "first_2_seconds": 7.0,
+     "everyday": 9.0,
+     "simple": 8.0,
+     "surprise": 6.0,
+     "funny": 7.0,
+     "ending": 8.0,
+     "voice_fits": 10.0,
+     "drawing": 8.0,
+     "few_things": 5.0
+    },
+    "message": "واحد يشتكي من خاشوكة الخشب بالمطاعم الراقية ويحن لرنة خاشوكة الحديد ببيت بيبيته."
+   }
+  },
+  {
+   "channel": "منصة مدرّسي",
+   "model": "gemini-3-flash-preview",
+   "hit": {
+    "id": "ee1odNW2EWc",
+    "views": 287582,
+    "t": "لا ترمش… راح نطبّ بهاي النقطة 👁️ #shorts",
+    "m": {
+     "stays": 6.5,
+     "stay_count": 6.0,
+     "tags": 4.0,
+     "laughs": 0.2,
+     "comments": 6.0,
+     "first_2_seconds": 8.0,
+     "everyday": 7.0,
+     "simple": 6.0,
+     "surprise": 9.0,
+     "funny": 1.0,
+     "ending": 9.0,
+     "voice_fits": 10.0,
+     "drawing": 9.0,
+     "few_things": 5.0
+    },
+    "message": "إعلان لتطبيق مدرسي يوضح فكرة الفراغ بالذرة بطريقة بصرية تخليك تفهم المادة بدل ما تحفظها."
+   },
+   "flop": {
+    "id": "OZLde07HvRA",
+    "views": 1396,
+    "t": "راح تحفظ ١٥ رقم بدون ما تحفظ ولا رقم 🧠 #shorts",
+    "m": {
+     "stays": 6.5,
+     "stay_count": 6.0,
+     "tags": 4.0,
+     "laughs": 1.2,
+     "comments": 6.0,
+     "first_2_seconds": 7.0,
+     "everyday": 4.0,
+     "simple": 9.0,
+     "surprise": 8.0,
+     "funny": 2.0,
+     "ending": 9.0,
+     "voice_fits": 9.0,
+     "drawing": 8.0,
+     "few_things": 5.0
+    },
+    "message": "طريقة ذكية تحفظ بيها أرقام طويلة بس تفتهم الرياضيات مالتها."
+   }
+  },
+  {
+   "channel": "Asim Essam",
+   "model": "gemini-3-flash-preview",
+   "hit": {
+    "id": "IPzhIl5DGEQ",
+    "views": 1442491,
+    "t": "​لما تسوي نفسك شاطر وتعطي الأستاذ قلم جديد حتى يلغ",
+    "m": {
+     "stays": 8.0,
+     "stay_count": 6.0,
+     "tags": 6.0,
+     "laughs": 6.4,
+     "comments": 8.0,
+     "first_2_seconds": 8.0,
+     "everyday": 10.0,
+     "simple": 9.0,
+     "surprise": 8.0,
+     "funny": 9.0,
+     "ending": 9.0,
+     "voice_fits": 10.0,
+     "drawing": 9.0,
+     "few_things": 5.0
+    },
+    "message": "طالب انطى قلم زين للاستاذ حتى يخلص من الواجب، شو الاستاذ كيف وكتبلهم ٢٠ مسألة."
+   },
+   "flop": {
+    "id": "s59FuK2rzUc",
+    "views": 19816,
+    "t": "أخطر لقمة في التاريخ.. يوم قرر يمزح على الأكل! 😂🍽️",
+    "m": {
+     "stays": 9.2,
+     "stay_count": 10.0,
+     "tags": 8.0,
+     "laughs": 7.8,
+     "comments": 10.0,
+     "first_2_seconds": 8.0,
+     "everyday": 10.0,
+     "simple": 9.0,
+     "surprise": 7.0,
+     "funny": 8.0,
+     "ending": 9.0,
+     "voice_fits": 10.0,
+     "drawing": 9.0,
+     "few_things": 7.0
+    },
+    "message": "الرجال جفصها كدام مرته والطفلة فضحته فضيحة."
+   }
+  },
+  {
+   "channel": "علي العراقي",
+   "model": "gemini-3-flash-preview",
+   "hit": {
+    "id": "Ej8-pRaWyAs",
+    "views": 447874,
+    "t": "ابو المولد يتحرش ويطفي الجوزه #اكسبلور #هتضحك #fun",
+    "m": {
+     "stays": 6.5,
+     "stay_count": 6.0,
+     "tags": 4.0,
+     "laughs": 6.2,
+     "comments": 10.0,
+     "first_2_seconds": 7.0,
+     "everyday": 10.0,
+     "simple": 8.0,
+     "surprise": 7.0,
+     "funny": 7.0,
+     "ending": 8.0,
+     "voice_fits": 9.0,
+     "drawing": 7.0,
+     "few_things": 5.0
+    },
+    "message": "واحد يطفي الجوزة حتى يشوف حبيبته وبالأخير طلعله أخوها لابس عباية وبسطه بسطة زينة."
+   },
+   "flop": {
+    "id": "AgwjYjsF-eE",
+    "views": 10389,
+    "t": "اضحك ههههه #comedy #هتضحك #كوميديات #تحشيش #اكسبلو",
+    "m": {
+     "stays": 7.5,
+     "stay_count": 6.0,
+     "tags": 4.0,
+     "laughs": 6.8,
+     "comments": 8.0,
+     "first_2_seconds": 7.0,
+     "everyday": 9.0,
+     "simple": 8.0,
+     "surprise": 7.0,
+     "funny": 7.0,
+     "ending": 8.0,
+     "voice_fits": 9.0,
+     "drawing": 6.0,
+     "few_things": 9.0
+    },
+    "message": "واحد يسأل عن معاني الحكة وطلع بالاخير لازم يسبح لأن وصخ"
+   }
+  },
+  {
+   "channel": "Rishatalarab",
+   "model": "gemini-3-flash-preview",
+   "hit": {
+    "id": "zhedfpyce1M",
+    "views": 46912,
+    "t": "#العراق #تحشيش #ضحك ##ميمز_ضحك #الشرق_الأوسط #كاري",
+    "m": {
+     "stays": 6.5,
+     "stay_count": 8.0,
+     "tags": 6.0,
+     "laughs": 5.4,
+     "comments": 10.0,
+     "first_2_seconds": 6.0,
+     "everyday": 10.0,
+     "simple": 6.0,
+     "surprise": 4.0,
+     "funny": 7.0,
+     "ending": 5.0,
+     "voice_fits": 8.0,
+     "drawing": 7.0,
+     "few_things": 5.0
+    },
+    "message": "كاريكاتير يستهزئ بالوضع السياسي والاقتصادي من خلال سالفة الطماطة المستوردة."
+   },
+   "flop": {
+    "id": "B74LMKZ20bs",
+    "views": 1270,
+    "t": "#تحشيش #الشرق_الأوسط #كوميديات #الذكاء_الإصطناعي #",
+    "m": {
+     "stays": 6.5,
+     "stay_count": 6.0,
+     "tags": 4.0,
+     "laughs": 5.2,
+     "comments": 6.0,
+     "first_2_seconds": 8.0,
+     "everyday": 2.0,
+     "simple": 7.0,
+     "surprise": 5.0,
+     "funny": 7.0,
+     "ending": 6.0,
+     "voice_fits": 9.0,
+     "drawing": 7.0,
+     "few_things": 5.0
+    },
+    "message": "ترامب يتباكى على قواعده المدمرة بعد ما جان يهدد"
+   }
+  },
+  {
+   "channel": "ناجي",
+   "model": "gemini-3-flash-preview",
+   "hit": {
+    "id": "Mtbf6VXZ7lw",
+    "views": 33835,
+    "t": "لحجي صاد سمچة… والسعر بعده عليها! 😂🐟",
+    "m": {
+     "stays": 8.5,
+     "stay_count": 10.0,
+     "tags": 8.0,
+     "laughs": 7.6,
+     "comments": 10.0,
+     "first_2_seconds": 8.0,
+     "everyday": 9.0,
+     "simple": 8.0,
+     "surprise": 7.0,
+     "funny": 8.0,
+     "ending": 9.0,
+     "voice_fits": 10.0,
+     "drawing": 8.0,
+     "few_things": 3.0
+    },
+    "message": "حجي جذاب اشترى سمكة ونسى السعر عليها ومرته كشفته وبالأخير البزونة باقتها."
+   },
+   "flop": {
+    "id": "z0IgTQxHCFE",
+    "views": 1099,
+    "t": "آخر لقمة",
+    "m": {
+     "stays": 9.2,
+     "stay_count": 10.0,
+     "tags": 6.0,
+     "laughs": 0.0,
+     "comments": 10.0,
+     "first_2_seconds": 6.0,
+     "everyday": 10.0,
+     "simple": 9.0,
+     "surprise": 5.0,
+     "funny": 0.0,
+     "ending": 10.0,
+     "voice_fits": 9.0,
+     "drawing": 7.0,
+     "few_things": 9.0
+    },
+    "message": "فيديو يحجي عن تضحية الأم وشلون تعوف عشاها لجهالها وتكول شبعانة."
+   }
+  },
+  {
+   "channel": "SHAKO",
+   "model": "gemini-3-flash-preview",
+   "hit": {
+    "id": "CCd2fC11oeA",
+    "views": 1773585,
+    "t": "😂 الأم: \"ما أسمع\"… بس سمعت كيس الجيبس! #شكو",
+    "m": {
+     "stays": 9.2,
+     "stay_count": 10.0,
+     "tags": 6.0,
+     "laughs": 7.8,
+     "comments": 10.0,
+     "first_2_seconds": 8.0,
+     "everyday": 10.0,
+     "simple": 9.0,
+     "surprise": 7.0,
+     "funny": 8.0,
+     "ending": 9.0,
+     "voice_fits": 10.0,
+     "drawing": 9.0,
+     "few_things": 7.0
+    },
+    "message": "الأم تسوي نفسها ما تسمع من ابنها يطلب فلوس بس تفز من تسمع صوت علاكة الچبس."
+   },
+   "flop": {
+    "id": "tXd109OwHXQ",
+    "views": 62517,
+    "t": "😂 الأب: \"خمسين؟\"… وبنته جابت مية بالمية! #شكو",
+    "m": {
+     "stays": 9.2,
+     "stay_count": 10.0,
+     "tags": 6.0,
+     "laughs": 7.4,
+     "comments": 10.0,
+     "first_2_seconds": 7.0,
+     "everyday": 10.0,
+     "simple": 9.0,
+     "surprise": 6.0,
+     "funny": 8.0,
+     "ending": 8.0,
+     "voice_fits": 10.0,
+     "drawing": 8.0,
+     "few_things": 5.0
+    },
+    "message": "بنية جابت درجة كاملة وتريد الموبايل اللي وعدها بي ابوها."
+   }
+  },
+  {
+   "channel": "مجودي وجودي",
+   "model": "gemini-3-flash-preview",
+   "hit": {
+    "id": "DR5P8tyjTSg",
+    "views": 50813441,
+    "t": "كيف تعرف اخوك يحبك 😍😅#مجودي#جودي#نت_iraq",
+    "m": {
+     "stays": 8.5,
+     "stay_count": 8.0,
+     "tags": 6.0,
+     "laughs": 7.2,
+     "comments": 10.0,
+     "first_2_seconds": 7.0,
+     "everyday": 10.0,
+     "simple": 9.0,
+     "surprise": 8.0,
+     "funny": 8.0,
+     "ending": 9.0,
+     "voice_fits": 9.0,
+     "drawing": 8.0,
+     "few_things": 7.0
+    },
+    "message": "واحد يضحك على اخوه وياكل ويشرب كلشي وحده والتعليق يگول عليه حيوان"
+   },
+   "flop": {
+    "id": "cfI-4aY2lm0",
+    "views": 6268400,
+    "t": "أحلى مفاجأة لزنوبة ومجودي وجود! 🎂😍#مجودي#جودي#نت_i",
+    "m": {
+     "stays": 7.5,
+     "stay_count": 6.0,
+     "tags": 4.0,
+     "laughs": 4.8,
+     "comments": 8.0,
+     "first_2_seconds": 8.0,
+     "everyday": 6.0,
+     "simple": 7.0,
+     "surprise": 5.0,
+     "funny": 6.0,
+     "ending": 9.0,
+     "voice_fits": 9.0,
+     "drawing": 7.0,
+     "few_things": 5.0
+    },
+    "message": "عائلة عراقية تحتفل بوصول قناتهم لـ ١٨ مليون مشترك وفرحة الجهال تخبل."
+   }
+  },
+  {
+   "channel": "الاسطة",
+   "model": "gemini-3.5-flash-lite",
+   "hit": {
+    "id": "UcP3UHlwnEA",
+    "views": 29028,
+    "t": "ليش أبو حسين يصب الچاي بالماعون؟ 🫖 #شورت #كرتون #ع",
+    "m": {
+     "stays": 9.0,
+     "stay_count": 10.0,
+     "tags": 6.0,
+     "laughs": 6.0,
+     "comments": 8.0,
+     "first_2_seconds": 9.0,
+     "everyday": 9.0,
+     "simple": 8.0,
+     "surprise": 8.0,
+     "funny": 7.0,
+     "ending": 8.0,
+     "voice_fits": 9.0,
+     "drawing": 8.0,
+     "few_things": 7.0
+    },
+    "message": "سالفة شاي الماعون"
+   },
+   "flop": {
+    "id": "4eBuQ5eg8og",
+    "views": 5110,
+    "t": "الطين عدل برج بيزا #شورت #اكسبلور #إيطاليا #بيزا",
+    "m": {
+     "stays": 8.5,
+     "stay_count": 10.0,
+     "tags": 4.0,
+     "laughs": 1.4,
+     "comments": 6.0,
+     "first_2_seconds": 9.0,
+     "everyday": 3.0,
+     "simple": 8.0,
+     "surprise": 7.0,
+     "funny": 4.0,
+     "ending": 8.0,
+     "voice_fits": 9.0,
+     "drawing": 8.0,
+     "few_things": 3.0
+    },
+    "message": "شلون برج بيزا ظل مائل وما طاح."
+   }
+  },
+  {
+   "channel": "نصنيص",
+   "model": "gemini-3.5-flash-lite",
+   "hit": {
+    "id": "EjGptbUUas4",
+    "views": 175616,
+    "t": "ابو شوارب افتهم السالفه بالغلط وراح لابو صابر 😂😂😂 ",
+    "m": {
+     "stays": 3.5,
+     "stay_count": 4.0,
+     "tags": 2.0,
+     "laughs": 2.4,
+     "comments": 6.0,
+     "first_2_seconds": 6.0,
+     "everyday": 5.0,
+     "simple": 4.0,
+     "surprise": 6.0,
+     "funny": 5.0,
+     "ending": 6.0,
+     "voice_fits": 7.0,
+     "drawing": 6.0,
+     "few_things": 5.0
+    },
+    "message": "مقلب الثور ويا جماعة الحمير واخرتها طلع ديج للغداء"
+   },
+   "flop": {
+    "id": "SCYAiMK3Vao",
+    "views": 42715,
+    "t": "#ذكاء_اصطناعي #الحياني #ضحك #ابومتعب #funny",
+    "m": {
+     "stays": 7.5,
+     "stay_count": 8.0,
+     "tags": 6.0,
+     "laughs": 6.2,
+     "comments": 8.0,
+     "first_2_seconds": 7.0,
+     "everyday": 8.0,
+     "simple": 7.0,
+     "surprise": 8.0,
+     "funny": 7.0,
+     "ending": 7.0,
+     "voice_fits": 8.0,
+     "drawing": 8.0,
+     "few_things": 5.0
+    },
+    "message": "واحد حمار يريد يخطب بس طلع بيت ناس خطيرين"
+   }
+  }
+ ]
+}
