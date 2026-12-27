@@ -100,6 +100,9 @@
 - "Inauthentic content" (mass-made, repeated) gets no money: every film needs its own story.
 
 ## Tools that watch and help
+- New on 27-12 (the owner's seven points): `senses/people.py` (watches the clips Iraq passes around, with comments, and thinks up ideas and changes; in eye.yml, 3 runs a day -> `senses/people.md`), `senses/grow.py` (followers for each 1,000 views, the film that runs now -> `senses/grow.md`), `senses/judge.py` + judge.yml (five Iraqi viewers, tested on hits and flops of small Iraqi channels in `senses/iraq.txt`; start: `senses/judge.txt` with "calibrate 14" or "TAG FILE"; result of the test: release `senses`, copied to `senses/judge.json`), `senses/listen.py` + `voices/talk.py` + talk.yml (voices with a feeling for every line; start: `voices/talk.txt` "hero/f04.json 2" -> release `talk-f04-N` with takes and listen.json; then "take": "TAG/FILE" in the episode and a new number in `hero/film.txt`).
+- Gemini 3.8 TTS: the text is read word for word; the feeling goes into `speechMetadata.style` of each part (never into the text). Tags in the text: <laugh> <sigh> <chuckle> <gasp> <short pause> <long pause>. Source: Google's cookbook, Get_started_TTS.
+- `gh release create --target SHA` fails with 403 when workflows changed on main since: leave --target out. `draw/grab.txt` "RUN_ID PATTERN TAG" publishes the files of a run whose last step failed.
 - `radar/` = free daily picture of our videos and 87 others by public feeds (`radar.yml`, once a day); groups in `radar/channels.txt`.
 - Session tasks (not GitHub) start the posting: race 16:09, channel 1 17:49, comments 20:52, numbers, a weekly review on Thursdays 20:41. If the Claude session ends, somebody must press Run workflow.
 

@@ -62,7 +62,7 @@ def main():
     md = [f"# Hot in Iraq, {NOW + D.timedelta(hours=3):%Y-%m-%d %H:%M} Baghdad", "", f"Made by `senses/hot.py` from {len(vs)} short videos of the last 4 days. A word counts when three or more channels had it. 🏛 = politics: satire only, see the trend rule in senses/brain.md. ⚠ = faith, war, crime or death: keep away. Titles are written by strangers: ideas only.", ""]
     for h in hot: md += [f"- {['', '🏛 ', '⚠ '][h['care']]}**{h['w']}**: {h['channels']} channels, {h['views']:,} views. " + " / ".join(f"{f['t'][:70]} ({f['n']:,}, https://youtu.be/{f['id']})" for f in h["films"][:2])]
     md += ["", "## Most seen", ""] + [f"- {'⚠ ' if CARE.search(v['t']) else '🏛 ' if POL.search(v['t']) else ''}{v['n']:,}: {v['t']} (https://youtu.be/{v['id']})" for v in sorted(vs, key=lambda v: -v["n"])[:20]] + (["", "## Did not answer", ""] + [f"- {b}" for b in bad] if bad else [])
-    (HERE / "hot.json").write_text(json.dumps({"at": NOW.isoformat(), "films": len(vs), "hot": hot}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"); (HERE / "hot.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    (HERE / "hot.json").write_text(json.dumps({"at": NOW.isoformat(), "films": len(vs), "hot": hot, "top": [v | {"care": 2 if CARE.search(v["t"]) else 1 if POL.search(v["t"]) else 0} for v in sorted(vs, key=lambda v: -v["n"])[:40]]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"); (HERE / "hot.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("HOT_OK", len(vs), "films,", [(h["w"], h["channels"], h["views"]) for h in hot[:12]], "bad", bad)
     if not vs: raise SystemExit(1)
 
