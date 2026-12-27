@@ -9,6 +9,7 @@
  "idea": "Trend of 27-12: a kilo of tomatoes at 2,500 to 3,000 dinars. He sells one tomato like gold. His anger makes his head round and red, and the customer takes it for the biggest tomato of the shop.",
  "voices": {"f": ["Fenrir", ""], "j": ["Puck", ""]},
  "end": ["بيش كيلو الطماطة يمكم؟", "اكتب السعر والمحافظة"],
+ "take": "talk-f03-2/f03-take2.wav",
  "lines": [
   {"scene": "ask", "who": "j", "say": "حجي، أريد كيلو طماطة!", "after": 0.25, "fx": [["glint", 0.1, 0.8]], "act": "cheerful, friendly young customer, quick and light", "vol": 0},
   {"scene": "calm", "who": "f", "say": "كيلو مرة وحدة؟! عيني، إنت مليونير؟", "after": 0.2, "act": "mocking, surprised, slow, laughing at him", "vol": 0},
