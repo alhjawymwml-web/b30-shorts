@@ -30,19 +30,23 @@ function person(x, o) {
   const w = o.walk, sw = w == null ? 0 : Math.sin(w), hip = -300 + (w == null ? 0 : -8 * Math.abs(Math.cos(w)));
   const L = [w == null ? -58 : -110 * sw, w == null ? 0 : -50 * Math.max(0, Math.cos(w))], R = [w == null ? 58 : 110 * sw, w == null ? 0 : -50 * Math.max(0, -Math.cos(w))];
   for (const [q, s] of [[L, -1], [R, 1]]) { const a = [s * 14, hip], b = [q[0], q[1] - 22], k = w == null ? [q[0] * 0.72, (hip + b[1]) / 2] : bend(a, b, 152, -1); line([a, k, b]); const e = s < 0 && w == null ? -1 : 1; if (o.shoe === "slipper") { line([b, [q[0], q[1] - 12]], 18); fill([[q[0] - 26 * e, q[1] - 10], [q[0] + 64 * e, q[1] - 10], [q[0] + 72 * e, q[1] + 8], [q[0] - 32 * e, q[1] + 8]], "#2f9e63", 8); line([[q[0] + 6 * e, q[1] - 12], [q[0] + 26 * e, q[1] - 34, q[0] + 48 * e, q[1] - 12]], 11, "#2f9e63"); } else fill([[q[0] - 18 * e, q[1] - 26], [q[0] + 34 * e, q[1] - 28, q[0] + 64 * e, q[1] + 6], [q[0] - 22 * e, q[1] + 6]], o.shoe || INK, 8); }
+  if (o.pants) o.pants(P(x), hip, x);
   x.save(); x.translate(0, hip); x.rotate(lean); x.translate(0, by);
-  const back = (s) => { const h = (o.hands || [])[s < 0 ? 0 : 1]; const a = [s * 50, -206], b = h ? [h[0], h[1]] : [s * 104, -14], k = bend(a, b, 118, h && h[2] != null ? h[2] : -s); line([a, k, b], 18); if (o.sleeve !== 0) line([a, [a[0] + (k[0] - a[0]) * 0.72, a[1] + (k[1] - a[1]) * 0.72]], 40, INK), line([a, [a[0] + (k[0] - a[0]) * 0.7, a[1] + (k[1] - a[1]) * 0.7]], 24, top); const p = (o.hold || [])[s < 0 ? 0 : 1]; if (p) { x.save(); x.translate(...b); x.scale(d, 1); p(P(x), x); x.restore(); } E(b[0], b[1], 18, 18, skin, 9); };
+  const back = (s) => { const h = (o.hands || [])[s < 0 ? 0 : 1]; const a = [s * (o.thin ? 3 : 50), -206], b = h ? [h[0], h[1]] : [s * 104, -14], k = bend(a, b, 118, h && h[2] != null ? h[2] : -s); line([a, k, b], 18); if (o.sleeve !== 0) line([a, [a[0] + (k[0] - a[0]) * 0.72, a[1] + (k[1] - a[1]) * 0.72]], 40, INK), line([a, [a[0] + (k[0] - a[0]) * 0.7, a[1] + (k[1] - a[1]) * 0.7]], 24, top); const p = (o.hold || [])[s < 0 ? 0 : 1]; if (p) { x.save(); x.translate(...b); x.scale(d, 1); p(P(x), x); x.restore(); } E(b[0], b[1], 18, 18, skin, 9); };
   if (!o.front) { back(-1); back(1); }
   // body
   const B = [[-34, -244], [34, -244], [66, -240, 64, -196], [50, -4], [50, 8, 38, 8], [-38, 8], [-50, 8, -50, -4], [-64, -196], [-66, -240, -34, -244]];
+  if (o.thin) line([[0, -270], [0, 0]], 20); else {
   fill(B, top, 0); x.save(); path(B); x.closePath(); x.clip();
   if (o.wear === "track") { line([[-46, -250], [-32, 10]], 9, "#fff"); line([[-30, -250], [-18, 10]], 9, "#fff"); line([[46, -250], [32, 10]], 9, "#fff"); line([[30, -250], [18, 10]], 9, "#fff"); line([[0, -240], [0, 10]], 7, "#2b1a1a"); }
   if (o.wear === "suit") { fill([[-26, -244], [26, -244], [0, -70]], "#fff", 6); fill([[-9, -232], [9, -232], [16, -120], [0, -92], [-16, -120]], o.tie || "#c9281f", 5); }
   if (o.wear === "shirt") { line([[0, -230], [0, 10]], 5, "rgba(0,0,0,0.35)"); E(0, -160, 5, 5, INK); E(0, -100, 5, 5, INK); E(0, -40, 5, 5, INK); }
   x.restore(); fill(B, null, 11); line([[0, -250], [0, -276]], 22); if (o.wear === "track") fill([[-34, -262], [34, -262], [26, -230], [-26, -230]], top, 9);
+  }
+  if (o.dress) o.dress(P(x), x);
   if (o.front) { back(-1); if (!o.over) back(1); }
   // head
-  x.save(); x.translate(0, -388 + (o.nod || 0)); x.translate(0, 120); x.rotate(o.tilt || 0); x.translate(0, -120); E(0, 0, 126, 130, skin, 14); (HAIR[o.hair || "hamni"] || (() => {}))(P(x));
+  x.save(); x.translate(0, -388 + (o.nod || 0)); x.translate(0, 120); x.rotate(o.tilt || 0); x.translate(0, -120); E(0, 0, 126, 130, skin, 14); (HAIR[o.hair || "hamni"] || (() => {}))(P(x)); if (o.hat) o.hat(P(x), x);
   const eye = (X, l) => { const r = 37 * (f.big || 1), lid = clamp(Math.max(f.lid, o.blink || 0)); if (lid > 0.92) { line(f.mouth === "laugh" ? [[X - 30, 4], [X, -30, X + 30, 4]] : [[X - 30, -4], [X, 10, X + 30, -4]], 11); return; } x.save(); x.beginPath(); x.ellipse(X, -6, r * 0.86, r, 0, 0, 7); x.clip(); x.fillStyle = "#fff"; x.fillRect(X - 60, -70, 120, 130); E(X + f.look[0] * r * 0.42, -6 + f.look[1] * r * 0.42, r * 0.42 * (f.dot || 1), r * 0.48 * (f.dot || 1), INK); x.fillStyle = skin; x.fillRect(X - 60, -80, 120, 80 - 6 - r + 2 * r * lid); if (lid > 0.02) { x.fillStyle = INK; x.fillRect(X - 60, -6 - r + 2 * r * lid - 4, 120, 9); } x.restore(); E(X, -6, r * 0.86, r, null, 8); };
   eye(-44); eye(48); for (const [X, a] of [[-46, f.brow[0]], [50, f.brow[1]]]) { x.save(); x.translate(X, -58 + f.brow[2]); x.rotate(a); line([[-38, 0], [38, 0]], 19); x.restore(); }
   if (o.glasses) { E(-44, -6, 47, 45, null, 9); E(48, -6, 47, 45, null, 9); line([[-2, -10], [6, -10]], 9); }
