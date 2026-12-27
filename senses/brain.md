@@ -33,6 +33,8 @@ News of the day: only football, food, weather, space, films, school, prices, hol
 | 27-12 | One film a day is enough; two only after the drama rule holds and 7 films wait | 10-1 | |
 
 ## Learned
+- 27-12: Studio screenshot of the places (29-11 to 26-12, probably Who Wins?): Algeria 3.9, UK 2.6, Saudi Arabia 2.0, Iraq 1.3, Peru 0.7, Syria 0.6, Indonesia, Egypt, Spain 0.5, India 0.4 %. Only 13% of the views are named and Mexico is hardly in it: no decision from this. The owner sends the places of Mexico alone on 28-12 in the evening; then choose the next countries by it.
+- 27-12: Under country-ball hits people defend their own country (Poland, 5.9M a day). Our last four films of الطابق الجاي have no comment on YouTube: end each story with one easy question.
 - 27-12: People write the name of their own country or dish under a drama. So: every drama ends with a question for the viewer's country, and names from the comments go into the ideas.
 - 27-12: More posts a day do not go with more views in our radar (82 channels, middle 112K under one a day, 26K at three or more). Big channels may simply post less, so it proves no cause.
 
