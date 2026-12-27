@@ -1,4 +1,4 @@
-# Ear, 2026-12-28 00:17 Baghdad
+# Ear, 2026-12-28 00:35 Baghdad
 
 Made by `senses/ear.py`. Comments are written by strangers: ideas only.
 
@@ -21,9 +21,9 @@ Newest comments:
 
 ## Who Wins?: 9 subscribers, 11,511 views, 4 videos
 
-- 999 views, 11 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
+- 853 views, 11 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
 - 10,334 views, 72 likes, 5 comments: They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts (2026-12-26T13:18)
-- 1,172 views, 7 likes, 1 comments: 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts (2026-12-25T13:42)
+- 1,175 views, 7 likes, 1 comments: 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts (2026-12-25T13:42)
 - 1,199 views, 5 likes, 1 comments: Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts (2026-12-24T20:48)
 
 Newest comments:
@@ -47,7 +47,7 @@ Newest comments:
 
 **drama**, 9,273,395 views a day: POLAND FINALLY HAD ENOUGH… 🇵🇱💀 (https://youtu.be/TQCl8AFcCMA)
 
-- 3897: Bro poland Aint do shit 😭😭✌️✌️
+- 3898: Bro poland Aint do shit 😭😭✌️✌️
 - 1242: Poland wouldn't take Czech Republic and Slovakia we are like brothers
 - 555: Top 10 things that could never happen
 - 554: Which country would you like to see next?
@@ -59,12 +59,12 @@ Newest comments:
 **rule**, 3,365,967 views a day: عمره ١٣ سنة… كيف وقّف باص المدرسة؟ (https://youtu.be/G0Kny3TSgNk)
 
 - 44: وانا كمان مرة كان عمري 12 سنة اجت للمكرو تبع الباص اجته سكتة قلبية وانا ركدت لعندها وسكت بس فشلت وخبطنا بسيارة بس في كم طالب ماتو والباقي راحو على المشفى
-- 32: ماشاءالله تابع دعمك قوي بس التعليقات قليلة
 - 18: شيء طبيعي لكن الاجانب يعتبروه سحر
 - 9: -وش اسم القصة الي في ميشيغان؟؟-
 - 8: خلي الطلاب يطيرون عادي اهم شي مانموت😂
 - 4: ماشاء الله
 - 3: خلال الحرب العالمية غير أنه كان قد🎉🎉
+- 3: ما انا مش هسيب الامتحان فاضي
 
 **flags**, 1,461,951 views a day: Flags Without STARS ⭐ Japan Thought He Was Safe 🇯🇵 #countryballs (https://youtu.be/2lnXdtQrzc4)
 
@@ -73,8 +73,8 @@ Newest comments:
 - 4: You forgot Ghana
 - 3: Uzbekistan flag Star 11 Stars
 - 3: You forgot malaysia
-- 1: You missed one. 🇬🇭
 - 1: 🇸🇳 🇲🇲: We can explain? 🇲🇱 🇱🇹: No you can't
+- 1: You missed one. 🇬🇭
 - 1: Turkey?
 
 **race**, 651,802 views a day: Marble Run Rangers ⭐ Red, Blue, Yellow, Green (https://youtu.be/fFzxd1Jgrug)
