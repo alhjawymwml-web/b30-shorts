@@ -1,37 +1,39 @@
-# What Iraq passes around, 2026-12-28 00:08 Baghdad
+# What Iraq passes around, 2026-12-28 00:17 Baghdad
 
 Made by `senses/people.py`: the films were watched with picture, sound and comments. Ideas only: the manager decides, checks facts and the rules in senses/brain.md.
 
 ## They talk about
 
-- الناس كلها دحكت على سالفة الطماطة من صعدت أسعارها بالسوق.
-- الطلاب هالأيام واصلة روحهم خشمهم من السادس والدراسة.
-- واحد يخابر صاحبه بالليل يكله تعال نلعب ببجي بالصالة.
+- سعر الطماطة طاير هالايام والناس بالسوق تبيع وتشتري بالمثقال والميزان الدقيق.
+- البرد دخل فجأة للبيوت والكاشي صار ثلج والصوبة تنطفي كل ما تجي الكهرباء.
+- تتقاطع ويا واحد بالشارع ويسلم عليك بحرارة وأنت تحير شلون تعبر الموقف بدون ما تسأله عن اسمه.
 
 ## Why things run
 
-- الحيل اليومية البسيطة والمواقف العائلية تجيب مشاهدات عالية لأن الكل عايشها.
-- الصراخ المفاجئ وردود الفعل المبالغ بيها تضحك الناس وتخليهم يعيدون المقطع.
-- القصص القصيرة اللي بيها كذبة صغيرة تنكشف بنهاية المقطع تجبر المشاهد يعلق.
+- المواقف الاجتماعية المحرجة اليومية (مثل نسيان الأسماء) تنجح لأن الجميع عاش نفس التخربط.
+- المبالغة الكوميدية في الغلاء المعيشي تخلي الناس تتبادل المقطع للسخرية والمشاركة.
+- المواقف السريعة التي تنتهي بسؤال مباشر للجمهور ترفع نسبة التعليقات والمشاركات.
+- القصص الغريبة التي تبدأ بحقيقة مدعومة بصرك وتختم بفكاهة بسيطة تزيد من مدة المشاهدة.
 
 ## Ideas (of 15)
 
-- **15 abufarhan: أبو فرحان والميزان**. أبو فرحان يقيس وزن الطماطة بالمثقال لأن سعرها صار غالي. Start: أبو فرحان يباوع للميزان بوجه معصب وكلش جاد. Turn: الزبون يطلب كيلو كامل، وأبو فرحان ينفجر يكله اشتري بانزين إلك أحسن! End: ولك أني مو صرّاف ذهب! Question: منو بيكم اليوم اشترى طماطة وتعارض ويا البياع؟ Now because: الناس كلهه تحكي عن أسعار الطماطة هذي الأيام.
-- **15 altabiq: الطابق الحادي عشر**. ليش الأم تسمع صوت جيس الككو من تبعد الف متر وتقشمرنا؟ Start: أم مسدودة عيونها وفجأة تفتحها على صوت كيس. Turn: عدها رادار سري يلقط أي أكل خفيف بالليل. End: عبالك رادار فرنسي! Question: منو أمك تطب عليك من تاكل بالليل؟ Now because: تريندات الأمهات وسوالف البيت تجيب تفاعل عالي.
-- **14 altabiq: الطابق العاشر**. تلفونك ياخذ عشر سنين من عمرك وأنت تباوع على الريلز. Start: شخص يباوع للموبايل وساعة الصدار توگف گدامه. Turn: تكتشف إنك صرت تباوع على فيديوهات الطماطة وأنت بالدوام وناسي أهلك. End: عفت عائلتك وگاعد تضحك على مقطع! Question: شكد صارلك من فتحت التلفون اليوم؟ Now because: الكل صار مكنّك عالتلفون ليل نهار.
-- **14 whowins: Tomato vs Potato**. Tomato and Potato fight over who rules the Iraqi kitchen. Start: Tomato and Potato standing on a kitchen scale looking angry. Turn: Potato thinks it wins everything, but Tomato gets so expensive it becomes royal gold. End: Who is the real king of the market? Question: Which one do you use more in your food? Now because: Vegetable prices are all over the news right now.
-- **14 abufarhan: أبو فرحان والكهرباء**. أبو فرحان يكول الكهرباء زينة وكلشي ما بيها وهي مطفية. Start: أبو فرحان كاعد بالعتمة ولاف راسه بشماغ. Turn: تجي الكهرباء فجأة وهو يصيح بصوت عالي: كتلكن ما تطول! End: إجت ولحكت عليها! Question: ساعتكم هسة مطفية لو اجتي؟ Now because: الكهرباء والوضع اليومي سوالف ماتخلص.
-- **14 whowins: Coffee vs Tea**. Tea and Coffee argue who wakes up Iraqis better in the morning. Start: A cup of Iraqi Chai and Turkish Coffee staring each other down. Turn: Chai calls grandma, and grandma chooses Chai over everything. End: Chai wins every single morning. Question: Chai or Coffee to start your day? Now because: Morning routines are universally loved.
+- **15 abufarhan: الچاي البارد والكهرباء**. المروحة تشتغل بالشتة بس الصوبة تطفى لما تجي الكهرباء. Start: أبو فرحان قاعد يم الصوبة ولابس قاطين وصوف ويفرك بايديه من البرد. Turn: الشاب يصيح 'حجي جتي الكهرباء!' فرحان يقوم يشغل الصوبة، تطلع المروحة السقفية تفتر حيل وتنطفي الصوبة. End: ولك أني مو عصبييي، أني جمدددت!! Question: كم بلوز لابس هسّة بالبيت؟ 😂👇 Now because: موجة البرد الحالية وأزمة الصوبات والكهرباء في البيوت العراقية.
+- **15 abufarhan: اسم الصديق المنسي**. تتظاهر إنك تتذكر اسم الشخص وتسأله عن ابنه الكبيرة لتكتشف إنه غير متزوج. Start: واحد يركض ويسلم على أبو فرحان بحرارة 'أهلا بالملا!' وأبو فرحان يبتسم وهو ما يعرفه. Turn: أبو فرحان يحاول يغطي ويقول 'شلون ابنك البكر حمودي؟' فيجيب 'حجي أني بعدني خطوبة ما سويت!' End: گتلك أني مو عصبي، أني بس ناسي اسمك!! Question: صايرة وياك ناسي اسم واحد يسلم عليك؟ 😭👇 Now because: ترند المواقف المحرجة ونسيان أسماء المعارف في الشارع.
+- **15 whowins: The Cold Room Battle**. Canada handles frozen outdoors, but collapses in an Iraqi tiled living room. Start: Canada ball standing happily outside in -15°C snow. Turn: Canada ball enters an Iraqi home with ceramic tiles and no central heating, immediately freezing into an ice cube. End: Outside cold is weather. Iraqi floor cold is personal! Question: Is your room colder than the outside right now? 🥶👇 Now because: Relatable winter struggle contrasting heavy winter abroad vs tile floor cold at home.
+- **15 whowins: The Cardamom Secret**. UK claims ownership of afternoon tea until Iraq shows up with hot cardamom tea. Start: UK ball holding a small delicate tea cup with milk. Turn: Iraq ball brings a traditional steel teapot steaming with cardamom, making UK ball's cup melt from intensity. End: Tea is not just drink, tea is fuel! Question: Tea with milk or tea with cardamom? ☕👇 Now because: International food battles perform exceptionally well with universal audience engagement.
+- **14 altabiq: طابق الباب الوهمي**. أبواب بغداد القديمة كان فيها حديدتان بصوتين مختلفين لمعرفة جنس الطارق. Start: كاميرا تسحب لداخل باب خشبي قديم في عمارة حديثة. Turn: عندما يطرق الرجل تطلع رنة ثقيلة، وعندما تطرق المرأة تطلع رنة خفيفة، فيعرف أهل الدار من بالباب قبل فتح الفتحة. End: الذكاء العراقي اخترع هويّة الطارق قبل الكاميرات بسنتين! Question: بيتكم القديم كان بيه مثل هاي الحلقة؟ 🚪👇 Now because: الاهتمام الشعبي بالحقائق البسيطة والذكاء المعماري العراقي القديم.
+- **14 altabiq: طابق لحم الرازي**. الرازي علّق قطع لحم بشوارع بغداد ليعرف أصح منطقة لبناء المستشفى. Start: قطعة لحم معلقة في زقاق بغدادي قديم. Turn: المنطقة التي تعفنت فيها قطعة اللحم أخيراً كانت أنقى هواءً وأقل رطوبة، وهناك بني أكبر مستشفى. End: أبسط تجربة اختارت أنظف مكان في العاصمة! Question: تعرف يا منطقة ببغداد أطيب هواء اليوم؟ 🌬️👇 Now because: انتشار مقولات وقصص عن الرازي وتعليق اللحم في شوارع بغداد.
 
 ## Change in our coming films
 
-- farhan-f03-5: الرسمة السابقة جانت تبين عادية وما بيها صدمة بملامح وجه أبو فرحان. -> نكلس عيون أبو فرحان تطلع لبرة من يكمش الطماطة بالمثقال حتى تضحك الناس أكثر.
-- farhan-f04-10b: الحوار جان طويل ومو سريع بما فيه الكفاية للريلز. -> نختصر الجمل ونخلي الصراخة مالته تجي بأول خمس ثواني بالضبط.
+- farhan-f03-5: الحوار يعتمد فقط على الكلام السريع عن عيار الطماطة بدون تركيز بصري في أول ثانيتين. -> اجعل المشتري يحمل ميزان مجوهرات صغير جداً ويضع حبة طماطة واحدة بالملقط، ليظهر الموقف كوميدياً وبصرياً فوراً.
+- farhan-f04-10b: استخدام اسم أو شخصية سياسية يخرق قوانين القناة ويعرضها للمشاكل. -> استبدل الشخصية بزبون مدرب ممارسة يوغا يحاول إقناع أبو فرحان بالطاقة الإيجابية، حتى يفقد المدرب أعصابه بدلاً من أبو فرحان.
+- farhan-f01-2: إقحام صفة 'وزير الكهرباء' يبتعد عن بيئة المحل البسيطة ويمس الجانب الحكومي. -> اجعل الشخصية هي جار المحل الذي يسحب سلك كهرباء مشترك مع المحل، وتنطفئ اللمبة كلما يصرخ أبو فرحان.
 
 ## Watched
 
-- 690,236: المولود أول ما عرف إنه بالعراق.. شوفوا شنو قال😂 (https://youtu.be/lyIM65xk4BM): A newborn baby asks where it was born and, upon hearing Iraq, immediately starts praising the country's leader. Why: It uses a funny baby voice to playfully mock instant political allegiance from birth. People: Viewers find the baby's humorous political commentary adorable and hilarious.
-- 1,559,696: #foryou #العراق #vrgaming #السعودية #fyp الحجية ماتت هالمره (https://youtu.be/6GYUYJqPibo): A player in a VR game buries an old woman and then her son in a sand hole while providing humorous Iraqi commentary. Why: The contrast between the absurd game actions and the casual Iraqi dubbing makes it funny. People: The audience finds the dark comedy and the narrator's dialect hilarious.
-- 401,227: #اكسبلور #دويتو #funny #shorts #المصحف #القرآن_الكريم #سوريا #العراق (https://youtu.be/Qon9r1yZZJQ): A comedic family skit about a daughter hiding from her angry father is paired with satisfying cooking footage and a religious choice prompt. Why: It blends relatable domestic humor with high-engagement ASMR cooking and a spiritual call to action. People: The audience is focused on the religious prompt, repeating a prayer to see God in the afterlife. ⚠ faith
-- 1,107,442: جندي عراقي واحد 🇮🇶 ضد ١٠٠٬٠٠٠… ساعدونا نبني الجيش! #shorts (https://youtu.be/7ojpJt0GnPQ): An Iraqi man asks viewers to virtually build an army through likes and comments to fight Israeli soldiers in a mobile game simulation. Why: It plays on national pride, religious figures, and interactive video game mechanics to drive engagement. People: Commenters overwhelmingly nominate revered historical and religious figures like Imam Ali and Prophet Muhammad as the army's leader, alongside expressions of solidarity from across the Arab world. ⚠ war
-- 763,354: #اكسبلور #العراق #العراق 😂😂#😂 (https://youtu.be/HKz0G72IMoE): A man drops by his friend's house late at night just to play mobile games together. Why: It captures the effortless and carefree nature of genuine friendships. People: Commenters share funny stories about how fast friendships turn into casual house-crashing.
+- 1,284,308: 👰 عروس تائهة تقتحم حفل زفاف خاطئ #عروسة #كوميديا #اكسبلور #المغرب #الع (https://youtu.be/AEywj7Z5IWo): A bride storms a wedding accusing the groom of cheating, then laughs and apologizes after realizing she walked into the wrong wedding hall. Why: The tense romantic drama instantly flips into lighthearted comedy that makes everyone laugh. People: Viewers joke about getting the wrong hall location and praise the funny acting.
+- 507,503: #العراق #اكسبلور #تيناطه #ضحك #funny #اكسبلور_explore #كوميديا #fyp #f (https://youtu.be/Wjx_4C88Xtw): A girl encounters an acquaintance in a park and resorts to absurd, desperate excuses to remember her name before finally panicking and running away. Why: It hilariously dramatizes the universal social panic and mental gymnastics of pretending you remember someone's name. People: Viewers heavily relate to the awkward scenario, praise her expressive acting, and laugh at her dramatic escape run at the end.
+- 911,395: ابو صابر مضحك #shorts #reels #ابو_صابر #pubg #تحشيش #مضحك #ماينكرافت # (https://youtu.be/HoZ7UBoYkRo): An animated donkey tries to show off by doing a burnout on a motorcycle, only to crash straight into a wall while his friends laugh. Why: The funny cartoon slapstick and relatable local street banter make people laugh and share. People: Viewers share laughs and enjoy the parody of Tom & Jerry set in an Iraqi street.
+- 500,871: الضحكه مو غريبه 😐🤍 #الرمادي #اكسبلور #لايك #الأنبار #العراق (https://youtu.be/p8lngiDrxhk): A young woman in the audience flatters the Iraqi Prime Minister on his elegant white pocket square, and he warmly replies with a compliment. Why: Viewers are amused by the lighthearted flirting and banter between a citizen and the Prime Minister. People: Commenters debate whether the praise was excessive flattery and make jokes about cosmetic fillers and a background laugh resembling Saddam Hussein.
+- 591,889: العراق يسكب ماءه في الرمال! 😱 لماذا يترك المركز الأول؟ 💧 (https://youtu.be/WU4k-XbRiqA): An animated contest shows Arab countries managing water tanks in the desert, where Iraq secretly preserves water underground using ancient traditional aqueducts. Why: It blends competitive gamified animation with national pride and historical ingenuity. People: Iraqi viewers enthusiastically rally in the comments to support and praise their country.
