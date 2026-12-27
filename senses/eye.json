@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T16:36:53.543858+00:00",
+ "at": "2026-12-27T16:38:53.455958+00:00",
  "trends IQ": [
   {
    "t": "تشيلسي",
@@ -8,7 +8,7 @@
   },
   {
    "t": "مان يونايتد ضد نوتينغهام فورست",
-   "n": "2000+",
+   "n": "5000+",
    "why": "Why Matheus Cunha Is Not Playing for Man Utd vs. Nottingham Forest"
   },
   {
@@ -44,7 +44,7 @@
   {
    "t": "coventry vs chelsea",
    "n": "1000+",
-   "why": "João Pedro scores for Chelsea against Coventry"
+   "why": "Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;"
   },
   {
    "t": "كمال أبو رية",
@@ -54,19 +54,29 @@
  ],
  "trends SA": [
   {
-   "t": "pathum nissanka",
-   "n": "500+",
-   "why": "IND vs SL 2026, 3rd T20I: Pathum Nissanka Wicket"
+   "t": "janith liyanage",
+   "n": "200+",
+   "why": "Fours galore in no time! Rohit-Gill in the mood"
+  },
+  {
+   "t": "النصر والهلال",
+   "n": "1000+",
+   "why": "لم يقد فريقًا منذ 12 عامًا.. من هو بديل إنزاجي في الهلال؟"
   },
   {
    "t": "شكوى",
    "n": "200+",
-   "why": "«الموارد البشرية»: تصعيد شكاوى الأفراد والمنشآت ضد المنصات الإلكترونية إلى الوزير"
+   "why": "62.890 شكوى سياحية.. الضيافة ووكالات السفر تتصدران"
   },
   {
    "t": "dasun shanaka",
    "n": "500+",
    "why": "Licensable picture: A basketball player during an FEB league game in Spain between Estudiantes and Fuenlabrada at the Movistar Arena in Madrid."
+  },
+  {
+   "t": "mohammed siraj",
+   "n": "500+",
+   "why": "IND vs SL 2026, 3rd T20I: Pathum Nissanka Wicket"
   },
   {
    "t": "سالم الدوسري",
@@ -92,16 +102,6 @@
    "t": "joão pedro",
    "n": "200+",
    "why": "Emiliano Martínez é titular do Chelsea contra o Coventry fora"
-  },
-  {
-   "t": "al-nassr vs al wasl",
-   "n": "10000+",
-   "why": "Kingsley Coman leads Al Nassr's reserves against Al Wasl"
-  },
-  {
-   "t": "tilak varma",
-   "n": "200+",
-   "why": "Ishan Kishan and Tilak Varma achieve major milestone, join Rohit Sharma and Virat Kohli in elite T20I clu"
   }
  ],
  "trends EG": [
@@ -148,7 +148,7 @@
   {
    "t": "النصر ضد الوصل",
    "n": "10000+",
-   "why": "النصر يبحث التأهل لدور الـ 16 أمام الوصل بدوري أبطال آسيا للنخبة"
+   "why": "فرحة «السوبر» لم تكتمل.. إصابة رونالدو تبعده عن مواجهة النصر والوصل"
   },
   {
    "t": "al-nassr vs al wasl",
@@ -170,7 +170,7 @@
   {
    "t": "fp-5 flamingo",
    "n": "200+",
-   "why": "Ukraine takes out first Russian target with homegrown ballistic missile"
+   "why": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says"
   },
   {
    "t": "is amon ra st brown playing",
@@ -206,88 +206,6 @@
    "t": "melissa gilbert",
    "n": "200+",
    "why": "Melissa Gilbert Reveals Hilarious Note She Gave Katherine MacGregor to Quit Smoking"
-  }
- ],
- "wiki ar": [
-  {
-   "t": "سكس بستلس",
-   "n": "58,635"
-  },
-  {
-   "t": "الصفحة الرئيسة",
-   "n": "38,884"
-  },
-  {
-   "t": "كلب (جنس)",
-   "n": "9,755"
-  },
-  {
-   "t": "علي فالح الزيدي",
-   "n": "9,429"
-  },
-  {
-   "t": "محمد منير",
-   "n": "9,048"
-  },
-  {
-   "t": "المثلية الجنسية في الحيوان",
-   "n": "4,160"
-  },
-  {
-   "t": "ميا خليفة",
-   "n": "3,489"
-  },
-  {
-   "t": "خيل (جنس)",
-   "n": "3,216"
-  },
-  {
-   "t": "سعيدة ميرزيوييفا",
-   "n": "3,061"
-  },
-  {
-   "t": "فلم إباحي",
-   "n": "2,674"
-  },
-  {
-   "t": "أصالة نصري",
-   "n": "2,380"
-  },
-  {
-   "t": "هيثم طبطبائي",
-   "n": "2,379"
-  },
-  {
-   "t": "جنات (مغنية)",
-   "n": "2,286"
-  },
-  {
-   "t": "منصة مدرستي",
-   "n": "2,259"
-  },
-  {
-   "t": "قائمة الأفلام المصرية سنة 2026",
-   "n": "2,176"
-  },
-  {
-   "t": "الاحتباس الحراري",
-   "n": "2,080"
-  },
-  {
-   "t": "مواقع إباحية",
-   "n": "2,018"
-  },
-  {
-   "t": "محمد أمين مدني",
-   "n": "1,957"
-  },
-  {
-   "t": "ناريمان عبد الكريم",
-   "n": "1,937"
-  },
-  {
-   "t": "إباحية",
-   "n": "1,920"
   }
  ],
  "wiki en": [
@@ -380,10 +298,10 @@
    "t": "5 تساؤلات مهمة عن مواجهة الزمالك وبيراميدز فى الدوري المصري الليلة - اليوم السابع"
   },
   {
-   "t": "محمد هاني خارج حسابات الأهلي أمام الاتحاد السكندري.. وأحمد عيد أساسيًا - اليوم السابع"
+   "t": "إعلامي سعودي يحذر التعاون من إمام عاشور: لاعب متعالٍ وسيسبب متاعب - Kooora"
   },
   {
-   "t": "إعلامي سعودي يحذر التعاون من إمام عاشور: لاعب متعالٍ وسيسبب متاعب - Kooora"
+   "t": "محمد هاني خارج حسابات الأهلي أمام الاتحاد السكندري.. وأحمد عيد أساسيًا - اليوم السابع"
   },
   {
    "t": "بقرار من المحكمة الإدارية.. الأهلي يعلن رفض طعن الزمالك في لقب نادي القرن - يلاكورة"
@@ -398,10 +316,10 @@
    "t": "بعد خطأ جديد.. تصريح مفاجئ من ماريسكا بشأن دوناروما - سكاي نيوز عربية"
   },
   {
-   "t": "شوبير: حسم مصير بقرار وبن جديدة.. وثنائي محلي في الطريق للأهلي - Kooora"
+   "t": "الأسوأ منذ سنوات.. يايسله يعيد نيوكاسل إلى رقم كارثي - Kooora"
   },
   {
-   "t": "مانشستر سيتي يحسم المواجهة أمام نيوكاسل يونايتد - beIN SPORTS"
+   "t": "شوبير: حسم مصير بقرار وبن جديدة.. وثنائي محلي في الطريق للأهلي - Kooora"
   }
  ],
  "science": [
@@ -438,6 +356,22 @@
  ],
  "holidays": [
   {
+   "t": "2027-01-01 New Year's Day",
+   "n": "196 countries: AD AG AI AL AM AO AR AT"
+  },
+  {
+   "t": "2026-12-31 New Year's Eve",
+   "n": "15 countries: AM CW DK FO GL GT IS LI"
+  },
+  {
+   "t": "2027-01-02 New Year's Day",
+   "n": "11 countries: AM BA BY CK GE KZ ME RS"
+  },
+  {
+   "t": "2027-01-02 St. Berchtold's Day",
+   "n": "2 countries: CH LI"
+  },
+  {
    "t": "2026-12-27 Christmas Holiday",
    "n": "1 countries: FK"
   },
@@ -458,10 +392,6 @@
    "n": "1 countries: PH"
   },
   {
-   "t": "2026-12-31 New Year's Eve",
-   "n": "15 countries: AM CW DK FO GL GT IS LI"
-  },
-  {
    "t": "2026-12-31 Restoration Day",
    "n": "1 countries: CH"
   },
@@ -472,122 +402,6 @@
   {
    "t": "2026-12-31 New Year's Evey",
    "n": "1 countries: GW"
-  },
-  {
-   "t": "2026-12-31 Festival Day",
-   "n": "1 countries: MS"
-  },
-  {
-   "t": "2026-12-31 Last Day of The Year",
-   "n": "1 countries: PH"
-  },
-  {
-   "t": "2027-01-01 New Year's Day",
-   "n": "196 countries: AD AG AI AL AM AO AR AT"
-  },
-  {
-   "t": "2027-01-01 Triumph of the Revolution",
-   "n": "1 countries: CU"
-  },
-  {
-   "t": "2027-01-01 Independence Day",
-   "n": "1 countries: SD"
-  },
-  {
-   "t": "2027-01-01 Day of the Establishment of the Slovak Republic",
-   "n": "1 countries: SK"
-  },
-  {
-   "t": "2027-01-01 Solemnity of Mary, Mother of God",
-   "n": "1 countries: VA"
-  },
-  {
-   "t": "2027-01-02 New Year's Day",
-   "n": "11 countries: AM BA BY CK GE KZ ME RS"
-  },
-  {
-   "t": "2027-01-02 St. Berchtold's Day",
-   "n": "2 countries: CH LI"
-  },
-  {
-   "t": "2027-01-02 Victory of Fidel Castro",
-   "n": "1 countries: CU"
-  },
-  {
-   "t": "2027-01-02 2 January",
-   "n": "1 countries: GB"
-  },
-  {
-   "t": "2027-01-02 Ancestry Day",
-   "n": "1 countries: HT"
-  },
-  {
-   "t": "2027-01-02 Carnival Day",
-   "n": "1 countries: KN"
-  },
-  {
-   "t": "2027-01-02 Takai Commission Holiday",
-   "n": "1 countries: NU"
-  },
-  {
-   "t": "2027-01-02 Day after New Year's Day",
-   "n": "1 countries: RO"
-  },
-  {
-   "t": "2027-01-02 New Year holiday",
-   "n": "1 countries: RU"
-  }
- ],
- "day+3": [
-  {
-   "t": "30 Dec 2013: Supporters of Congolese religious leader Paul-Joseph Mukungubila carried out a series of attacks on television studios, the airport and a military bas"
-  },
-  {
-   "t": "30 Dec 2009: Due to a rupture of the Lanzhou–Zhengzhou–Changsha pipeline in Shaanxi, China, caused approximately 150,000 l (40,000 US gal) of diesel oil flowed dow"
-  },
-  {
-   "t": "30 Dec 2009: Pro-government counter-demonstrators held rallies (pictured) in several Iranian cities in response to recent anti-government protests on the holy day "
-  },
-  {
-   "t": "30 Dec 2006: The Indonesian ferry MV Senopati Nusantara sank in the Java Sea during a storm, killing at least 400 people."
-  },
-  {
-   "t": "30 Dec 2006: Basque nationalist group ETA detonated a van bomb at Madrid–Barajas Airport in Spain, ending a nine-month ceasefire."
-  },
-  {
-   "t": "30 Dec 2006: Saddam Hussein, the former president of Iraq, was executed after being found guilty of crimes against humanity by the Iraqi High Tribunal."
-  },
-  {
-   "t": "30 Dec 2005: Tropical Storm Zeta (pictured) became a tropical depression, making it the record-breaking 28th tropical cyclone of the 2005 Atlantic hurricane season"
-  },
-  {
-   "t": "30 Dec 2000: A series of bombings around Metro Manila in the Philippines, killed 22 people and injured around 100 others."
-  }
- ],
- "day+7": [
-  {
-   "t": "03 Jan 2026: The United States launches a military operation in Venezuela, capturing president Nicolás Maduro (pictured) and his wife."
-  },
-  {
-   "t": "03 Jan 2009: The cryptocurrency network of bitcoin was created when Satoshi Nakamoto mined the first block of the chain."
-  },
-  {
-   "t": "03 Jan 2004: Flash Airlines Flight 604 crashed shortly after departure from Sharm El Sheikh International Airport which killed all 148 occupants on board."
-  },
-  {
-   "t": "03 Jan 2002: Second Intifada: Israeli forces seized MV Karine A, which was carrying 50 tons of smuggled weapons on behalf of the Palestinian Authority."
-  },
-  {
-   "t": "03 Jan 1990: United States invasion of Panama: Manuel Noriega (pictured), the deposed strongman of Panama, surrendered outside the apostolic nunciature in Panama C"
-  },
-  {
-   "t": "03 Jan 1973: CBS announced the sale of the New York Yankees professional baseball team to a group of investors headed by American businessman George Steinbrenner."
-  },
-  {
-   "t": "03 Jan 1961: All 25 people on board Aero Flight 311 died in Finland's worst civilian air accident when the aircraft crashed near Kvevlax."
-  },
-  {
-   "t": "03 Jan 1941: Second World War: As part of Operation Compass, Australian and United Kingdom forces attacked Italian forces at the Battle of Bardia in Egypt."
   }
  ]
 }
