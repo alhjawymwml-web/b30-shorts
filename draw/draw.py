@@ -20,6 +20,14 @@ def get(f):
 
 if __name__ == "__main__":
     j = next(x for x in json.load(open("draw/jobs.json", encoding="utf-8")) if x["id"] == sys.argv[1]); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
+    def grow(f, big):
+        t = time.time(); u = "models/up.pth"; os.makedirs("models", exist_ok=True)
+        if not os.path.exists(u): subprocess.run(["curl", "-sSfL", "--retry", "5", "-o", u, UP], check=True)
+        subprocess.run([os.environ.get("SD", "sd/sd-cli"), "-M", "upscale", "-i", f, "--upscale-model", u, "-t", str(os.cpu_count()), "-o", big], check=True); print("GREW", f, round(time.time() - t), "s", flush=True)
+    if j.get("grow"):  # nothing new is drawn: a finished picture is only made big and sharp
+        r = j["grow"]
+        if not os.path.exists(r): tag, name = r.split("/"); subprocess.run(["gh", "release", "download", tag, "-p", name, "-D", "refs", "--clobber"], check=True); r = "refs/" + name
+        grow(r, f"{out}/{os.path.basename(r)[:-4]}-big.png"); sys.exit()
     dit, llm, vae, steps = M[j["model"]]; t = time.time(); a = [get(dit), get(llm), get(vae)]; print("GOT", round(time.time() - t), "s", flush=True); refs = []
     for r in j.get("refs", []):
         if r.startswith("release:"): tag, name = r[8:].split("/"); subprocess.run(["gh", "release", "download", tag, "-p", name, "-D", "refs", "--clobber"], check=True); r = "refs/" + name
@@ -28,7 +36,4 @@ if __name__ == "__main__":
         t = time.time(); f = f"{out}/{j['id']}-{s}.png"
         subprocess.run([os.environ.get("SD", "sd/sd-cli"), "--diffusion-model", a[0], "--llm", a[1], "--vae", a[2], "-p", j["prompt"], "--cfg-scale", "1.0", "--steps", str(j.get("steps", steps)), "--sampling-method", "euler", "-W", str(j.get("w", 720)), "-H", str(j.get("h", 1280)), "-s", str(s), "-t", str(os.cpu_count()), "--diffusion-fa", "-o", f, *refs, *j.get("args", [])], check=True)
         print("DREW", f, round(time.time() - t), "s", flush=True)
-        if j.get("up"):  # drawn small, made big and sharp by a model for cartoons
-            t = time.time(); u = "models/up.pth"
-            if not os.path.exists(u): subprocess.run(["curl", "-sSfL", "--retry", "5", "-o", u, UP], check=True)
-            subprocess.run([os.environ.get("SD", "sd/sd-cli"), "-M", "upscale", "-i", f, "--upscale-model", u, "-t", str(os.cpu_count()), "-o", f"{out}/{j['id']}-{s}-big.png"], check=True); print("GREW", f, round(time.time() - t), "s", flush=True)
+        if j.get("up"): grow(f, f"{out}/{j['id']}-{s}-big.png")  # drawn small, made big and sharp by a model for cartoons

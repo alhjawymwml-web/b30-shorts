@@ -20,7 +20,7 @@ def step(name):
 
 
 def fetch(a, d):
-    if os.path.exists(a): return a
+    if os.path.exists(a) or a.startswith("draw/pic/"): return a
     tag, name = a.split("/"); p = W / "in" / tag
     if not (p / name).exists(): p.mkdir(parents=True, exist_ok=True); run("gh", "release", "download", tag, "-p", name, "-D", p)
     return str(p / name)
@@ -37,7 +37,10 @@ def ready(s):
     if s.get("clip") and not code: return "clip"
     s.pop("clip", None)
     if not s.get("pic"): return "EMPTY"
+    try: s["hd"] = fetch(s["pic"].replace(".png", "-big.png"), 0)
+    except subprocess.CalledProcessError: pass
     s["pic"] = fetch(s["pic"], 0)
+    if s.get("hd") and not os.path.exists(s["hd"]): s.pop("hd")
     if not s.get("puppet"):
         try: s["puppet"] = studio.face(s["pic"])
         except Exception as x: s["puppet"] = None; made["notes"].append(f"shot {s['n']}: face {type(x).__name__}")

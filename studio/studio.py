@@ -181,7 +181,7 @@ def verdict(a, order):
 def look(jobs, folder, names=None):
     import base64
     from judge import ask
-    J = {j["id"]: j for j in jobs}; F = sorted(names or [p.name for p in Path(folder).glob("*.png")]); use = alive(); out = {}
+    J = {j["id"]: j for j in jobs}; F = sorted(names or [p.name for p in Path(folder).glob("*.png") if not p.name.endswith("-big.png")]); use = alive(); out = {}
     for i in range(0, len(F), 6):
         p = [{"text": EYE}]
         for f in F[i:i + 6]:
@@ -283,7 +283,8 @@ def fit(a, pic, w, h):
     if line: p["face"] = line
     if ok(a.get("moustache")):
         b = B(a["moustache"]); f = str(pic).rsplit(".", 1)[0] + "-over.png"
-        if tache(q, b, eyes, w, h, f): p["over"] = f
+        if tache(q, b, eyes, w, h, f):
+            p["over"] = f; top = min(top, (b[1] + b[3]) / 2); p["cover"][1], p["cover"][3] = n((top + low) / 2, (low - top) / 2)  # the moustache lies on top, so the cover may reach under it
         else: p["stache"] = n((b[0] + b[2]) / 2, b[1], b[2] - b[0])
     return p
 
