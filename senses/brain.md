@@ -69,6 +69,8 @@ News of the day: only football, food, weather, space, films, school, prices, hol
 - Zombies in December from new channels: 2 to 2,000 views. That wave is over, and every how-to channel teaches it. The drawing is no advantage, the story is.
 - "A house with rules" is what our floors already are. Iraqi stick figures: mostly 1K to 12K, one short soldier story 132K in 5 days with 4.6K likes. Long Iraqi ones: we found one, 72 views.
 - Only 0.3% likes on the 404K and 196K films (ours 0.7%): part of these views may be advertising, so not a promise.
+- How the four best are built (watched by Gemini 27-12, run 52152885951): one narrator speaks from start to end, "you" (zombies) or "I" (grandmother); danger in the first 3 s, the promise at 7 to 60 s ("she said: break one and you do not see the morning. And I... broke them all"), then a rewind; parts with a name or number (Day 5, Problem 2, Rule 3); each part brings a new kind of trouble; a true fact every minute or two (a night shop has 90 minutes of emergency light); new picture every 2.5 s, longest 5 to 7 s; words on screen with the voice; silence before the fright; the last trick uses things shown before (40 alarm clocks). For us: علاوي tells it himself, a paper with the rules is seen in the first 10 s, and he breaks the last one.
+- The Iraqi soldier short: a counter on the screen, a story everybody knows, a man's voice in Iraqi, at the end "tell us the next episode". The subject itself (war, faith) is not for us, the counter and the voice are.
 
 ## Decisions with a date to look again
 | Made | We think | Look | Result |
