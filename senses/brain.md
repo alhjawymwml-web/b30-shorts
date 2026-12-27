@@ -38,6 +38,7 @@ News of the day: only football, food, weather, space, films, school, prices, hol
 | MrBallyENG (28-11) | 7.1K | 814K (USA leaves the world alone for 24 h), 117K, 82K, 76K | |
 | Signal & Nonsense (10-10) | 31K, 121 videos | 1.52M "Nobody Came to USA's Birthday", 785K, 413K, 395K | many 5 to 60K |
 | MapChronica (20-11) | 1.2K | 353K (USA laughed at a flag, then tried to draw it), 182K | "Took back UK / Russia" 1.5K and 1.1K |
+- Radar 27-12, group "long" (8 channels, their 75 newest long films): middle 28K, 23% over 100K, none over 1M. The group was chosen because it grows, so it is the good end of the market, not the average.
 - A two-week-old channel can reach 480K with a long film, so long films are not only for big channels. The luck is large: most films stay under 20K. So: one good long film a week, judged after five, not after one.
 - Titles that work: "Nobody … except one", "USA laughed at … then …", survival with rules. "Took back" alone does not carry a long film.
 - Outside picture: one huge crying or shocked ball with shiny eyes, 1 to 3 big words, one clear question. Ours: a huge crying USA, tiny Tuvalu with the plug, "OOPS.".
