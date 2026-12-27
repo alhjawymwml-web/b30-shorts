@@ -18,6 +18,11 @@ News of the day: only football, food, weather, space, films, school, prices, hol
 - Never the joke that all others tell. First count what they do, then look for the twist that only our figure can do.
 - Ask the viewers for something short that everybody has: a number and a place.
 - First case: tomatoes. 15 s of memes 779K in 3 days, 481K, 243K in 1 day; news reports only 5K to 90K, jokes "like gold" by small channels under 100. A kilo is 2,500 to 3,000 dinars (news, 15 to 25-12); on 26 and 27-12 titles speak of imports without duty and 1,750 in Basra: the wave has days, not weeks. Ours: he sells one tomato like a jewel, and when he gets angry his head is the biggest tomato of the shop. Expected on 28-12: over 5K in 48 h on YouTube (a new channel with 0 subscribers).
+- **Nobody has to say it** (the owner, 27-12: "use such trends without me telling you"). Two looks a day: 12:23 and 20:52. A trend found in the evening is written and voiced the same night and posted the next day at 14:17. Tell the owner afterwards, in one line with the link.
+- Look first in what is finished: a film that fits the talk of the day goes forward (the dollar shop from 3-1 to 30-12, because the price of the dollar is a daily film in Iraq now).
+
+## Days when we do not joke in Arabic (moon calendar, computed 27-12 with hijridate, one day more or less in Iraq)
+25 Rajab: about 3-1-2027 (big mourning visit in Baghdad; nothing funny of أبو فرحان on 2, 3 and 4-1, الطابق الجاي only quiet facts). 21 Ramadan: about 28-2. Ramadan begins about 8-2, the feast about 9-3: **the biggest weeks of the year for Arabic video**, so a Ramadan row (food, queue for bread, hunger and anger; nothing of faith itself) must be ready by 5-2.
 
 ## Ideas (27-12-2026)
 | Points | Idea | Channel, day | Evidence |

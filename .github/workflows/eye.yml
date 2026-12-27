@@ -1,4 +1,4 @@
-# The eye and the ear: trends, holidays and days of the world, twice a day before the manager works at 12:23 Baghdad. The ear needs the secret YOUTUBE_API_KEY (read only). Notes: HANDOFF-publish.md
+# The eye and the ear: trends, holidays and days of the world, three times a day, before the manager looks at 12:23 and 20:52 Baghdad. The ear needs the secret YOUTUBE_API_KEY (read only). Notes: HANDOFF-publish.md
 name: eye
 on:
   push:
@@ -7,6 +7,7 @@ on:
   schedule:
     - cron: "11 1 * * *"
     - cron: "41 5 * * *"
+    - cron: "7 15 * * *"
   workflow_dispatch:
 permissions:
   contents: write
