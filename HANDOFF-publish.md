@@ -227,6 +227,7 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - Who Wins? is not reachable for channel settings. The owner put in its picture and description by hand on 2026-12-25 (both seen; banner not checked).
 
 ## Comments (checked on 2026-12-25)
+- **First comment = an easy question, on every film** (27-12: the last four films of channel 1 had 0 comments and 0 shares with 1,158 to 1,661 views). Channel 1: at the 17:58 check, through Zapier `POST youtube/v3/commentThreads` as our own channel (works, connection until 2027-01-05, it cannot pin). Yes/no or "write who", never a riddle. Done for qx4PrPbwSSU and qRE8I9VSLI8 on 27-12 about 23:50; look at them at 48 h. Who Wins? gets it from Zernio by itself. Only under our own films.
 - Buffer (free) reads comments: query `engagementInboxByChannelIds` with `engagementType: comment` and `status: unreplied`. It showed the real YouTube comments. TikTok and Instagram answered without an error, with 0 comments. No private messages.
 - Buffer has the mutation `replyToEngagement` (engagementId, engagementType, text). The first reply was sent and seen on YouTube on 2026-12-25. TikTok and Instagram: not tried, no comments there yet.
 - `b30/comments.py` (workflow `comments`, daily about 20:23 Baghdad and at every push of `b30/replies.json`) writes the open comments to `b30/inbox.json` and sends the replies in `b30/replies.json`, each once. Claude writes every reply.
