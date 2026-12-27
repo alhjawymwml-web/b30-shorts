@@ -1,0 +1,13 @@
+// The second picture of الطابق الجاي: Alawi's face fills the lift door, above him a question mark: nobody knows the next floor. node brand/floor2.js bold.ttf OUT.png
+const { createCanvas, loadImage, GlobalFonts } = require("@napi-rs/canvas"), fs = require("fs"), path = require("path"); GlobalFonts.registerFromPath(process.argv[2], "S");
+(async () => {
+  const boy = await loadImage(path.join(__dirname, "cut/alawi.png")), c = createCanvas(1080, 1080), g = c.getContext("2d"); g.imageSmoothingQuality = "high";
+  let q = g.createRadialGradient(540, 560, 80, 540, 560, 760); q.addColorStop(0, "#FFF3B8"); q.addColorStop(0.45, "#FFD23F"); q.addColorStop(1, "#FF9F1C"); g.fillStyle = q; g.fillRect(0, 0, 1080, 1080); // the light inside the lift
+  g.save(); g.translate(540, 600); g.fillStyle = "rgba(255,255,255,0.28)"; for (let i = 0; i < 18; i++) { g.beginPath(); g.moveTo(0, 0); g.arc(0, 0, 1000, (i / 18) * 6.2832, ((i + 0.5) / 18) * 6.2832); g.fill(); } g.restore();
+  for (const s of [-1, 1]) { g.save(); g.translate(540, 0); g.scale(s, 1); q = g.createLinearGradient(395, 0, 540, 0); q.addColorStop(0, "#17BEBB"); q.addColorStop(0.3, "#2FE0D8"); q.addColorStop(1, "#0E8F93"); g.shadowColor = "rgba(0,0,0,0.45)"; g.shadowBlur = 40; g.fillStyle = q; g.fillRect(395, -40, 220, 1200); g.shadowBlur = 0; g.fillStyle = "#0A4B52"; g.fillRect(389, -40, 12, 1200); g.fillStyle = "rgba(255,255,255,0.35)"; g.fillRect(412, -40, 9, 1200); g.restore(); } // its two doors
+  const h = 1200, w = (boy.width * h) / boy.height, X = 540 - w / 2 + 2, Y = 232, sil = createCanvas(1080, 1080), k = sil.getContext("2d"); k.drawImage(boy, X, Y, w, h); k.globalCompositeOperation = "source-in"; k.fillStyle = "#fff"; k.fillRect(0, 0, 1080, 1080);
+  g.save(); g.shadowColor = "rgba(70,20,0,0.5)"; g.shadowBlur = 45; g.shadowOffsetY = 12; g.drawImage(sil, 0, 0); g.restore(); for (let i = 0; i < 40; i++) g.drawImage(sil, 15 * Math.cos((i / 40) * 6.2832), 15 * Math.sin((i / 40) * 6.2832)); g.drawImage(boy, X, Y, w, h);
+  g.shadowColor = "rgba(0,0,0,0.45)"; g.shadowBlur = 24; g.shadowOffsetY = 8; g.fillStyle = "#F4F6FA"; g.beginPath(); g.roundRect(352, 48, 376, 206, 44); g.fill(); g.shadowColor = "transparent"; g.fillStyle = "#14090D"; g.beginPath(); g.roundRect(372, 68, 336, 166, 30); g.fill(); // the sign above the door
+  g.shadowColor = "#FF2F45"; g.shadowBlur = 34; g.shadowOffsetY = 0; g.fillStyle = "#FF3B50"; g.beginPath(); g.moveTo(462, 102); g.lineTo(518, 196); g.lineTo(406, 196); g.closePath(); g.fill(); g.font = "168px S"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("?", 622, 156); g.shadowBlur = 0;
+  fs.writeFileSync(process.argv[3], c.toBuffer("image/png"));
+})();
