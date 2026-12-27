@@ -1,38 +1,32 @@
 [
  {
-  "id": "f05-01",
+  "id": "a00-01",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. his grandson, a slim Iraqi man of about 22, drawn very simply, with short curly black hair as one shape, a thin moustache and a plain green T-shirt leans in from the left side with a careful worried smile toward Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style), who sits cross-legged on the red cushions in the middle of a simple cosy Iraqi living room: plain warm wall, two floor cushions, one patterned rug, one lamp, one hand around a very small plain glass of dark red tea on a white saucer, no flowers, staring straight ahead with sleepy eyes.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no labels, no flags. a living glass jar as a cartoon character: a short wide clear glass jar full of bright yellow orange mango pickle sauce, a red screw lid worn slightly tilted like a flat cap, two sleepy half closed eyes, two thick dark eyebrows, one raised, a small flat unimpressed mouth, thin dark arms crossed in front, short thin legs on the left and a living loaf of Iraqi bread as a cartoon character: one puffy golden brown bread loaf in the shape of a wide diamond with two pointed ends left and right, very big round shiny innocent eyes, small rosy cheeks, a wide friendly smile, thin dark arms, short thin legs on the right, both about the same size, stand side by side on the counter of a small wooden street food cart with a plain red and white striped awning in a quiet old Baghdad street in warm evening light and look straight at the viewer. Medium shot, the two characters are big in the middle of the picture, nobody else.",
   "w": 576,
   "h": 1024,
   "seeds": [
-   11
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
+   7
   ]
  },
  {
-  "id": "f05-03",
+  "id": "a00-02",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Close-up of the tanned hand of an old man in a cream-white sleeve holding a small Iraqi tea glass (istikan: narrow waist, no handle, dark red tea) on a small white saucer, plain warm orange background, thin cracks run up the glass, the tea makes rings.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no labels, no flags. In front, seen from behind his shoulder at the right edge, a man in a dark blue suit leans to a small wooden street food cart with a plain red and white striped awning in a quiet old Baghdad street in warm evening light. On the counter stand a living glass jar as a cartoon character: a short wide clear glass jar full of bright yellow orange mango pickle sauce, a red screw lid worn slightly tilted like a flat cap, two sleepy half closed eyes, two thick dark eyebrows, one raised, a small flat unimpressed mouth, thin dark arms crossed in front, short thin legs on the left, looking at him coldly, and a living loaf of Iraqi bread as a cartoon character: one puffy golden brown bread loaf in the shape of a wide diamond with two pointed ends left and right, very big round shiny innocent eyes, small rosy cheeks, a wide friendly smile, thin dark arms, short thin legs on the right, looking up at him with admiration. Medium shot.",
   "w": 576,
   "h": 1024,
   "seeds": [
-   11
+   7
   ]
  },
  {
-  "id": "f05-12",
+  "id": "a00-03",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. The same old man as in the reference picture, same drawing style, but the camera is extremely close: only his forehead with the lower edge of the white cap, his two eyes, the thick grey eyebrows and the top of the red nose fill the whole picture. One eyebrow is raised very high, the other is pulled down hard, and both eyes are now wide open and stare at the viewer.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no labels, no flags. a slim calm Iraqi street seller of about 40 with a thin black moustache, sleepy half closed eyes, one thick eyebrow raised, bright yellow apron over a plain grey shirt, arms crossed on the left and a very round young Iraqi helper of about 20 with big innocent eyes, rosy cheeks, a wide friendly smile, plain light brown shirt and a white paper hat on the right stand side by side behind the counter of a small wooden street food cart with a plain red and white striped awning in a quiet old Baghdad street in warm evening light and look straight at the viewer. Medium shot, the two are big in the middle of the picture, nobody else.",
   "w": 576,
   "h": 1024,
   "seeds": [
-   11
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
+   7
   ]
  }
 ]
