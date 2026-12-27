@@ -14,7 +14,7 @@ if __name__ == "__main__":
     from gradio_client import Client, handle_file
     c = next(x for x in json.load(open("draw/clips.json", encoding="utf-8")) if x["id"] == sys.argv[1]); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
     img = asset(c["image"], "in"); snd = asset(c["audio"], "in"); cut = f"in/{c['id']}.wav"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", snd, "-ss", str(c.get("from", 0)), *(["-to", str(c["to"])] if "to" in c else []), *(["-af", "volume=0"] if c.get("quiet") else []), "-ac", "1", "-ar", "48000", cut], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", snd, "-ss", str(c.get("from", 0)), *(["-to", str(c["to"])] if "to" in c else []), *(["-af", "volume=0"] if c.get("quiet") else ["-af", f"volume=0:enable='lt(t,{c['still']})'"] if c.get("still") else []), "-ac", "1", "-ar", "48000", cut], check=True)
     k = os.environ.get("HF_TOKEN") or None; print("ACCOUNT", "yes" if k else "no", flush=True)
     cl = Client(SPACE, token=k) if k else Client(SPACE); t = time.time()
     job = cl.submit(image=handle_file(img), audio=handle_file(cut), prompt=c["prompt"], aspect_ratio="9:16", resolution=c.get("res", "768p"), seed=c.get("seed", 7), loras=None, api_name="/generate"); last = ""

@@ -6,7 +6,7 @@ on:
     paths: [senses/eye.py, senses/ear.py, senses/hot.py, senses/people.py]
   schedule:
     - cron: "11 1 * * *"
-    - cron: "41 5 * * *"
+    - cron: "11 8 * * *"
     - cron: "7 15 * * *"
   workflow_dispatch:
 permissions:

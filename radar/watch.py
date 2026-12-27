@@ -50,7 +50,7 @@ def call(path, body=None):
         with urllib.request.urlopen(q, timeout=300) as r:
             return r.status, json.loads(r.read())
     except urllib.error.HTTPError as e:
-        return e.code, {"error": e.read().decode("utf-8", "replace").replace(KEY, "***")[:400]}
+        return e.code, {"error": e.read().decode("utf-8", "replace").replace(KEY, "***")[:3000]}
     except OSError as e:
         return 0, {"error": type(e).__name__}
 

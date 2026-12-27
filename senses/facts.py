@@ -46,7 +46,7 @@ def main():
     E = sorted(((k, effect(f)) for k, f in F.items()), key=lambda q: -(q[1][0] if q[1] else -9)); word = lambda e: "helps" if e[1] > 0.1 else "hurts" if e[2] < -0.1 else "no clear effect"
     md = [f"# What runs on Iraqi comedy channels, {NOW:%Y-%m-%d}", "", f"{len(rows)} short films of {len(by)} channels, each against the 20 films around it on its own channel. x2.0 = double views. Range = where the truth is in 9 of 10 cases. It shows what goes together, not what causes it.", ""] + [f"- {k}: x{2 ** e[0]:.2f} (x{2 ** e[1]:.2f} to x{2 ** e[2]:.2f}, {e[4]} films, {e[3]} channels): **{word(e)}**" for k, e in E if e]
     hits = sorted(rows, key=lambda x: -x["r"])[:70]; md += ["", "## Films that broke out of their own channel", ""] + [f"- x{2 ** x['r']:,.0f}, {x['n']:,}, {x['s']} s, {x['c'][:22]}: {x['t'][:95]} (https://youtu.be/{x['id']})" for x in hits] + ["", "## Films far under their channel", ""] + [f"- x{2 ** x['r']:.2f}, {x['n']:,}, {x['s']} s, {x['c'][:22]}: {x['t'][:95]}" for x in sorted(rows, key=lambda x: x["r"])[:40]]
-    (HERE / "facts.md").write_text("\n".join(md) + "\n", encoding="utf-8"); (HERE / "facts.json").write_text(json.dumps({"at": NOW.isoformat(), "effects": {k: e for k, e in E if e}, "films": rows}, ensure_ascii=False) + "\n", encoding="utf-8"); print("FACTS_OK", len(rows), "films", len(by), "channels"); print("\n".join(md))
+    (HERE / "facts.md").write_text("\n".join(md) + "\n", encoding="utf-8"); (HERE / "facts.json").write_text(json.dumps({"at": NOW.isoformat(), "effects": {k: e for k, e in E if e}, "best": hits[:40]}, ensure_ascii=False) + "\n", encoding="utf-8"); print("FACTS_OK", len(rows), "films", len(by), "channels"); print("\n".join(md))
 
 
 if __name__ == "__main__": main()

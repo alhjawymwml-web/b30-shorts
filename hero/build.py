@@ -40,6 +40,8 @@ for who in ep["voices"] if not said else ():
 t, S, W, V, g = 0.0, [], [], [], 0
 for l in ep["lines"]:
     ws, a = next(said[l["who"]]); a = a.astype(float)
+    if l.get("phone"):  # through a telephone
+        q = np.fft.rfft(a); hz = np.fft.rfftfreq(len(a), 1 / SR); a = np.fft.irfft(q * ((hz > 420) & (hz < 3100)), len(a)); a = np.tanh(a * 4 / max(1e-6, np.abs(a).max())) * 0.3
     e = np.convolve(np.abs(a), np.ones(900) / 900, "same"); k = np.where(e > 0.02 * max(1e-6, e.max()) + 0.004)[0]
     c0, c1 = max(0, k[0] - int(0.05 * SR)), min(len(a), k[-1] + int(0.08 * SR)); a = a[c0:c1]; a *= 0.12 * 10 ** (l.get("vol", 0) / 20) / max(1e-6, np.sqrt(np.mean(a ** 2)))  # no silence at the ends, one loudness for all, plus the feeling
     ws = [[w, max(0.0, s - c0 / SR), d] for w, s, d in ws]; dur = len(a) / SR; gap = l.get("after", 0.1)

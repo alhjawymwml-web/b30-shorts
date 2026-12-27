@@ -1,8 +1,8 @@
 [
  {
-  "id": "f05-01",
+  "id": "f06-01",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. his grandson, a slim Iraqi man of about 22, drawn very simply, with short curly black hair as one shape, a thin moustache and a plain green T-shirt leans in from the left side with a careful worried smile toward Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style), who sits cross-legged on the cushions in the middle of a simple cosy Iraqi living room: plain warm wall, two floor cushions, one patterned rug, one lamp, holding a small tulip-shaped glass of tea and staring straight ahead with sleepy eyes.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) lies cosy in a simple cosy bedroom: plain warm orange wall, one small window with bright midday sun, one lamp, a bed with a big plain blue blanket, the blanket up to his chest, head on a big white pillow, white skullcap on, holding a mobile phone to his ear, very sleepy half-closed eyes and a small sly smile. Medium shot from the front, he is alone in the picture.",
   "w": 576,
   "h": 1024,
   "seeds": [
@@ -13,9 +13,9 @@
   ]
  },
  {
-  "id": "f05-02",
+  "id": "f06-02",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Close-up of Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in a simple cosy Iraqi living room: plain warm wall, two floor cushions, one patterned rug, one lamp, perfectly calm sleepy face, mouth closed under the moustache, looking straight at the viewer.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits up in the bed in a simple cosy bedroom: plain warm orange wall, one small window with bright midday sun, one lamp, a bed with a big plain blue blanket, the blanket around him, holds the phone to one ear and with the other hand turns an invisible steering wheel in the air, cheeks blown up like a trumpet, eyes wide, playing a man in traffic. Medium close-up, alone in the picture.",
   "w": 576,
   "h": 1024,
   "seeds": [
@@ -26,9 +26,9 @@
   ]
  },
  {
-  "id": "f05-03",
+  "id": "f06-03",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Close-up of an old man's hand holding a small tulip-shaped glass of tea, plain warm background, thin cracks run up the glass, the tea makes rings.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Um Farhan, his sharp and clever Iraqi wife of about 60, drawn very simply: round face with smooth tanned skin, two thick dark eyebrows, small nose, plain black headscarf that covers all the hair, plain long purple house dress with small white dots stands in the open bedroom door, a mobile phone in one lowered hand, the other hand on her hip, one eyebrow raised very high, a calm dangerous look straight at the viewer. Plain warm orange wall. Medium shot from the front, alone in the picture.",
   "w": 576,
   "h": 1024,
   "seeds": [
@@ -36,92 +36,9 @@
   ]
  },
  {
-  "id": "f05-04",
+  "id": "f06-04",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. An old blue kettle on a small gas stove in a plain kitchen, the lid jumping, two strong jets of steam shooting out like two horns.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   7
-  ]
- },
- {
-  "id": "f05-05",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. A simple narrow old Baghdad street in the evening with two wooden balconies, washing on a line blown flat by a sudden wind, a scared orange cat with all its hair standing up jumps into the air, a small street generator hops on its wheels.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   7
-  ]
- },
- {
-  "id": "f05-06",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. A wide calm river in the evening with three date palms bent completely sideways by the wind and one small wooden boat with a surprised fisherman holding his hat.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   7
-  ]
- },
- {
-  "id": "f05-07",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. A flock of storks and pigeons fly away in panic across an orange evening sky, each carrying a tiny suitcase, big scared eyes.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   7
-  ]
- },
- {
-  "id": "f05-08",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. The planet Earth seen from space, simple blue and green, wearing the same sleepy annoyed look only through two thick grey eyebrows and a big grey moustache drawn on it, a small jet of steam rising from it; beside it a small round Moon with a worried face slowly backing away. Black sky with a few stars.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   7
-  ]
- },
- {
-  "id": "f05-09",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Inside a simple space station, an astronaut in a plain white suit looks out of a round window with a dropped jaw, a sandwich floating away from the open hand.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   7
-  ]
- },
- {
-  "id": "f05-10",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. The same living room, now completely messed up by wind: the rug hangs from the lamp, cushions torn, feathers in the air. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits in exactly the same calm pose in the middle, holding only the bottom piece of the broken tea glass. Beside him his grandson, a slim Iraqi man of about 22, drawn very simply, with short curly black hair as one shape, a thin moustache and a plain green T-shirt with hair blown straight back and a dusty face, eyes wide.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ]
- },
- {
-  "id": "f05-11",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Medium close-up of his grandson, a slim Iraqi man of about 22, drawn very simply, with short curly black hair as one shape, a thin moustache and a plain green T-shirt, dusty face, hair blown straight back, raising one finger with a small embarrassed smile, messy living room behind, a feather on his head. He is alone in the picture.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   7
-  ]
- },
- {
-  "id": "f05-12",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Extreme close-up of the eyes of Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style): one thick grey eyebrow raised high, the other pulled down, the sleepy eyes now wide open.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in the bed in a simple cosy bedroom: plain warm orange wall, one small window with bright midday sun, one lamp, a bed with a big plain blue blanket, frozen, the phone still at his ear, one hand still on the invisible steering wheel, eyes looking to the side, very guilty, the blue blanket pulled up to his chin. Close-up, alone in the picture.",
   "w": 576,
   "h": 1024,
   "seeds": [
