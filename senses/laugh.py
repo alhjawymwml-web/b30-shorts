@@ -77,19 +77,29 @@ def table(per):
 
 def check(paths):
     d = json.loads((HERE / "words.json").read_text(encoding="utf-8")); W, ni, na = d["words"], d["iraq"], d["arab"]; mean = {norm(x["word"]): x for x in json.loads((HERE / "laugh.json").read_text(encoding="utf-8")).get("dictionary", [])}
+    pre, end = ("", "وال", "بال", "لل", "هال", "ال", "ها", "دا", "و", "ف", "ب", "ل", "د", "ي", "ت", "ا", "ن", "م", "ش"), ("", "تلك", "تك", "لك", "لي", "ها", "هم", "كم", "نا", "ني", "ين", "ات", "وا", "ه", "ك", "ج", "ي", "و", "ت")
     def look(w):
         k = norm(w)
-        for q in (k, *(k[len(p):] for p in ("وال", "بال", "ال", "و", "ب", "ل", "هال", "ها") if k.startswith(p) and len(k) - len(p) > 2)):
-            if q in W: return W[q]
+        if k in W: return W[k]
+        for a in pre:
+            for b in end:
+                q = k[len(a):len(k) - len(b)] if k.startswith(a) and k.endswith(b) else ""
+                for z in (q, q + "ه", q + "ي", "ا" + q, "م" + q) if len(q) > 2 else ():
+                    if z in W: return W[z][:1] + [max(1, W[z][1]), 0]
     for p in paths:
         e = json.loads(Path(p).read_text(encoding="utf-8")); say = [(k, v) for k, v in walk(e)]; print(f"== {p}")
         for k, t in say:
-            bad = []
+            bad, new = [], []
             for w in words(t):
                 x = look(w)
-                if not x: bad.append(f"{w}: never seen in {ni:,} Iraqi comments")
-                elif (x[1] + .5) / ni < 0.4 * (x[2] + .5) / na and x[2] >= 8: bad.append(f"{w}: other Arabs say it more ({x[2]} against {x[1]})")
-            print(("OK   " if not bad else "LOOK ") + f"{k}: {t}" + "".join("\n       " + b for b in bad))
+                s = SWAP.get(norm(w)); n = [y for y in (s or "").split("/") if norm(y) in W]
+                if s: bad.append(f"{w}: book word. Iraqis: {" / ".join(f"{y} ({W[norm(y)][1]})" for y in n) or s}")
+                elif not x: new.append(w)
+                elif norm(w) != "دا" and (x[1] + .5) / ni < 0.4 * (x[2] + .5) / na and x[2] >= 8: bad.append(f"{w}: other Arabs say it more ({x[2]} against {x[1]})")
+            print(("OK   " if not bad else "LOOK ") + f"{k}: {t}" + "".join("\n       " + b for b in bad) + (f"   [not in our comments yet, is it normal talk? {"، ".join(new)}]" if new else ""))
+
+
+SWAP = {norm(a): b for a, b in {"الآن": "هسه", "ماذا": "شنو", "لماذا": "ليش", "كيف": "شلون", "أين": "وين", "متى": "شوكت", "كثير": "هواي", "كثيراً": "هواي", "جداً": "كلش/حيل", "هكذا": "هيچ", "نعم": "إي", "ليس": "مو", "يوجد": "أكو", "سوف": "راح", "هادئ": "هادي/نايم", "أريد أن": "أريد", "الذي": "اللي", "التي": "اللي", "نحن": "إحنه", "أنا": "أني", "هذه": "هاي", "شيء": "شي", "أيضاً": "هم", "لكن": "بس", "انظر": "شوف/باوع", "تعال هنا": "تعال", "غداً": "باچر", "أمس": "البارحة", "فقط": "بس", "سيارتي": "سيارتي", "نقود": "فلوس", "طفل": "جاهل/ولد", "أبي": "أبوي", "أمي": "أمي/يمه", "ماء": "ماي", "خبز": "خبز/صمون", "جيد": "زين/خوش", "حسناً": "زين", "لا يوجد": "ماكو", "أحد": "محد/واحد"}.items() if a != b}
 
 
 def walk(e, k=""):
@@ -128,10 +138,11 @@ def main():
             except Exception as e: print("search", c, type(e).__name__, str(e)[:80], flush=True)
     other = read([v for v in dict.fromkeys(far) if v not in per]); mark = re.compile(r"\b(شلون|هسه|اكو|ماكو|شكو|هواي|هوايه|خوش|عراقي|العراق|جان|لتش|ليش|شنو)\b")
     other = {v: c for v, c in other.items() if sum(bool(mark.search(norm(t))) for t, _ in c) < 0.08 * len(c)}; print("other Arab films", len(other), "comments", sum(map(len, other.values())), flush=True)
-    fi, ci, how = table(per); fa, ca, _ = table(other); ni, na = sum(map(len, per.values())) + W["iraq"], (sum(map(len, other.values())) or W["arab"] or 1)
+    fun = {v: c for v, c in per.items() if sum(bool(LAUGH.search(t)) for t, _ in c) >= 0.08 * len(c)}  # words only from films where people laugh, not from news
+    fi, ci, how = table(fun); fa, ca, _ = table(other); ni, na = sum(map(len, fun.values())) + W["iraq"], (sum(map(len, other.values())) or W["arab"] or 1)
     for k, (h, a, b, f) in W["words"].items(): ci[k] += a; fi[k] += f; how.setdefault(k, h); ca[k] += 0 if fresh else b
     prior = lambda n, N, k, K: math.log((n + 0.5) / (N + 1)) - math.log((k + 0.5) / (K + 1))
-    score = {k: prior(n, ni, ca[k], na) / math.sqrt(1 / (n + .5) + 1 / (ca[k] + .5)) for k, n in ci.items() if fi[k] >= 10 and len(k) > 1}
+    score = {k: prior(n, ni, ca[k], na) / math.sqrt(1 / (n + .5) + 1 / (ca[k] + .5)) for k, n in ci.items() if fi[k] >= 8 and len(k) > 1 and (n + .5) / ni > 3 * (ca[k] + .5) / na}  # an Iraqi word = said at least 3 times as often as by other Arabs
     iraqi = [k for k in sorted(score, key=lambda k: -score[k]) if not CARE.search(k) and not CARE.search(how[k])][:170]
     (HERE / "words.json").write_text(json.dumps({"at": NOW.isoformat()[:16], "iraq": ni, "arab": na, "arab_at": NOW.strftime("%Y-%m-%d") if fresh else W["arab_at"], "words": {k: [how[k], n, ca[k], fi[k]] for k, n in sorted(ci.items(), key=lambda y: -y[1]) if n >= 2}}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     share = {}

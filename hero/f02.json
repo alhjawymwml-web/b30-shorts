@@ -11,7 +11,7 @@
  "voices": {"f": ["Fenrir", ""], "j": ["Puck", ""]},
  "lines": [
   {"scene": "ask", "who": "j", "say": "حجي، بيش المية دولار اليوم؟", "after": 0.3, "act": "cheerful, friendly young customer, quick and light", "vol": 0},
-  {"scene": "calm", "who": "f", "say": "مية وخمسين عيني، والسوگ هادئ!", "after": 0.6, "act": "very relaxed, generous, slow, a trader who has all the time in the world", "vol": -1},
+  {"scene": "calm", "who": "f", "say": "مية وخمسين عيني، والسوگ نايم!", "after": 0.6, "act": "very relaxed, generous, slow, a trader who has all the time in the world", "vol": -1},
   {"scene": "up", "who": "j", "say": "بس هسه صارت مية وخمسة وخمسين!", "after": 0.3, "act": "shocked and surprised, fast, voice jumps up", "vol": 1},
   {"scene": "angry", "who": "j", "say": "حجي، إنت معصب؟", "after": 0.4, "act": "careful, a little afraid, almost whispering, voice goes up at the end", "vol": -2},
   {"scene": "no", "who": "f", "say": "منو، أني؟ لا عيني، أني مو عصبي.", "after": 0.3, "fx": [["kettle", 0, 0.35]], "act": "fake sweet and calm through clenched teeth, the anger is near", "vol": -1},

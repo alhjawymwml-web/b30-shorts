@@ -1,0 +1,22 @@
+# How long people stay in the films of Who Wins? (senses/stay.py). Reads only, posts nothing.
+name: stay
+on:
+  push:
+    branches: [main]
+    paths: [senses/stay.py]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: {group: stay}
+jobs:
+  stay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 senses/stay.py
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"; git add senses/db/stay.jsonl; git diff --cached --quiet && exit 0
+          git commit -qm "How long people stay [skip ci]"; for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
