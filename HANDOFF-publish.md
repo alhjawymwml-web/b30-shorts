@@ -355,3 +355,6 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - النصوص بـ `stick/hamni/plan.md`: حمني ياخذ دور عمبة وصمون. قناة «ستيك مان عراقي» موجودة، فلا نستخدم هالاسم.
 - اليوتيوب يفتح تبديل الاسم بحدود 8-1. الحلقات من 5-1، والتبديل بكل المنصات مرة وحدة 9-1.
 - أول تعليق منا عن طريق بافر: **لا**. تجربة 28-12 (farhan-post، مسودة): "First comment requires a paid plan". السؤال يبقى بالوصف وبآخر الفيديو.
+- **حمني، شلون تنصنع حلقة:** `stick/hamni/hNN.json` (الكلام) -> `python3 hero/build.py stick/hamni/hNN.json OUT` (الصوت و t.json؛ `--fake` للتجربة بدون صوت) -> `node stick/hamni/hNN.js t.json PICTURES` (9 ثواني رندر) -> `node hero/cap.js ...` -> `senses/gate.py`. h01 مرسومة كاملة وراحت للمالك بدون صوت. الأصوات بعد 11:00 يوم 28-12: سطر `stick/hamni/h01.json 2` بـ voices/talk.txt.
+- تجربة «الطابق 11» الطويلة بالستيك مان توقفت: حمني أخذ مكانها. أفلام حمني الطويلة نقررها بعد أرقام h01 إلى h03.
+- `hero/cap.js`: السؤال الطويل بالنهاية يصغر وحده حتى ما ينقص. الإيموجي ما ينكتب بـ `end` (الخط ما بي إيموجي ويطلع مربع).
