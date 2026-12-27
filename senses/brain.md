@@ -88,6 +88,14 @@ News of the day: only football, food, weather, space, films, school, prices, hol
 - How the four best are built (watched by Gemini 27-12, run 52152885951): one narrator speaks from start to end, "you" (zombies) or "I" (grandmother); danger in the first 3 s, the promise at 7 to 60 s ("she said: break one and you do not see the morning. And I... broke them all"), then a rewind; parts with a name or number (Day 5, Problem 2, Rule 3); each part brings a new kind of trouble; a true fact every minute or two (a night shop has 90 minutes of emergency light); new picture every 2.5 s, longest 5 to 7 s; words on screen with the voice; silence before the fright; the last trick uses things shown before (40 alarm clocks). For us: علاوي tells it himself, a paper with the rules is seen in the first 10 s, and he breaks the last one.
 - The Iraqi soldier short: a counter on the screen, a story everybody knows, a man's voice in Iraqi, at the end "tell us the next episode". The subject itself (war, faith) is not for us, the counter and the voice are.
 
+## 2D cartoon comedy (the owner, 27-12: "I mean, make it like this", with a reel of @noraoncue)
+- instagram.com/reel/DhYUbeVt_xb (25-12, 27 s): 22.3M plays, 337K likes, 7.3K comments, 365K shares in two days. The same account from 16-12 to 22-12: 13K to 65K each, 12 to 17 s; 24-12 44K (54 s, much talk); 26-12 140K after one day. So the look alone gives 13K to 65K there; this one idea gave 22M.
+- What it does (watched 27-12): 18 shots in 26 s, about one second each. ONLY TWO things are said: "it needs salt" in the first second, "it is just right" at the end. Between them no words: an everyday thing at home (he criticises the food) grows into a huge action film (street, sky, city) and falls back to the quiet room. Everybody knows the danger before it comes. Few words = every country understands. Ends with "tag the one who ...".
+- What we take: the shape (one short sentence, silent escalation, the same place again with the opposite sentence), short shots, light, "tag who". What we do not take: the slipper, the salt, the mother, his drawings, his sentences.
+- Ours: Abu Farhan says "I am not angry" and the world pays for it. First: "معصب؟" / "لا." and then tea glass, kettle, street, generator, clouds, birds, the Earth from above; again his calm face: "گلتلك لا."
+- How, free: `draw/draw.py` + draw.yml (pictures by an open model on GitHub machines), `draw/move.py` + move.yml (a free public Space moves the picture and puts the mouth on our voice; 5 minutes of its machine a day with a free account, 2 without). NOT Modal: its gift there is used up and more is paid.
+- Real politicians stay a clear caricature that we draw ourselves (hero/farhan.py): no picture model and no moving model for a real person.
+
 ## Decisions with a date to look again
 | Made | We think | Look | Result |
 |---|---|---|---|
