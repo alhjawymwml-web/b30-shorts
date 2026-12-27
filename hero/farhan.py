@@ -1,8 +1,8 @@
-# Farhan, minister of electricity, in 3D: python hero/farhan.py s/t.json s/name.png OUTDIR PART PARTS WIDTH SAMPLES [frame,frame]   (needs bpy==5.2.6)
+# Farhan in 3D. EP=f01: minister of electricity, EP=f02: he changes dollars (needs bill.png and board-NNN.png next to name.png, see plate.js): python hero/farhan.py s/t.json s/name.png OUTDIR PART PARTS WIDTH SAMPLES [frame,frame]   (needs bpy==5.2.6)
 import bpy, sys, math, random, json, os
 from mathutils import Vector, Euler
 from mathutils.bvhtree import BVHTree
-tm, PLATE, OUT, PART, PARTS, WID, SAM = json.load(open(sys.argv[1])), os.path.abspath(sys.argv[2]), os.path.abspath(sys.argv[3]), *map(int, sys.argv[4:8]); FPS = 24; N = int(tm["total"] * FPS)
+tm, PLATE, OUT, PART, PARTS, WID, SAM = json.load(open(sys.argv[1])), os.path.abspath(sys.argv[2]), os.path.abspath(sys.argv[3]), *map(int, sys.argv[4:8]); FPS = 24; EX = os.environ.get("EP") == "f02"; N = int(tm["total"] * FPS)
 FR = [int(v) for v in sys.argv[8].split(",")] if len(sys.argv) > 8 else list(range(N * PART // PARTS, N * (PART + 1) // PARTS))
 bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; C = bpy.context
 def mat(n, col, rough=.6, sss=0, bump=0, scale=80, spec=.4, coat=0, tint=None):
@@ -14,7 +14,7 @@ def mat(n, col, rough=.6, sss=0, bump=0, scale=80, spec=.4, coat=0, tint=None):
         if tint: r = t.nodes.new("ShaderNodeValToRGB"); r.color_ramp.elements[0].color = (*tint, 1); r.color_ramp.elements[1].color = (*col, 1); r.color_ramp.elements[0].position = .35; r.color_ramp.elements[1].position = .62; z2 = t.nodes.new("ShaderNodeTexNoise"); z2.inputs["Scale"].default_value = 3; t.links.new(c.outputs["Object"], z2.inputs["Vector"]); t.links.new(z2.outputs["Fac"], r.inputs["Fac"]); t.links.new(r.outputs["Color"], b.inputs["Base Color"])
     return m
 SKIN = mat("skin", (.46, .22, .115), .48, .25, .25, 60, tint=(.40, .15, .075)); LID = SKIN
-CLOTH = mat("cloth", (.36, .33, .27), .9, 0, .35, 220); JACK = mat("jacket", (.018, .024, .055), .75, 0, .3, 260); TIE = mat("tie", (.42, .012, .015), .45); CAP = mat("cap", (.86, .84, .78), .95, 0, .6, 130); HAIR = mat("hair", (.10, .095, .09), .55); GREY = mat("grey", (.42, .40, .38), .6); WHITE = mat("w", (.9, .88, .84), .12, .1, coat=1); IRIS = mat("i", (.10, .04, .015), .15, coat=1); BLK = mat("b", (.004, .004, .004), .1, coat=1); MOUTH = mat("m", (.16, .015, .015), .4); TONG = mat("t", (.55, .09, .08), .35, .3); TEETH = mat("te", (.82, .74, .52), .25, .1); GOLD = mat("g", (.9, .55, .12), .2)
+CLOTH = mat("cloth", (.52, .50, .44) if EX else (.36, .33, .27), .9, 0, .35, 220); JACK = mat("jacket", (.018, .024, .055), .75, 0, .3, 260); TIE = mat("tie", (.42, .012, .015), .45); CAP = mat("cap", (.86, .84, .78), .95, 0, .6, 130); HAIR = mat("hair", (.10, .095, .09), .55); GREY = mat("grey", (.42, .40, .38), .6); WHITE = mat("w", (.9, .88, .84), .12, .1, coat=1); IRIS = mat("i", (.10, .04, .015), .15, coat=1); BLK = mat("b", (.004, .004, .004), .1, coat=1); MOUTH = mat("m", (.16, .015, .015), .4); TONG = mat("t", (.55, .09, .08), .35, .3); TEETH = mat("te", (.82, .74, .52), .25, .1); GOLD = mat("g", (.9, .55, .12), .2)
 WOOD = mat("wood", (.20, .075, .028), .35, 0, .15, 12, tint=(.11, .035, .014), coat=.4); WALL = mat("wall", (.10, .21, .27), .9, 0, .2, 30); MET = mat("met", (.05, .05, .055), .35); SHIRT = mat("shirt", (.75, .75, .72), .85); PUFF = mat("puff", (.9, .9, .9), 1)
 def glow(n, col, st): m = bpy.data.materials.new(n); m.use_nodes = True; b = m.node_tree.nodes["Principled BSDF"]; b.inputs["Emission Color"].default_value = (*col, 1); b.inputs["Emission Strength"].default_value = st; b.inputs["Base Color"].default_value = (*col, 1); return m
 BULB = glow("bulb", (1, .72, .32), 0); ARC = glow("arc", (.25, .55, 1), 14)
@@ -111,8 +111,8 @@ def child(os):
 said = [tm["mouth"][v] if v < len(tm["mouth"]) else 0 for v in range(N)]
 S = tm["scenes"]; sid = lambda t: max(0, max((k for k, s in enumerate(S) if s["t"] <= t + 1e-6), default=0)); ST = {s["name"]: s for s in S}; since = lambda n, t: t - ST[n]["t"]
 def state(v):
-    t = v / FPS; s = S[sid(t)]; n = s["name"]; T = t - s["t"]; m = said[v] if s["who"] == "f" else 0; mad = n in ("no", "boom", "again") or (n == "red") or (n == "angry" and T > .25)
-    off = ST["calm"]["t"] + ST["calm"]["end"] + .15; dark = off <= t < ST["angry"]["t"]; red = {"angry": .25, "no": .45, "red": .75, "boom": 1, "back": .6, "again": 1}.get(n, 0)
+    t = v / FPS; s = S[sid(t)]; n = s["name"]; T = t - s["t"]; m = said[v] if s["who"] == "f" else 0; mad = n in ("no", "boom", "again", "sell") or (n == "red") or (n == "angry" and T > .25)
+    dark = not EX and ST["calm"]["t"] + ST["calm"]["end"] + .15 <= t < ST["angry"]["t"]; red = {"angry": .25, "no": .45, "red": .75, "boom": 1, "back": .6, "sell": .7, "up": .1, "again": 1}.get(n, 0)
     lev = min(3, int(m * 3.6)) if n not in ("boom", "again") else (3 if m > .28 else 2 if m > .08 else 1 if T < s["end"] else 0); lev = min(lev, 1) if n == "no" else lev; return t, s, n, T, m, mad, dark, red, lev
 heads = {}
 for v in FR:
@@ -132,19 +132,22 @@ for a_, (r, z) in enumerate(jp):
     for i in range(n_ + 1): a = -math.pi / 2 + g + (2 * math.pi - 2 * g) * i / n_; vs.append((r * math.cos(a), r * math.sin(a) * .90, z))
 for a_ in range(len(jp) - 1): fs += [(a_ * (n_ + 1) + i, a_ * (n_ + 1) + i + 1, (a_ + 1) * (n_ + 1) + i + 1, (a_ + 1) * (n_ + 1) + i) for i in range(n_)]
 me = bpy.data.meshes.new("j"); me.from_pydata(vs, [], fs); jk = bpy.data.objects.new("j", me); sc.collection.objects.link(jk); jk.location = (0, .04, 0); a = jk.modifiers.new("s", "SOLIDIFY"); a.thickness = .05; a = jk.modifiers.new("u", "SUBSURF"); a.levels = a.render_levels = 2; ob(jk, JACK)
-for q in (0, n_): tube([Vector(vs[a_ * (n_ + 1) + q]) + Vector((0, .02, 0)) for a_ in range(len(jp) - 3)], [.03, .05, .062, .062, .052, .035, .03][: len(jp) - 3], JACK)  # the collar
+if EX: jk.hide_render = True
+for q in (0, n_) if not EX else (): tube([Vector(vs[a_ * (n_ + 1) + q]) + Vector((0, .02, 0)) for a_ in range(len(jp) - 3)], [.03, .05, .062, .062, .052, .035, .03][: len(jp) - 3], JACK)  # the collar
 C.view_layer.update(); bb = BVHTree.FromObject(bd, C.evaluated_depsgraph_get()); pt = lambda z, x_=0: (bb.ray_cast(Vector((x_, -3, z)), Vector((0, 1, 0)))[0] or Vector((x_, -.5, z)))
-co = lathe([(.262, 1.31), (.275, 1.36), (.268, 1.42), (.25, 1.43)], SHIRT); co.location = (0, .03, 0); ball(pt(1.24) + Vector((0, -.05, .02)), (.075, .05, .06), TIE)
-ti = tube([pt(z) + Vector((0, -.03, 0)) for z in (1.20, 1.0, .8, .6, .42)], [.045, .062, .078, .092, .02], TIE); ti.data.bevel_resolution = 4
+co = lathe([(.262, 1.31), (.275, 1.36), (.268, 1.42), (.25, 1.43)], SHIRT); co.location = (0, .03, 0)
+if EX:  # buttons of the dishdasha
+    for z in (1.16, 1.02, .88): ball(pt(z) + Vector((0, -.012, 0)), (.022, .014, .022), WHITE, seg=16)
+else: ball(pt(1.24) + Vector((0, -.05, .02)), (.075, .05, .06), TIE); ti = tube([pt(z) + Vector((0, -.03, 0)) for z in (1.20, 1.0, .8, .6, .42)], [.045, .062, .078, .092, .02], TIE); ti.data.bevel_resolution = 4
 TMP = []
-def arm(q, el, ha, fist, rot, cl=JACK, sh=None):
+def arm(q, el, ha, fist, rot, cl=CLOTH if EX else JACK, sh=None):
     had = set(sc.objects); sh = Vector(sh) if sh else Vector((q * .44, .02, 1.10)); el, ha = Vector(el), Vector(ha); tube([sh, el, ha], [.185, .172, .150], cl); d = (ha - el).normalized(); tube([ha - d * .05, ha + d * .035], [.125, .122], SHIRT); tube([ha - d * .05, ha + d * .11], [.082, .078], SKIN); w = ha + d * .20; e = Euler(rot).to_quaternion()
     if fist: ps = [ball(w, (.125, .115, .125))] + [mesh(tube([w + e @ Vector((X, -.085, .075)), w + e @ Vector((X, -.155, .02)), w + e @ Vector((X, -.10, -.05))], [.036, .038, .034], SKIN)) for X in (-.085, -.03, .028, .082)] + [mesh(tube([w + e @ Vector((-q * .10, -.02, -.03)), w + e @ Vector((-q * .10, -.12, -.06)), w + e @ Vector((0, -.17, -.05))], [.042, .042, .036], SKIN))]
     else: ps = [ball(w, (.115, .075, .125), rot=rot)] + [mesh(tube([w + e @ Vector((X, 0, .06)), w + e @ Vector((X * 1.25, -.02, .17)), w + e @ Vector((X * 1.4, -.05, L))], [.036, .034, .028], SKIN)) for X, L in ((-.082, .23), (-.028, .27), (.028, .265), (.08, .22))] + [mesh(tube([w + e @ Vector((-q * .07, 0, -.03)), w + e @ Vector((-q * .16, -.03, .03)), w + e @ Vector((-q * .20, -.05, .10))], [.044, .038, .032], SKIN))]
     blend(ps, .011, SKIN, 5); return [o for o in sc.objects if o not in had]
 DESKL = ((-.84, -.10, .62), (-.52, -.62, .74), False, (1.35, 0, .7)); DESKR = ((.84, -.10, .62), (.52, -.62, .74), False, (1.35, 0, -.7))
 POSE = {"desk": (DESKL, DESKR), "calm": (DESKL, ((.92, -.12, .80), (.90, -.50, 1.12), False, (.25, 0, -.35))), "no": (((-.86, -.16, .70), (-.50, -.62, .92), True, (.6, 0, .5)), ((.86, -.16, .70), (.50, -.62, .92), True, (.6, 0, -.5))), "boom": (((-.96, -.12, .92), (-1.0, -.32, 1.40), True, (.3, 0, .3)), ((.96, -.12, .92), (1.0, -.32, 1.40), True, (.3, 0, -.3)))}
-PO = {"ask": "desk", "calm": "calm", "dark": "calm", "rest": "calm", "angry": "desk", "no": "no", "red": "no", "boom": "boom", "back": "desk", "again": "boom"}
+PO = {"ask": "desk", "calm": "calm", "dark": "calm", "rest": "calm", "angry": "desk", "no": "no", "red": "no", "boom": "boom", "back": "desk", "up": "calm", "sell": "desk", "again": "boom"}
 ease = lambda k: (lambda k: k * k * (3 - 2 * k))(max(0, min(1, k)))
 # ---- the room: desk, name plate, microphones, bulb
 box((0, 1.9, 2), (12, .2, 9), WALL)
@@ -153,15 +156,32 @@ box((0, -.98, .10), (3.4, .85, 1.18), WOOD, .03); box((0, -1.02, .71), (3.6, 1.0
 bpy.ops.mesh.primitive_plane_add(size=1, location=(0, -1.545, .50), rotation=(math.pi / 2, 0, 0)); pn = C.object; pn.scale = (1.25, .30, 1); pm = bpy.data.materials.new("pl"); pm.use_nodes = True; im = pm.node_tree.nodes.new("ShaderNodeTexImage"); im.image = bpy.data.images.load(PLATE); pm.node_tree.links.new(im.outputs[0], pm.node_tree.nodes["Principled BSDF"].inputs["Base Color"]); ob(pn, pm, False); box((0, -1.50, .50), (1.31, .08, .36), GOLD, .02)
 def mic(b, t_, m): tube([b, tuple((a + c) / 2 + (.0, -.03, .05)[i] for i, (a, c) in enumerate(zip(b, t_))), t_], [.018, .018, .018], MET); ball(t_, (.068, .068, .085), m, seg=24); ball(b, (.10, .10, .025), MET, seg=24)
 RED = mat("red", (.6, .03, .02), .8, 0, .8, 300); BLU = mat("blu", (.02, .12, .5), .8, 0, .8, 300)
-mic((-.24, -1.18, .75), (-.17, -.98, 1.02), MET); mic((.24, -1.18, .75), (.17, -.98, 1.02), BLU)
-BP = Vector((-.62, -.15, 3.42)); tube([BP + Vector((0, 0, .16)), BP + Vector((0, 0, 2))], [.014, .014], MET); ball(BP + Vector((0, 0, .15)), (.06, .06, .09), GOLD, seg=24); ball(BP, (.135, .135, .16), BULB, seg=32)
+def pic(f, p, sc_, rot=(math.pi / 2, 0, 0), em=0):  # a picture on a flat piece
+    bpy.ops.mesh.primitive_plane_add(size=1, location=p, rotation=rot); o = C.object; o.scale = (*sc_, 1); m = bpy.data.materials.new("pic"); m.use_nodes = True; i = m.node_tree.nodes.new("ShaderNodeTexImage"); i.image = bpy.data.images.load(os.path.join(os.path.dirname(PLATE), f), check_existing=True); b = m.node_tree.nodes["Principled BSDF"]; em or m.node_tree.links.new(i.outputs[0], b.inputs["Base Color"])
+    if em: b.inputs["Base Color"].default_value = (0, 0, 0, 1); b.inputs["Specular IOR Level"].default_value = 0; b.inputs["Roughness"].default_value = 1; m.node_tree.links.new(i.outputs[0], b.inputs["Emission Color"]); b.inputs["Emission Strength"].default_value = em
+    ob(o, m, False); return o, i
+if EX:
+    GRN = mat("grn", (.10, .30, .14), .8, 0, .2, 200); BAND = mat("band", (.85, .82, .70), .7); rg = random.Random(3)
+    def bundle(p, rz=0, rx=0): a = box(p, (.40, .19, .085), GRN, .008); b = box(p, (.075, .196, .091), BAND, .004); c, _ = pic("bill.png", (p[0], p[1], p[2] + .0445), (.39, .18), (0, 0, 0)); os_ = [a, b, c]; piv = Vector(p); R_ = Euler((rx, 0, rz)).to_matrix().to_4x4(); from_ = [o.matrix_world.copy() for o in os_]; C.view_layer.update(); [setattr(o, "matrix_world", __import__("mathutils").Matrix.Translation(piv) @ R_ @ __import__("mathutils").Matrix.Translation(-piv) @ o.matrix_world) for o in os_]; return os_
+    for X, y, k in ((-1.18, -.92, 4), (1.15, -.90, 5), (.98, -1.22, 2), (-.98, -1.24, 2)):
+        for i in range(k): bundle((X + rg.uniform(-.02, .02), y, .79 + i * .088), rg.uniform(-.12, .12))
+    lathe([(.055, .0), (.05, .05), (.045, .09), (.06, .15), (.066, .17)], mat("tea", (.30, .06, .012), .15, coat=1), loc=(.36, -1.28, .75)); lathe([(.10, .0), (.115, .015)], WHITE, loc=(.36, -1.28, .748)); box((-.30, -1.30, .765), (.24, .30, .035), BLK, .01)
+    for i in range(12): box((-.375 + .05 * (i % 4), -1.37 + .06 * (i // 4), .787), (.034, .04, .012), BAND, .004)
+    box((0, 1.70, 3.88), (1.98, .10, .84), MET, .03); BOARD, BIM = pic("board-150.png", (0, 1.64, 3.88), (1.86, .72), em=.9); BIMG = {}
+    def rate(t, s, n, T):
+        a, b = {"ask": (150, 150), "calm": (150, 150), "up": (150, 155), "angry": (155, 157), "no": (157, 165), "red": (165, 172), "boom": (172, 200), "sell": (200, 200), "again": (200, 300)}[n]; k = min(1, T / (.35 if n == "up" else max(.3, s["end"]))); return int(a + (b - a) * k)
+else: mic((-.24, -1.18, .75), (-.17, -.98, 1.02), MET); mic((.24, -1.18, .75), (.17, -.98, 1.02), BLU)
+BP = Vector((-.62, -.15, 3.42)); LAMP = set(sc.objects); tube([BP + Vector((0, 0, .16)), BP + Vector((0, 0, 2))], [.014, .014], MET); ball(BP + Vector((0, 0, .15)), (.06, .06, .09), GOLD, seg=24); ball(BP, (.135, .135, .16), BULB, seg=32); LAMP = set(sc.objects) - LAMP
 light((-2.6, -3.4, 4.2), 300, 1.6, (1, .87, .70)); light((3.2, -3.0, 2.2), 85, 2.5, (.65, .8, 1)); light((1.8, 1.4, 4.0), 230, .9, (1, .72, .42)); light((0, -.2, 5), 150, 2.5, (1, .85, .65), (0, 1.9, 1.6)); KEY = [(o, o.data.energy) for o in sc.objects if o.type == "LIGHT"]
 light((2.6, 1.2, 3.2), 0, 1.2, (.35, .5, 1)); MOON = sc.objects[-1]; light(tuple(BP + Vector((0, -.25, -.1))), 0, .25, (1, .7, .35), (0, -.6, 1.9)); BL = sc.objects[-1]; light((-1.2, -5.5, 2.4), 0, .5, (1, 1, 1)); FL = sc.objects[-1]
 MOON = [o for o in sc.objects if o.type == "LIGHT" and o.data.color[2] == 1 and o.data.color[0] < .4][0]; BL = [o for o in sc.objects if o.type == "LIGHT" and abs(o.data.size - .25) < 1e-3][0]; FL = [o for o in sc.objects if o.type == "LIGHT" and abs(o.data.size - .5) < 1e-3][0]
+if EX:
+    for o in LAMP: o.hide_render = True
 w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True; BG = w.node_tree.nodes["Background"]; BG.inputs[0].default_value = (.55, .68, .9, 1)
 cam = bpy.data.cameras.new("c"); CO = bpy.data.objects.new("c", cam); sc.collection.objects.link(CO); sc.camera = CO; cam.dof.use_dof = True; cam.dof.aperture_fstop = 2.2
 sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = SAM; sc.cycles.use_denoising = True; sc.cycles.max_bounces = 5; sc.render.resolution_x = WID; sc.render.resolution_y = WID * 16 // 9; sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.view_settings.exposure = -.25; sc.render.image_settings.file_format = "JPEG"; sc.render.image_settings.quality = 94
 SHOT = {"ask": ((0, 1.95), 6.9, 0), "calm": ((0, 2.02), 6.0, -.15), "dark": ((0, 2.02), 5.8, 0), "rest": ((0, 2.05), 4.6, -.25), "angry": ((0, 2.02), 5.6, 0), "no": ((0, 1.92), 3.7, -.2), "red": ((0, 1.92), 3.4, -.1), "boom": ((0, 2.12), 6.3, -.2), "back": ((0, 2.12), 6.3, 0), "again": ((0, 2.2), 6.2, -.35)}
+if EX: SHOT = {"ask": ((0, 2.06), 7.2, 0), "calm": ((0, 2.22), 6.2, -.15), "up": ((0, 2.24), 6.0, 0), "angry": ((0, 2.26), 5.7, 0), "no": ((0, 2.36), 4.8, -.15), "red": ((0, 2.38), 4.65, -.1), "boom": ((0, 2.22), 6.2, -.15), "sell": ((0, 2.18), 6.4, 0), "again": ((0, 2.24), 6.0, -.25)}
 skin_ramp = [n_ for n_ in SKIN.node_tree.nodes if n_.type == "VALTORGB"][0].color_ramp; base = [((.40, .15, .075), (.60, .05, .03)), ((.46, .22, .115), (.62, .11, .055))]; wb = WHITE.node_tree.nodes["Principled BSDF"]; wb.inputs["Emission Color"].default_value = (.8, .87, 1, 1)
 for v in FR:
     t, s, n, T, m, mad, dark, red, lev = state(v); R = random.Random(v); shout = n in ("boom", "again") and T < s["end"]; rage = 1 if shout else 0
@@ -170,11 +190,11 @@ for v in FR:
     for k, os_ in heads.items():
         for o in os_: o.hide_render = k != (mad, lev)
     j = [0.0, 0.0] if not shout else [R.uniform(-1, 1), R.uniform(-1, 1)]
-    look = {"ask": (-.45, .10), "dark": (.5 * math.sin(t * 5), .02), "rest": (-.4, -.04), "angry": (-.45, .05), "red": (-.5, .02), "back": (-.6, .5) if T < .9 else (-.4, .05), "calm": (-.25, .10)}.get(n, (-.05, .03)); d = Vector((look[0], -1, look[1])).normalized(); ir = .055 if mad else .072; blink = (t % 2.3) > 2.2 or (n == "red" and 0 < math.sin(t * 38) * (T > .2) and False)
+    look = {"ask": (-.45, .10), "dark": (.5 * math.sin(t * 5), .02), "rest": (-.4, -.04), "angry": (-.45, .05), "up": (-.1, .55) if T > .5 else (-.45, .05), "sell": (-.6, -.12), "red": (-.5, .02), "back": (-.6, .5) if T < .9 else (-.4, .05), "calm": (-.25, .10)}.get(n, (-.05, .03)); d = Vector((look[0], -1, look[1])).normalized(); ir = .055 if mad else .072; blink = (t % 2.3) > 2.2 or (n == "red" and 0 < math.sin(t * 38) * (T > .2) and False)
     for e, i_, p_, lid, _ in EY: off_ = e; i_.location = e + d * (.158 - .012 + .070 - ir); i_.scale = (ir / .070,) * 3; i_.location = e + d * .146; p_.location = e + d * (.158 + ir * .48 - (.0)); p_.scale = (ir / .070,) * 3; lid.hide_render = not blink
-    H.rotation_euler = (m * -.07 + .02 * math.sin(t * 2) + j[0] * .035 + (-.16 if n == "again" else 0) + (.10 if n in ("no", "red") else 0), (.05 * math.sin(t * 1.7) + j[1] * .04 + (.06 if n == "rest" else 0)), -.10 + .10 * math.sin(t * 1.3) + (.18 * math.sin(t * 9) * ease(T * 4) * (1 - ease((T - 1.1) * 4)) if n == "rest" else 0) + (-.12 if n in ("ask", "dark", "angry", "red", "back") else 0)); H.location = (j[0] * .02, .02, 1.40 + (.012 * math.sin(t * 60) if n == "red" else 0) + (.05 * ease(T * 8) if shout else 0) + m * .012); H.scale = (1 + .05 * rage, 1 + .05 * rage, 1 + .04 * rage)
+    H.rotation_euler = (m * -.07 + .02 * math.sin(t * 2) + j[0] * .035 + (-.16 if n == "again" else 0) + (.10 if n in ("no", "red") else 0), (.05 * math.sin(t * 1.7) + j[1] * .04 + (.06 if n == "rest" else 0)), -.10 + .10 * math.sin(t * 1.3) + (.18 * math.sin(t * 9) * ease(T * 4) * (1 - ease((T - 1.1) * 4)) if n == "rest" else 0) + (-.12 if n in ("ask", "dark", "angry", "red", "back", "up", "sell") else 0)); H.location = (j[0] * .02, .02, 1.40 + (.012 * math.sin(t * 60) if n == "red" else 0) + (.05 * ease(T * 8) if shout else 0) + m * .012); H.scale = (1 + .05 * rage, 1 + .05 * rage, 1 + .04 * rage)
     up = 0; ro = (0, 0)
-    if n in ("boom", "again"): k = min(1, T / .22); up = .62 * (1 - (1 - k) ** 2) + .05 * math.sin(t * 40) * rage; ro = (.25 * k, .30 * k + .05 * math.sin(t * 31)); end = s["end"]; up *= 1 - ease((T - end) * 5); ro = tuple(a * (1 - .6 * ease((T - end) * 5)) for a in ro)
+    if n in ("boom", "again"): k = min(1, T / .22); up = (.20 if EX else .62) * (1 - (1 - k) ** 2) + .05 * math.sin(t * 40) * rage; ro = (.25 * k, .30 * k + .05 * math.sin(t * 31)); end = s["end"]; up *= 1 - ease((T - end) * 5); ro = tuple(a * (1 - .6 * ease((T - end) * 5)) for a in ro)
     elif n == "back": up = .07 * abs(math.sin(T * 14)) * math.exp(-T * 5); ro = (.04, .16)
     elif n == "red": up = .025 * abs(math.sin(t * 24))
     cp.location = (0, .01, Z + .36 - 1.40 + up); cp.rotation_euler = (-.05 + ro[0], .06 + ro[1], 0)
@@ -182,18 +202,30 @@ for v in FR:
     k0 = POSE[PO[S[max(0, sid(t) - 1)]["name"]]]; k1 = POSE[PO[n]]; u = ease(T / (.16 if n in ("boom", "again") else .32))
     for q, a, b in zip((-1, 1), k0, k1):
         L = lambda x_, y_: tuple(c + (d_ - c) * u for c, d_ in zip(x_, y_)); wv = (0, 0, 0) if not (n == "calm" and q == 1) else (.06 * math.sin(t * 7), 0, .05 * math.sin(t * 7 + 1)); hh = L(a[1], b[1]); TMP += arm(q, L(a[0], b[0]), tuple(c + w_ + j_ for c, w_, j_ in zip(hh, wv, (j[0] * .03, 0, j[1] * .04))), (b if u > .5 else a)[2], L(a[3], b[3]))
-    if s["who"] == "j" or n in ("boom", "again"): # the reporter's hand
+    if EX:  # the rate, the customer's hand (his dollars come out at the word "sell"), notes that fly
+        val = rate(t, s, n, T); BIMG.setdefault(val, None); BIMG[val] = BIMG[val] or bpy.data.images.load(os.path.join(os.path.dirname(PLATE), f"board-{val}.png")); BIM.image = BIMG[val]
+        jj = tm["mouth"][v] if s["who"] == "j" and v < len(tm["mouth"]) else 0; sold = n == "again" or (n == "sell" and T > s.get("mark", .8) - .15); had = set(sc.objects)
+        if s["who"] == "j" or n == "again":
+            bx = Vector((-.92, -1.52, 1.05 + .035 * math.sin(t * 7) * (1 + jj))) if not sold else Vector((-.74, -1.50, 1.12 + .05 * abs(math.sin(t * 9)))); arm(-1, tuple(bx + Vector((-.55, -.30, -.42))), tuple(bx + Vector((-.14, -.03, -.06))), sold, (0, .5, .8) if sold else (.3, .2, .6), BLU, tuple(bx + Vector((-1.0, -.5, -.9))))
+            if sold:
+                for i in range(3): bundle(tuple(bx + Vector((.17 + .02 * i, -.02 + .02 * i, .10 + .085 * i))), -.15 + .12 * i, .9)
+        if n in ("boom", "again"):
+            for i in range(20):
+                q = random.Random(i); T0 = T - .02 * (i % 5); X, Y = q.uniform(.60, .85) * (1 if i % 2 else -1), q.uniform(-1.1, -.1)
+                if T0 > 0: z = 1.0 + q.uniform(2.2, 3.4) * T0 - 1.15 * T0 * T0; a = 6 * T0 + i; pic("bill.png", (X * (1 + .25 * T0), Y, z), (.34, .155), (a * q.uniform(.4, 1), a * q.uniform(.3, .8), a))
+        TMP += [o for o in sc.objects if o not in had]
+    elif s["who"] == "j" or n in ("boom", "again"): # the reporter's hand
         jj = said_j = tm["mouth"][v] if s["who"] == "j" and v < len(tm["mouth"]) else 0; back = .22 if rage else 0; bx = Vector((-1.05 - back, -1.50, .98 + .03 * math.sin(t * 6) * (1 + jj))); had = set(sc.objects); arm(-1, tuple(bx + Vector((-.55, -.30, -.42))), tuple(bx + Vector((-.14, -.03, -.06))), True, (0, .5, .8), BLU, tuple(bx + Vector((-1.0, -.5, -.9)))); tube([tuple(bx + Vector((-.05, 0, -.12))), tuple(bx + Vector((.16, .10, .26)))], [.045, .055], MET); ball(bx + Vector((.19, .115, .33)), (.10, .10, .11), RED, seg=32); TMP += [o for o in sc.objects if o not in had]
-    if red >= .7 and n != "back":
+    if red >= .7 and n not in ("back", "sell"):
         for q in (-1, 1):
             for k in range(4): z = (t * 1.6 + k / 4) % 1; TMP.append(ball((q * (.72 + z * .55), 0, 1.98 + z * .42 + .05 * math.sin(k * 9 + t * 5)), .03 + .13 * math.sin(z * math.pi) ** .8, PUFF, seg=20))
-    if shout:
+    if shout and not EX:
         for k in range(3):
             a, b = Vector((R.uniform(-.35, .2), -.25, 2.62)), BP + Vector((R.uniform(-.08, .08), -.05, -.10)); TMP.append(tube([a + (b - a) * (i / 6) + Vector((R.uniform(-.12, .12), R.uniform(-.05, .05), R.uniform(-.08, .08))) * (0 < i < 6) for i in range(7)], [.012] * 7, ARC)); TMP[-1].data.splines[0].type = "POLY"
-    pw = .035 if dark else (.55 if n == "angry" and T < .35 and int(T * 24) % 3 == 0 else 1); fk = (1.15 + R.uniform(-.25, .5)) if shout else 1
-    if n == "calm" and t > ST["calm"]["t"] + ST["calm"]["end"] and not dark: pw = .5 if v % 2 else 1
+    pw = .035 if dark else (.55 if n == "angry" and T < .35 and int(T * 24) % 3 == 0 else 1); fk = (1.15 + R.uniform(-.25, .5)) if shout and not EX else 1
+    if n == "calm" and not EX and t > ST["calm"]["t"] + ST["calm"]["end"] and not dark: pw = .5 if v % 2 else 1
     for o, e_ in KEY: o.data.energy = 0 if dark else e_ * pw * fk
-    MOON.data.energy = 60 if dark else 0; BL.data.energy = 0 if dark else 14 * pw * (5 * fk if shout else 1); BULB.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = .02 if dark else (60 * fk if shout else 9 * pw); BG.inputs[1].default_value = .012 if dark else .22 * pw * (1.3 if shout else 1); wb.inputs["Emission Strength"].default_value = .55 if dark else 0
-    FL.data.energy = 900 * max(0, 1 - T * 9) + 700 * max(0, 1 - abs(T - .74) * 12) if n == "ask" else 0
-    (cx, cz), D, px = SHOT[n]; D *= 1 - .025 * min(T, 3); sh = .035 if shout else 0; CO.location = (px + R.uniform(-1, 1) * sh, -D, cz + (.05 if n != "again" else -.55) + R.uniform(-1, 1) * sh); CO.rotation_euler = (Vector((cx, 0, cz)) - CO.location).to_track_quat("-Z", "Y").to_euler(); CO.rotation_euler.rotate_axis("Z", .05 * (n == "again") + R.uniform(-1, 1) * sh * .2); cam.lens = 58; cam.sensor_fit = "VERTICAL"; cam.sensor_height = 36; cam.dof.focus_distance = D - .55
+    MOON.data.energy = 60 if dark else 0; BL.data.energy = 0 if dark or EX else 14 * pw * (5 * fk if shout else 1); BULB.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = .02 if dark else (60 * fk if shout else 9 * pw); BG.inputs[1].default_value = .012 if dark else .22 * pw * (1.3 if shout else 1); wb.inputs["Emission Strength"].default_value = .55 if dark else 0
+    FL.data.energy = 900 * max(0, 1 - T * 9) + 700 * max(0, 1 - abs(T - .74) * 12) if n == "ask" and not EX else 0
+    (cx, cz), D, px = SHOT[n]; D *= 1 - .025 * min(T, 3); sh = .035 if shout else 0; CO.location = (px + R.uniform(-1, 1) * sh, -D, cz + (.05 if n != "again" or EX else -.55) + R.uniform(-1, 1) * sh); CO.rotation_euler = (Vector((cx, 0, cz)) - CO.location).to_track_quat("-Z", "Y").to_euler(); CO.rotation_euler.rotate_axis("Z", .05 * (n == "again") + R.uniform(-1, 1) * sh * .2); cam.lens = 58; cam.sensor_fit = "VERTICAL"; cam.sensor_height = 36; cam.dof.focus_distance = D - .55
     sc.render.filepath = f"{OUT}/{v:05d}.jpg"; bpy.ops.render.render(write_still=True); print("FRAME", v, flush=True)

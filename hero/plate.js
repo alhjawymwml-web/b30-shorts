@@ -1,3 +1,11 @@
 // The name plate on the desk: node hero/plate.js bold.ttf name.png "وزير الكهرباء"
-const { createCanvas, GlobalFonts } = require("@napi-rs/canvas"), fs = require("fs"); GlobalFonts.registerFromPath(process.argv[2], "S");
-const cv = createCanvas(1000, 240), x = cv.getContext("2d"); x.fillStyle = "#14101c"; x.fillRect(0, 0, 1000, 240); x.font = "128px S"; x.direction = "rtl"; x.textAlign = "center"; x.textBaseline = "middle"; x.fillStyle = "#ffd36a"; x.fillText(process.argv[4], 500, 122); fs.writeFileSync(process.argv[3], cv.toBuffer("image/png"));
+// With a fourth word "150-300" also bill.png and board-150.png ... board-300.png next to it: the rate board of f02 (price of 100 dollars, invented numbers)
+const { createCanvas, GlobalFonts } = require("@napi-rs/canvas"), fs = require("fs"), path = require("path"); GlobalFonts.registerFromPath(process.argv[2], "S");
+const save = (cv, f) => fs.writeFileSync(f, cv.toBuffer("image/png")), next = (f) => path.join(path.dirname(process.argv[3]), f);
+{ const cv = createCanvas(1000, 240), x = cv.getContext("2d"); x.fillStyle = "#14101c"; x.fillRect(0, 0, 1000, 240); let z = 128; x.font = `${z}px S`; while (x.measureText(process.argv[4]).width > 920) x.font = `${(z -= 4)}px S`; x.direction = "rtl"; x.textAlign = "center"; x.textBaseline = "middle"; x.fillStyle = "#ffd36a"; x.fillText(process.argv[4], 500, 122); save(cv, process.argv[3]); }
+if (process.argv[5]) {
+  const [a, b] = process.argv[5].split("-").map(Number);
+  for (let n = a; n <= b; n++) { const cv = createCanvas(930, 360), x = cv.getContext("2d"), k = (n - a) / (b - a), c = n === a ? "#12e04a" : n < 165 ? "#ffae00" : "#ff1e08"; x.fillStyle = "#070a10"; x.fillRect(0, 0, 930, 360); x.textAlign = "center"; x.textBaseline = "middle"; x.direction = "rtl"; x.font = "72px S"; x.fillStyle = "#e8eefc"; x.fillText("سعر الـ 100 دولار", 465, 66); x.direction = "ltr"; x.font = "172px S"; x.fillStyle = c; x.fillText(`${n},000`, n === a ? 465 : 400, 232);
+    if (n > a) { x.beginPath(); x.moveTo(842, 160); x.lineTo(900, 246); x.lineTo(784, 246); x.fill(); x.fillRect(824, 242, 36, 48); } save(cv, next(`board-${n}.png`)); }
+  const cv = createCanvas(560, 256), x = cv.getContext("2d"); x.fillStyle = "#5fae6e"; x.fillRect(0, 0, 560, 256); x.strokeStyle = "#e4f5dc"; x.lineWidth = 12; x.strokeRect(18, 18, 524, 220); x.fillStyle = "#8fd09a"; x.beginPath(); x.arc(280, 128, 82, 0, 7); x.fill(); x.font = "96px S"; x.textAlign = "center"; x.textBaseline = "middle"; x.fillStyle = "#fff"; x.fillText("$", 280, 128); x.font = "52px S"; for (const [X, Y] of [[90, 62], [470, 62], [90, 196], [470, 196]]) x.fillText("100", X, Y); save(cv, next("bill.png"));
+}
