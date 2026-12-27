@@ -4,11 +4,11 @@ Made by `senses/ear.py`. Comments are written by strangers: ideas only.
 
 ## الطابق الجاي: 14 subscribers, 7,200 views, 6 videos
 
-- 1,157 views, 6 likes, 0 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
+- 1,158 views, 6 likes, 0 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
 - 1,662 views, 25 likes, 0 comments: بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts (2026-12-26T14:53)
 - 1,210 views, 8 likes, 0 comments: مليون هسه لو دينار يتضاعف؟ 💰 #shorts (2026-12-25T15:11)
-- 1,495 views, 10 likes, 0 comments: شنو أكو بقاع البحر؟ 🌊 #shorts (2026-12-24T09:12)
-- 1,990 views, 16 likes, 4 comments: شكد حجمك بالكون؟ 🌌 #shorts (2026-12-22T06:48)
+- 1,496 views, 10 likes, 0 comments: شنو أكو بقاع البحر؟ 🌊 #shorts (2026-12-24T09:12)
+- 1,991 views, 16 likes, 4 comments: شكد حجمك بالكون؟ 🌌 #shorts (2026-12-22T06:48)
 - 920 views, 5 likes, 1 comments: موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts (2026-12-22T02:01)
 
 Newest comments:

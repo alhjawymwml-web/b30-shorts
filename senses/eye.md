@@ -17,7 +17,7 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 
 ## Searched today in Saudi Arabia
 
-- palace vs arsenal (2000+): Crystal Palace vs Arsenal: Premier League preview, team news, stats & head-to-head
+- palace vs arsenal (2000+): Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea
 - كريستال بالاس ضد آرسنال (2000+): تغطية مباشرة لمباراة كريستال بالاس وأرسنال في الدوري الإنجليزي الممتاز
 - pyramids vs zamalek (1000+): Pyramids v Zamalek: head-to-head record and referee Bassiouni
 - الأهرام ضد الزمالك (10000+): بث مباشر مباراة الزمالك وبيراميدز فى قمة الجولة 13 للدورى المصرى
@@ -31,12 +31,12 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 ## Searched today in Egypt
 
 - كريستال بالاس ضد آرسنال (5000+): "لعب الكرة وهو جنين".. حكاية أوسوريو الذي يطارد هالاند ويهدد صدارة أرسنال في بريميرليج
-- palace vs arsenal (2000+): Crystal Palace vs Arsenal: Premier League preview, team news, stats & head-to-head
+- palace vs arsenal (2000+): Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea
 - ⚠ الوداد الرياضي ضد حسنية أكادير (200+): ما القنوات الناقلة لمباراة الوداد وحسنية أكادير في الدوري المغربي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟
 - كوره بلس (1000+): حسام عبد المجيد يوافق مبدئيًا على الانتقال لـ بيراميدز والحسم خلال أيام (خاص)
 - pyramids vs zamalek (20000+): Live score: Pyramids vs. Zamalek (Egyptian Premier League – Matchday 13) - Egyptian Football - Sports
-- انبي (100+): الشرقية إنبي يهزم البنك الأهلي بهدف إيفونا ويقفز إلى المركز السابع للدوري
-- manchester united (500+): Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea
+- انبي (100+): 5 مساهمات في 5 مباريات.. حسام غانم يواصل تألقه بقميص الشرقية إنبي
+- manchester united (500+): Christmas crystal ball: Our experts' big predictions for 2027
 - maldives (100+): Maldives reassures tourists over Christmas celebrations after ban drew criticism
 - نادي فنربخشه (200+): السوبر التركي ينتظر الملك المصري.. موقف محمد صلاح من المشاركة ضد فنربخشة
 - موعد اذان العشاء (5000+): مواقيت الصلاة اليوم الأحد 27 ديسمبر 2026 بمحافظات الجمهورية
@@ -87,17 +87,17 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 - بعد جدل انتقاده لاحتفال محمد صلاح بـ"الكريسماس" .. مسعود أوزيل يوضح: يحاولون تضليل الجمهور! - Goal.com
 - زوجة إنزاجي تكشف موعد عودته لقيادة الهلال - FilGoal
 - تشابي ألونسو يثير القلق بشأن جواو بيدرو.. ويصدم مانشستر سيتي - Kooora
-- تشكيل مانشستر يونايتد - مبومو يقود الهجوم أمام نوتنجهام.. وراشفورد أساسي - FilGoal
 - ⚠ الأهلى ينفى التفاوض مع التعاون السعودى لضم إمام عاشور ويؤكد بقاء اللاعب - اليوم السابع
+- بعد خطأ جديد.. تصريح مفاجئ من ماريسكا بشأن دوناروما - سكاي نيوز عربية
 
 ## Science, world
 
 - Spacewalkers free jammed ammonia line, successfully remove failed coolant pump - CBS News
 - How to watch the last supermoon of the year - AP News
 - We made some big predictions for 2026 in spaceflight. How did we do? - Ars Technica
-- A new AI find in a 1968 photo from space: The flash of a nuclear test - The Seattle Times
 - The Biggest Scientific Discoveries of the Year - Newser
 - Scientists may be close to the biggest planetary discovery in nearly 200 years - BBC Science Focus Magazine
+- ⚠ Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968? - Gizmodo
 - What Came Before the Big Bang? And 10 More Cosmic Mysteries. - The New York Times
 - Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight - Space
 - NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images - SciTechDaily
