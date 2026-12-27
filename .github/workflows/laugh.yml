@@ -23,9 +23,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       - run: |
-          mkdir /tmp/keep; cp senses/laugh.md senses/laugh.json senses/words.json /tmp/keep/
+          mkdir -p /tmp/keep/db; cp senses/laugh.md senses/laugh.json senses/words.json /tmp/keep/; cp senses/db/laugh.jsonl senses/db/jokes.jsonl senses/db/dictionary.jsonl /tmp/keep/db/
           git config user.name b30-bot; git config user.email b30-bot@users.noreply.github.com
           for i in 1 2 3 4 5; do
-            git fetch -q origin main; git checkout -q -f -B keep origin/main; cp /tmp/keep/* senses/; git add senses/laugh.md senses/laugh.json senses/words.json; git diff --cached --quiet && exit 0
+            git fetch -q origin main; git checkout -q -f -B keep origin/main; cp -r /tmp/keep/* senses/; git add senses/laugh.md senses/laugh.json senses/words.json senses/db; git diff --cached --quiet && exit 0
             git commit -q -m "senses: what makes Iraqis laugh"; git push -q origin HEAD:main && exit 0; sleep 4
           done; exit 1
