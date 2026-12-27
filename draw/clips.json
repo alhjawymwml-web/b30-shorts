@@ -1,55 +1,5 @@
 [
  {
-  "id": "f03-01",
-  "image": "draw-5/f03-01-7.png",
-  "audio": "farhan-f03-12/audio.wav",
-  "from": 0.0,
-  "to": 2.153,
-  "res": "768p",
-  "seed": 7,
-  "prompt": "2D animated cartoon, clean ink outlines, warm light. The young man asks a friendly question and lifts the empty basket a little, his lips move in precise sync with the voice. Camera almost still. The drawing style, the face and the clothes stay the same. No text."
- },
- {
-  "id": "f03-02",
-  "image": "draw-5/f03-02-7.png",
-  "audio": "farhan-f03-12/audio.wav",
-  "from": 2.153,
-  "to": 5.551,
-  "res": "768p",
-  "seed": 7,
-  "prompt": "2D animated cartoon, clean ink outlines, warm light. The old man holds up the tomato, turns his eyes to the viewer and speaks in a mocking calm voice, his lips, moustache and jaw in precise sync with every word. One thick eyebrow rises, blinking. The camera stays still, the whole man stays in the picture. The drawing style, the face and the clothes stay the same. No text."
- },
- {
-  "id": "f03-03",
-  "image": "draw-5/f03-03-7.png",
-  "audio": "farhan-f03-12/audio.wav",
-  "from": 5.551,
-  "to": 8.926,
-  "res": "768p",
-  "seed": 7,
-  "prompt": "2D animated cartoon, clean ink outlines, warm light. The old man speaks proudly like a jeweller, lips and moustache in precise sync with the voice, his finger points at the tomato, a bright glint runs over the tomato. Camera almost still. The drawing style, the face and the clothes stay the same. No text."
- },
- {
-  "id": "f03-04",
-  "image": "draw/pic/f03-04.png",
-  "audio": "farhan-f03-12/audio.wav",
-  "from": 8.926,
-  "to": 12.098,
-  "res": "768p",
-  "seed": 7,
-  "prompt": "2D animated cartoon, clean ink outlines, warm light. The young man asks carefully, lips in precise sync with the voice, he leans back a little, palms up. Camera almost still. The drawing style, the face and the clothes stay the same. No text."
- },
- {
-  "id": "f03-05",
-  "image": "draw-8/f03-05-11.png",
-  "audio": "farhan-f03-12/audio.wav",
-  "from": 12.098,
-  "to": 16.448,
-  "res": "768p",
-  "seed": 7,
-  "prompt": "2D animated cartoon, clean ink outlines, warm light. The old man speaks through a forced smile, lips and moustache in precise sync with the voice, one eye twitches, his face slowly turns redder, small puffs of steam leave his ears. Camera slowly closer. The drawing style, the face and the clothes stay the same. No text."
- },
- {
   "id": "f03-06",
   "image": "draw/pic/f03-06.png",
   "audio": "farhan-f03-12/audio.wav",
