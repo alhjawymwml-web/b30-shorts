@@ -7,6 +7,7 @@ SPACE = os.environ.get("SPACE", "naicoi/ltx25-image-audio-to-video")
 
 
 def asset(a, d):
+    if os.path.exists(a): return a  # a picture that lies in the repo (draw/pic: corrected by hand)
     tag, name = a.split("/"); os.makedirs(d, exist_ok=True); subprocess.run(["gh", "release", "download", tag, "-p", name, "-D", d, "--clobber"], check=True); return f"{d}/{name}"
 
 
