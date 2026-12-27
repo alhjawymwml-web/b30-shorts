@@ -1,8 +1,9 @@
 """Draws the pictures of draw/jobs.json with an open model on a free GitHub machine (processor only, no key, no money).
 python3 draw/draw.py ID OUTDIR   -> OUTDIR/ID-SEED.png and the seconds it took
-jobs.json: [{"id","model","prompt","w","h","seeds":[..],"steps","refs":["file in the repo or release:TAG/NAME"]}]"""
+jobs.json: [{"id","model","prompt","w","h","seeds":[..],"steps","refs":["file in the repo or release:TAG/NAME"],"args":[more words for sd-cli],"up":1 = also NAME-big.png, four times as large}]"""
 import json, os, subprocess, sys, time
 HF = "https://huggingface.co/%s/resolve/main/%s"
+UP = "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.2.4/RealESRGAN_x4plus_anime_6B.pth"  # BSD licence
 VAE2 = ("Comfy-Org/flux2-klein-4B", "split_files/vae/flux2-vae.safetensors")
 M = {  # drawing part, text part, picture part, steps. Licences: klein4 and zimage Apache 2.0; klein3 FLUX Kommunity (small earners may sell what it draws, a person or Claude looks at each picture before posting, the film says AI)
     "klein3": (("unsloth/flux-3-image-klein-GGUF", "flux-3-image-klein-UD-Q4_K_XL.gguf"), ("Qwen/Qwen3-VL-4B-Instruct-GGUF", "Qwen3VL-4B-Instruct-Q4_K_M.gguf"), VAE2, 16),
@@ -25,5 +26,9 @@ if __name__ == "__main__":
         refs += ["-r", r]
     for s in j.get("seeds", [1]):
         t = time.time(); f = f"{out}/{j['id']}-{s}.png"
-        subprocess.run([os.environ.get("SD", "sd/sd-cli"), "--diffusion-model", a[0], "--llm", a[1], "--vae", a[2], "-p", j["prompt"], "--cfg-scale", "1.0", "--steps", str(j.get("steps", steps)), "--sampling-method", "euler", "-W", str(j.get("w", 720)), "-H", str(j.get("h", 1280)), "-s", str(s), "-t", str(os.cpu_count()), "--diffusion-fa", "-o", f, *refs], check=True)
+        subprocess.run([os.environ.get("SD", "sd/sd-cli"), "--diffusion-model", a[0], "--llm", a[1], "--vae", a[2], "-p", j["prompt"], "--cfg-scale", "1.0", "--steps", str(j.get("steps", steps)), "--sampling-method", "euler", "-W", str(j.get("w", 720)), "-H", str(j.get("h", 1280)), "-s", str(s), "-t", str(os.cpu_count()), "--diffusion-fa", "-o", f, *refs, *j.get("args", [])], check=True)
         print("DREW", f, round(time.time() - t), "s", flush=True)
+        if j.get("up"):  # drawn small, made big and sharp by a model for cartoons
+            t = time.time(); u = "models/up.pth"
+            if not os.path.exists(u): subprocess.run(["curl", "-sSfL", "--retry", "5", "-o", u, UP], check=True)
+            subprocess.run([os.environ.get("SD", "sd/sd-cli"), "-M", "upscale", "-i", f, "--upscale-model", u, "-t", str(os.cpu_count()), "-o", f"{out}/{j['id']}-{s}-big.png"], check=True); print("GREW", f, round(time.time() - t), "s", flush=True)
