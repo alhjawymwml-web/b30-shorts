@@ -202,12 +202,12 @@ def face(pic):
     img = subprocess.run(["ffmpeg", "-v", "error", "-i", str(pic), "-q:v", "2", "-f", "mjpeg", "-"], capture_output=True).stdout; a = None
     for m in [m for m in models() if "flash" in m and not re.search("tts|image|live|audio", m)]:
         a = ask(m, [{"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(img).decode()}}, {"text": FACE}], 0.1)
-        if isinstance(a, dict) and a.get("mouth"): break
-    if not a or not a.get("mouth"): return None
-    B = lambda b: (b[1] * w / 1000, b[0] * h / 1000, b[3] * w / 1000, b[2] * h / 1000); x0, y0, x1, y1 = B(a["mouth"]); W, H, cx, cy = x1 - x0, y1 - y0, (x0 + x1) / 2, (y0 + y1) / 2; big = W > 90; n = lambda *v: [round(q) for q in v]
-    p = {"mouth": n(cx, y0 if a.get("mouth_open") else cy - 2, W, max(H, W * 0.55)), "cover": n(cx, cy + H * 0.06, W * 0.62 + 4, H * 0.62 + 5), "skin": n(a["chin_skin"][1] * w / 1000, a["chin_skin"][0] * h / 1000), "eyes": [n((q[0] + q[2]) / 2, (q[1] + q[3]) / 2, max(q[2] - q[0], q[3] - q[1]) / 2 + 2) for q in map(B, a.get("eyes") or [])], "zoom": [1, 1.06, round(cx), round(cy)]}
+        if isinstance(a, dict) and len(a.get("mouth") or []) == 4: break
+    if not isinstance(a, dict) or len(a.get("mouth") or []) != 4: return None
+    B = lambda b: (b[1] * w / 1000, b[0] * h / 1000, b[3] * w / 1000, b[2] * h / 1000); x0, y0, x1, y1 = B(a["mouth"]); W, H, cx, cy = x1 - x0, y1 - y0, (x0 + x1) / 2, (y0 + y1) / 2; big = W > 90; sk = a.get("chin_skin") or []; n = lambda *v: [round(q) for q in v]
+    p = {"mouth": n(cx, y0 if a.get("mouth_open") else cy - 2, W, max(H, W * 0.55)), "cover": n(cx, cy + H * 0.06, W * 0.62 + 4, H * 0.62 + 5), "skin": n(sk[1] * w / 1000, sk[0] * h / 1000) if len(sk) == 2 else n(cx, y1 + H * 0.4 + 6), "eyes": [n((q[0] + q[2]) / 2, (q[1] + q[3]) / 2, max(q[2] - q[0], q[3] - q[1]) / 2 + 2) for q in map(B, [e for e in a.get("eyes") or [] if isinstance(e, list) and len(e) == 4])], "zoom": [1, 1.06, round(cx), round(cy)]}
     if big: p["big"] = 1
-    if a.get("moustache"): q = B(a["moustache"]); p["stache"] = n((q[0] + q[2]) / 2, q[1], q[2] - q[0])
+    if isinstance(a.get("moustache"), list) and len(a["moustache"]) == 4: q = B(a["moustache"]); p["stache"] = n((q[0] + q[2]) / 2, q[1], q[2] - q[0])
     return p
 
 
