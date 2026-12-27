@@ -2,7 +2,7 @@
 const { createCanvas, GlobalFonts, loadImage } = require("@napi-rs/canvas"), { spawn } = require("child_process"), fs = require("fs");
 const [TM, DIR, WAV, OUT, FONT, Q1, Q2] = process.argv.slice(2), tm = JSON.parse(fs.readFileSync(TM)), W = 1080, H = 1920, FPS = 24, N = Math.floor(tm.total * FPS);
 GlobalFonts.registerFromPath(FONT, "S"); const cv = createCanvas(W, H), x = cv.getContext("2d"); x.lineJoin = "round"; x.imageSmoothingQuality = "high";
-const T = (s, X, Y, z, c) => { x.font = `${z}px S`; x.textAlign = "center"; x.textBaseline = "middle"; x.direction = "rtl"; x.lineWidth = z * .28; x.strokeStyle = "#0b0812"; x.strokeText(s, X, Y); x.fillStyle = c; x.fillText(s, X, Y); };
+const T = (s, X, Y, z, c) => { x.font = `${z}px S`; const w0 = x.measureText(s).width; if (w0 > 960) { z *= 960 / w0; x.font = `${z}px S`; } x.textAlign = "center"; x.textBaseline = "middle"; x.direction = "rtl"; x.lineWidth = z * .28; x.strokeStyle = "#0b0812"; x.strokeText(s, X, Y); x.fillStyle = c; x.fillText(s, X, Y); };
 const pop = (s, k, X, Y, z, c) => { if (k <= 0) return; k = Math.min(1, k) - 1; const p = 1 + 2.7 * k ** 3 + 1.7 * k * k; if (p <= 0) return; x.save(); x.translate(X, Y); x.scale(p, p); T(s, 0, 0, z, c); x.restore(); };
 async function frame(v) {
   const t = v / FPS, w = tm.words, i = w.findLastIndex((q) => q.t <= t + .03), s = tm.scenes[Math.max(0, tm.scenes.findLastIndex((q) => q.t <= t + 1e-6))], last = tm.scenes.at(-1), e = t - last.t - last.end; x.drawImage(await loadImage(`${DIR}/${String(v).padStart(5, "0")}.jpg`), 0, 0, W, H);

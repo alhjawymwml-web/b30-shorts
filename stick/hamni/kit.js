@@ -40,17 +40,21 @@ function person(x, o) {
   if (o.wear === "suit") { fill([[-26, -244], [26, -244], [0, -70]], "#fff", 6); fill([[-9, -232], [9, -232], [16, -120], [0, -92], [-16, -120]], o.tie || "#c9281f", 5); }
   if (o.wear === "shirt") { line([[0, -230], [0, 10]], 5, "rgba(0,0,0,0.35)"); E(0, -160, 5, 5, INK); E(0, -100, 5, 5, INK); E(0, -40, 5, 5, INK); }
   x.restore(); fill(B, null, 11); line([[0, -250], [0, -276]], 22); if (o.wear === "track") fill([[-34, -262], [34, -262], [26, -230], [-26, -230]], top, 9);
-  if (o.front) { back(-1); back(1); }
+  if (o.front) { back(-1); if (!o.over) back(1); }
   // head
-  x.translate(0, -388 + (o.nod || 0)); x.translate(0, 120); x.rotate(o.tilt || 0); x.translate(0, -120); E(0, 0, 126, 130, skin, 14); (HAIR[o.hair || "hamni"] || (() => {}))(P(x));
+  x.save(); x.translate(0, -388 + (o.nod || 0)); x.translate(0, 120); x.rotate(o.tilt || 0); x.translate(0, -120); E(0, 0, 126, 130, skin, 14); (HAIR[o.hair || "hamni"] || (() => {}))(P(x));
   const eye = (X, l) => { const r = 37 * (f.big || 1), lid = clamp(Math.max(f.lid, o.blink || 0)); if (lid > 0.92) { line(f.mouth === "laugh" ? [[X - 30, 4], [X, -30, X + 30, 4]] : [[X - 30, -4], [X, 10, X + 30, -4]], 11); return; } x.save(); x.beginPath(); x.ellipse(X, -6, r * 0.86, r, 0, 0, 7); x.clip(); x.fillStyle = "#fff"; x.fillRect(X - 60, -70, 120, 130); E(X + f.look[0] * r * 0.42, -6 + f.look[1] * r * 0.42, r * 0.42 * (f.dot || 1), r * 0.48 * (f.dot || 1), INK); x.fillStyle = skin; x.fillRect(X - 60, -80, 120, 80 - 6 - r + 2 * r * lid); if (lid > 0.02) { x.fillStyle = INK; x.fillRect(X - 60, -6 - r + 2 * r * lid - 4, 120, 9); } x.restore(); E(X, -6, r * 0.86, r, null, 8); };
   eye(-44); eye(48); for (const [X, a] of [[-46, f.brow[0]], [50, f.brow[1]]]) { x.save(); x.translate(X, -58 + f.brow[2]); x.rotate(a); line([[-38, 0], [38, 0]], 19); x.restore(); }
+  if (o.glasses) { E(-44, -6, 47, 45, null, 9); E(48, -6, 47, 45, null, 9); line([[-2, -10], [6, -10]], 9); }
   const m = o.talk == null ? null : clamp(o.talk), Y = 70; // talk 0..1 = open mouth of the voice
   if (m != null && m > 0.08) { fill([[-34, Y - 6], [0, Y - 16, 38, Y - 8], [44, Y + 20 + 40 * m, 2, Y + 14 + 58 * m], [-42, Y + 20 + 40 * m, -34, Y - 6]], "#5b1020", 9); if (m > 0.45) E(2, Y + 40 * m, 17, 11 * m, "#e8647a"); }
   else ({ side: () => { line([[-28, Y + 6], [18, Y + 10, 46, Y - 8]], 12); }, flat: () => line([[-30, Y + 4], [36, Y + 2]], 12), smile: () => line([[-40, Y - 6], [4, Y + 38, 50, Y - 12]], 12), sad: () => line([[-36, Y + 20], [2, Y - 14, 42, Y + 20]], 12), o: () => E(4, Y + 14, 22, 28, "#5b1020", 9), laugh: () => { fill([[-54, Y - 14], [4, Y + 2, 60, Y - 16], [54, Y + 56, 4, Y + 54], [-46, Y + 54, -54, Y - 14]], "#5b1020", 10); E(6, Y + 34, 24, 13, "#e8647a"); }, teeth: () => { fill([[-46, Y - 4], [2, Y - 18, 52, Y - 6], [54, Y + 30], [2, Y + 20, -48, Y + 32]], "#fff", 9); line([[-14, Y - 10], [-16, Y + 24]], 6); line([[20, Y - 12], [20, Y + 22]], 6); } })[f.mouth]();
+  if (o.stache) fill([[4, 40], [-40, 26, -78, 66], [-40, 74, 4, 60], [48, 74, 86, 66], [48, 26, 4, 40]], o.stache, 6);
+  x.restore(); if (o.over) back(1); // the hand in front of the face
   x.restore(); x.restore();
 }
 // things for the hands, drawn around the hand
+const paper = ({ fill, line }) => { fill([[-60, -150], [44, -156], [54, 6], [-52, 12]], "#fff", 8); line([[-34, -118], [18, -121]], 9, "#17131c"); for (const q of [-86, -60, -34]) line([[-36, q], [30, q - 4]], 6, "#9aa1b3"); };
 const tea = ({ fill, line, E }) => { fill([[-22, -62], [22, -62], [10, -30, 22, -2], [-22, -2], [-10, -30, -22, -62]], "#fff", 7); fill([[-17, -46], [17, -46], [8, -28, 18, -7], [-18, -7], [-8, -28, -17, -46]], "#b4431c", 0); E(0, 4, 40, 8, "#fff", 7); };
 const HAMNI = { hair: "hamni", top: "#f0542d", wear: "track", shoe: "slipper" };
-module.exports = { INK, P, person, FACES, HAIR, HAMNI, tea, clamp };
+module.exports = { INK, P, person, FACES, HAIR, HAMNI, tea, paper, clamp };
