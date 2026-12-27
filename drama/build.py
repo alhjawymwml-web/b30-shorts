@@ -138,7 +138,9 @@ def off(): return lay(0.8, [(0.10 * i, 0.26 * (tone(tt(0.22), f) + 0.4 * tone(tt
 def stomp(): f = lambda: (lambda x: tone(x, 85 * np.exp(-x * 12) + 38) * np.exp(-x * 15) * 0.9 + low(noise(x), 10) * np.exp(-x * 30) * 0.9 + (noise(x) - low(noise(x), 3)) * np.exp(-x * 45) * 0.12 + 0.05 * tone(x, 3100) * np.exp(-x * 30))(tt(0.24)); return lay(1.25, [(0.27 * i, f()) for i in range(4)])
 def launch(): x = tt(1.7); k = np.minimum(1, x * 5) * np.minimum(1, (1.7 - x) * 1.5); return (low(noise(x), 26) * 1.7 + low(noise(x), 5) * 0.35 * (0.7 + 0.3 * np.sin(x * 170))) * k + 0.16 * tone(x, 120 + 420 * (x / 1.7) ** 2) * k
 def clank(): c = lambda v: (lambda x: v * sum(a * tone(x, f) * np.exp(-x * e) for f, a, e in ((743, 0.30, 9), (1287, 0.24, 11), (2110, 0.18, 15), (3370, 0.12, 22))) + v * 0.3 * noise(x) * np.exp(-x * 200))(tt(0.5)); return lay(1.0, [(0, c(1.0)), (0.21, c(0.6)), (0.36, c(0.35)), (0.46, c(0.2))])
-kinds = dict(suck=suck, suck1=suck1, spit=spit, blip=blip, alarm=alarm, off=off, stomp=stomp, launch=launch, clank=clank, bleat1=lambda: bleat(1), bleat2=lambda: bleat(2), bleat3=lambda: bleat(3), bleat4=lambda: bleat(4), bleat5=lambda: bleat(5), gulp=gulp, sip=sip, down=down, thud=thud, snore=snore, train=train, trainslow=trainslow, tick=tick, chomp=chomp, zip=zipp, birds=birds, gong=gong, clack=clack, boom=boom, hit=hit, whip=whip, whoosh=whoosh, spin=spin, pull=pull, pop=pop, squish=squish, fire=fire, splash=splash, drip=drip, corn=corn, tink=tink, cricket=cricket, boing=boing, scratch=scratch, heart=heart, cheer=cheer, slurp=slurp, tumble=tumble, star=star)
+def magnet(): x = tt(1.25); f = 70 + 150 * (x / 1.25) ** 1.5; return (0.24 * np.tanh(3 * tone(x, f)) + 0.14 * tone(x, 3 * f) * (0.6 + 0.4 * np.sin(2 * np.pi * 13 * x)) + 0.35 * low(noise(x), 6) * (x / 1.25) ** 2) * np.minimum(1, x * 12) * np.minimum(1, (1.25 - x) * 9)
+def kaching(): b = lambda f: 0.26 * (tone(tt(0.7), f) + 0.5 * tone(tt(0.7), 2.76 * f)) * np.exp(-tt(0.7) * 8); return lay(0.95, [(0, 0.6 * tick()), (0.05, 0.6 * clank()[: int(0.2 * SR)]), (0.15, b(2093)), (0.22, b(2637))])
+kinds = dict(magnet=magnet, kaching=kaching, suck=suck, suck1=suck1, spit=spit, blip=blip, alarm=alarm, off=off, stomp=stomp, launch=launch, clank=clank, bleat1=lambda: bleat(1), bleat2=lambda: bleat(2), bleat3=lambda: bleat(3), bleat4=lambda: bleat(4), bleat5=lambda: bleat(5), gulp=gulp, sip=sip, down=down, thud=thud, snore=snore, train=train, trainslow=trainslow, tick=tick, chomp=chomp, zip=zipp, birds=birds, gong=gong, clack=clack, boom=boom, hit=hit, whip=whip, whoosh=whoosh, spin=spin, pull=pull, pop=pop, squish=squish, fire=fire, splash=splash, drip=drip, corn=corn, tink=tink, cricket=cricket, boing=boing, scratch=scratch, heart=heart, cheer=cheer, slurp=slurp, tumble=tumble, star=star)
 
 
 def when(s, w):
@@ -177,8 +179,10 @@ TUNE = {  # one step in seconds, tune, bass, chords on the off-beat
     "eskista": (0.138, P("G4 - A4 C5 - A4 G4 - E4 D4 - E4 | G4 - A4 C5 - D5 E5 - D5 C5 - A4 | C5 - C5 E5 - D5 C5 - A4 G4 - A4 | C5 - A4 G4 - E4 D4 E4 G4 C5 - -"), P("C3 - - - - G2 C3 - - - - G2 | C3 - - - - G2 A2 - - - - E2"), "K-CKsCK-CssC"),
     "sitar": (0.135, P("D4 - F4 G4 A4 - G4 F4 G4 - - - D4 - - - | A4 - C5 A4 G4 F4 G4 - F4 - D4 C4 D4 - - -"), P("D2 - - - A2 - - - D2 - - - A2 - - - | D2 - - - A2 - - - D2 - - - A2 - - -"), "K-ssK-C-K-sKs-C-"),
     "dhol": (0.118, P("A4 - A4 C5 A4 - G4 A4 - A4 D5 - C5 A4 G4 - | A4 - A4 C5 A4 - G4 A4 - E4 G4 - A4 - - - | D5 - D5 E5 D5 - C5 D5 - D5 F5 - E5 D5 C5 - | A4 C5 D5 C5 A4 - G4 E4 - G4 A4 - A4 - - -"), P("A2 - - - - - A2 - - - E2 - A2 - - - | A2 - - - - - A2 - - - E2 - A2 - - - | D3 - - - - - D3 - - - A2 - D3 - - - | A2 - - - - - A2 - - - E2 - A2 - - -"), "K-CsK-C-K-CKs-C-"),
+    "zheng": (0.145, P("A4 - C5 D5 E5 - - G5 E5 - D5 - C5 - A4 - | G4 - A4 C5 D5 - - E5 D5 - C5 - A4 - - -"), P("A2 - - - E3 - - - A2 - - - E3 - - - | G2 - - - D3 - - - A2 - - - E2 - - -"), "K---C---K--sC---"),
+    "lion": (0.112, P("A4 A4 C5 - D5 - E5 - G5 - E5 D5 C5 - D5 - | E5 E5 G5 - A5 - G5 - E5 - D5 C5 A4 - - - | C5 C5 D5 - E5 - G5 - A5 - G5 E5 D5 - E5 - | G5 - E5 - D5 - C5 - D5 C5 A4 G4 A4 - - -"), P("A2 - - - A2 - E3 - A2 - - - G2 - - - | A2 - - - A2 - E3 - A2 - - - A2 - - - | F2 - - - F2 - C3 - G2 - - - G2 - - - | A2 - - - E2 - - - A2 - - - A2 - - -"), "KsCKsKC-KKCKsKC-"),
     "rome": (0.150, P("G4 - G4 G4 C5 - - - E5 - - D5 C5 - D5 - | G5 - - - - - E5 - C5 - - - - - - -"), P("C3 - - - G2 - - - C3 - - - G2 - - - | C3 - - - G2 - - - C3 - - - C3 - - -"), "K---K-K-K---KKKK")}
-DRUM = {"sitar": {"K": ge, "C": tin, "s": na}, "dhol": {"K": dha, "C": chak, "s": shake}, "rome": {"K": timp}}
+DRUM = {"sitar": {"K": ge, "C": tin, "s": na}, "dhol": {"K": dha, "C": chak, "s": shake}, "rome": {"K": timp}, "zheng": {"K": kick, "C": tin, "s": shake}, "lion": {"K": dha, "C": lambda: clank()[: int(0.35 * SR)] * 0.55, "s": chak}}
 third = {"D5": "B4", "B4": "G4", "G5": "D5", "Gb5": "D5", "E5": "C5", "C5": "A4", "A4": "Gb4", "G4": "D4", "A5": "Gb5"}
 main = [(l, s) for l, s in zip(ep["lines"], S) if not s.get("with")]; k = 0
 while k < len(main):  # music: the same mood goes on until another one is named
@@ -195,12 +199,14 @@ while k < len(main):  # music: the same mood goes on until another one is named
                 elif mo == "krar": P1(at, buzz(fq(n), 0.9), 1.0)
                 elif mo == "sitar": P1(at, sitar(fq(n), 1.1), 1.15)
                 elif mo == "dhol": P1(at, tumbi(fq(n) * 2, 0.4), 0.55); P1(at, horn(fq(n), d * 1.6), 0.60); P1(at, tumbi(fq(n), 0.5), 0.45)
+                elif mo == "zheng": P1(at, sitar(fq(n), 1.2), 0.7); P1(at, pluck(fq(n) * 2, 0.9, 0.05), 0.7)
+                elif mo == "lion": P1(at, fiddle(fq(n), d * 1.8), 0.9); P1(at, tumbi(fq(n), 0.4), 0.55); P1(at, horn(fq(n) / 2, d * 1.6), 0.5)
                 elif mo == "rome": P1(at, horn(fq(n), d * 1.9 + 0.25), 0.9); P1(at, horn(fq(n) / 2, d * 1.9 + 0.25), 0.6); P1(at, horn(fq(n) * 0.75, d * 1.9 + 0.25), 0.45)
                 elif mo == "eskista": P1(at, horn(fq(n), d * 1.7), 0.75); P1(at, buzz(fq(n) * 2, 0.4), 0.45); P1(at, horn(fq(n) / 2, d * 1.7), 0.35)
                 else: P1(at, horn(fq(n), d * 1.8), 0.85); P1(at, horn(fq(third.get(n, n)), d * 1.8), 0.55)
             if q != "-": P1(at, pluck(fq(q), 0.7, 0.9), 1.15); x = tt(0.3); P1(at, tone(x, fq(q)) * np.exp(-x * 9), 0.32)
             if c != "-": P1(at, DRUM.get(mo, {"K": kick, "C": clap, "s": shake})[c](), {"K": 0.55, "C": 0.5, "s": 0.8}[c])
-        e = int((b - a) * SR); piece[e:] *= np.linspace(1, 0, len(piece) - e) ** 3; put(mus, a, piece, {"fun": 0.33, "fiesta": 0.42, "krar": 0.46, "eskista": 0.42, "sitar": 0.46, "dhol": 0.42, "rome": 0.44}[mo])
+        e = int((b - a) * SR); piece[e:] *= np.linspace(1, 0, len(piece) - e) ** 3; put(mus, a, piece, {"fun": 0.33, "fiesta": 0.42, "krar": 0.46, "eskista": 0.42, "sitar": 0.46, "dhol": 0.42, "rome": 0.44, "zheng": 0.46, "lion": 0.42}[mo])
     elif mo == "lull":  # Brahms' lullaby from a music box that runs down
         q = 0.0
         for i, (n, dd) in enumerate((("E5", 1), ("E5", 1), ("G5", 3), ("E5", 1), ("E5", 1), ("G5", 3), ("E5", 1), ("G5", 1), ("C6", 2), ("B5", 2), ("A5", 2), ("A5", 1), ("G5", 3))):

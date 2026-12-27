@@ -1,1 +1,1 @@
-voice 66 d04
+voice 67 f02
