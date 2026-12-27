@@ -1,0 +1,35 @@
+{
+ "id": "d06",
+ "fps": 60,
+ "intro": "One second before the New Year, Iraq said no. The whole world has to wait until the tea is finished.",
+ "true": "Why 60 seconds and 60 minutes? The Sumerians and Babylonians, who lived in what is now Iraq, counted in sixties thousands of years ago, and astronomers later divided the hour the same way. And New Zealand really does celebrate long before New York.",
+ "ask": "What time is it in YOUR country right now? Write your country and the time.",
+ "hashtags": "#countryballs #newyear #2027 #iraq #newzealand #geography #whowins #shorts",
+ "tags": ["countryballs", "country balls", "countryball animation", "new year", "2027", "countdown", "iraq", "new zealand", "why 60 seconds", "who wins", "shorts"],
+ "source": "https://scientificamerican.com/article/experts-time-division-days-hours-minutes , https://www.livescience.com/44964-why-60-minutes-in-an-hour.html",
+ "tempo": 1.2,
+ "gold": ["ONE", "NO", "MIDNIGHT", "SIXTY", "BRITISH", "NOTHING", "WANT", "FIVE", "TEA", "HOURS", "IRAQI", "ZERO", "YEAR", "AGAIN", "NIGHT"],
+ "voices": {
+  "us": ["Puck", "Say like a loud, very excited American party host who later gets desperate:"],
+  "iq": ["Charon", "Say in a deep, dry, completely relaxed voice with an Iraqi Arabic accent, never in a hurry:"],
+  "uk": ["Algieba", "Say like a posh, offended English gentleman:"],
+  "ch": ["Iapetus", "Say like a very precise Swiss man with a Swiss German accent who panics:"],
+  "de": ["Orus", "Say like a strict German man with a German accent, exhausted and furious:"],
+  "nz": ["Zubenelgenubi", "Say like a sleepy, relaxed New Zealander lying on a beach:"]
+ },
+ "lines": [
+  {"scene": "count", "who": "us", "say": "Three! Two! One!", "after": 0.02, "mood": "count", "fx": [["hit", "w:three", 0.9], ["hit", "w:two", 0.9], ["hit", "w:one", 1.0]]},
+  {"scene": "no", "who": "iq", "say": "No.", "before": 0.12, "after": 0.5, "mood": "stop", "fx": [["scratch", 0.0, 1.0], ["cricket", 0.35, 0.5]]},
+  {"scene": "who", "who": "us", "say": "WHO stopped midnight?!", "after": 0.25, "mood": "dark", "fx": [["tick", "e+0.05", 0.7]]},
+  {"scene": "sixty", "who": "iq", "say": "Sixty seconds. My idea.", "after": 0.3, "mood": "duel", "fx": [["boom", "w:sixty", 0.8], ["clack", "w:idea", 0.7]]},
+  {"scene": "british", "who": "uk", "say": "Nonsense! Time is BRITISH!", "after": 0.85, "mood": "fun", "fx": [["gong", "w:british", 0.6], ["boing", "e+0.10", 0.8], ["clank", "e+0.42", 1.0]]},
+  {"scene": "watch", "who": "ch", "say": "My watch says... NOTHING!", "after": 0.55, "fx": [["tick", 0.0, 0.8], ["tick", 0.25, 0.8], ["pop", "w:nothing-0.1", 0.9], ["boing", "w:nothing", 0.9], ["tumble", "e+0.05", 0.8]]},
+  {"scene": "want", "who": "us", "say": "What do you WANT?!", "after": 0.1, "mood": "dark", "fx": [["boom", "w:want", 0.8]]},
+  {"scene": "tea", "who": "iq", "say": "Five minutes. My tea is hot.", "after": 0.45, "mood": "krar", "fx": [["tink", 0.0, 0.6], ["sip", "e+0.08", 0.8]]},
+  {"scene": "later", "who": "de", "say": "It has been five HOURS!", "before": 1.0, "after": 0.15, "mood": "stop", "fx": [["gong", 0.0, 0.8], ["cricket", 0.3, 0.6], ["hit", "w:hours", 0.8]]},
+  {"scene": "iraqi", "who": "iq", "say": "Iraqi minutes.", "after": 0.6, "mood": "krar", "fx": [["sip", "e+0.12", 0.9]]},
+  {"scene": "good", "who": "iq", "say": "Good tea. Continue.", "after": 0.35, "mood": "stop", "fx": [["tink", 0.0, 0.9], ["clack", "e+0.05", 1.0], ["tick", "e+0.2", 1.0]]},
+  {"scene": "zero", "who": "us", "say": "ZERO! Happy New Year!", "after": 0.95, "mood": "fiesta", "fx": [["boom", 0.0, 1.0], ["cheer", 0.1, 0.9], ["corn", "e-0.3", 0.7], ["cheer", "e-0.2", 0.8]]},
+  {"scene": "again", "who": "nz", "say": "Again? We did this last night.", "before": 0.25, "after": 1.5, "mood": "stop", "fx": [["birds", 0.0, 0.8], ["cricket", "e+0.2", 0.5], ["blip", "e+0.35", 0.6]]}
+ ]
+}

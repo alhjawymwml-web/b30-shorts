@@ -15,14 +15,19 @@ News of the day: only football, food, weather, space, films, school, prices, hol
 ## Ideas (27-12-2026)
 | Points | Idea | Channel, day | Evidence |
 |---|---|---|---|
-| 14 | Iraq (plain ball) takes back the 60 seconds at the New Year's countdown | Who Wins? 31-12 | 196 countries have the holiday on 1-1; form of Mexico (10K in a day) |
+| 14 | d06: Iraq (plain ball) stops the countdown one second before midnight because its tea is hot (drawn and timed, voices missing) | Who Wins? 31-12 | 196 countries have the holiday on 1-1; form of Mexico (10K in a day) |
 | 14 | أبو فرحان as coach of the national team | أبو فرحان 9-1 | Iraq plays Tajikistan on 10-1 (TNT Sports calendar, check with the AFC); 7 of 10 searches in Iraq today are football |
 | 13 | "Iraqi is easy": شكو ماكو taught to the other balls, IRAQ plain ball | Who Wins?, early January | "SPANISH IS EASY" 1.0M in 5 days (radar); its viewers ask for their own language (Turkish, El Salvador) |
 | 12 | Iraq and Australia play a match as balls | Who Wins? 13-1 | They meet on 14-1 (Football Australia) |
 | 12 | أبو فرحان as commentator | أبو فرحان 13-1 | the evening before Iraq and Australia |
 | 11 | Nepal: everybody stands on its head (the highest mountain) and it stands up | Who Wins?, January | a viewer of Mexico wrote only "nepal"; people name their own country |
-| 11 | Turkey takes back the tulips | Who Wins? 2-1 | promised at the end of Peru; check the history first |
+| 11 | Turkey and the tulips: not as another "take back". The true story is funnier: the Dutch paid the price of a house for one bulb (check it), Turkey sells and laughs | Who Wins? 2-1 | promised at the end of Peru; check the history first |
 | 10 | Floor 10 "باچر" | الطابق الجاي, about 3-1 | floor 9 watched 52% on Instagram, floor 8 36% |
+
+## Earning: the official rules (support.google.com 72851, 7101720, 1311392, 12504220, read 27-12-2026)
+- Iraq is on the list of the YouTube Partner Program. Needed: 1,000 subscribers and either 4,000 public watch hours of long videos in 12 months or 10 million qualified Shorts views in 90 days. The pages name no smaller step with 500 subscribers. Shorts pay 45% of their share; hours in the Shorts feed do not count for the 4,000. The terms change on 2027-02-01.
+- What that means: 10 million in 90 days = 111,000 views a day. 4,000 hours = 80,000 views of 3 minutes each. So Shorts bring the people, long videos open the door. The first long film is due in the first week of January, not "later".
+- **Never the same story twice.** Not allowed: "characters are put in the same situation over and over again with the same outcome", templates, mass production. Allowed: a series where each video has its own storyline, and own characters made with AI. d01 to d05 all go "you gave us nothing, take back, sorry". From d06 on every drama gets another shape, and nobody says sorry in two films in a row. The same check for the floors and for أبو فرحان.
 
 ## Decisions with a date to look again
 | Made | We think | Look | Result |
