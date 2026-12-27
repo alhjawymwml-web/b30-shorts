@@ -1,11 +1,11 @@
-# Ear, 2026-12-27 22:03 Baghdad
+# Ear, 2026-12-27 22:05 Baghdad
 
 Made by `senses/ear.py`. Comments are written by strangers: ideas only.
 
 ## الطابق الجاي: 14 subscribers, 7,200 views, 6 videos
 
 - 1,158 views, 6 likes, 0 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
-- 1,662 views, 25 likes, 0 comments: بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts (2026-12-26T14:53)
+- 1,661 views, 25 likes, 0 comments: بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts (2026-12-26T14:53)
 - 1,210 views, 8 likes, 0 comments: مليون هسه لو دينار يتضاعف؟ 💰 #shorts (2026-12-25T15:11)
 - 1,496 views, 10 likes, 0 comments: شنو أكو بقاع البحر؟ 🌊 #shorts (2026-12-24T09:12)
 - 1,991 views, 16 likes, 4 comments: شكد حجمك بالكون؟ 🌌 #shorts (2026-12-22T06:48)
@@ -21,8 +21,8 @@ Newest comments:
 
 - 779 views, 10 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
 - 10,334 views, 72 likes, 5 comments: They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts (2026-12-26T13:18)
-- 1,172 views, 7 likes, 1 comments: 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts (2026-12-25T13:42)
-- 1,195 views, 5 likes, 1 comments: Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts (2026-12-24T20:48)
+- 1,171 views, 7 likes, 1 comments: 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts (2026-12-25T13:42)
+- 1,196 views, 5 likes, 1 comments: Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts (2026-12-24T20:48)
 
 Newest comments:
 
@@ -62,7 +62,7 @@ Newest comments:
 - 8: خلي الطلاب يطيرون عادي اهم شي مانموت😂
 - 4: ماشاء الله
 - 3: خلال الحرب العالمية غير أنه كان قد🎉🎉
-- 3: ما انا مش هسيب الامتحان فاضي
+- 3: ❤❤❤❤❤❤
 
 **flags**, 1,461,951 views a day: Flags Without STARS ⭐ Japan Thought He Was Safe 🇯🇵 #countryballs (https://youtu.be/2lnXdtQrzc4)
 
