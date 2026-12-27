@@ -1,0 +1,12 @@
+[
+ {
+  "id": "t1",
+  "image": "draw-1/klein3-7.png",
+  "audio": "farhan-f03-5/audio.wav",
+  "from": 2.15,
+  "to": 5.6,
+  "res": "768p",
+  "seed": 7,
+  "prompt": "2D animated cartoon, clean ink outlines, warm light. The old man with the big grey moustache holds up the tomato, turns his eyes to the viewer and speaks in a mocking calm voice. His lips, moustache and jaw move in precise sync with every word. One thick eyebrow rises, he turns the tomato slightly between his fingers, small head movement, blinking. The camera pushes in slowly. The drawing style, the face and the clothes stay the same."
+ }
+]
