@@ -1,0 +1,345 @@
+{
+ "at": "2026-12-27T21:38:50.562674+00:00",
+ "ours": [
+  {
+   "on": "youtube",
+   "handle": "@altabiq.aljay1",
+   "who": "me: description, words, country, lists. Owner: name, picture, banner",
+   "todo": [],
+   "seen": true,
+   "name": "الطابق الجاي",
+   "followers": 14,
+   "bio": "عمارة عراقية، وكل طابق إله قانون غريب 🛗\n\nطابق كل واحد فوگ راسه رقم، وطابق ممنوع تگول بيه شبعت... وعلاوي يصعد وياك حتى يعرف السر.\n\n🎬 قصص كارتون ومعلومات تصدمك، فيديو جديد كل يوم\n💬 اكتب بالتعليقات: شنو قانون الطابق الجاي؟\n\nاشترك، حتى ما يفوتك الطابق الجاي 👇\n\nقصص كارتون | قصص عراقية | قصص قصيرة | حقائق غريبة | هل تعلم",
+   "name_letters": 12,
+   "emoji_in_name": false,
+   "bio_letters": 316,
+   "bio_asks_to_follow": true,
+   "bio_question": true,
+   "bio_says_when": true,
+   "emoji_in_bio": true,
+   "first_line_letters": 39,
+   "search_words": true,
+   "banner": true,
+   "country": true,
+   "look": {
+    "light": 0.53,
+    "contrast": 0.25,
+    "colour": 0.35,
+    "stands_out": 0.41,
+    "detail": 0.186
+   },
+   "picture_match": 1.0
+  },
+  {
+   "on": "youtube",
+   "handle": "@whowin121",
+   "who": "owner (this account is not connected)",
+   "todo": [
+    "no search words"
+   ],
+   "seen": true,
+   "name": "Who Wins?",
+   "followers": 9,
+   "bio": "Countries as angry little balls. One day, they want everything back! 😤\nMexico takes back its food. Ethiopia takes back coffee. Who wins?\n💬 What would YOUR country take back?",
+   "name_letters": 9,
+   "emoji_in_name": false,
+   "bio_letters": 173,
+   "bio_asks_to_follow": false,
+   "bio_question": true,
+   "bio_says_when": false,
+   "emoji_in_bio": true,
+   "first_line_letters": 70,
+   "search_words": false,
+   "banner": true,
+   "country": true,
+   "look": {
+    "light": 0.3,
+    "contrast": 0.16,
+    "colour": 0.63,
+    "stands_out": 1.04,
+    "detail": 0.118
+   },
+   "picture_match": 1.0
+  },
+  {
+   "on": "youtube",
+   "handle": "@abufarhan.t",
+   "who": "owner (this account is not connected)",
+   "todo": [
+    "text is EMPTY -> «أبو فرحان يگول: «أني مو عصبي!» 😤 وبعدها ينفجر 😂 /  / حلقات كارتون قصيرة من البيت والمحل والشارع العراقي. /  / 💬 منو أبو فرحان ببيتكم؟ اكتب بالتعليقات / 🔔 اشترك، حتى تشوف شنو راح يعصبه باچر»",
+    "no search words",
+    "no country"
+   ],
+   "seen": true,
+   "name": "ابو فرحان",
+   "followers": 0,
+   "bio": "",
+   "name_letters": 9,
+   "emoji_in_name": false,
+   "bio_letters": 0,
+   "bio_asks_to_follow": false,
+   "bio_question": false,
+   "bio_says_when": false,
+   "emoji_in_bio": false,
+   "first_line_letters": 0,
+   "search_words": false,
+   "banner": true,
+   "country": false,
+   "look": {
+    "light": 0.63,
+    "contrast": 0.19,
+    "colour": 0.52,
+    "stands_out": 0.44,
+    "detail": 0.109
+   },
+   "picture_match": 0.99
+  },
+  {
+   "on": "tiktok",
+   "handle": "@b30sec",
+   "who": "owner by phone (name opens again about 2 January)",
+   "todo": [
+    "name: «ب30 ثانية» -> «الطابق الجاي»",
+    "text does not ask for anything: add one question or one reason to follow",
+    "picture is another one -> brand/next-floor-avatar-2.png"
+   ],
+   "seen": true,
+   "name": "ب30 ثانية",
+   "followers": 6,
+   "bio": "عمارة عراقية، وكل طابق إله قانون غريب 🛗\nفيديو جديد كل يوم",
+   "name_letters": 9,
+   "emoji_in_name": false,
+   "bio_letters": 57,
+   "bio_asks_to_follow": false,
+   "bio_question": false,
+   "bio_says_when": true,
+   "emoji_in_bio": true,
+   "first_line_letters": 39,
+   "search_words": false,
+   "banner": false,
+   "country": false,
+   "look": {
+    "light": 0.34,
+    "contrast": 0.22,
+    "colour": 0.26,
+    "stands_out": 0.16,
+    "detail": 0.181
+   },
+   "picture_match": 0.48
+  },
+  {
+   "on": "instagram",
+   "handle": "@altabiq.aljay",
+   "who": "owner by phone",
+   "todo": [],
+   "seen": false
+  },
+  {
+   "on": "instagram",
+   "handle": "@abufarhan.iq",
+   "who": "owner by phone",
+   "todo": [],
+   "seen": false
+  }
+ ],
+ "field": {
+  "at": "2026-12-27T21:38:50.562674+00:00",
+  "channels": 69,
+  "middle": 1.17,
+  "best_quarter": 2.33,
+  "worst_quarter": 0.68,
+  "effects": [
+   [
+    "detail over 0.153",
+    1.77,
+    1.06,
+    3.05,
+    33
+   ],
+   [
+    "banner",
+    1.62,
+    0.92,
+    2.89,
+    53
+   ],
+   [
+    "country",
+    1.39,
+    0.83,
+    2.17,
+    45
+   ],
+   [
+    "bio_says_when",
+    1.35,
+    0.67,
+    3.35,
+    16
+   ],
+   [
+    "emoji_in_bio",
+    1.18,
+    0.71,
+    1.99,
+    31
+   ],
+   [
+    "colour over 0.18",
+    1.01,
+    0.61,
+    1.6,
+    34
+   ],
+   [
+    "bio_asks_to_follow",
+    0.98,
+    0.56,
+    2.18,
+    20
+   ],
+   [
+    "search_words",
+    0.96,
+    0.58,
+    1.45,
+    26
+   ],
+   [
+    "bio_letters over 134",
+    0.96,
+    0.62,
+    1.59,
+    34
+   ],
+   [
+    "light over 0.39",
+    0.95,
+    0.58,
+    1.56,
+    34
+   ],
+   [
+    "name_letters over 14",
+    0.94,
+    0.56,
+    1.48,
+    30
+   ],
+   [
+    "contrast over 0.24",
+    0.91,
+    0.56,
+    1.42,
+    31
+   ],
+   [
+    "stands_out over 0.38",
+    0.86,
+    0.5,
+    1.38,
+    34
+   ]
+  ],
+  "best": [
+   {
+    "name": "ماذا لو ؟ ",
+    "handle": "@bctd",
+    "rate": 791.3,
+    "subs": 102000,
+    "bio": "🔥 أهلاً بك في قناتنا!\nهنا تجد محتوى متنوعاً يجمع بين المتعة والإبداع، ومقاطع مميزة تستحق المشاهدة.\n🎬 محتوى متجدد ✨ أفكار ومقاطع ممتعة 🚀 كل يوم شيء جديد\nاشترك بالقناة وفعّل جرس الإشعارات حتى لا يفوتك الجديد ❤️\nهدفنا أن نقدم محتوى يستحق وقتك."
+   },
+   {
+    "name": "Wazn | وزن",
+    "handle": "@wazn_iq",
+    "rate": 49.1,
+    "subs": 35800,
+    "bio": "⚔️ مواجهات غير متوقعة ونتائج لا تخطر ببالك.\n🏆 التعليق الأكثر إعجاباً يحدد الحلقة القادمة.\n🎮 أنت من يقرر ماذا سيحدث."
+   },
+   {
+    "name": "AlNahrain TV - قناة النهرين",
+    "handle": "@alnahraintvchannel",
+    "rate": 20.58,
+    "subs": 763000,
+    "bio": "قناة تجمع العائلة العراقية في مكان واحد وشاشة واحدة\n\n\n\n"
+   },
+   {
+    "name": "شقاوة أولادي | Shaqawat Awladi",
+    "handle": "@shaqawatawladi",
+    "rate": 16.54,
+    "subs": 65900,
+    "bio": "🎉 أهلاً بكم في شقاوة أولادي! 🎉\n\nإذا كنتم تحبون الضحك والمرح والمغامرات، فأنتم في المكان المناسب.\n\nنقدم لكم أجمل المقالب المضحكة، والتحديات الحماسية، واليوميات العائلية، والألعاب، والمواقف العفوية مع أولادي، في أجواء مليئة بالمتعة والابتسامة.\n\n🎬 على قناتنا ستشا"
+   },
+   {
+    "name": "CNN Business Arabic الاقتصادية CNN",
+    "handle": "@cnnbusinessar",
+    "rate": 9.67,
+    "subs": 538000,
+    "bio": "مصدرك الموثوق للأخبار والتحليلات في الاقتصاد والأعمال"
+   },
+   {
+    "name": "Hmimiz stories",
+    "handle": "@hmimize",
+    "rate": 7.26,
+    "subs": 147000,
+    "bio": "\"خليك مبتسم، الدنيا محتاجة ضحكتك\nhttps://www.facebook.com/share/1CbUueu3j9/"
+   },
+   {
+    "name": "استاذ علي",
+    "handle": "@hk_2h",
+    "rate": 6.16,
+    "subs": 4590,
+    "bio": ""
+   },
+   {
+    "name": "مؤمن علام",
+    "handle": "@momen3llam",
+    "rate": 4.73,
+    "subs": 2490000,
+    "bio": "قناة اليوتيوبر مؤمن علام الرسمية"
+   },
+   {
+    "name": "ناجي",
+    "handle": "@ناجي_65",
+    "rate": 4.57,
+    "subs": 920,
+    "bio": "\nأنا ناجي ⚡… وكل أسبوع أعيش قصة جديدة\nوأنت معي!\n\n🎬 في القناة بتلاقي:\n• قصص «لو» مشوّقة بنهايات ما تتوقعها\n• معلومات حقيقية بأسلوب بسيط وممتع\n• مغامرات وغموض… ومعها رسالة تبقى معك\n"
+   },
+   {
+    "name": "- مِـقـّﮪۍ إݪاﻏﻏِنيَـا۽ .",
+    "handle": "@ie9e",
+    "rate": 4.44,
+    "subs": 99400,
+    "bio": "﴿وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنْ حَبْلِ الْوَرِيدِ﴾ ♥.."
+   },
+   {
+    "name": "Alsharqiya Tube ",
+    "handle": "@alsharqiyatube",
+    "rate": 3.95,
+    "subs": 6300000,
+    "bio": "الشرقية قناة تلفزيونية فضائية عراقية بدأت في 2004 وتبثّ القناة برامج إخبارية، رياضية، كوميدية، مسلسلات عراقية أصلية، مسلسلات عربية، وبرامج الواقع. تبثّ القناة برامجها عبر الأقمار الصناعية عربسات، نايل سات، وهوتبيرد، كما يتوفر البثّ الحي على الأنترنت عبر موقع ا"
+   },
+   {
+    "name": " لورا 🌸 LAURA",
+    "handle": "@secrets2009",
+    "rate": 3.74,
+    "subs": 943,
+    "bio": "🌸 مرحباً بكم في عالم لورا | LAURA 🌸\n\nهنا تبدأ الحكايات، وتُولد المشاعر، وتنكشف الأسرار… وأحياناً تتغير الحياة في لحظة واحدة! ✨\n\nفي قناة لورا، نأخذكم في رحلة مليئة بالحب والضحك والدموع والمفاجآت، من أجمل قصص الرومانسية إلى المواقف الكوميدية والمغامرات التي لا ت"
+   },
+   {
+    "name": "ملك اسعار الذهب - omar king",
+    "handle": "@omargld",
+    "rate": 3.68,
+    "subs": 41100,
+    "bio": "مرحباً بكم في قناتكم المختصة بأسعار الذهب هنا نقدم لكم آخر التحديثات اليومية والتحليلات المفصلة لأسعار الذهب في العراق إذا كنت مهتم بمعرفة أسعار الذهب وتفاصيل السوق، لا تنسَ الاشتراك في قناتنا وتفعيل الجرس🔔 ليصلك كل جديد. تابعونا لتكونوا دائماً على اطلاع بأحدث"
+   },
+   {
+    "name": "Mustafa Zone l مصطفى زون",
+    "handle": "@mustafa.zone.1",
+    "rate": 3.04,
+    "subs": 4160,
+    "bio": "للتواصل: reaction.zone19@gmail.com"
+   }
+  ]
+ }
+}
