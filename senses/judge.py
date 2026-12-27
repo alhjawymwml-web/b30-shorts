@@ -62,6 +62,9 @@ def marks(a):
 
 
 def total(m, use):
+    """With 30 or more checked pairs every mark counts as much as it was right so far (senses/learn.py), before that all marks in "use" count the same."""
+    f = HERE / "learned.json"; g = json.loads(f.read_text(encoding="utf-8")).get("judge", {}) if f.exists() else {}; w = {k: v["weight"] for k, v in g.items() if v["seen"] >= 30 and v["weight"] > 0 and k in m}
+    if w: return sum(m[k] * a for k, a in w.items()) / sum(w.values())
     x = [m[k] for k in use if k in m]; return sum(x) / max(1, len(x))
 
 

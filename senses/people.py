@@ -61,7 +61,7 @@ def main():
     last = (old.get("saw") or [])[:8]; j = load("senses/judge.json", {})
     data = {"clips_seen_now": got, "clips_seen_before": [{k: q.get(k) for k in ("t", "n", "everyday", "why")} for q in last], "hot_words": [{k: h[k] for k in ("w", "channels", "views")} | {"titles": [f["t"][:80] for f in h["films"][:2]]} for h in hot.get("hot", []) if h["care"] < 2][:18],
             "our_numbers": {c: {"subs": x["subs"], "last": [{"t": v["t"][:60], "views": v["view"], "likes": v["like"], "comments": v["comment"]} for v in x["last"][:6]]} for c, x in ear.get("channels", {}).items()}, "our_comments": [c["text"] for x in ear.get("channels", {}).values() for c in x["comments"][:6]], "our_coming_films": ours(),
-            "numbers_of_2900_films_of_iraqi_channels (x = views against the same channel's other films)": (HERE / "facts.md").read_text(encoding="utf-8")[:6500] if (HERE / "facts.md").exists() else "", "days": (HERE / "eye.md").read_text(encoding="utf-8")[:3500] if (HERE / "eye.md").exists() else ""}
+            "numbers_of_2900_films_of_iraqi_channels (x = views against the same channel's other films)": (HERE / "facts.md").read_text(encoding="utf-8")[:6500] if (HERE / "facts.md").exists() else "", "what_our_tools_have_learned_so_far (checked numbers, stronger than opinions)": load("senses/learned.json", {}).get("lessons", []), "days": (HERE / "eye.md").read_text(encoding="utf-8")[:3500] if (HERE / "eye.md").exists() else ""}
     th = None
     for m in names or models():
         th = ask(m, [{"text": THINK % json.dumps(data, ensure_ascii=False)}], 0.8)
