@@ -1,5 +1,5 @@
 """Watches public YouTube Shorts with the free Gemini API and writes down how they are built (hook, cuts, sound, ending).
-Input: radar/watch.txt, one line for each video: ID note. Output: one JSON line for each video in the log and radar/watched.jsonl.
+Input: radar/watch.txt, one line for each video: ID note (a note that starts with "long" = a long video, story questions). Output: one JSON line for each video in the log and radar/watched.jsonl.
 We learn how a video is built. We never copy its pictures, words or sound. The key is the GitHub secret GEMINI_API_KEY."""
 import json, os, re, sys, time, urllib.error, urllib.request
 from pathlib import Path
@@ -23,6 +23,25 @@ picture_style: 2D, 3D, AI video, real footage, detail level;
 why_people_stay: at most 3 short reasons, based on what you saw;
 why_people_comment: at most 2 short reasons;
 weak_points: at most 3."""
+
+LONG = """You are a strict story editor. Watch this whole long YouTube video (countryballs, 8 to 15 minutes, made by a small new channel) with its sound and describe how it is BUILT, so that a writer can learn the craft (never copy the story). Times as m:ss.
+Answer only with JSON, in English, with these keys:
+first_15s: list of [time, what is seen, the words said];
+promise: what question or promise keeps people watching, and when it is given;
+narrator: null or {tone, how often against the balls talking};
+voices: do the balls speak with voices or only text, how many voices, natural or robotic, humour of the accents;
+story: list of [time, step, the feeling] with at most 16 steps;
+rules_or_repeats: what repeats in every part and how each part gets bigger or different;
+gags_per_minute: number and the 4 best gags with time;
+facts: real facts that are used, at most 6, with time;
+scene_length: middle length of a picture before it changes, in seconds, and the longest;
+picture: how good is the drawing 0-10, background, camera moves, how much really moves, cheap or rich, text on the screen;
+music_and_effects: what kind, where it changes, silence;
+emotional_peak: {time, what, why it works};
+ending: last 30 s, what happens, call to action, next video;
+retention_tricks: list of [time, trick], at most 8;
+weak_points: at most 4, what we could do better;
+why_it_got_views: at most 4 reasons based on what you saw."""
 
 
 def call(path, body=None):
@@ -53,8 +72,8 @@ def main():
     names, out = models(), HERE / "watched.jsonl"
     rows = [l.split(None, 1) for l in (HERE / "watch.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith(("#", "viewer "))]
     for vid, *note in rows:
-        body = {"contents": [{"parts": [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + vid, "mimeType": "video/mp4"}}, {"text": ASK}]}],
-                "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
+        body = {"contents": [{"parts": [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + vid, "mimeType": "video/mp4"}}, {"text": LONG if note and note[0].startswith("long") else ASK}]}],
+                "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2, **({"mediaResolution": "MEDIA_RESOLUTION_LOW"} if note and note[0].startswith("long") else {})}}
         for k in range(8):
             if not names:
                 return print("No model left for today")
