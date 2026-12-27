@@ -1,1 +1,1 @@
-voice 71 f03
+voice 72 d06
