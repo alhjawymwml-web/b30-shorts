@@ -92,7 +92,7 @@
 - Free way to post: a second Buffer account with the new e-mail (3 channels free); check Buffer's terms first.
 
 ## Money, facts so far
-- YouTube, from 2027-02-01: ads need 1,000 subscribers and 8,000 hours in 365 days or 20M Shorts views in 90 days (until then 4,000 or 10M); 500 subscribers and 3,000 hours or 3M Shorts views in 90 days open fan funding, where that is offered. Iraq was on YouTube's normal country list, not found in the 500-subscriber list: to be confirmed on support.google.com (blocked in this container).
+- YouTube, from 2027-02-01: ads need 1,000 subscribers and 8,000 hours in 365 days or 20M Shorts views in 90 days (until then 4,000 or 10M); 500 subscribers and 3,000 hours or 3M Shorts views in 90 days open fan funding, where that is offered. Confirmed on support.google.com on 27-12: Iraq is on the list for ads, and not on the list for the 500 step. Details: senses/brain.md, Earning.
 - Shorts pay little: guides name about $0.33 for 1,000 views in the USA (2025) and $0.02 to $0.07 in Saudi Arabia. So the larger levers are: a world audience (Who Wins?), long videos made of the stories, Facebook pages (Iraq is named in lists, by invitation), Iraqi sponsors.
 - "Inauthentic content" (mass-made, repeated) gets no money: every film needs its own story.
 
@@ -151,7 +151,7 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 
 ## Goals and rules of the manager (the owner gave full responsibility on 2026-12-25: views first, money after)
 - Start, 2026-12-25: channel 1 has 3 subscribers and 3 Shorts with 917 to 1,956 views. Who Wins? starts today.
-- YouTube money: 500 subscribers + 3 million Shorts views in 90 days (fan funding), 1,000 + 10 million (ads). That is 33,000 and 111,000 views a day. Iraq is in an older YouTube country list; the present list is not checked.
+- YouTube money: see senses/brain.md, Earning (official pages, 27-12-2026).
 - YouTube refuses money for mass-produced, repeated videos. So every episode needs its own idea, and Who Wins? needs new game types, not only new flags.
 - Seen in small channels in December 2026: country + a new mechanic works (country music marble run 385,000 views in 5 days with 4,600 subscribers; merging countries by GDP 163,000; flags on a breaking piano 1.3 million).
 - Rules: one new thing per test. After 5 or 6 videos keep the better type, stop the weaker one. Compare at the same age (48 hours). No bought views or followers, no copied videos, no misleading titles.

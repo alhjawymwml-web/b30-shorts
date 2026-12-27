@@ -24,9 +24,11 @@ News of the day: only football, food, weather, space, films, school, prices, hol
 | 11 | Turkey and the tulips: not as another "take back". The true story is funnier: the Dutch paid the price of a house for one bulb (check it), Turkey sells and laughs | Who Wins? 2-1 | promised at the end of Peru; check the history first |
 | 10 | Floor 10 "باچر" | الطابق الجاي, about 3-1 | floor 9 watched 52% on Instagram, floor 8 36% |
 
-## Earning: the official rules (support.google.com 72851, 7101720, 1311392, 12504220, read 27-12-2026)
-- Iraq is on the list of the YouTube Partner Program. Needed: 1,000 subscribers and either 4,000 public watch hours of long videos in 12 months or 10 million qualified Shorts views in 90 days. The pages name no smaller step with 500 subscribers. Shorts pay 45% of their share; hours in the Shorts feed do not count for the 4,000. The terms change on 2027-02-01.
-- What that means: 10 million in 90 days = 111,000 views a day. 4,000 hours = 80,000 views of 3 minutes each. So Shorts bring the people, long videos open the door. The first long film is due in the first week of January, not "later".
+## Earning: the official rules (support.google.com 12843009, 72851, 7101720, 13429240, 7636690, 9277801, read 27-12-2026)
+- Ads: 1,000 subscribers and, for everybody who gets in from 2027-02-01, **8,000 public watch hours of long videos in 365 days or 20 million qualified Shorts views in 90 days** (until then 4,000 or 10 million: out of reach for us in January). Iraq is on this list.
+- The small step (500 subscribers and 3,000 hours or 3 million Shorts views: memberships, Super Chat) is **not open in Iraq**: Iraq is missing in all three lists. The country of a channel must be true, no tricks with it.
+- Shorts hours in the feed do not count for the 8,000. Of the Shorts share 45% goes to the channel, and only in months with 10 million views in the last 90 days.
+- What that means: 20 million in 90 days = 222,000 views a day. 8,000 hours = 160,000 views of 3 minutes each. So Shorts bring the people, long videos open the door. The first long film is due in the first week of January, not "later". Sponsors do not need any of these numbers.
 - **Never the same story twice.** Not allowed: "characters are put in the same situation over and over again with the same outcome", templates, mass production. Allowed: a series where each video has its own storyline, and own characters made with AI. d01 to d05 all go "you gave us nothing, take back, sorry". From d06 on every drama gets another shape, and nobody says sorry in two films in a row. The same check for the floors and for أبو فرحان.
 
 ## Decisions with a date to look again
