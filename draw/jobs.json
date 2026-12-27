@@ -1,87 +1,70 @@
 [
  {
-  "id": "f03-01",
-  "model": "klein3",
-  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, warm golden afternoon light, realistic adult body proportions, rich detailed background. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25 with short curly black hair, round glasses, light stubble and a mustard-yellow hoodie without any writing stands at the wooden counter of a small old jewellery shop in Baghdad with dark wooden glass cabinets where shiny red tomatoes lie on velvet stands like jewels, a window with a palm tree in warm sunlight, holding up a big empty woven shopping basket with a friendly hopeful smile, facing the viewer. Medium shot, he is alone in the picture.",
-  "w": 640,
-  "h": 1136,
+  "id": "simA4",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no skin pores, no single hairs, calm uncluttered background in a few warm colours. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen. He stands behind the counter of his small jewellery shop and holds up one red tomato between two fingers like a jewel, looking at the viewer with a mocking look. Behind him a simple shelf with three tomatoes on small red cushions and a plain warm wall with a window. No writing, no signs, no flags. Vertical phone frame, medium shot.",
+  "w": 576,
+  "h": 1024,
   "seeds": [
-   7
-  ]
- },
- {
-  "id": "f03-03",
-  "model": "klein3",
-  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, warm golden afternoon light, realistic adult body proportions, rich detailed background. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65 with tanned wrinkled skin, very thick bushy grey eyebrows, big grey moustache, short grey stubble, large round reddish nose, plain white knitted skullcap, cream-white collarless dishdasha shirt with a chest pocket holding a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) behind the counter of a small old jewellery shop in Baghdad with dark wooden glass cabinets where shiny red tomatoes lie on velvet stands like jewels, a window with a palm tree in warm sunlight bends over one single shiny red tomato that lies on a dark red velvet cushion on a golden stand, a jeweller's loupe clamped in one eye, pointing at the tomato with one finger very proudly. Medium close-up, the tomato big in front.",
-  "w": 640,
-  "h": 1136,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ]
- },
- {
-  "id": "f03-05",
-  "model": "klein3",
-  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, warm golden afternoon light, realistic adult body proportions, rich detailed background. No writing anywhere, no signs, no flags. Close-up of Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65 with tanned wrinkled skin, very thick bushy grey eyebrows, big grey moustache, short grey stubble, large round reddish nose, plain white knitted skullcap, cream-white collarless dishdasha shirt with a chest pocket holding a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in a small old jewellery shop in Baghdad with dark wooden glass cabinets where shiny red tomatoes lie on velvet stands like jewels, a window with a palm tree in warm sunlight, he forces a tight fake smile, the eyebrows pulled down hard, one eye twitching, his cheeks and nose turning red, two thin puffs of steam from the ears.",
-  "w": 640,
-  "h": 1136,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ]
- },
- {
-  "id": "f03-07",
-  "model": "klein3",
-  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, warm golden afternoon light, realistic adult body proportions, rich detailed background. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65 with tanned wrinkled skin, very thick bushy grey eyebrows, big grey moustache, short grey stubble, large round reddish nose, plain white knitted skullcap, cream-white collarless dishdasha shirt with a chest pocket holding a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in a small old jewellery shop in Baghdad with dark wooden glass cabinets where shiny red tomatoes lie on velvet stands like jewels, a window with a palm tree in warm sunlight, seen from the front, but his whole head has turned bright shiny tomato red and round and swollen like a giant tomato, and on top of his head, in place of the cap, sit green tomato leaves with a stem. Grey eyebrows and grey moustache stay. He stares at the viewer, insulted, mouth shut.",
-  "w": 640,
-  "h": 1136,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ]
- },
- {
-  "id": "f03-08",
-  "model": "klein3",
-  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, warm golden afternoon light, realistic adult body proportions, rich detailed background. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65 with tanned wrinkled skin, very thick bushy grey eyebrows, big grey moustache, short grey stubble, large round reddish nose, plain white knitted skullcap, cream-white collarless dishdasha shirt with a chest pocket holding a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in a small old jewellery shop in Baghdad with dark wooden glass cabinets where shiny red tomatoes lie on velvet stands like jewels, a window with a palm tree in warm sunlight explodes with anger: his whole head bright shiny tomato red and round like a giant tomato with green tomato leaves and a stem on top in place of the cap, grey eyebrows and grey moustache, mouth wide open shouting, both hands pointing at his own head, steam shooting from the ears, tomatoes jumping off the counter.",
-  "w": 640,
-  "h": 1136,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ]
- },
- {
-  "id": "f03-10",
-  "model": "klein3",
-  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, warm golden afternoon light, realistic adult body proportions, rich detailed background. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65 with tanned wrinkled skin, very thick bushy grey eyebrows, big grey moustache, short grey stubble, large round reddish nose, plain white knitted skullcap, cream-white collarless dishdasha shirt with a chest pocket holding a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) leans far over the counter of a small old jewellery shop in Baghdad with dark wooden glass cabinets where shiny red tomatoes lie on velvet stands like jewels, a window with a palm tree in warm sunlight toward the viewer, furious, his whole head bright shiny tomato red and round like a giant tomato with green tomato leaves and a stem on top in place of the cap, grey eyebrows and grey moustache, mouth wide open shouting, one fist up, dust and small tomatoes flying around him. Low camera angle.",
-  "w": 640,
-  "h": 1136,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ]
- },
- {
-  "id": "f03-01b",
-  "model": "klein3",
-  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, warm golden afternoon light, realistic adult body proportions, rich detailed background. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25 with short curly black hair, round glasses, light stubble and a mustard-yellow hoodie without any writing stands at the wooden counter of a small old jewellery shop in Baghdad with dark wooden glass cabinets where shiny red tomatoes lie on velvet stands like jewels, a window with a palm tree in warm sunlight, holding up a big empty woven shopping basket with a friendly hopeful smile, facing the viewer. Medium shot, he is alone in the picture.",
-  "w": 640,
-  "h": 1136,
-  "seeds": [
+   7,
    21
+  ]
+ },
+ {
+  "id": "simB4",
+  "model": "klein4",
+  "prompt": "Clean simple Japanese anime style: thin clean dark outline, smooth skin, simple cel shading with one shadow tone, hair and moustache as smooth shapes, no texture, no skin pores, soft simple slightly blurred background, warm daylight. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen. He stands behind the counter of his small jewellery shop and holds up one red tomato between two fingers like a jewel, looking at the viewer with a mocking look. Behind him a simple shelf with three tomatoes on small red cushions and a plain warm wall with a window. No writing, no signs, no flags. Vertical phone frame, medium shot.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7,
+   21
+  ]
+ },
+ {
+  "id": "simA4r",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no skin pores, no single hairs, calm uncluttered background in a few warm colours. Redraw the man of reference picture 1 in this much simpler style, still easy to recognise. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen. He stands behind the counter of his small jewellery shop and holds up one red tomato between two fingers like a jewel, looking at the viewer with a mocking look. Behind him a simple shelf with three tomatoes on small red cushions and a plain warm wall with a window. No writing, no signs, no flags. Vertical phone frame, medium shot.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7
+  ],
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "simB4r",
+  "model": "klein4",
+  "prompt": "Clean simple Japanese anime style: thin clean dark outline, smooth skin, simple cel shading with one shadow tone, hair and moustache as smooth shapes, no texture, no skin pores, soft simple slightly blurred background, warm daylight. Redraw the man of reference picture 1 in this much simpler style, still easy to recognise. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen. He stands behind the counter of his small jewellery shop and holds up one red tomato between two fingers like a jewel, looking at the viewer with a mocking look. Behind him a simple shelf with three tomatoes on small red cushions and a plain warm wall with a window. No writing, no signs, no flags. Vertical phone frame, medium shot.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7
+  ],
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "simA3",
+  "model": "klein3",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no skin pores, no single hairs, calm uncluttered background in a few warm colours. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen. He stands behind the counter of his small jewellery shop and holds up one red tomato between two fingers like a jewel, looking at the viewer with a mocking look. Behind him a simple shelf with three tomatoes on small red cushions and a plain warm wall with a window. No writing, no signs, no flags. Vertical phone frame, medium shot.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "simB3",
+  "model": "klein3",
+  "prompt": "Clean simple Japanese anime style: thin clean dark outline, smooth skin, simple cel shading with one shadow tone, hair and moustache as smooth shapes, no texture, no skin pores, soft simple slightly blurred background, warm daylight. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen. He stands behind the counter of his small jewellery shop and holds up one red tomato between two fingers like a jewel, looking at the viewer with a mocking look. Behind him a simple shelf with three tomatoes on small red cushions and a plain warm wall with a window. No writing, no signs, no flags. Vertical phone frame, medium shot.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7
   ]
  }
 ]
