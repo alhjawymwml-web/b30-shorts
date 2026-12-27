@@ -5,6 +5,7 @@ e = json.load(open(sys.argv[1], encoding="utf-8")); D = sys.argv[2]; F = 24; os.
 
 
 def asset(a):
+    if os.path.exists(a): return a  # draw/pic: corrected by hand
     tag, name = a.split("/"); d = f"{D}/in/{tag}"; os.makedirs(d, exist_ok=True)
     if not os.path.exists(f"{d}/{name}"): subprocess.run(["gh", "release", "download", tag, "-p", name, "-D", d], check=True)
     return f"{d}/{name}"
