@@ -1,10 +1,13 @@
+# Reads the comments under our own films and sends the answers that wait in replies.json (written by hand, each once). Channel 1 and أبو فرحان.
 name: comments
 on:
   push:
     branches: [main]
-    paths: ["b30/replies.json"]
+    paths: ["b30/replies.json", "farhan/replies.json"]
   workflow_dispatch:
-  schedule:
+  schedule:  # 10:41, 15:41 and 20:23 Baghdad: an answer in the first hours keeps the talk alive
+    - cron: "41 7 * * *"
+    - cron: "41 12 * * *"
     - cron: "23 17 * * *"
 permissions:
   contents: write
@@ -22,3 +25,15 @@ jobs:
       - run: python3 b30/comments.py
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      - if: always()
+        run: python3 b30/comments.py
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY_FARHAN }}
+          STATE: farhan/state.json
+          QUEUE: farhan/queue.json
+          INBOX: farhan/inbox.json
+          REPLIES: farhan/replies.json
+      - if: github.event_name == 'workflow_dispatch'
+        run: python3 b30/comments.py schema
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY_FARHAN }}
