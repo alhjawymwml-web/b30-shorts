@@ -1,0 +1,19 @@
+{"id": "f04", "fps": 24, "music": false, "plate": "دورة: شلون ما تعصب", "course": 1, "title": "أبو فرحان يعلّم الزيدي شلون ما يعصب 😂 #shorts",
+ "idea": "Trend of 27-12: the prime minister asked in a talk of 25-12 whether his face looks like violence (469K on one clip, 520 likes for the comment that repeats it). أبو فرحان gives a course in keeping calm. The pupil only counts electricity, dollar, tomatoes, and the teacher explodes: now the question fits the teacher.",
+ "source": ["https://youtu.be/8Ci9QJKHrZQ (the public words: does the look of my face show violence?)", "https://www.collector.com.tr/1035968611 (he answers a question about his tense face: how can I be at ease when the situation in Iraq is not)"],
+ "rules": "Drawn caricature, his own real question and answer in short form, no insult, no accusation, no copied voice. The one who loses his temper is أبو فرحان.",
+ "note": "كارتون ساخر، الكلام من الخيال",
+ "voices": {"f": ["Fenrir", ""], "g": ["Orus", ""]},
+ "end": ["منو يعصب أكثر؟", "أبو فرحان لو الزيدي؟"],
+ "lines": [
+ {"scene": "ask", "who": "g", "say": "حجي، هل إيحاء وجهي يدل على العنف؟", "after": 0.25},
+ {"scene": "calm", "who": "f", "say": "أبد عيني! بس ابتسم شوية.", "after": 0.2},
+ {"scene": "smile", "who": "g", "say": "هاي أني مبتسم.", "after": 0.7, "fx": [["cricket", "e+0.05", 0.7]]},
+ {"scene": "teach", "who": "f", "say": "تعلّم مني، أني أبد ما أعصب!", "after": 0.2},
+ {"scene": "why", "who": "g", "say": "شلون أرتاح، والوضع مو مريح؟", "after": 0.2},
+ {"scene": "what", "who": "f", "say": "ليش، شنو اللي مو مريح؟", "after": 0.25},
+ {"scene": "red", "who": "g", "say": "الكهرباء، الدولار، الطماطة.", "after": 0.3, "mark": "الطماطة", "fx": [["kettle", 0, 0.7]]},
+ {"scene": "boom", "who": "f", "say": "الطماااطة؟! أني مو عصبيييي!!", "after": 0.3, "fx": [["thud", 0, 1], ["pop", 0.15, 0.7]]},
+ {"scene": "flip", "who": "g", "say": "حجي، إيحاء وجهك يدل على العنف.", "after": 0.35, "fx": [["cricket", 0, 0.4]]},
+ {"scene": "again", "who": "f", "say": "ولك هاي أني مبتسسسم!!", "after": 1.6, "fx": [["thud", 0, 1], ["pop", "e+0.1", 0.8]]}
+]}
