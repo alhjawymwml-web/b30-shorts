@@ -1,19 +1,5 @@
 [
  {
-  "id": "sp-a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) stands very straight in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, a small round white kerosene stove that is switched off, chest out, one finger raised high like a man who gives a big speech, chin up, eyes closed with pride, mouth open. Medium shot from the front, he is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
- },
- {
   "id": "sp-b",
   "model": "klein4",
   "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) stands very straight in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, a small round white kerosene stove that is switched off, chest out, one finger raised high like a man who gives a big speech, chin up, eyes closed with pride, mouth open. Medium shot from the front, he is alone in the picture.",
@@ -25,10 +11,7 @@
   "refs": [
    "draw/ref/F-face.jpg"
   ],
-  "up": 1,
-  "args": [
-   "--disable-auto-resize-ref-image"
-  ]
+  "up": 1
  },
  {
   "id": "sp-c",
@@ -41,9 +24,6 @@
   ],
   "refs": [
    "draw/ref/F-face.jpg"
-  ],
-  "args": [
-   "--disable-auto-resize-ref-image"
   ],
   "up": 1
  }
