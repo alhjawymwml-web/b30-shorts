@@ -1,0 +1,17 @@
+{
+ "id": "f05",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "أبو فرحان: معصب؟ لا 😂 #shorts",
+ "idea": "One small question at home, one word, and the whole world feels his anger while his face stays calm. Then the quiet room again. Message: the angriest man is the one who says he is not angry. Shape learned from a 22M reel (senses/brain.md); story, people and pictures are our own. No explosions, no war, no flag, no real person.",
+ "end": ["منشن اللي يگول", "«أني مو معصب» 👇"],
+ "voices": {"f": ["Fenrir", ""], "s": ["Puck", ""]},
+ "acts": {"f": "He is an old Baghdad grandfather with a rough deep voice. He is boiling inside but shows nothing at all.", "s": "He is his young grandson, careful and a little cheeky."},
+ "lines": [
+  {"scene": "ask", "who": "s", "say": "حجي، إنت معصب؟", "after": 0.5, "act": "careful, worried, soft, voice goes up at the end", "vol": -1, "fx": [["cricket", "e+0.1", 0.5]]},
+  {"scene": "no", "who": "f", "say": "لا.", "after": 9.6, "act": "one short flat word, perfectly calm and cold, no feeling at all", "vol": 0, "fx": [["rattle", "e+0.6", 0.9], ["kettle", "e+1.7", 1.2], ["wind", "e+2.8", 1.0], ["zap", "e+3.0", 0.35], ["wind", "e+4.1", 0.8], ["flutter", "e+5.4", 0.9], ["hum", "e+6.7", 0.9], ["pop", "e+8.3", 0.5]]},
+  {"scene": "again", "who": "f", "say": "گلتلك لا.", "after": 1.0, "act": "exactly the same perfectly calm flat voice, a little slower, no feeling at all", "vol": 0, "fx": [["cricket", 0, 0.4]]},
+  {"scene": "who", "who": "s", "say": "زين، منو أكل آخر دولمة؟", "after": 1.9, "act": "whispers, guilty, embarrassed, a tiny smile in the voice", "vol": -2, "fx": [["rattle", "e+0.4", 1.1], ["thud", "e+1.5", 1]]}
+ ]
+}

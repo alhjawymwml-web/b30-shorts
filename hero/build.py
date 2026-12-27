@@ -87,6 +87,11 @@ def kettle(): x = tt(1.6); return 0.09 * tone(x, 1500 + 900 * x + 25 * np.sin(x 
 def zap(): x = tt(0.9); return 0.22 * np.sign(tone(x, 120 + 40 * np.sin(x * 77))) * (np.sin(x * 210 + 3 * np.sin(x * 37)) > 0.1) * np.exp(-x * 2.5) + low(noise(x), 2) * 0.2 * (np.sin(x * 160) > 0.5) * np.exp(-x * 3)
 
 
+def rattle(): x = tt(1.1); return sum(tone(x, f) * 0.05 for f in (2100, 3170, 4410)) * (np.sin(x * (95 + 40 * x)) > 0.55) * (0.3 + x)
+def wind(): x = tt(1.9); n = noise(x); return (low(n, 22) - low(n, 160)) * 1.5 * np.sin(np.pi * np.minimum(1, x / 1.9)) ** 0.8 * (1 + 0.35 * np.sin(x * 9))
+def hum(): x = tt(2.9); return 0.10 * (tone(x, 58) + 0.6 * tone(x, 87.5)) * np.minimum(1, x * 6) * np.minimum(1, (2.9 - x) * 3)
+
+
 def glint(): x = tt(0.9); return 0.07 * sum(tone(x, f) * np.exp(-x * d) for f, d in ((2637, 5), (3951, 7), (5274, 9))) * np.minimum(1, x * 300)
 
 
@@ -94,7 +99,7 @@ def put(at, a, v=1.0):
     i = max(0, int(at * SR)); a = a[: max(0, N - i)]; fx[i:i + len(a)] += a * v
 
 
-kinds = dict(whistle=whistle, pop=pop, boing=boing, thud=thud, kick=kick, cheer=cheer, flutter=flutter, ta=ta, wah=wah, cricket=cricket, ring=ring, rev=rev, flash=flash, off=off, on=on, kettle=kettle, zap=zap, glint=glint)
+kinds = dict(whistle=whistle, pop=pop, boing=boing, thud=thud, kick=kick, cheer=cheer, flutter=flutter, ta=ta, wah=wah, cricket=cricket, ring=ring, rev=rev, flash=flash, off=off, on=on, kettle=kettle, zap=zap, glint=glint, rattle=rattle, wind=wind, hum=hum)
 field = {"hook", "hurt", "stamp", "six", "wall"}
 if not ep.get("music", True):  # a quiet room
     fx += low(noise(np.arange(N)), 200) * 0.10

@@ -1,18 +1,8 @@
 [
  {
-  "id": "f03-01",
+  "id": "f05-01",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie stands at the wooden counter of a small jewellery shop: a plain orange wall, one brown shelf with three tomatoes on small red cushions, one window, a plain brown wooden counter, holding up a big empty woven shopping basket with a friendly hopeful smile, facing the viewer. Medium shot, he is alone in the picture.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   7
-  ]
- },
- {
-  "id": "f03-02",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) stands behind the counter of a small jewellery shop: a plain orange wall, one brown shelf with three tomatoes on small red cushions, one window, a plain brown wooden counter, holds up one red tomato between two fingers like a jewel and looks at the viewer with a mocking look. Medium shot, alone in the picture.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. his grandson, a slim Iraqi man of about 22, drawn very simply, with short curly black hair as one shape, a thin moustache and a plain green T-shirt leans in from the left side with a careful worried smile toward Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style), who sits cross-legged on the cushions in the middle of a simple cosy Iraqi living room: plain warm wall, two floor cushions, one patterned rug, one lamp, holding a small tulip-shaped glass of tea and staring straight ahead with sleepy eyes.",
   "w": 576,
   "h": 1024,
   "seeds": [
@@ -23,9 +13,9 @@
   ]
  },
  {
-  "id": "f03-03",
+  "id": "f05-02",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) behind the counter of a small jewellery shop: a plain orange wall, one brown shelf with three tomatoes on small red cushions, one window, a plain brown wooden counter bends over one single shiny red tomato that lies on a dark red velvet cushion on a golden stand, a jeweller's loupe clamped in one eye, pointing at the tomato with one finger very proudly. Medium close-up, the tomato big in front.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Close-up of Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in a simple cosy Iraqi living room: plain warm wall, two floor cushions, one patterned rug, one lamp, perfectly calm sleepy face, mouth closed under the moustache, looking straight at the viewer.",
   "w": 576,
   "h": 1024,
   "seeds": [
@@ -36,9 +26,79 @@
   ]
  },
  {
-  "id": "f03-05",
+  "id": "f05-03",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Close-up of Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in a small jewellery shop: a plain orange wall, one brown shelf with three tomatoes on small red cushions, one window, a plain brown wooden counter, he forces a tight fake smile, the eyebrows pulled down hard, one eye twitching, his cheeks and nose turning red, two thin puffs of steam from the ears.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Close-up of an old man's hand holding a small tulip-shaped glass of tea, plain warm background, thin cracks run up the glass, the tea makes rings.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "f05-04",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. An old blue kettle on a small gas stove in a plain kitchen, the lid jumping, two strong jets of steam shooting out like two horns.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "f05-05",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. A simple narrow old Baghdad street in the evening with two wooden balconies, washing on a line blown flat by a sudden wind, a scared orange cat with all its hair standing up jumps into the air, a small street generator hops on its wheels.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "f05-06",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. A wide calm river in the evening with three date palms bent completely sideways by the wind and one small wooden boat with a surprised fisherman holding his hat.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "f05-07",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. A flock of storks and pigeons fly away in panic across an orange evening sky, each carrying a tiny suitcase, big scared eyes.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "f05-08",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. The planet Earth seen from space, simple blue and green, wearing the same sleepy annoyed look only through two thick grey eyebrows and a big grey moustache drawn on it, a small jet of steam rising from it; beside it a small round Moon with a worried face slowly backing away. Black sky with a few stars.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "f05-09",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Inside a simple space station, an astronaut in a plain white suit looks out of a round window with a dropped jaw, a sandwich floating away from the open hand.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "f05-10",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. The same living room, now completely messed up by wind: the rug hangs from the lamp, cushions torn, feathers in the air. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits in exactly the same calm pose in the middle, holding only the bottom piece of the broken tea glass. Beside him his grandson, a slim Iraqi man of about 22, drawn very simply, with short curly black hair as one shape, a thin moustache and a plain green T-shirt with hair blown straight back and a dusty face, eyes wide.",
   "w": 576,
   "h": 1024,
   "seeds": [
@@ -49,35 +109,19 @@
   ]
  },
  {
-  "id": "f03-07",
+  "id": "f05-11",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in a small jewellery shop: a plain orange wall, one brown shelf with three tomatoes on small red cushions, one window, a plain brown wooden counter, seen from the front, but his whole head has turned bright shiny tomato red and round and swollen like a giant tomato, and on top of his head, in place of the cap, sit green tomato leaves with a stem. Grey eyebrows and grey moustache stay. He stares at the viewer, insulted, mouth shut.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Medium close-up of his grandson, a slim Iraqi man of about 22, drawn very simply, with short curly black hair as one shape, a thin moustache and a plain green T-shirt, dusty face, hair blown straight back, raising one finger with a small embarrassed smile, messy living room behind, a feather on his head. He is alone in the picture.",
   "w": 576,
   "h": 1024,
   "seeds": [
    7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
   ]
  },
  {
-  "id": "f03-08",
+  "id": "f05-12",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in a small jewellery shop: a plain orange wall, one brown shelf with three tomatoes on small red cushions, one window, a plain brown wooden counter explodes with anger: his whole head bright shiny tomato red and round like a giant tomato with green tomato leaves and a stem on top in place of the cap, grey eyebrows and grey moustache, mouth wide open shouting, both hands pointing at his own head, steam shooting from the ears, tomatoes jumping off the counter.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ]
- },
- {
-  "id": "f03-10",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) leans far over the counter of a small jewellery shop: a plain orange wall, one brown shelf with three tomatoes on small red cushions, one window, a plain brown wooden counter toward the viewer, furious, his whole head bright shiny tomato red and round like a giant tomato with green tomato leaves and a stem on top in place of the cap, grey eyebrows and grey moustache, mouth wide open shouting, one fist up, dust and small tomatoes flying around him. Low camera angle.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Extreme close-up of the eyes of Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style): one thick grey eyebrow raised high, the other pulled down, the sleepy eyes now wide open.",
   "w": 576,
   "h": 1024,
   "seeds": [

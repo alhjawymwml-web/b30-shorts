@@ -1,1 +1,1 @@
-hero/f03.json 3
+hero/f05.json 2
