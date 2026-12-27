@@ -56,7 +56,7 @@ function ball(id, X, Y, r, o = {}) {
   x.save(); if (o.al !== undefined) x.globalAlpha = o.al; x.translate(X + jx, Y - r * 0.13 * v + r * q * 0.9); x.rotate(a); x.scale(1 + q * 0.75, 1 - q); const c = s.c, n = (c.width * r) / s.r; x.drawImage(c, -n / 2, -n / 2, n, n); x.scale(r, r);
   const lw = 0.052, ex = 0.27, dx = look[0] * 0.2, dy = -0.04 + look[1] * 0.18, bl = (T + s.seed * 1.7) % 3.3, blink = bl < 0.13 && T > 0.4 && !m[5] && f.m !== "shock" ? Math.sin((bl / 0.13) * Math.PI) : 0, shut = Math.max(blink, f.shut);
   x.strokeStyle = INK; x.lineJoin = x.lineCap = "round";
-  for (const e of [-1, 1]) {
+  for (const e of o.noeyes ? [] : [-1, 1]) {
     x.save(); x.translate(e * ex * (1 - 0.12 * Math.abs(look[0])) + dx, dy); const [rx, ry0, tc, ts, bc, arc] = m, ry = ry0 * (1 - 0.92 * shut);
     if (arc) { x.lineWidth = lw * 1.55; x.beginPath(); if (arc > 0) x.ellipse(0, ry * 0.5, rx, ry * 1.15, 0, Math.PI * 1.06, Math.PI * 1.94); else x.ellipse(0, -ry * 0.4, rx, ry, 0, Math.PI * 0.08, Math.PI * 0.92); x.stroke(); }
     else {
