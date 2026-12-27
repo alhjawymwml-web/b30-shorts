@@ -41,9 +41,11 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       - env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 senses/grow.py || true
+          python3 senses/stay.py || true  # how long people stay in the films of Who Wins?
           python3 senses/learn.py --collect || true  # every tool into its own data base, then forecasts are checked and the weights change
           sudo apt-get install -y -qq python3-pil python3-numpy > /dev/null && /usr/bin/python3 senses/face.py || true
           git config user.name b30-bot; git config user.email b30-bot@users.noreply.github.com

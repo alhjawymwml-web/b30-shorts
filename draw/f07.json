@@ -1,0 +1,73 @@
+{
+ "id": "f07",
+ "sound": "",
+ "model": "klein4",
+ "size": [
+  576,
+  1024
+ ],
+ "title": "«إحنا بلد النفط» 😂🥶 #العراق #تحشيش #كارتون #shorts",
+ "idea": "We are the country of oil, and the stove at home is empty. Um Farhan says it, he makes a proud speech, she answers with one dry line. Then he sits under a mountain of blankets with ice on the moustache and says he is not cold. Message: a rich country, a cold room. Why: senses/laugh.md of 27-12 (absurd pictures are the funniest kind, 9 of 22; people themselves repeated the words 'country of oil' under a film; politics +4 laughing comments), senses/facts.md (winter at home 8.4 million views, husband and wife x1.5, 4 to 12 seconds x1.7). Test of senses/stay.py: the surprise comes at second 4 to 5, where people leave our films.",
+ "look": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags.",
+ "shop": "a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, a small round white kerosene stove that is switched off",
+ "refs": {
+  "F": "draw/ref/F.jpg",
+  "W": "draw/ref/W.jpg"
+ },
+ "people": {
+  "F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen",
+  "W": "Um Farhan, his sharp and clever Iraqi wife of about 60, drawn very simply: round face with smooth tanned skin, two thick dark eyebrows, small nose, plain black headscarf that covers all the hair, plain long purple house dress with small white dots"
+ },
+ "shots": [
+  {
+   "n": 1,
+   "at": "empty",
+   "draw": "{W} stands in {shop}, she holds a plain blue metal fuel can upside down with one hand, one single last drop falls out of it, her other hand on her hip, annoyed face, mouth open, looking at the viewer. Medium shot from the front, she is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 2,
+   "at": "proud",
+   "draw": "{F} stands very straight in {shop}, chest out, one finger raised high like a man who gives a big speech, chin up, eyes closed with pride, mouth open. Medium shot from the front, he is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 3,
+   "at": "dry",
+   "draw": "{W} in {shop}, close-up of her face, completely flat bored expression, half-closed eyes, one eyebrow raised, small straight mouth, looking straight at the viewer. She is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 4,
+   "at": "ice",
+   "draw": "{F} sits on the floor in {shop} under a gigantic mountain of many thick colourful blankets piled up to the ceiling, only his face with the white skullcap looks out of it, small icicles hang from his big grey moustache, blue nose, wide open stubborn eyes, a fat orange cat wrapped in a scarf sits on top of the mountain. Wide shot from the front, he is the only person in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 5,
+   "at": "sneeze",
+   "draw": "{F} in the middle of an enormous sneeze in {shop}, blankets fly through the air in all directions, mouth wide open, eyes pressed shut, skullcap jumps up from his head, small icicles fly away from his moustache. Medium shot from the front, he is the only person in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  }
+ ]
+}

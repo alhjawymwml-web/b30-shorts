@@ -370,3 +370,15 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 ## الرسم المتحرك بدون دقايق المجاني
 - إذا دقايق Hugging Face خلصت (الخطأ: Something went wrong): `node draw/puppet.js draw/fNN.json N t.json draw/pic/fNN-0N.mp4` يحرك الحلگ والعيون من الصوت. الإعدادات بـ `puppet` داخل اللقطة.
 - التجميع: `draw/join.txt` = "f03 farhan-f03-2d" (join.yml).
+
+## شنو يضحّك العراقيين (طلب المالك 28-12): `senses/laugh.py`
+- كل خميس (laugh.yml)، أو رقم جديد بـ `senses/laugh.txt`. ياخذ حوالي 2,000 نقطة من حصة يوتيوب: شغله بعد 11:00 بغداد بس.
+- النتيجة: `senses/laugh.md` (18,309 تعليق عراقي ويا 14,239 عربي ثاني). قبل كل فيلم: `python3 senses/laugh.py --check hero/fNN.json` (LOOK = بدّل الكلمة).
+- أول نتيجة: المشهد الغريب (absurd) أقوى نوع: 9 من 22 فيلم مضحك، ويا 1 من 10 بارد. المبالغة 4. الأفلام اللي تضحك أكثر مشاهداتها x1.47 (المدى 1.03 إلى 2.07). السياسة +4 ضحك، السؤال بالعنوان -4.
+- أول فيلم مكتوب منها: f07 «إحنا بلد النفط».
+
+## وين يطلعون الناس: `senses/stay.py` + `senses/db/stay.jsonl`
+- Who Wins?: وحده كل يوم من Zernio (`/analytics/youtube/video-retention`، مجاني عدنا، يتأخر يومين إلى ثلاثة).
+- الطابق الجاي: من Zapier بالجلسة: `youtubeanalytics.googleapis.com/v2/reports`، ids=channel==MINE، dimensions=elapsedVideoTimeRatio، metrics=audienceWatchRatio,relativeRetentionPerformance، filters=video==ID. بعدين `python3 senses/stay.py --add FILE`. ينتهي 5-1-2027.
+- أبو فرحان: ماكو طريق بعد.
+- أول نتيجة (5 أفلام، قالبين): أكبر نزول بالثانية 4 إلى 6. جزء منه ناس عادوا الفيديو وطلعوا، فمو مؤكد إن السبب المشهد. التجربة: مفاجأة بالثانية 4 بالأفلام الجديدة، والمقارنة بعد 48 ساعة.

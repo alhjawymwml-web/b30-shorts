@@ -1,32 +1,77 @@
 [
  {
-  "id": "a00-01",
+  "id": "f07-01",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no labels, no flags. a living glass jar as a cartoon character: a short wide clear glass jar full of bright yellow orange mango pickle sauce, a red screw lid worn slightly tilted like a flat cap, two sleepy half closed eyes, two thick dark eyebrows, one raised, a small flat unimpressed mouth, thin dark arms crossed in front, short thin legs on the left and a living loaf of Iraqi bread as a cartoon character: one puffy golden brown bread loaf in the shape of a wide diamond with two pointed ends left and right, very big round shiny innocent eyes, small rosy cheeks, a wide friendly smile, thin dark arms, short thin legs on the right, both about the same size, stand side by side on the counter of a small wooden street food cart with a plain red and white striped awning in a quiet old Baghdad street in warm evening light and look straight at the viewer. Medium shot, the two characters are big in the middle of the picture, nobody else.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Um Farhan, his sharp and clever Iraqi wife of about 60, drawn very simply: round face with smooth tanned skin, two thick dark eyebrows, small nose, plain black headscarf that covers all the hair, plain long purple house dress with small white dots (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) stands in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, a small round white kerosene stove that is switched off, she holds a plain blue metal fuel can upside down with one hand, one single last drop falls out of it, her other hand on her hip, annoyed face, mouth open, looking at the viewer. Medium shot from the front, she is alone in the picture.",
   "w": 576,
   "h": 1024,
   "seeds": [
-   7
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/W.jpg"
   ]
  },
  {
-  "id": "a00-02",
+  "id": "f07-02",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no labels, no flags. In front, seen from behind his shoulder at the right edge, a man in a dark blue suit leans to a small wooden street food cart with a plain red and white striped awning in a quiet old Baghdad street in warm evening light. On the counter stand a living glass jar as a cartoon character: a short wide clear glass jar full of bright yellow orange mango pickle sauce, a red screw lid worn slightly tilted like a flat cap, two sleepy half closed eyes, two thick dark eyebrows, one raised, a small flat unimpressed mouth, thin dark arms crossed in front, short thin legs on the left, looking at him coldly, and a living loaf of Iraqi bread as a cartoon character: one puffy golden brown bread loaf in the shape of a wide diamond with two pointed ends left and right, very big round shiny innocent eyes, small rosy cheeks, a wide friendly smile, thin dark arms, short thin legs on the right, looking up at him with admiration. Medium shot.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) stands very straight in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, a small round white kerosene stove that is switched off, chest out, one finger raised high like a man who gives a big speech, chin up, eyes closed with pride, mouth open. Medium shot from the front, he is alone in the picture.",
   "w": 576,
   "h": 1024,
   "seeds": [
-   7
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/F.jpg"
   ]
  },
  {
-  "id": "a00-03",
+  "id": "f07-03",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no labels, no flags. a slim calm Iraqi street seller of about 40 with a thin black moustache, sleepy half closed eyes, one thick eyebrow raised, bright yellow apron over a plain grey shirt, arms crossed on the left and a very round young Iraqi helper of about 20 with big innocent eyes, rosy cheeks, a wide friendly smile, plain light brown shirt and a white paper hat on the right stand side by side behind the counter of a small wooden street food cart with a plain red and white striped awning in a quiet old Baghdad street in warm evening light and look straight at the viewer. Medium shot, the two are big in the middle of the picture, nobody else.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Um Farhan, his sharp and clever Iraqi wife of about 60, drawn very simply: round face with smooth tanned skin, two thick dark eyebrows, small nose, plain black headscarf that covers all the hair, plain long purple house dress with small white dots (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, a small round white kerosene stove that is switched off, close-up of her face, completely flat bored expression, half-closed eyes, one eyebrow raised, small straight mouth, looking straight at the viewer. She is alone in the picture.",
   "w": 576,
   "h": 1024,
   "seeds": [
-   7
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/W.jpg"
+  ]
+ },
+ {
+  "id": "f07-04",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits on the floor in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, a small round white kerosene stove that is switched off under a gigantic mountain of many thick colourful blankets piled up to the ceiling, only his face with the white skullcap looks out of it, small icicles hang from his big grey moustache, blue nose, wide open stubborn eyes, a fat orange cat wrapped in a scarf sits on top of the mountain. Wide shot from the front, he is the only person in the picture.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "f07-05",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in the middle of an enormous sneeze in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, a small round white kerosene stove that is switched off, blankets fly through the air in all directions, mouth wide open, eyes pressed shut, skullcap jumps up from his head, small icicles fly away from his moustache. Medium shot from the front, he is the only person in the picture.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/F.jpg"
   ]
  }
 ]

@@ -1,0 +1,96 @@
+{
+ "id": "f07",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "«إحنا بلد النفط» 😂🥶 #العراق #تحشيش #كارتون #shorts",
+ "idea": "We are the country of oil, and the stove at home is empty. Um Farhan says it, he makes a proud speech, she answers with one dry line. Then he sits under a mountain of blankets with ice on the moustache and says he is not cold. Message: a rich country, a cold room. Why: senses/laugh.md of 27-12 (absurd pictures are the funniest kind, 9 of 22; people themselves repeated the words 'country of oil' under a film; politics +4 laughing comments), senses/facts.md (winter at home 8.4 million views, husband and wife x1.5, 4 to 12 seconds x1.7). Test of senses/stay.py: the surprise comes at second 4 to 5, where people leave our films.",
+ "end": [
+  "وصلكم النفط لو بعده؟",
+  "اكتب المحافظة"
+ ],
+ "voices": {
+  "f": [
+   "Fenrir",
+   ""
+  ],
+  "w": [
+   "Gacrux",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is an old, lovable Baghdad grandfather with a rough deep voice, proud and stubborn.",
+  "w": "She is his clever wife of 60, an Iraqi housewife with a dry, sharp tongue."
+ },
+ "lines": [
+  {
+   "scene": "empty",
+   "who": "w",
+   "say": "حجي، النفط خلص!",
+   "after": 0.1,
+   "act": "calls from the door, short, annoyed, a little loud",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "proud",
+   "who": "f",
+   "say": "شلون يخلص؟ إحنا بلد النفط!",
+   "after": 0.2,
+   "act": "insulted, then very proud like a speech on television, loud and big on the last two words",
+   "vol": 2
+  },
+  {
+   "scene": "dry",
+   "who": "w",
+   "say": "إي، بس النفط ما يدري!",
+   "after": 0.35,
+   "act": "completely calm and dry, she does not laugh, the joke is in how flat she says it",
+   "vol": 0,
+   "fx": [
+    [
+     "cricket",
+     "e+0.05",
+     0.6
+    ]
+   ]
+  },
+  {
+   "scene": "ice",
+   "who": "f",
+   "say": "أني مو بررردان!",
+   "after": 0.5,
+   "act": "freezing, his teeth chatter, the voice shakes on every sound, but he insists",
+   "vol": 1,
+   "fx": [
+    [
+     "flutter",
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "scene": "sneeze",
+   "who": "f",
+   "say": "هااااپچي!",
+   "after": 1.6,
+   "act": "one enormous comic sneeze, long breath in and then an explosion",
+   "vol": 4,
+   "fx": [
+    [
+     "pop",
+     "e+0.1",
+     0.8
+    ]
+   ]
+  }
+ ]
+}
