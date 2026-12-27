@@ -3,6 +3,7 @@
  "end": ["منشن اللي يگول", "«أني مو معصب» 👇"],
  "voices": {"f": ["Fenrir", ""], "j": ["Puck", ""]},
  "look": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, realistic adult body proportions, rich detailed background, vertical phone frame. No writing anywhere, no signs, no flags.",
+ "refs": {"F": "release:draw-1/klein3-7.png"},
  "people": {
   "F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: tanned wrinkled skin, very thick bushy grey eyebrows, big grey moustache, short grey stubble, large round reddish nose, tired half-closed brown eyes, plain white knitted skullcap, white long dishdasha shirt with a chest pocket holding a pen",
   "S": "his grandson, a slim Iraqi man of about 22 with short curly black hair, a thin moustache, a green football-style T-shirt without any writing and grey track trousers"},

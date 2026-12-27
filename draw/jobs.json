@@ -1,35 +1,98 @@
 [
  {
-  "id": "klein3",
+  "id": "f05-01",
   "model": "klein3",
-  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, warm golden afternoon light, realistic adult body proportions, rich detailed background. A grumpy but lovable Iraqi grandfather of about 65: tanned wrinkled skin, very thick bushy grey eyebrows, big grey moustache, short grey stubble, large round reddish nose, tired half-closed brown eyes, plain white knitted skullcap, white long dishdasha shirt with a chest pocket holding a pen. He sits behind the wooden counter of a small old jewellery shop in Baghdad and holds up one shiny red tomato between two fingers like a precious jewel, looking proudly at the viewer, one eyebrow raised, mouth closed. On the counter: a small golden balance scale with tomatoes and a dark red velvet cushion. Behind him: a glass cabinet with tomatoes displayed on velvet stands, and a window with a palm tree in warm blurred sunlight. Vertical phone frame, waist-up shot, the man centred. No writing anywhere, no signs, no flags.",
+  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, realistic adult body proportions, rich detailed background, vertical phone frame. No writing anywhere, no signs, no flags. Cosy Iraqi living room with floor cushions, a patterned rug and warm evening light. his grandson, a slim Iraqi man of about 22 with short curly black hair, a thin moustache, a green football-style T-shirt without any writing and grey track trousers leans in from the side with a careful worried smile, Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: tanned wrinkled skin, very thick bushy grey eyebrows, big grey moustache, short grey stubble, large round reddish nose, tired half-closed brown eyes, plain white knitted skullcap, white long dishdasha shirt with a chest pocket holding a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits cross-legged on the cushions holding a small tulip-shaped glass of tea, staring straight ahead.",
   "w": 720,
   "h": 1280,
   "seeds": [
-   7,
-   21
+   7
+  ],
+  "refs": [
+   "release:draw-1/klein3-7.png"
   ]
  },
  {
-  "id": "klein4",
-  "model": "klein4",
-  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, warm golden afternoon light, realistic adult body proportions, rich detailed background. A grumpy but lovable Iraqi grandfather of about 65: tanned wrinkled skin, very thick bushy grey eyebrows, big grey moustache, short grey stubble, large round reddish nose, tired half-closed brown eyes, plain white knitted skullcap, white long dishdasha shirt with a chest pocket holding a pen. He sits behind the wooden counter of a small old jewellery shop in Baghdad and holds up one shiny red tomato between two fingers like a precious jewel, looking proudly at the viewer, one eyebrow raised, mouth closed. On the counter: a small golden balance scale with tomatoes and a dark red velvet cushion. Behind him: a glass cabinet with tomatoes displayed on velvet stands, and a window with a palm tree in warm blurred sunlight. Vertical phone frame, waist-up shot, the man centred. No writing anywhere, no signs, no flags.",
+  "id": "f05-02",
+  "model": "klein3",
+  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, realistic adult body proportions, rich detailed background, vertical phone frame. No writing anywhere, no signs, no flags. Extreme close-up of Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: tanned wrinkled skin, very thick bushy grey eyebrows, big grey moustache, short grey stubble, large round reddish nose, tired half-closed brown eyes, plain white knitted skullcap, white long dishdasha shirt with a chest pocket holding a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style), perfectly calm face, mouth closed under the moustache, looking straight at the viewer, warm evening light.",
   "w": 720,
   "h": 1280,
   "seeds": [
-   7,
-   21
+   7
+  ],
+  "refs": [
+   "release:draw-1/klein3-7.png"
   ]
  },
  {
-  "id": "zimage",
-  "model": "zimage",
-  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, warm golden afternoon light, realistic adult body proportions, rich detailed background. A grumpy but lovable Iraqi grandfather of about 65: tanned wrinkled skin, very thick bushy grey eyebrows, big grey moustache, short grey stubble, large round reddish nose, tired half-closed brown eyes, plain white knitted skullcap, white long dishdasha shirt with a chest pocket holding a pen. He sits behind the wooden counter of a small old jewellery shop in Baghdad and holds up one shiny red tomato between two fingers like a precious jewel, looking proudly at the viewer, one eyebrow raised, mouth closed. On the counter: a small golden balance scale with tomatoes and a dark red velvet cushion. Behind him: a glass cabinet with tomatoes displayed on velvet stands, and a window with a palm tree in warm blurred sunlight. Vertical phone frame, waist-up shot, the man centred. No writing anywhere, no signs, no flags.",
+  "id": "f05-03",
+  "model": "klein3",
+  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, realistic adult body proportions, rich detailed background, vertical phone frame. No writing anywhere, no signs, no flags. Close-up of an old man's hand holding a small tulip-shaped glass of tea, thin cracks run up the glass, the tea trembles in rings.",
   "w": 720,
   "h": 1280,
   "seeds": [
-   7,
-   21
+   7
+  ]
+ },
+ {
+  "id": "f05-04",
+  "model": "klein3",
+  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, realistic adult body proportions, rich detailed background, vertical phone frame. No writing anywhere, no signs, no flags. Close-up of an old blue enamel kettle on a gas stove in a small kitchen, lid jumping, steam shooting out like two horns.",
+  "w": 720,
+  "h": 1280,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "f05-05",
+  "model": "klein3",
+  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, realistic adult body proportions, rich detailed background, vertical phone frame. No writing anywhere, no signs, no flags. A narrow old Baghdad street at dusk with wooden balconies, washing lines blown flat by a sudden wind, a cat with all its hair standing up, a street generator hopping on its wheels.",
+  "w": 720,
+  "h": 1280,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "f05-06",
+  "model": "klein3",
+  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, realistic adult body proportions, rich detailed background, vertical phone frame. No writing anywhere, no signs, no flags. Wide view of a wide river at dusk with date palms bent completely sideways by the wind and small boats sliding, dark red clouds turning in a spiral above.",
+  "w": 720,
+  "h": 1280,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "f05-07",
+  "model": "klein3",
+  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, realistic adult body proportions, rich detailed background, vertical phone frame. No writing anywhere, no signs, no flags. A flock of storks and pigeons fleeing with tiny suitcases across a dark red sky, terrified faces, comic.",
+  "w": 720,
+  "h": 1280,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "f05-08",
+  "model": "klein3",
+  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, realistic adult body proportions, rich detailed background, vertical phone frame. No writing anywhere, no signs, no flags. The planet Earth seen from space, natural blue and green, with one small angry red glow in the Middle East, no borders, no names; the Moon beside it slowly backing away.",
+  "w": 720,
+  "h": 1280,
+  "seeds": [
+   7
+  ]
+ },
+ {
+  "id": "f05-09",
+  "model": "klein3",
+  "prompt": "Frame from a high-end 2D animated comedy series: clean dark ink outlines, soft cel shading with painted light, realistic adult body proportions, rich detailed background, vertical phone frame. No writing anywhere, no signs, no flags. Inside a space station, an astronaut in a plain white suit without any badge looks out of the round window at a red light, a sandwich floating away from the open hand, mouth open.",
+  "w": 720,
+  "h": 1280,
+  "seeds": [
+   7
   ]
  }
 ]
