@@ -43,25 +43,20 @@ def wiki(lang):
         except Exception:
             if back == 2: raise
             continue
-        return [{"t": clean(x["article"].replace("_", " ")), "n": f"{x['views']:,}"} for x in a if not re.search(r":|^Main_Page$|الصفحة_الرئيسية|^-$|\.php|xxx|porn", x["article"], re.I)][:20]
+        return [{"t": clean(x["article"].replace("_", " ")), "n": f"{x['views']:,}"} for x in a if not re.search(r":|^Main_Page$|الصفحة_الرئيسية|^-$|\.php|xxx|porn|sex|nude", x["article"], re.I)][:20]
 
 
 def holidays():
     seen = {}
     for h in json.loads(get("https://date.nager.at/api/v3/NextPublicHolidaysWorldwide")):
         seen.setdefault((h["date"], h["name"]), []).append(h["countryCode"])
-    return [{"t": f"{d} {n}", "n": f"{len(c)} countries: " + " ".join(sorted(set(c))[:8])} for (d, n), c in sorted(seen.items(), key=lambda q: (q[0][0], -len(q[1])))][:25]
-
-
-def that_day(ahead):
-    d = NOW + D.timedelta(days=ahead); r = json.loads(get(f"https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/{d:%m/%d}"))["selected"]
-    return [{"t": f"{d:%d %b} {x['year']}: " + clean(x["text"])} for x in r][:8]
+    return [{"t": f"{d} {n}", "n": f"{len(c)} countries: " + " ".join(sorted(set(c))[:8])} for (d, n), c in sorted(seen.items(), key=lambda q: (-len(q[1]), q[0][0]))][:12]
 
 
 S = [("Searched today in Iraq (Google)", "trends IQ", lambda: trends("IQ")), ("Searched today in Saudi Arabia", "trends SA", lambda: trends("SA")), ("Searched today in Egypt", "trends EG", lambda: trends("EG")), ("Searched today in the USA", "trends US", lambda: trends("US")),
-     ("Most read, Arabic Wikipedia", "wiki ar", lambda: wiki("ar")), ("Most read, English Wikipedia", "wiki en", lambda: wiki("en")),
+     ("Most read, English Wikipedia", "wiki en", lambda: wiki("en")),
      ("Sport, Iraq", "sport IQ", lambda: news("SPORTS", "ar", "IQ")), ("Science, world", "science", lambda: news("SCIENCE", "en-US", "US")),
-     ("Public holidays of the next 7 days", "holidays", holidays), ("On this day, in 3 days (time to make a film)", "day+3", lambda: that_day(3)), ("On this day, in 7 days", "day+7", lambda: that_day(7))]
+     ("Public holidays of the next 7 days", "holidays", holidays)]
 out, md = {}, [f"# Eye, {NOW + D.timedelta(hours=3):%Y-%m-%d %H:%M} Baghdad", "", "Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.", ""]
 for title, name, f in S:
     r = out[name] = safe(name, f); md += [f"## {title}", ""] + ([f"- {'⚠ ' if CARE.search(x['t'] + ' ' + x.get('why', '')) else ''}{x['t']}" + (f" ({x['n']})" if x.get("n") else "") + (f": {x['why']}" if x.get("why") else "") for x in r] or ["- nothing today"]) + [""]
