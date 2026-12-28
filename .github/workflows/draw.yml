@@ -28,6 +28,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
+      max-parallel: 11  # we have 20 machines: finished films, recordings and posts always find a free one (28-12: 23 drawings blocked them all)
       matrix:
         id: ${{ fromJson(needs.list.outputs.ids) }}
     steps:
