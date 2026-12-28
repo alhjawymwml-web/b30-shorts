@@ -32,6 +32,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2026-12-29 floor-short: 47 s. Expected: floor 9 watched longer than floor 8 (36%)
 - 2026-12-29 floor-facts: floors. Expected: floors beat facts at 48 h
 - 2026-12-30 f03-tomato: tomatoes. Expected: over 5,000 at 48 h
+- 2026-12-31 f04-2d: our own code draws the guest (draw/guest.js), the model only Abu Farhan; two lines are left out. Expected: looks like f03, no fault in the gate, over 5K at 48 h
 - 2027-01-01 photo-early: 30-12, Peru moves to 3-1. Expected: more than the middle of the last five Who Wins? films at 48 h
 - 2027-01-01 pupils-100-50: pupils, on 30-12 at 14:17; the dollar film moves to 1-1, the electricity film to 5-1. Expected: more comments than f03 and f04, because everybody can answer yes or no; over 5K views at 48 h
 - 2027-01-02 ww-drama: stories. Expected: middle of the first five over 5,000 at 48 h
@@ -65,8 +66,9 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (79 conclusions)
+## What we know (80 conclusions)
 
+- **all-2d** (the owner said it, 2026-12-28): The owner wants every drawing on every channel in 2D (28-12). No new 3D film. Abu Farhan: the simple 2D look of f03. Hamni: warm 2D. Who Wins: flat balls, the 3D race of 6-1 is out of the plan. Channel 1: flat icons; a new floor only in 2D. A finished 3D film may go out only when its 2D version is not ready.. Proof: the owner, 28-12: make all drawings in 2D, it is better
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
 - **floor-watch** (measured, 2026-12-27): Floor 9 with 47 s was watched 24.6 s (52%), floor 8 with 82 s 29.4 s (36%). Proof: Instagram 27-12, first hours
 - **iq-absurd** (measured, 2026-12-28): One absurd picture is the strongest kind of joke: 9 of 22 films that made people laugh, 1 of 10 cold ones. Films that make people laugh have x1.47 views. Proof: 18,309 Iraqi comments

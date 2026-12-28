@@ -58,64 +58,66 @@
   },
   {
    "n": 6,
-   "at": 2.3,
+   "at": 1.46,
    "draw": "Close-up of {F} in {shop}: he tries hard to stay calm, lips pressed together, cheeks puffed out like balloons, eyes wide open, big sweat drops on the forehead, face a little red, mouth closed. From the front. He is alone in the picture.",
    "seeds": [
     7,
     11,
     23
    ],
-   "hush": "boom"
+   "hush": "boom",
+   "was": "f04-06"
   },
   {
    "n": 7,
+   "at": 1.0,
+   "own": "draw/guest.js",
+   "face": "list"
+  },
+  {
+   "n": 8,
    "at": "boom",
    "draw": "{F} EXPLODES with anger behind the desk in {shop}: he jumps up, whole face bright red like a tomato, huge round eyes, mouth wide open and shouting, thick steam shoots out of both ears, both fists in the air. Medium shot from the front. He is alone in the picture.",
    "seeds": [
     7,
     11,
     23
-   ]
+   ],
+   "was": "f04-07"
   },
   {
-   "n": 8,
+   "n": 9,
    "at": "flip",
    "own": "draw/guest.js",
    "face": "flip"
   },
   {
-   "n": 9,
+   "n": 10,
    "at": "again",
    "draw": "Close-up of {F} in {shop}: his face is bright red, he pulls the two corners of his own mouth up with his two index fingers into a forced smile, clenched white teeth, wide twitching eyes, steam comes out of both ears. From the front. He is alone in the picture.",
    "seeds": [
     7,
     11,
     23
-   ]
+   ],
+   "was": "f04-09"
   }
  ],
  "note": "كارتون ساخر، الكلام من الخيال",
  "board": {
   "title": "أيام بدون عصبية",
-  "at": [
-   [
-    "ask",
+  "at": {
+   "ask": [
     120
    ],
-   [
-    "red",
-    120,
+   "red": [
+    90,
+    60,
     30
    ],
-   [
-    "boom",
-    30,
-    0
-   ],
-   [
-    "flip",
+   "boom": [
     0
    ]
-  ]
+  }
  }
 }

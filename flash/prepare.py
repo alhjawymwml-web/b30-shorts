@@ -33,10 +33,11 @@ def icons():
     subprocess.run(["git", "clone", "-q", "--depth", "1", "--filter=blob:none", "--no-checkout", "https://github.com/microsoft/fluentui-emoji", repo], check=True)
     files = subprocess.run(["git", "-c", "core.quotepath=off", "-C", repo, "ls-tree", "-r", "--name-only", "HEAD", "assets"], check=True, capture_output=True, text=True).stdout.splitlines()
     svg = {}
-    for p in files:
-        q = p.split("/")
-        if p.endswith(".svg") and "Color" in q and (len(q) == 4 or q[2] == "Default"):
-            svg[q[1].lower()] = p
+    for style in ("Color", "Flat"):  # flat 2D wins (the owner, 28-12-2026: everything drawn in 2D); the shaded one only where there is no flat one
+        for p in files:
+            q = p.split("/")
+            if p.endswith(".svg") and style in q and (len(q) == 4 or q[2] == "Default"):
+                svg[q[1].lower()] = p
     missing = [n for n in sorted(names) if n.lower() not in svg]
     for n in missing:
         print("ICON MISSING:", n, "->", difflib.get_close_matches(n.lower(), svg, 4, 0.4))

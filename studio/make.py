@@ -35,6 +35,7 @@ if not felt: dp.write_text(json.dumps(D, ensure_ascii=False), encoding="utf-8");
 
 
 def ready(s):
+    if s.get("own"): return "own"  # drawn whole by our own program
     if s.get("clip") and not code: return "clip"
     s.pop("clip", None)
     if not s.get("pic"): return "EMPTY"
@@ -53,11 +54,13 @@ for s in D["shots"]: made["shots"][s["n"]] = ready(s)
 assert "EMPTY" not in made["shots"].values(), ("shots without a picture", made["shots"]); dp.write_text(json.dumps(D, ensure_ascii=False), encoding="utf-8"); step("faces")
 
 
-def move(s): c = f"w/in/{ep}-{s['n']:02d}.mp4"; run("node", "draw/puppet.js", dp, s["n"], IN / "t.json", c); s["clip"] = c
+def move(s): c = f"w/in/{ep}-{s['n']:02d}.mp4"; run("node", s.get("own", "draw/puppet.js"), dp, s["n"], IN / "t.json", c); s["clip"] = c
 
 
-list(ThreadPoolExecutor(4).map(move, [s for s in D["shots"] if made["shots"][s["n"]] == "code"])); dp.write_text(json.dumps(D, ensure_ascii=False), encoding="utf-8"); step("moving")
+list(ThreadPoolExecutor(4).map(move, [s for s in D["shots"] if made["shots"][s["n"]] in ("code", "own")])); dp.write_text(json.dumps(D, ensure_ascii=False), encoding="utf-8"); step("moving")
 run(sys.executable, *(["stick/hamni/film.py", hp, IN / "t.json", W / "f"] if felt else ["draw/join.py", dp, W])); step("puppets" if felt else "join")
+if D.get("board"): (W / "f" / "board.json").write_text(json.dumps(D["board"], ensure_ascii=False), encoding="utf-8")
+if H.get("note"): os.environ["NOTE"] = H["note"]
 run("node", "hero/cap.js", IN / "t.json", W / "f", IN / "audio.wav", O / "film.mp4", os.environ["FONT"], *H["end"]); step("captions")
 g = subprocess.run([sys.executable, "senses/gate.py", str(O / "film.mp4")], capture_output=True, text=True); made["gate"] = (g.stdout.strip().splitlines() or ["GATE nothing"])[-1]; print(made["gate"])
 run("ffmpeg", "-v", "error", "-y", "-i", O / "film.mp4", "-vf", "fps=2,scale=216:-1,tile=10x6", "-frames:v", 1, "-q:v", 3, O / "sheet.jpg"); step("gate and sheet")
