@@ -37,6 +37,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-09 hamni-2d: 2D, at least two weeks. Expected: middle of his first three films at least double the last six films of the channel
 - 2027-01-09 long-first: the long film. Expected: 2,000 views after 7 days, 35% watched
 - 2027-01-10 one-a-day: one. Expected: followers grow each week
+- 2027-01-25 tries-10: at about 10 of each kind, earlier only when the difference is more than luck. Expected: by 25-1 at least one of the five open tries has a clear answer
 
 ## All decisions with a result
 
@@ -58,7 +59,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (67 conclusions)
+## What we know (70 conclusions)
 
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
 - **floor-watch** (measured, 2026-12-27): Floor 9 with 47 s was watched 24.6 s (52%), floor 8 with 82 s 29.4 s (36%). Proof: Instagram 27-12, first hours
@@ -84,6 +85,9 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **no-spam** (official, 2026-12-28): No automatic comments on others' films, no follow for follow, nothing bought: YouTube punishes it. Proof: YouTube's spam rules
 - **first-idea** (measured, 2026-12-27): The first film of an idea carries the channel; the same idea every day dies in two weeks. Proof: three new stick-figure channels
 - **salt-reel** (measured, 2026-12-27): The reel «ناقص ملح»: 22M plays, more shares than likes. The same account with the same look: 13K to 65K each. So the situation carries it, not the drawing. Shape: one short sentence, silent growing trouble, back to the same place with the opposite sentence, shots of one second, "tag who". Proof: watched and counted 27-12
+- **learn-luck** (measured, 2026-12-28): One film proves nothing: is something really twice as good, the better kind looks better after one film in only 67 of 100 cases, after 3 in 73, after 5 in 78, after 10 in 86. A verdict needs about ten films of each kind or a huge difference. Proof: 2,906 films of 43 Iraqi channels, senses/tries.py --power
+- **learn-pair** (measured, 2026-12-28): Choosing between TWO ideas side by side works: the manager picked the film with at least 5 times the views in 43 of 60 blind pairs (22 and 21 of 30). An opinion about one thing alone was right 0 of 10. Proof: senses/guess.py, only titles seen; the pairs were clear cases, so close ones are harder
+- **learn-wrong** (measured, 2026-12-28): Where the guess was wrong: protests and corruption named plainly run more than names of politicians (748K against 50K); a plain feeling of pupils beat the news of a holiday; the older joke with the known person can beat the absurd animal. Proof: 17 wrong ones of 60 pairs, small number
 - **long-form** (seen, not measured, 2026-12-27): Long films that ran (353K to 1.5M): the question stands within 60 s, something is counted on the screen, 3 to 8 questions to the viewer, a new picture every 3.5 to 6.5 s, at most four same jokes in a row, the proud one becomes small, one last gag. 7 to 14 minutes. Proof: five films watched 27-12
 - **long-luck** (measured, 2026-12-27): A two-week-old channel can reach 480K with a long film, but most stay under 20K. Judge after five films, not after one. Proof: YouTube 27-12: four new channels
 - **long-title** (seen, not measured, 2026-12-27): Titles that work: Nobody ... except one; USA laughed at ... then. "Took back" alone does not carry a long film. Outside picture: one huge crying ball, 1 to 3 words. Proof: YouTube 27-12

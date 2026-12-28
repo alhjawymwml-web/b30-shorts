@@ -1,0 +1,7 @@
+[
+ {"id":"story-or-game","c":"whowins","ask":"Does a story of countries beat a ball game?","a":"story","a_tag":"^drama-","b":"game","b_tag":"^(?!drama-)","need":10},
+ {"id":"floor-or-fact","c":"altabiq","ask":"Does a floor story beat a fact?","a":"floor story","a_tag":"^floor-","b":"fact","b_tag":"^(flash|cosmos|ocean)-","need":10},
+ {"id":"hamni-or-old","c":"altabiq","ask":"Does Hamni beat what the channel posted before?","a":"Hamni","a_tag":"^hamni-","b":"facts and floors","b_tag":"^(flash|floor)-","need":10},
+ {"id":"hit-at-start","c":"altabiq","ask":"Does a hard hit in the first half second hold people?","a":"with hit","a_tag":"^flash-[0-9]+-[0-9]+h","b":"without","b_tag":"^flash-[0-9]+-[0-9]+m?$","need":5},
+ {"id":"2d-or-3d","c":"abufarhan","ask":"Does the drawn 2D أبو فرحان beat the 3D one?","a":"2D","a_tag":"-2d","b":"3D","b_tag":"^farhan-f[0-9]+-[0-9]+$","need":5}
+]

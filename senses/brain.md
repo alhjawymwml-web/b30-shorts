@@ -1,5 +1,12 @@
 # The brain: how the manager decides (read every day before the work)
 
+## How we learn (28-12, the owner: "learn over time, what is the best thing to do for it?")
+1. **Tries, not feelings.** Every film stands on one side of an open question in `senses/tries.json`; `senses/tries.py` counts by itself and speaks only when it is more than luck. One film proves nothing (67 of 100, a coin is 50). The older rules "decide after 3 floors / 5 dramas" now mean: look, stop only what is clearly bad, and decide at 10, or earlier when tries.py says so.
+2. **One new thing at a time**, or we do not know what helped.
+3. **How much of a film is watched** is read next to its views.
+4. **Two ideas side by side.** Never judge one idea alone: write at least two, choose, note why. Blind test 28-12: 43 of 60 right.
+5. **Ten blind pairs a week** (`senses/guess.py ask 10`, then `answer`), look at the wrong ones and write one conclusion. If the count falls to half, trust the choice less.
+
 ## Every day in this order
 **Before every decision** (the owner, 28-12: "keep a data base of your thinking and of what came out, so that we do not start from zero again"): `python3 senses/mind.py about WORD`, then `senses/mind.md`. Write the decision down with `mind.py new` before the result is known, with something that can be measured and a day to look. A question of taste (look, voice, name) is never answered by opinion: make both small, look, then recommend. When the day comes: `mind.py result`.
 0. **The eye of a person**: read `senses/people.md` first (the tool watched the clips Iraq passes around, with sound and comments: what they talk about, why it runs, ideas with points, changes for our coming films) and `senses/grow.md` (followers, the film that runs now, comments that wait).

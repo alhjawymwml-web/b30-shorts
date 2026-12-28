@@ -15,7 +15,12 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - Drawing time of one 576x1024 picture: klein4 with 0 model picture(s) 16 min (15), klein3 with 0 model picture(s) 24 min (2), klein4 with 1 model picture(s) 25 min (23)
 - Moving: the free model gave 9 of 22 clips that were asked for (its minutes run out), our own code moved 23 of 23.
 - Machine time goes to: draw 8.8 h (middle 38 min), render 5.5 h (middle 2 min), farhan 5.2 h (middle 34 min), race 2.5 h (middle 2 min), floor 2.1 h (middle 21 min); fails most: remix 3 of 3, talk 1 of 3, render 13 of 73
-- Decisions: opinion right 0 of 10, test right 4 of 4, numbers right 1 of 1; 0 to look at today, 8 running, 67 conclusions kept (senses/mind.md)
+- Try story-or-game: Does a story of countries beat a ball game? story 2, game 2 films. TOO EARLY, decide nothing by it
+- Try floor-or-fact: Does a floor story beat a fact? floor story 2, fact 1 films. TOO EARLY, decide nothing by it
+- Try hamni-or-old: Does Hamni beat what the channel posted before? Hamni 0, facts and floors 3 films. TOO EARLY, decide nothing by it
+- Try hit-at-start: Does a hard hit in the first half second hold people? with hit 0, without 1 films. TOO EARLY, decide nothing by it
+- Try 2d-or-3d: Does the drawn 2D أبو فرحان beat the 3D one? 2D 0, 3D 0 films. TOO EARLY, decide nothing by it
+- Decisions: opinion right 0 of 10, test right 4 of 4, numbers right 1 of 1; 0 to look at today, 9 running, 70 conclusions kept (senses/mind.md)
 
 ## School report
 
@@ -27,13 +32,14 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 ## Data bases
 
 - art: 99
-- decisions: 23
+- decisions: 24
 - films: 2,906
 - followers: 3
 - forecasts: 31
+- guesses: 60
 - ideas: 6
 - judge: 14
-- knowledge: 67
+- knowledge: 70
 - moves: 53
 - other-platforms: 56
 - ours: 10
@@ -49,4 +55,4 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 
 | day | films known | film forecast right | judge pairs | lines in all data bases |
 |---|---|---|---|---|
-| 2026-12-28 | 2906 | 0.517 | 14 | 4,063 |
+| 2026-12-28 | 2906 | 0.517 | 14 | 4,127 |
