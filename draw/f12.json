@@ -27,7 +27,9 @@
    "seeds": [
     7
    ],
-   "quiet": 1
+   "quiet": 1,
+   "pic": "draw/pic/f12-03.png",
+   "hd": "draw/pic/f12-03-hd.jpg"
   },
   {
    "n": 1,
@@ -36,7 +38,8 @@
    "seeds": [
     7
    ],
-   "pic": "draw-35/vf12-01-7.png"
+   "pic": "draw/pic/f12-01.png",
+   "hd": "draw/pic/f12-01-hd.jpg"
   },
   {
    "n": 2,
@@ -51,13 +54,16 @@
    "n": 33,
    "at": "ugly:طالع",
    "same": 3,
-   "quiet": 1
+   "quiet": 1,
+   "pic": "draw/pic/f12-03.png",
+   "hd": "draw/pic/f12-03-hd.jpg"
   },
   {
    "n": 11,
    "at": "pay",
    "same": 1,
-   "pic": "draw-35/vf12-01-7.png"
+   "pic": "draw/pic/f12-01.png",
+   "hd": "draw/pic/f12-01-hd.jpg"
   },
   {
    "n": 4,
@@ -75,7 +81,8 @@
    "seeds": [
     7
    ],
-   "quiet": 1
+   "quiet": 1,
+   "pic": "draw-37/hy-f1205a-7.png"
   },
   {
    "n": 6,
@@ -94,7 +101,8 @@
    "seeds": [
     7
    ],
-   "quiet": 1
+   "quiet": 1,
+   "pic": "draw-38/vg1207a-7.png"
   },
   {
    "n": 8,
@@ -112,7 +120,8 @@
    "seeds": [
     7
    ],
-   "pic": "draw-35/vf12-09-7.png"
+   "pic": "draw/pic/f12-09.png",
+   "hd": "draw/pic/f12-09-hd.jpg"
   }
  ]
 }

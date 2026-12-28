@@ -1,8 +1,8 @@
 [
  {
-  "id": "vg0624a",
+  "id": "vk0622a",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same bed, the same blue blanket, the same terrified sweating face and the same white cap. Exactly two arms: one hand holds the black phone at his ear, the other hand lies flat on the blanket. The metal tray lies alone on the blanket in front of him, no hand touches it.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: everything stays the same, only the black telephone and its cable at the side of the head are gone, there is a normal ear and plain orange wall instead. No telephone anywhere. He holds the big plain round metal tray with both hands like a steering wheel, nothing is on the tray.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -10,13 +10,13 @@
   ],
   "up": 1,
   "refs": [
-   "release:draw-35/vf06-24-7.png"
+   "release:draw-37/hy-f0622a-7.png"
   ]
  },
  {
-  "id": "vg0624b",
+  "id": "vk0622b",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same bed, the same blue blanket, the same terrified sweating face and the same white cap. Exactly two arms: one hand holds the black phone at his ear, the other hand lies flat on the blanket. The metal tray lies alone on the blanket in front of him, no hand touches it.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: everything stays the same, only the black telephone and its cable at the side of the head are gone, there is a normal ear and plain orange wall instead. No telephone anywhere. He holds the big plain round metal tray with both hands like a steering wheel, nothing is on the tray.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -24,63 +24,7 @@
   ],
   "up": 1,
   "refs": [
-   "release:draw-35/vf06-24-7.png"
-  ]
- },
- {
-  "id": "vg0624c",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same bed, the same blue blanket, the same terrified sweating face and the same white cap. Exactly two arms: one hand holds the black phone at his ear, the other hand lies flat on the blanket. The metal tray lies alone on the blanket in front of him, no hand touches it.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   33
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-35/vf06-24-7.png"
-  ]
- },
- {
-  "id": "vg1207a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old white car seen from the front with the same orange cat on the roof, the same old man and the same woman. Only one steering wheel in the whole car, in front of the old man; in front of the woman there is only a plain flat grey dashboard. Both look proudly into the camera and wave with one hand each.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-35/vf12-07-7.png"
-  ]
- },
- {
-  "id": "vg1207b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old white car seen from the front with the same orange cat on the roof, the same old man and the same woman. Only one steering wheel in the whole car, in front of the old man; in front of the woman there is only a plain flat grey dashboard. Both look proudly into the camera and wave with one hand each.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-35/vf12-07-7.png"
-  ]
- },
- {
-  "id": "vg1207c",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old white car seen from the front with the same orange cat on the roof, the same old man and the same woman. Only one steering wheel in the whole car, in front of the old man; in front of the woman there is only a plain flat grey dashboard. Both look proudly into the camera and wave with one hand each.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   33
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-35/vf12-07-7.png"
+   "release:draw-37/hy-f0622a-7.png"
   ]
  }
 ]
