@@ -1,5 +1,2 @@
-h01 talk-h01-10/h01-take1.wav hamni-h01-4
-h04 talk-h04-10/h04-take1.wav hamni-h04-2
-h05 talk-h05-8/h05-take1.wav hamni-h05-3
-h06 talk-h06-10/h06-take1.wav hamni-h06-3
-h07 talk-h07-10/h07-take1.wav hamni-h07-3
+h08 talk-h08-10/h08-take2.wav hamni-h08-3
+h01 talk-h01-10/h01-take1.wav hamni-h01-5

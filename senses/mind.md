@@ -5,7 +5,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 ## Which way of deciding is right how often
 
 - opinion: 0 of 10
-- test: 4 of 4
+- test: 4.5 of 5
 - numbers: 2 of 2
 
 (15 of these were filled in on 28-12 from memory, and mistakes are remembered better: only the later ones are a fair count.)
@@ -23,10 +23,11 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **Before a number goes to the owner, look it up in our own base (mind.py about WORD). Count with the watch time people really give.** (2026-12-28, long-hours)
 - **Answer with something finished to look at. Ask for one thing at most, only if there is no other way.** (2026-12-28, owner-list)
 - **Films with the same two voices are recorded together, at most four short ones; a film whose shout must be strong is recorded alone or gets the full order for a shout** (2026-12-28, voice-more)
+- **A reference keeps face and clothes; small dark parts and hands must still be checked and are quicker to draw by code (drawn/lip.py) than to order again** (2026-12-28, reference-for-side-people)
 
 ## Look today
 
-- reference-for-side-people: Do side people keep their face when their first picture is given as reference? We chose: one reference picture. Expected: 5 of 6 people keep face, hair and clothes, about 30 minutes a picture
+- nothing
 
 ## Still running
 
@@ -62,6 +63,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 | Day | Question | Choice | How | Result |
 |---|---|---|---|---|
+| 2026-12-28 | Do side people keep their face when their first picture is given as reference? | one reference picture | test | partly right: Seller, friend, sister and clerk keep their face with a reference picture (seller in 6 of 6 pictures). Hamni himself loses the moustache in every picture with the thieves (3 of 3) and seen from the side, and hands go wrong (a third hand) |
 | 2026-12-28 | How do we get more free voices and finish films faster? | several films with the same two voices in one Google recording; the open models are tried now for the English channel first | numbers | right: 28-12: four Hamni films in one recording, 2 takes = 2 requests in place of 8; all lines of h01, h02, h03, h05 cut at the right place, films hamni-h01-1, h02-2, h03-2, h05-1 made from them. Same day: 8 films recorded instead of 3 or 4 |
 | 2026-12-28 | Can our puppet engine move a drawn 2D person? | our own code | test | right: clean in 27 of 27 pictures looked at, free and without a daily limit |
 | 2026-12-28 | The owner asks what we need | a list of tasks for him | opinion | WRONG: the owner felt left alone with the work |
