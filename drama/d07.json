@@ -3,7 +3,7 @@
  "fps": 60,
  "intro": "Six countries, one photo, and only ONE place in the middle. The smallest one had the camera.",
  "true": "China's own name, Zhongguo, really means \"middle country\". Ecuador is really the Spanish word for equator. India really has over 1.4 billion people. And per person, Luxembourg is richer than all the others in this photo. After the last big summit people argued for days about who stood where in the group photo. Cartoon satire.",
- "ask": "Who should stand in the middle? One country only, and tell us why.",
+ "ask": "Which row is YOUR country in? Write your country and the row: 1, 2 or 3.",
  "hashtags": "#countryballs #groupphoto #g20 #india #china #usa #geography #whowins #shorts",
  "tags": [
   "countryballs",
@@ -35,8 +35,8 @@
   "PERSON",
   "PLEASE",
   "SMILE",
-  "CUT",
-  "POSTED"
+  "POSTED",
+  "WHERE"
  ],
  "voices": {
   "us": [
@@ -252,8 +252,8 @@
    "scene": "rich",
    "who": "lu",
    "say": "Who is the richest here?",
-   "before": 0.15,
-   "after": 0.12,
+   "before": 0.05,
+   "after": 0.05,
    "mood": "stop",
    "fx": [
     [
@@ -335,9 +335,9 @@
   },
   {
    "scene": "cut",
-   "who": "us",
-   "say": "You CUT me!",
-   "after": 0.15,
+   "who": "uk",
+   "say": "And WHERE am I?!",
+   "after": 0.25,
    "mood": "fiesta",
    "fx": [
     [
@@ -347,8 +347,8 @@
     ],
     [
      "boing",
-     "w:cut",
-     0.7
+     "w:where",
+     0.8
     ]
    ]
   },

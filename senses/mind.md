@@ -32,6 +32,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2026-12-29 floor-short: 47 s. Expected: floor 9 watched longer than floor 8 (36%)
 - 2026-12-29 floor-facts: floors. Expected: floors beat facts at 48 h
 - 2026-12-30 f03-tomato: tomatoes. Expected: over 5,000 at 48 h
+- 2027-01-01 photo-early: 30-12, Peru moves to 3-1. Expected: more than the middle of the last five Who Wins? films at 48 h
 - 2027-01-02 ww-drama: stories. Expected: middle of the first five over 5,000 at 48 h
 - 2027-01-04 films-not-tools: results of our own audience: finish and publish more films, no new tool until 4-1 except to mend something broken. Expected: by 4-1 at least six new drawn films (Hamni or أبو فرحان) are finished with sound and at least 20 of our films are measured
 - 2027-01-08 hamni-12s: about 12 s. Expected: watched over 70% of its length
@@ -61,7 +62,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (75 conclusions)
+## What we know (76 conclusions)
 
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
 - **floor-watch** (measured, 2026-12-27): Floor 9 with 47 s was watched 24.6 s (52%), floor 8 with 82 s 29.4 s (36%). Proof: Instagram 27-12, first hours
@@ -138,6 +139,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **ball-form** (measured, 2026-12-26): Ball dramas: first words insult somebody, one absurd object, the quiet one gets strong at 40 to 50% of the time, 20 to 36 s. Middle of the field 505K against 31K for marble races. Proof: 73 channels, 14 days
 - **ball-people** (seen, not measured, 2026-12-28): People defend their own country and write its name. So choose countries with many viewers, end with a question for the viewer's country, take the next country from the comments. Proof: comments under hits and under Mexico
 - **ball-shape** (official, 2026-12-27): d01 to d05 all go: you gave nothing, take back, sorry. From d06 every drama has another shape, and nobody says sorry twice in a row. Proof: YouTube's rule on repeated stories
+- **question-everybody** (only a guess, 2026-12-28): The question at the end must be answerable by somebody whose country is NOT in the film (which row is your country in?), not only by the fans of the countries shown (who should stand in the middle?). And every small country gets its name on the picture when it is important: Luxembourg looks like the Netherlands, Ecuador like Colombia.. Proof: stranger on drama 7, 28-12; not measured yet: compare comments of d07 with d01 to d05
 
 ## What we posted on YouTube (10 films, newest number)
 
