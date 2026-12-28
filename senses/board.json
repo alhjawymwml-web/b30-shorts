@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 08:51",
+ "made": "2026-12-28 08:53",
  "films": [
   {
    "id": "f03",
@@ -326,24 +326,22 @@
     "money": "no other country comes for its food any more, as in d01 to d03; the end is the viewer's own phone",
     "ours": "balls, sticker, tower ours, small things from the free Fluent set, voices Google",
     "stranger": "stays to 0:25, would leave when Italy comes: Italy is out, the film ends 3 s after NOT CHEAP",
-    "music": "-14.2 LUFS, music under the voices (gate)",
-    "voice": "built-in Google voices, one per ball, heard clean"
+    "music": "-14.2 LUFS, music under the voices (gate)"
    },
-   "ok": "2026-12-28",
    "files": 0,
    "done": [
     true,
     true,
     true,
     true,
-    true,
+    false,
     true
    ],
-   "n": 6,
+   "n": 4,
    "posted": false,
    "at": "16:07",
-   "due": null,
-   "mark": "ready"
+   "due": "2026-12-31",
+   "mark": "fine"
   },
   {
    "id": "h03",
@@ -955,7 +953,7 @@
  ],
  "keep": {
   "whowins": {
-   "have": 3,
+   "have": 2,
    "want": 4
   },
   "altabiq": {
@@ -1030,8 +1028,8 @@
    1
   ],
   "المشاهد الغريب": [
-   6,
-   6
+   7,
+   7
   ]
  },
  "result": {
