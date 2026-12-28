@@ -47,7 +47,7 @@
    "scene": "smile",
    "who": "g",
    "say": "هاي أني مبتسم.",
-   "after": 0.6,
+   "after": 0.4,
    "act": "completely flat and cold, deadpan, no smile at all, very short, a statement that falls at the end, never a question",
    "vol": -2,
    "fx": [
@@ -62,9 +62,10 @@
    "scene": "teach",
    "who": "f",
    "say": "تعلّم مني! مية وعشرين يوم ما عصّبت.",
-   "after": 0.25,
-   "act": "proud and boasting, chest out, relaxed, enjoying himself",
-   "vol": 0
+   "after": 0.12,
+   "act": "proud and boasting, chest out, quick and sure, enjoying himself",
+   "vol": 0,
+   "tight": 0.12
   },
   {
    "scene": "test1",
@@ -154,7 +155,7 @@
    "scene": "again",
    "who": "f",
    "say": "ولك هاي أني مبتسسسم!!!",
-   "after": 1.7,
+   "after": 2.6,
    "act": "SCREAMS with clenched teeth and a forced smile, hoarse, shaking, half crying with rage",
    "vol": 6,
    "fx": [
