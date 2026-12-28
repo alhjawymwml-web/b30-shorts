@@ -13,4 +13,6 @@ cover("../hw35/hw-bookca-7-big.png", "book.jpg", q([(48, 165), (632, 43), (1126,
 cover("hv-naila-7-big.png", "nails.jpg", [[205, 1565], [760, 1472], [1165, 1600], [690, 1750]], [["استمارة تبديل اسم", 500, 200, 92, "#222831", 1.0], ["حمني", 500, 560, 340, "#1f4fc4", 1.1]])  # Hamni 6: the form he nails down
 k = 1512 / 390
 cover("../hw35/hw-hita-7-big.png", "hit.jpg", [[a * k, b * k] for a, b in ((205, 155), (410, 337), (210, 562), (5, 380))], [["حمني", 560, 760, 250, "#1f4fc4", 1.0]])  # Hamni 6: first picture
+k = 1512 / 325
+cover("../hx36/hx-salea-7-big.png", "sale.jpg", [[a * k, b * k] for a, b in ((60, 72), (281, 55), (282, 306), (58, 312))], [["للبيع", 500, 330, 380, "#111111", 1.15], ["البيت بيتي", 500, 660, 150, "#111111", 1.1], ["حمني", 500, 850, 130, "#111111", 1.1]])  # Hamni 9: the house is sold (black on red: the picture is multiplied)
 print("COVER_OK")
