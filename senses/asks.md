@@ -1,9 +1,8 @@
 # What the owner asked for (loaded in every session, made by senses/asks.py)
 
-64 asks since 2026-12-25: 28 done with proof, 20 still owed, 13 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
+64 asks since 2026-12-25: 29 done with proof, 19 still owed, 13 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
-- **2026-12-28** `a029` فيلم الطماطة لأبو فرحان | now: جاهز، ينزل 14:17
 - **2026-12-28** `a046` كل أداة تتعلم وعدها قاعدة بيانات | now: المؤقت اشتغل وحده أول مرة 28-12 الساعة 10:59 وتعلم، بس ما گدر يحفظ لأن أني حفظت بنفس الدقيقة. انصلح (senses/join.py) وانجرب، والتعلم انعاد بيدي 11:05 وانحفظ (262 سطر جديد). يسكر من مؤقت يشتغل ويحفظ وحده: الموعد الجاي 11:11، ينفحص 12:23 و14:34 و20:52
 - **2026-12-29** `a008` علم العراق الحقيقي بلعبة الفتحة، ووعدته تنزل 29-12 | now: چانت ضايعة: فيلم الصين أخذ مكانها. رجعت لموعدها، والفيلم جاهز ومفحوص، وعلم العراق بي
 - **2026-12-30** `a044` حمني شخصية مرسومة 2D، بمواضيع الشارع والجامعات والسياسة وبجرأة | now: ثمن أفلام جاهزة وكلها انرسلت للمالك 28-12 قبل النشر: 2 (30-12)، 3 (31-12)، 1 (5-1)، 4 (6-1)، 5 (7-1)، 6 (9-1)، 7 (10-1 الساعة 13:00)، 8 (11-1). باقي سماع أصوات 1 و4 و6 و7 و8 بالأداة 29-12 بعد الـ11. ثلاثة جديدات (13 إلى 15-1) مكتوبات ودا ينرسمن
