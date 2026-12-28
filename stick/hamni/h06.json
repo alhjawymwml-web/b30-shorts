@@ -6,7 +6,7 @@
  "title": "بدّلت اسم القناة رسمياً 😂 #حمني #العراق #تحشيش #معاملة #ضحك #shorts",
  "idea": "The day the channel gets its name (9-1). The clerk says 'thabbit your name here' (enter it, but also: fix it firmly). Hamni takes it word for word and nails a huge sign with his name to the clerk's desk. The last line answers film 2 (the system has fallen).",
  "end": [
-  "شنو أغرب اسم سمعته بحياتك؟",
+  "شيصيحولك بالبيت؟",
   "اكتبه بالتعليقات"
  ],
  "voices": {
@@ -107,7 +107,7 @@
    ],
    "who": [
     {
-     "p": "clerk-tea",
+     "p": "clerk",
      "x": 545,
      "y": 1960,
      "z": 1.73,
@@ -216,9 +216,9 @@
    "blur": 0,
    "cam": [
     560,
-    700,
+    900,
     1.0,
-    1.1
+    1.12
    ],
    "who": [],
    "shake": 8

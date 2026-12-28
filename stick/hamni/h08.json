@@ -7,7 +7,7 @@
  "idea": "The seller says 'leave your eye on the shop'. Hamni does exactly that: he looks. The whole shop is carried away in front of him and he saw all of it.",
  "end": [
   "منو خليته يحرس وندمت؟",
-  "اكتبها بالتعليقات"
+  "اكتبه بالتعليقات"
  ],
  "voices": {
   "f": [
@@ -166,10 +166,10 @@
    "bg": "thieves",
    "blur": 0,
    "cam": [
-    330,
-    900,
-    1.75,
-    1.62
+    545,
+    1130,
+    3.0,
+    2.85
    ],
    "who": [],
    "cap": 1600
@@ -179,10 +179,10 @@
    "bg": "thieves",
    "blur": 0,
    "cam": [
-    600,
-    900,
+    540,
+    930,
     1.0,
-    1.12
+    1.1
    ],
    "who": [],
    "cap": 1600
