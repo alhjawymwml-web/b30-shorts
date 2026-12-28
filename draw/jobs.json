@@ -1,8 +1,8 @@
 [
  {
-  "id": "y-f04-02a",
+  "id": "m-f04-12a",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. Friendly sweet smile, eyes wide open and kind, both open palms on the desk.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. The man of the reference picture, the same face and clothes: Abu Farhan, a stocky Iraqi father of 42: short jet-black hair, no cap, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes, bare tanned forearms. He stands in a simple Baghdad street behind a huge mountain of wooden crates full of red tomatoes that reaches up to his chest. With both hands he holds one open brown wallet upside down, it is completely empty, one small grey moth flies out of it. Tired honest face, looking straight at the viewer, mouth a little open. Seen from the front, exactly two arms, he is alone.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -10,74 +10,13 @@
   ],
   "up": 1,
   "refs": [
-   "draw/pic/f04-02-room.png",
    "draw/ref/F40.jpg"
   ]
  },
  {
-  "id": "y-f04-04a",
+  "id": "m-f04-12b",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. Eyes closed, very proud, one flat hand on his chest, mouth open.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f04-04-room.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f04-06a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. Sweat drops on the forehead, cheeks a little red, lips pressed together, eyes wide.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f04-06-room.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f04-08a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. His whole face is bright red with anger, huge round eyes, the mouth wide open and shouting, white steam from both ears, both fists up.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f04-08-room.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f04-10a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. His face is bright red, he pulls the corners of his mouth up with two index fingers into a forced smile with clenched white teeth, wide eyes, a little steam from the ears.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f04-10-room.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f04-02b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. Friendly sweet smile, eyes wide open and kind, both open palms on the desk.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. The man of the reference picture, the same face and clothes: Abu Farhan, a stocky Iraqi father of 42: short jet-black hair, no cap, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes, bare tanned forearms. He stands in a simple Baghdad street behind a huge mountain of wooden crates full of red tomatoes that reaches up to his chest. With both hands he holds one open brown wallet upside down, it is completely empty, one small grey moth flies out of it. Tired honest face, looking straight at the viewer, mouth a little open. Seen from the front, exactly two arms, he is alone.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -85,247 +24,20 @@
   ],
   "up": 1,
   "refs": [
-   "draw/pic/f04-02-room.png",
    "draw/ref/F40.jpg"
   ]
  },
  {
-  "id": "y-f04-04b",
+  "id": "m-f04-12c",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. Eyes closed, very proud, one flat hand on his chest, mouth open.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. The man of the reference picture, the same face and clothes: Abu Farhan, a stocky Iraqi father of 42: short jet-black hair, no cap, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes, bare tanned forearms. He stands in a simple Baghdad street behind a huge mountain of wooden crates full of red tomatoes that reaches up to his chest. With both hands he holds one open brown wallet upside down, it is completely empty, one small grey moth flies out of it. Tired honest face, looking straight at the viewer, mouth a little open. Seen from the front, exactly two arms, he is alone.",
   "w": 432,
   "h": 768,
   "seeds": [
-   21
+   33
   ],
   "up": 1,
   "refs": [
-   "draw/pic/f04-04-room.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f04-06b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. Sweat drops on the forehead, cheeks a little red, lips pressed together, eyes wide.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f04-06-room.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f04-08b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. His whole face is bright red with anger, huge round eyes, the mouth wide open and shouting, white steam from both ears, both fists up.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f04-08-room.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f04-10b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. His face is bright red, he pulls the corners of his mouth up with two index fingers into a forced smile with clenched white teeth, wide eyes, a little steam from the ears.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f04-10-room.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f11-02a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f11-02.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f11-03a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f11-03.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f11-04a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. A white cloth covers both eyes, he smells one tomato in his hand, tomatoes in front of him.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f11-04.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f11-05a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. A white cloth covers both eyes, both hands at his throat, mouth open.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f11-05.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f11-06a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f11-06.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f11-07a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. He looks into the open empty brown wallet in both hands.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f11-07.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f11-08a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. The light bulb wears a small white blindfold.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f11-08.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f11-09a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. A white cloth covers both eyes, one hand at the ear, the other points at the green generator.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f11-09.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f11-11a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. One hand on his throat, sweat drops, mouth open.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f11-11.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f08-03a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f08-03.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f08-05a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. His face is bright red with anger, white steam from both ears, he presses a brown wallet to his chest. The golden sign on the desk is empty.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f08-05.png",
-   "draw/ref/F40.jpg"
-  ]
- },
- {
-  "id": "y-f08-06a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours, simple rounded shapes. Edit of the first reference picture: keep the place, the furniture, the light, the pose, the position and size of the head, both hands, every object and the expression of the face exactly as they are. Only the man is another person: he is the man of the second reference picture, a stocky Iraqi of 42: short jet-black hair, no cap and no hat, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes and short sleeves, bare tanned forearms. No white clothes, no grey hair, no red nose. No writing, no flags. The man with the broom is the man of the second reference picture; the grey-haired man in light blue who sits behind the desk with a glass of tea stays exactly as he is.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/pic/f08-06.png",
    "draw/ref/F40.jpg"
   ]
  }

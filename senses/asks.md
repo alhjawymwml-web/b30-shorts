@@ -1,6 +1,6 @@
 # What the owner asked for (loaded in every session, made by senses/asks.py)
 
-65 asks since 2026-12-25: 29 done with proof, 20 still owed, 13 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
+66 asks since 2026-12-25: 29 done with proof, 20 still owed, 14 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
 - **2026-12-28** `a046` كل أداة تتعلم وعدها قاعدة بيانات | now: المؤقت اشتغل وحده أول مرة 28-12 الساعة 10:59 وتعلم، بس ما گدر يحفظ لأن أني حفظت بنفس الدقيقة. انصلح (senses/join.py) وانجرب، والتعلم انعاد بيدي 11:05 وانحفظ (262 سطر جديد). يسكر من مؤقت يشتغل ويحفظ وحده: الموعد الجاي 11:11، ينفحص 12:23 و14:34 و20:52
@@ -38,3 +38,4 @@
 - فيلم بسيط ينفهم ويوصل رسالة ويتفاعل وياه الناس
 - سياسة يوتيوب للأرباح بكل فيلم: قصة جديدة، ماكو قوالب، كلشي من صنعنا
 - لا تخلي المالك يذكّر: كل طلب ينكتب بنفس اللحظة وبموعد
+- الأفلام ما بيهن عبرة ولا نتيجة قوية: كل فيلم لازم يخلي المشاهد يريد يكمله للأخير، وينتهي بنتيجة قوية وعبرة

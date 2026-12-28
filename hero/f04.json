@@ -4,8 +4,8 @@
  "real": 1,
  "music": false,
  "course": 1,
- "title": "أبو فرحان يعلّم الزيدي شلون ما يعصب 😂 #shorts",
- "idea": "Trend of 27-12: the prime minister asked in a talk of 25-12 whether his face looks like violence (469K on one clip, 520 likes for the comment that repeats it). Abu Farhan teaches him calm and boasts of 120 days without anger. The pupil tests the teacher with three pieces of news, one after the other: electricity, dollar, tomatoes. The teacher explodes, and now the question fits the teacher.",
+ "title": "تحدّى الزيدي: ثلاث أخبار وما أعصّب 😂🍅 #العراق #تحشيش #الزيدي #ضحك #shorts",
+ "idea": "Trend of 27-12: the prime minister asked in a talk of 25-12 whether his face looks like violence (469K on one clip, 520 likes for the comment that repeats it). Abu Farhan teaches him calm and boasts of 120 days without anger. The pupil tests the teacher with three pieces of news, one after the other: electricity, dollar, tomatoes. The teacher explodes, and now the question fits the teacher. 28-12, the owner: films need a lesson and a strong result. New: a bet. Three pieces of news, and if he loses his temper he pays the tomatoes of the whole street. The third news is the price of tomatoes: he loses twice. Last line: he whose hand is in the water is not like him whose hand is in the fire.",
  "source": [
   "https://youtu.be/8Ci9QJKHrZQ (the public words: does the look of my face show violence?)",
   "https://www.collector.com.tr/1035968611 (he answers a question about his tense face: how can I be at ease when the situation in Iraq is not)"
@@ -22,8 +22,8 @@
   ]
  },
  "end": [
-  "شنو يعصبك أكثر؟",
-  "الكهرباء، الدولار، لو الطماطة؟"
+  "إيدك بالمي لو بالنار؟",
+  "اكتبها بالتعليقات"
  ],
  "lines": [
   {
@@ -36,41 +36,40 @@
    "tight": 0.2
   },
   {
-   "scene": "calm",
+   "scene": "teach",
    "who": "f",
-   "say": "لا عيني! بس ابتسم شوية.",
-   "after": 0.15,
-   "act": "very sweet and soothing, smiling, soft warm voice, like calming a child",
-   "vol": -1
+   "say": "إي! تعلّم مني: مية وعشرين يوم ما عصّبت.",
+   "after": 0.12,
+   "act": "proud, slow, very sure, a master who speaks to his pupil",
+   "vol": 0
   },
   {
-   "scene": "smile",
+   "scene": "bet",
    "who": "g",
-   "say": "هاي أني مبتسم.",
-   "after": 0.4,
-   "act": "completely flat and cold, deadpan, no smile at all, very short, a statement that falls at the end, never a question",
-   "vol": -2,
+   "say": "زين، ثلاث أخبار. وإذا عصّبت؟",
+   "after": 0.12,
+   "act": "calm, sly, he has a plan",
+   "vol": 0
+  },
+  {
+   "scene": "stake",
+   "who": "f",
+   "say": "إذا عصّبت... طماطة الشارع كلها على حسابي!",
+   "after": 0.3,
+   "act": "a big generous promise with open arms, absolutely sure that he wins",
+   "vol": 1,
    "fx": [
     [
-     "cricket",
+     "pop",
      "e+0.05",
-     0.7
+     0.5
     ]
    ]
   },
   {
-   "scene": "teach",
-   "who": "f",
-   "say": "تعلّم مني! مية وعشرين يوم ما عصّبت.",
-   "after": 0.12,
-   "act": "proud and boasting, chest out, quick and sure, enjoying himself",
-   "vol": 0,
-   "tight": 0.12
-  },
-  {
    "scene": "test1",
    "who": "g",
-   "say": "زين. الكهرباء طفت.",
+   "say": "الكهرباء طفت.",
    "after": 0.12,
    "act": "dry, like a doctor who begins a test, quick, no pause after the first word",
    "vol": -1,
@@ -110,16 +109,16 @@
   {
    "scene": "test3",
    "who": "g",
-   "say": "والطماطة غلت.",
+   "say": "والطماطة... غلت.",
    "after": 0.12,
-   "act": "very quiet, slow, almost a whisper, he knows what will happen",
+   "act": "very calm and slow, a small pause before the last word",
    "vol": -2
   },
   {
    "scene": "boom",
    "who": "f",
    "say": "الطماااااطة؟!! لاااااا!!!",
-   "after": 0.3,
+   "after": 0.7,
    "act": "A HUGE EXPLOSION OF RAGE. He screams as loud as a human can, the voice breaks and becomes hoarse, high pitched, out of control, every vowel is dragged out and shaking, like a furious father who is heard in the whole street",
    "vol": 6,
    "fx": [
@@ -137,40 +136,12 @@
    "rage": 1
   },
   {
-   "scene": "flip",
-   "who": "g",
-   "say": "أبو فرحان، إيحاء وجهك يدل على العنف.",
-   "after": 0.3,
-   "act": "very calm and slow, secretly amused, he won",
-   "vol": -2,
-   "fx": [
-    [
-     "cricket",
-     0,
-     0.4
-    ]
-   ]
-  },
-  {
-   "scene": "again",
+   "scene": "moral",
    "who": "f",
-   "say": "ولك هاي أني مبتسسسم!!!",
-   "after": 2.6,
-   "act": "SCREAMS with clenched teeth and a forced smile, hoarse, shaking, half crying with rage",
-   "vol": 6,
-   "fx": [
-    [
-     "thud",
-     0,
-     1
-    ],
-    [
-     "pop",
-     "e+0.1",
-     0.8
-    ]
-   ],
-   "rage": 1
+   "say": "عمي... اللي إيده بالمي، مو مثل اللي إيده بالنار.",
+   "after": 2.4,
+   "act": "after the anger: tired, quiet, honest, straight from the heart, a pause after the first word, every word clear",
+   "vol": 2
   }
  ],
  "acts": {
