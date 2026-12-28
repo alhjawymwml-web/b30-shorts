@@ -56,5 +56,106 @@
    "act": "dry, after a short look, like a doctor who gives bad news",
    "vol": 0
   }
+ ],
+ "stage": [
+  {
+   "at": "sure",
+   "bg": "street",
+   "blur": 3,
+   "cam": [
+    540,
+    860,
+    1.0,
+    1.06
+   ],
+   "who": [
+    {
+     "p": "friend",
+     "x": 545,
+     "y": 1970,
+     "z": 1.75,
+     "act": "proud",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "which",
+   "bg": "street",
+   "blur": 4,
+   "cam": [
+    540,
+    760,
+    1.12,
+    1.17
+   ],
+   "who": [
+    {
+     "p": "tea",
+     "x": 560,
+     "y": 2040,
+     "z": 1.8,
+     "act": "calm",
+     "talk": 1
+    }
+   ],
+   "cap": 1175
+  },
+  {
+   "at": "this",
+   "bg": "street",
+   "blur": 3,
+   "cam": [
+    560,
+    900,
+    1.12,
+    1.25
+   ],
+   "who": [
+    {
+     "p": "friend",
+     "x": 545,
+     "y": 1970,
+     "z": 1.75,
+     "act": "burst",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "this.end+0.12",
+   "bg": "pocket",
+   "blur": 0,
+   "cam": [
+    540,
+    860,
+    1.0,
+    1.1
+   ],
+   "who": [],
+   "cap": 1600
+  },
+  {
+   "at": "hole.end+0.08",
+   "bg": "street",
+   "blur": 3,
+   "cam": [
+    540,
+    820,
+    1.0,
+    1.18
+   ],
+   "who": [
+    {
+     "p": "friend-shock",
+     "x": 545,
+     "y": 1970,
+     "z": 1.75,
+     "act": "shock"
+    }
+   ],
+   "shake": 6,
+   "ask": 1
+  }
  ]
 }

@@ -56,5 +56,128 @@
    "act": "calm, exact, like a good witness, a little proud",
    "vol": 0
   }
+ ],
+ "stage": [
+  {
+   "at": "eye",
+   "bg": "shop",
+   "blur": 2,
+   "cam": [
+    540,
+    860,
+    1.0,
+    1.06
+   ],
+   "who": [
+    {
+     "p": "seller",
+     "x": 560,
+     "y": 2010,
+     "z": 1.75,
+     "act": "proud",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "ok",
+   "bg": "shop",
+   "blur": 3,
+   "cam": [
+    540,
+    820,
+    1.05,
+    1.1
+   ],
+   "who": [
+    {
+     "p": "eye",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "calm",
+     "talk": 1
+    }
+   ],
+   "cap": 1650
+  },
+  {
+   "at": "ok.end+0.15",
+   "bg": "thieves",
+   "blur": 0,
+   "cam": [
+    560,
+    900,
+    1.0,
+    1.14
+   ],
+   "who": [],
+   "cap": 1600
+  },
+  {
+   "at": "where-0.12",
+   "bg": "bare",
+   "blur": 2,
+   "cam": [
+    540,
+    860,
+    1.0,
+    1.1
+   ],
+   "who": [
+    {
+     "p": "seller-shock",
+     "x": 545,
+     "y": 1990,
+     "z": 1.75,
+     "act": "shock"
+    }
+   ],
+   "shake": 12
+  },
+  {
+   "at": "saw",
+   "bg": "bare",
+   "blur": 3,
+   "cam": [
+    540,
+    800,
+    1.08,
+    1.2
+   ],
+   "who": [
+    {
+     "p": "eye",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "proud",
+     "talk": 1
+    }
+   ],
+   "cap": 1650
+  },
+  {
+   "at": "saw.end+0.1",
+   "bg": "bare",
+   "blur": 2,
+   "cam": [
+    540,
+    820,
+    1.05,
+    1.22
+   ],
+   "who": [
+    {
+     "p": "seller-shock",
+     "x": 545,
+     "y": 1990,
+     "z": 1.75,
+     "act": "shock"
+    }
+   ],
+   "shake": 6,
+   "ask": 1
+  }
  ]
 }
