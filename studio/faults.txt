@@ -103,3 +103,20 @@ draw-22/hz-carryb-11.png ok
 draw-22/hz-carryc-23.png ok
 draw-22/ha-samoona-7.png wrong thing
 draw-22/ha-samoonb-11.png wrong thing
+draw-23/f08-01-7.png ok
+draw-23/f08-02-7.png ok
+draw-23/f08-03-11.png ok
+draw-23/f08-04-11.png ok
+draw-23/f08-05-23.png ok
+draw-23/f08-06-11.png ok
+draw-24/f04-02-7.png ok
+draw-24/f04-04-7.png ok
+draw-24/f04-06-23.png ok
+draw-24/f04-07-23.png ok
+draw-24/f04-07-11.png ok
+draw-24/f04-09-23.png ok
+draw-24/f04-04-11.png hand
+draw-24/f04-04-23.png hand
+draw-24/f01-04-23.png hand
+draw-25/hb-chair7-7.png ok
+draw-25/hb-crib7-7.png ok

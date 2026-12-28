@@ -39,8 +39,9 @@ def ready(s):
     if s.get("clip") and not code: return "clip"
     s.pop("clip", None)
     if not s.get("pic"): return "EMPTY"
-    try: s["hd"] = fetch(s["pic"].replace(".png", "-big.png"), 0)
-    except subprocess.CalledProcessError: pass
+    if not s.get("hd"):  # draw/hd.py makes a sharp one and says so in the shot
+        try: s["hd"] = fetch(s["pic"].replace(".png", "-big.png"), 0)
+        except subprocess.CalledProcessError: pass
     s["pic"] = fetch(s["pic"], 0)
     if s.get("hd") and not os.path.exists(s["hd"]): s.pop("hd")
     if not s.get("puppet"):

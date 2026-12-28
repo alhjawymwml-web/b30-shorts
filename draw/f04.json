@@ -2,122 +2,26 @@
  "id": "f04",
  "sound": "",
  "model": "klein4",
- "size": [
-  576,
-  1024
- ],
+ "size": [576, 1024],
  "title": "أبو فرحان يعلّم الزيدي شلون ما يعصب 😂 #shorts",
  "idea": "Trend of 27-12: the prime minister asked in a talk of 25-12 whether his face looks like violence (469K on one clip, 520 likes for the comment that repeats it). أبو فرحان gives a course in keeping calm. The pupil only counts electricity, dollar, tomatoes, and the teacher explodes: now the question fits the teacher.",
  "look": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags.",
  "shop": "a very simple classroom: plain light teal wall, one brown wooden desk, on the desk one small yellow ball with a smiling face",
- "refs": {
-  "F": "draw/ref/F.jpg",
-  "J": "draw/ref/J.jpg"
- },
- "people": {
-  "F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen"
- },
+ "refs": {"F": "draw/ref/F.jpg", "J": "draw/ref/J.jpg"},
+ "people": {"F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen"},
  "shots": [
-  {
-   "n": 1,
-   "at": "ask",
-   "own": "draw/guest.js",
-   "face": "ask"
-  },
-  {
-   "n": 2,
-   "at": "calm",
-   "draw": "{F} sits behind the desk in {shop}, very sweet soothing smile, head tilted a little, both open palms held low in a calming gesture, mouth open. Medium shot from the front. He is alone in the picture.",
-   "seeds": [
-    7,
-    11,
-    23
-   ]
-  },
-  {
-   "n": 3,
-   "at": "smile",
-   "own": "draw/guest.js",
-   "face": "smile"
-  },
-  {
-   "n": 4,
-   "at": "teach",
-   "draw": "{F} leans back very relaxed behind the desk in {shop}, one hand flat on his chest, the other finger raised, eyes closed, proud smile, mouth open. Medium shot from the front. He is alone in the picture.",
-   "seeds": [
-    7,
-    11,
-    23
-   ]
-  },
-  {
-   "n": 5,
-   "at": "red",
-   "own": "draw/guest.js",
-   "face": "list"
-  },
-  {
-   "n": 6,
-   "at": 1.46,
-   "draw": "Close-up of {F} in {shop}: he tries hard to stay calm, lips pressed together, cheeks puffed out like balloons, eyes wide open, big sweat drops on the forehead, face a little red, mouth closed. From the front. He is alone in the picture.",
-   "seeds": [
-    7,
-    11,
-    23
-   ],
-   "hush": "boom",
-   "was": "f04-06"
-  },
-  {
-   "n": 7,
-   "at": 1.0,
-   "own": "draw/guest.js",
-   "face": "list"
-  },
-  {
-   "n": 8,
-   "at": "boom",
-   "draw": "{F} EXPLODES with anger behind the desk in {shop}: he jumps up, whole face bright red like a tomato, huge round eyes, mouth wide open and shouting, thick steam shoots out of both ears, both fists in the air. Medium shot from the front. He is alone in the picture.",
-   "seeds": [
-    7,
-    11,
-    23
-   ],
-   "was": "f04-07"
-  },
-  {
-   "n": 9,
-   "at": "flip",
-   "own": "draw/guest.js",
-   "face": "flip"
-  },
-  {
-   "n": 10,
-   "at": "again",
-   "draw": "Close-up of {F} in {shop}: his face is bright red, he pulls the two corners of his own mouth up with his two index fingers into a forced smile, clenched white teeth, wide twitching eyes, steam comes out of both ears. From the front. He is alone in the picture.",
-   "seeds": [
-    7,
-    11,
-    23
-   ],
-   "was": "f04-09"
-  }
+  {"n": 11, "at": "ask", "quiet": 1, "pic": "draw/pic/f04-11.png", "hd": "draw/pic/f04-11-hd.jpg", "puppet": {"zoom": [1.75, 1.35, 288, 330], "shake": 0.8}, "idea": "The furious face first, while a calm voice asks whether HIS face looks like violence; the sign says 120 days without anger"},
+  {"n": 1, "at": 1.8, "own": "draw/guest.js", "face": "ask"},
+  {"n": 2, "at": "calm", "draw": "{F} sits behind the desk in {shop}, very sweet soothing smile, head tilted a little, both open palms held low in a calming gesture, mouth open. Medium shot from the front. He is alone in the picture.", "seeds": [7, 11, 23], "pic": "draw/pic/f04-02.png", "hd": "draw/pic/f04-02-hd.jpg"},
+  {"n": 3, "at": "smile", "own": "draw/guest.js", "face": "smile"},
+  {"n": 4, "at": "teach", "draw": "{F} leans back very relaxed behind the desk in {shop}, one hand flat on his chest, the other finger raised, eyes closed, proud smile, mouth open. Medium shot from the front. He is alone in the picture.", "seeds": [7, 11, 23], "pic": "draw/pic/f04-04.png", "hd": "draw/pic/f04-04-hd.jpg"},
+  {"n": 5, "at": "red", "own": "draw/guest.js", "face": "list"},
+  {"n": 6, "at": 1.46, "draw": "Close-up of {F} in {shop}: he tries hard to stay calm, lips pressed together, cheeks puffed out like balloons, eyes wide open, big sweat drops on the forehead, face a little red, mouth closed. From the front. He is alone in the picture.", "seeds": [7, 11, 23], "hush": "boom", "was": "f04-06", "pic": "draw/pic/f04-06.png", "hd": "draw/pic/f04-06-hd.jpg"},
+  {"n": 7, "at": 1.0, "own": "draw/guest.js", "face": "list"},
+  {"n": 8, "at": "boom", "draw": "{F} EXPLODES with anger behind the desk in {shop}: he jumps up, whole face bright red like a tomato, huge round eyes, mouth wide open and shouting, thick steam shoots out of both ears, both fists in the air. Medium shot from the front. He is alone in the picture.", "seeds": [7, 11, 23], "was": "f04-07", "pic": "draw/pic/f04-08.png", "hd": "draw/pic/f04-08-hd.jpg"},
+  {"n": 9, "at": "flip", "own": "draw/guest.js", "face": "flip"},
+  {"n": 10, "at": "again", "draw": "Close-up of {F} in {shop}: his face is bright red, he pulls the two corners of his own mouth up with his two index fingers into a forced smile, clenched white teeth, wide twitching eyes, steam comes out of both ears. From the front. He is alone in the picture.", "seeds": [7, 11, 23], "was": "f04-09", "pic": "draw/pic/f04-10.png", "hd": "draw/pic/f04-10-hd.jpg"}
  ],
  "note": "كارتون ساخر، الكلام من الخيال",
- "board": {
-  "title": "أيام بدون عصبية",
-  "at": {
-   "ask": [
-    120
-   ],
-   "red": [
-    90,
-    60,
-    30
-   ],
-   "boom": [
-    0
-   ]
-  }
- }
+ "board": {"title": "أيام بدون عصبية", "at": {"ask": [120], "red": [90, 60, 30], "boom": [0]}}
 }
