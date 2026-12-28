@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 11:38",
+ "made": "2026-12-28 11:39",
  "films": [
   {
    "id": "f03",
@@ -222,15 +222,29 @@
    "name": "حمني: السستم واگع",
    "art": 1,
    "files": 1,
+   "checked": {
+    "first": "an old office computer lies in a hospital bed with a drip, his words from 0.0",
+    "point": "the clerk says the system has fallen, come tomorrow; Hamni drops the tea pot and says the same back (stranger said it alone)",
+    "2d": "all drawn, flat, ink lines",
+    "music": "no music, -14.1 LUFS",
+    "face": "film hamni-h02-3 looked at at 4 pictures a second: same curls, moustache, orange jacket; closed eyes in skin colour",
+    "voice": "Google take 2 of talk-h02-8, chosen by the listener (11.7 against 11.1), Iraqi 10, no wrong word",
+    "flag": "none",
+    "end": "the shocked clerk with open mouth; how many times were you told to come tomorrow: one number",
+    "money": "new: a sick computer in an office; own person, own ending",
+    "ours": "picture, words and sounds ours, Google voice, no real person or office",
+    "stranger": "7.5/10, the strongest of four; caption on a silent picture and the brown eyelid fixed after him"
+   },
+   "ok": "2026-12-28",
    "done": [
     true,
     true,
     true,
-    false,
-    false,
+    true,
+    true,
     false
    ],
-   "n": 3,
+   "n": 5,
    "posted": false,
    "at": "17:47",
    "due": "2026-12-29",
@@ -329,11 +343,11 @@
     true,
     true,
     true,
-    true,
+    false,
     true,
     false
    ],
-   "n": 5,
+   "n": 3,
    "posted": false,
    "at": "17:47",
    "due": "2026-12-30",
