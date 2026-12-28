@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 11:35",
+ "made": "2026-12-28 11:37",
  "films": [
   {
    "id": "f03",
@@ -407,11 +407,11 @@
     true,
     true,
     true,
-    true,
+    false,
     false,
     false
    ],
-   "n": 4,
+   "n": 3,
    "posted": false,
    "at": "17:47",
    "due": "2026-12-31",
@@ -567,15 +567,15 @@
    "done": [
     true,
     true,
-    false,
+    true,
     false,
     false,
     false
    ],
-   "n": 2,
+   "n": 3,
    "posted": false,
    "at": "17:47",
-   "due": "2027-01-03",
+   "due": "2027-01-04",
    "mark": "fine",
    "spare": "المعلومة الجاية بالطابور"
   },
@@ -728,7 +728,7 @@
    "done": [
     true,
     false,
-    false,
+    true,
     false,
     false,
     false
@@ -821,7 +821,7 @@
    "done": [
     true,
     false,
-    false,
+    true,
     false,
     false,
     false
@@ -841,7 +841,7 @@
    "done": [
     true,
     false,
-    false,
+    true,
     false,
     false,
     false
@@ -932,13 +932,6 @@
   {
    "id": "f02",
    "name": "الدولار",
-   "files": 1,
-   "day": "2026-12-28",
-   "in_time": true
-  },
-  {
-   "id": "h04",
-   "name": "حمني: ملزمة بالفلافل",
    "files": 1,
    "day": "2026-12-28",
    "in_time": true

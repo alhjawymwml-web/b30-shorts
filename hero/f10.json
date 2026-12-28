@@ -75,7 +75,7 @@
    "say": "ممتاز، ممتاز، ممتاز، ممتاز!",
    "min": 32,
    "after": 1.15,
-   "act": "waves it away, polite and bored, each word a little quicker",
+   "act": "very bored and polite, eyes half closed, each word quicker and flatter than the one before, he does not listen at all",
    "vol": 0,
    "fx": [
     [
@@ -123,7 +123,7 @@
      0.8
     ]
    ],
-   "act": "starts quick, then every word heavier, the last word shouted",
+   "act": "starts sharp and quick, then EVERY WORD LOUDER AND HIGHER than the one before, like a teacher who loses her patience; the last two words are A HUGE SCREAM OF RAGE, as loud as a human can, high pitched, the voice breaks, the last vowel is dragged out",
    "vol": 3
   }
  ],
