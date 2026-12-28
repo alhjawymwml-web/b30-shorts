@@ -1,4 +1,4 @@
-# Eye, 2026-12-28 05:38 Baghdad
+# Eye, 2026-12-28 05:43 Baghdad
 
 Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.
 
@@ -12,15 +12,15 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 - جورجينا رودريغيز (200+): لم تعجبه تهنئتها.. رونالدو يقاطع جورجينا ويطالبها بإعادتها بلغة أخرى
 - طماطم (1000+): سعر الطماطم والبصل والخضروات في الأسواق اليوم الاثنين 28 ديسمبر 2026
 - الأهرام ضد الزمالك (500+): موكوينا يفتح النار على واقع المدربين بعد تجربة الوداد.. ويثير الجدل بتصريح غير متوقع
-- كريستال بالاس ضد آرسنال (10000+): أرسنال يتعثر ومانشستر يونايتد يغادر مراكز الهبوط
+- كريستال بالاس ضد آرسنال (10000+): هدف هافرتز يشعل الجدل.. آرسنال يتلقى ضربة مفاجئة ويهدي مانشستر سيتي فرصة ذهبية
 - الطقس غدًا (200000+): الطقس غدا.. شبورة صباحا وأمطار وتحذير من اضطراب الملاحة بهذه المحافظات
 
 ## Searched today in Saudi Arabia
 
-- محام (200+): وزارة العدل تشطب محاميين وتلغي ترخيصيهما وتحيل 56 محاميًا للتحقيق خلال ديسمبر
+- محام (200+): وزارة العدل: شطب محاميين وإلغاء ترخيصيهما وإحالة محامٍ آخر إلى التحقيق
 - pyramids fc vs zamalek sc standings (2000+): Video: "Zamalek surprised everyone" as Pyramids snatch narrow win
 - indian idol legends return winner (100+): Ashish Kulkarni on working with Sayli Kamble again on Indian Idol Legends Return: ‘I was the happiest’
-- ترتيبات نادى بيراميدز – نادى الزمالك (20000+): بث مباشر مباراة الزمالك وبيراميدز فى قمة الجولة 13 للدورى المصرى
+- ترتيبات نادى بيراميدز – نادى الزمالك (20000+): الزمالك أمام بيراميدز.. مدرب مطرود ومهاجمان موقوفان
 - كرياتين (100+): مكمل شهير قد يحسن الذاكرة ويقوي العضلات دون ممارسة الرياضة
 - ترتيب الدوري الانجليزي (500+): ترتيب الدوري الإنجليزي بعد نهاية جولة البوكسينج داي.. أرسنال في الصدارة
 - ⚠ القائد حمدي شكري الصبيحي (1000+): مصادر لـ"عربي21": مقتل قائد المنطقة العسكرية الرابعة في اليمن بمعارك الحوثيين
@@ -33,26 +33,26 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 - حالة الطقس غدا (500+): الأرصاد ترفع درجة الاستعداد وتكشف خريطة المحافظات المعرضة للأمطار غدًا
 - موز (200+): هل زيادة البوتاسيوم وتقليل الملح يساعد على خفض ضغط الدم وحماية القلب؟
 - شاروخان (100+): حذف مشهد من فيلم شاروخان King بعد إنذار قانونى
-- premier league (500+): Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea
+- crystal palace f.c. vs arsenal f.c. standings (10000+): Team news: Dowman one of four changes for Palace trip
 - ترتيب الدوري الانجليزي (500+): ترتيب الدوري الإنجليزي بعد نهاية جولة البوكسينج داي.. أرسنال في الصدارة
 - لانا زكي نسيبة (200+): صحف بريطانية تكشف كواليس التراجع عن دعم لانا نسيبة.. الإمارات غاضبة
 - سعر الدولار مقابل الجنيه (1000+): سعر الدولار في مصر يواصل التراجع
 - هل يوم الخميس 31 12 اجازه رسميه (200+): موعد الأعياد الرسمية والمواسم الإسلامية والإجازات في 2027
 - ترتيب الدوري المصري الان (200+): ترتيب الدوري وصراع الهدافين يشتعلان قبل قمة الزمالك وبيراميدز الليلة
-- بوستر مسلسل عشماوي (100+): محمد رمضان يثير الجدل حول «عشماوي».. هل يتأجل إلى 2028؟
+- pyramids fc vs zamalek sc standings (20000+): Video: "Zamalek surprised everyone" as Pyramids snatch narrow win
 
 ## Searched today in the USA
 
+- ⚠ florida (1000+): Suspect in Florida stabbing that killed 3 children and woman had filed for divorce, records show
+- is lebron playing tonight (1000+): Bronny James defends LeBron, bests dad in NBA's first father-son duel
 - terence steele (200+): Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down
 - tyler goodson (1000+): Cowboys WR Dealt Season-Ending Injury News
 - von miller (500+): Nik Bonitto Joins Von Miller, Simon Fletcher in Exclusive Broncos Sack Club
-- law and order svu (200+): Dick Wolf's Law & Order: SVU Revelation Makes Benson & Stabler's Season 28 Fate Worse
+- cowboys coach (2000+): Jason Garrett stumps for Mike Tomlin as next Cowboys coach on SNF pregame show - The Athletic
 - who plays dumbledore in the new harry potter series (500+): How John Lithgow Mastered Dumbledore’s Voice in New ‘Harry Potter’ Series (Exclusive)
+- law and order svu (200+): Mariska Hargitay Poses With Rarely Seen Daughter Amaya, 15, on Family Christmas Getaway
 - shavon revel (5000+): Cowboys CB Shavon Revel carted with left ankle injury
 - cam little (5000+): Jake Moody makes 64-yard field goal, Chad Ryland makes 62-yard field goal minutes apart
-- cowboys injury (2000+): Luke Schoonmaker Injury: Injures ankle on SNF
-- celine dion (1000+): Celine Dion Reunites With Beauty and the Beast in 2017
-- brevyn spann-ford (500+): Young Cowboys backup getting audition for starting role in 2027
 
 ## Most read, English Wikipedia
 
@@ -83,8 +83,8 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 - عبد الله السعيد أفضل لاعب فى مباراة الزمالك وبيراميدز - اليوم السابع
 - اعتذار الأهلي عن السوبر المصري يشعل الجدل.. عقوبة وغرامة - سكاي نيوز عربية
 - محمد السيد وناصر منسي.. دكة بدلاء الزمالك أمام بيراميدز في الدوري - يلاكورة
-- ⚠ أخبار قائمة الأهلي – عودة إمام عاشور أمام الاتحاد السكندري.. وغيابات بالجملة - FilGoal
 - مانشستر يونايتد يحقق فوزاً ثميناً أمام نوتينغهام فورست - beIN SPORTS
+- ⚠ أخبار قائمة الأهلي – عودة إمام عاشور أمام الاتحاد السكندري.. وغيابات بالجملة - FilGoal
 - أرتيتا يفتح النار على لاعبي آرسنال.. ويعترف بالأخطاء القاتلة - Kooora
 - لامبارد يعترف بالحقيقة المرة.. ونجم تشيلسي يكشف سر تألق جواو بيدرو - Kooora
 - بعد خطأ جديد.. تصريح مفاجئ من ماريسكا بشأن دوناروما - سكاي نيوز عربية
@@ -98,9 +98,9 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 - Astronomer Says the Scientific Establishment Is Completely Wrong About Dark Matter - Futurism
 - 22 Incredible Scientific Discoveries Made In 2026 - PinkNews
 - NASA Says Its Moon Base Will Need Military Protection - Futurism
+- Has Planet 9 finally shown up? Why astronomers may have fresh evidence of a new world in our Solar System - BBC Sky at Night Magazine
 - A new AI find in a 1968 photo from space: The flash of a nuclear test - The Seattle Times
 - Texas Man Buys 193-Acre Ranch to Flip It, Discovers 100-Million-Year-Old Dinosaur Tracks Instead - Yahoo
-- Has Planet 9 finally shown up? Why astronomers may have fresh evidence of a new world in our Solar System - BBC Sky at Night Magazine
 - NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images - SciTechDaily
 
 ## Public holidays of the next 7 days

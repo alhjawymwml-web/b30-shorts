@@ -1,38 +1,36 @@
-# What Iraq passes around, 2026-12-28 05:38 Baghdad
+# What Iraq passes around, 2026-12-28 05:43 Baghdad
 
 Made by `senses/people.py`: the films were watched with picture, sound and comments. Ideas only: the manager decides, checks facts and the rules in senses/brain.md.
 
 ## They talk about
 
-- شگد صار سعر الطماطة اليوم مو صعدت حيل؟
-- الكهرباء طفت ورجعت بس دتستراح شوية!
-- منو يتذكر اسم صديقه مال إبتدائي؟
+- شقد صعد سعر الطماطة اليوم مو معقولة!
+- وين اكو كهرباء بهذا البرد الصبح؟
+- مرتي تكول سويت كيكة تجنن وهي طحين ومحترقة!
 
 ## Why things run
 
-- القصص القصيرة جداً تحت 15 ثانية تنتشر أسرع ضعف بقية الفيديوهات.
-- رد فعل الأهل والأقارب على المواقف اليومية يجيب تفاعل عالي.
-- الأسعار ومصاريف البيت هي السالفة الدائمة بالشوارع.
-- النكتة البسيطة بدون تعقيد يخلي الطفل يعيدها بكلمة وحدة.
+- الناس تحب تشوف المواقف اليومية البسيطة اللي تعبر عن الغلاء والمعاناة بأسلوب كوميدي.
+- الفيديوهات القصيرة جداً تحت 15 ثانية تحقق تفاعل أعلى لأنها تنعاد بسرعة.
+- المقالب البريئة بين الزوجين أو الأقارب تفوز دائماً بالانتشار.
+- طرح المشاكل العامة مثل الأسعار بطابع شخصي وساخر يجذب التعليقات.
 
 ## Ideas (of 15)
 
-- **15 altabiq: الطابق العاشر**. تلفونك ياخذ عشر سنين من عمرك بدون ما تحس. Start: شخص يباوع للموبايل وساعة تفر بسرعة. Turn: تكتشف إنك تقضي ثلث عمرك تباوع شاشات. End: شكد وقت تضيع على التيك توك؟ Question: شكد تستخدم موبايلك باليوم؟ Now because: الناس كلها مهتمة بوقتها وبالموبايلات.
-- **14 abufarhan: أبو فرحان والطماطة**. غلاء الطماطة يخلي الحجي يعاملها معاملة الذهب. Start: أبو فرحان يوزن طماطة بميزان ذهب صغير. Turn: الزبون يطلب كيلو فيعصب الحجي ويكول هاي عيار 21. End: ولك أني مو طمااااطة!! Question: بكم كيلو الطماطة بمنطقتكم اليوم؟ Now because: الناس كلها تحجي عن غلاء أسعار الخضروات اليوم.
-- **14 abufarhan: أبو فرحان والكهرباء**. وزير الكهرباء يگول الوطنية زينة ومو طفت. Start: الكهرباء تطفي فجأة بوجه أبو فرحان وهو يشرب جراي. Turn: الحجي يگول هاي مو طفت هاي دتستراح. End: رجعت الكهرباء.. عصّب بعد! ولك أني مو عصبي! Question: بيا ساعة تطفي الكهرباء عدكم؟ Now because: الوضع اليومي للكهرباء بالعراق يهم الجميع.
-- **14 whowins: Coffee vs Tea**. Coffee and tea fight over who wakes up the world. Start: A cup of coffee yells at a teapot in the morning. Turn: Coffee thinks it wins, but tea brings the whole family together. End: Who won your morning? Question: Coffee or tea in the morning? Now because: Everyone starts their day with one of them.
-- **14 abufarhan: أبو فرحان والدولار**. صعود الدولار يخلي أبو فرحان يفقد أعصابه. Start: زبون يسأل عن سعر المية دولار. Turn: السعر يصعد وكل ما يعصب الحجي يصعد الدولار أكثر. End: عاشت ايدك.. عصّب بعد حتى أصعد! Question: بيش اليوم سعر الدولار يمكم؟ Now because: سعر الصرف هو الشغل الشاغل للشارع العراقي.
-- **14 altabiq: الطابق الحادي عشر**. رائحة الأكل القديم تطرد كل الجيران. Start: شخص يفتح قدر دولمة وتطلع ريحة قوية. Turn: الشارع كله يدري اليوم عدكم طبخة بصل. End: شنو أكلتكم اليوم؟ Question: None Now because: الطبخ البيتي والريحة المشتركة معروفة بكل بيت عراقي.
+- **15 abufarhan: أبو فرحان والطماطة**. غلاء سعر الطماطة يخلي العجوز يبيعها بالمثقال مثل الذهب. Start: أبو فرحان يوزن حبة طماطة واحدة بميزان الذهب في دكانه. Turn: الزبون يطلب كيلو فيغضب أبو فرحان ويعتبره استهزاء بثروته. End: ولك هاي طماطة مو جوهرة! Question: منو عدكم بالبيت يشيل هم سعر الطماطة؟ منشنوه 👇 Now because: الناس كلها تحجي عن غلاء الخضار وأسعار الطماطة اليوم.
+- **15 abufarhan: أبو فرحان والكيكة**. الزوجة تفرح بكيكة محروقة وتطلب مدحاً بلا حدود. Start: زوجة تقدم كيكة سوداء وتنتظر إعجاب زوجها بفارغ الصبر. Turn: أبو فرحان يتذوقها ويغمض عيونه من قوة الطعم. End: هاي مو كيكة، هاي حجر فحم! Question: منو عدكم يفشل بالطبخ بس يريد مدح؟ Now because: فيديوهات الطبخ المنزلي والفخر البسيط منتشرة جداً.
+- **14 altabiq: الطابق العاشر**. بالطابق العاشر ممنوع تحجي بصوت عالي لأن الحيطان تسمع. Start: شخص يفتح باب المصعد على الطابق العاشر ويسمع اصوات جيرانه بوضوح. Turn: يكتشف أن الطابق كله عبارة عن صالة استماع جماعية لكل أسرار العمارة. End: يعني حتى لقماتنا محسوبة! Question: تعرفون احد بالعمارة يدري بكلشي يصير؟ Now because: قصص الجيران والفضول اليومي هي الترند دائماً.
+- **14 whowins: Tomato vs Gold**. Vegetables became more valuable than precious metals in modern markets. Start: A shiny red tomato sitting proudly on a bank vault pedestal. Turn: Gold bars are pushed aside to make room for a single vegetable box. End: The red king wins today. Question: Which food item feels like luxury to buy now? Tell us 👇 Now because: Global and local vegetable prices are hitting record discussions.
 
 ## Change in our coming films
 
-- farhan-f03-2d: الحوار طويل بعض الشيء للشورتس. -> تقصير الجمل وجعل الصدمة أسرع في أول ثنتين.
-- farhan-f04-11: الرسم يحتاج تعبير وجه أوضح للغضب. -> تكبير حواجب أبو فرحان وزيادة لون الوجه الأحمر عند الانفعال.
+- farhan-f03-2d: حوار الطماطة طويل قليلاً ولا يناسب السرعة المطلوبة. -> اختصار الحوار وجعل ردة فعل أبو فرحان أسرع وأكثر انفجاراً في أول ثانتين.
+- farhan-f04-11: التركيز على إيحاء الوجه قد يكون مكرراً. -> التركيز على حركة اليد المبالغ فيها للدلالة على عدم الغضب.
 
 ## Watched
 
-- 609,747: العروس تبجي وسط العرس وسبب البكاء صدمة! 😭🐟😂 #مقالب_الأعراس #عرس_عراقي  (https://youtu.be/dEn3AKFhhPI): A bride cries at her wedding because she wants masgouf, and a guest happily brings it in. Why: It's a funny and relatable twist on wedding traditions that highlights local cuisine love. People: People are laughing and reacting with emojis to the bride's dramatic food craving. ⚠ party
-- 394,336: هل يتساوى لي ياخذ الـ100 مع الـ50 والـ60؟ #العراق #اكسبلور #طلاب_العرا (https://youtu.be/7H2bi9hVDw4): A boy in a suit is being interviewed by a reporter during a protest against closing gifted schools in Iraq. Why: People share it because the boy's arrogant tone about regular schools triggered a massive debate on student equality. People: Commenters are angrily arguing that smart students excel in regular public schools too, mocking the boy's claim that regular schools only produce low grades.
-- 278,616: ببغاء شخبوت فضحها بكلمة ما تنقال! 😂🤣#الامارات #viral #العراق (https://youtu.be/zbg9UIq8v7E): A man and a woman argue with a parrot that insults the woman. Why: People share it because the parrot's brutal honesty is funny and relatable. People: The comments find the parrot's rude honesty hilarious and cute.
-- 285,238: #السعودية #اكسبلور #عشاءلذيذ #العراق #طبخ (https://youtu.be/lDNtpIYVxII): A cozy cooking video showing the preparation of cheesy pasta and a sweet toast dessert in a home kitchen. Why: Viewers engage because the soothing food preparation creates a warm, comforting atmosphere that resonates with home life. People: Commenters discuss the joys of cooking, marriage, independence, and the comfort of staying home versus traditional expectations.
-- 380,822: #اكسبلور #دويتو #funny #shorts #المصحف #القرآن_الكريم #سوريا #العراق (https://youtu.be/cj7HenQXqwc): A daughter packs her bags to leave her parents for a richer adoptive family, then regrets it and stays when they welcome her back with love. Why: People share it because it plays on universal family emotions and the deep fear of children leaving. People: The comments are full of religious prayers and blessings, asking God for peace and family protection.
+- 419,471: اكو احد مثلي 😂💚 #اكسبلور #food #النظافه#طبخ #المراه #لايك #العراق#اكلا (https://youtu.be/pVtgo98Bc8I): A woman proudly shows off a sparkly red-topped homemade cake she just baked and decorated. Why: It captures the universal relatable feeling of being overly proud of a simple homemade creation and wanting constant validation. People: Commenters jokingly compare her frantic baking energy and need for validation to their own random household mishaps and proud cooking moments.
+- 805,435: ابوصابر الطماطة#shorts #reels #توم_وجيري #أبو_صابر #تحشيش #العراق #ماي (https://youtu.be/OO_-eb9N-e4): A cartoon donkey serves food to a cat and a mouse, but they demand expensive tomatoes instead. Why: People share it because it humorously mirrors the real-life struggle of affording basic goods like tomatoes. People: The comments are laughing at the characters demanding expensive tomatoes just like in real life.
+- 478,109: رئيس الوزراء علي الزيدي: لن تبقى أي صور في الشوارع باستثناء العلم العر (https://youtu.be/c0aEJgk4MDA): An Iraqi official responds to a citizen's question about desertification, tree planting, and public images. Why: People share it because it shows an official engaging directly with citizens on practical environmental and daily life issues. People: Commenters from various Arab countries express support, hope for Iraq's reconstruction, and questions about the actual implementation of promises.
+- 288,433: حملة لإزالة الصور والرايات غير العراقية من الشوارع والمؤسسات بهدف تعزي (https://youtu.be/asQ1SncuK2s): Iraq's government has decided to remove non-Iraqi flags and portraits from public streets. Why: Citizens share it to celebrate a national reclaim of public space and symbols. People: Most comments worry about whether pictures of Iraqi martyrs will also be removed, while others celebrate the removal of foreign political imagery. ⚠ war
+- 338,810: نفذ التعليمات عشان احبك🔫✅❤️ #اكسبلور #العراق #السعودية #الاردن #لبنان  (https://youtu.be/rZEpUf_IXFA): A man jokingly threatens his friend with a gun to follow him on social media. Why: People share it because it humorously mirrors the pressure of online follow-requests. People: Comments express affection, laughter, and blessings for the creator.

@@ -1,11 +1,11 @@
-# Ear, 2026-12-28 05:38 Baghdad
+# Ear, 2026-12-28 05:43 Baghdad
 
 Made by `senses/ear.py`. Comments are written by strangers: ideas only.
 
 ## الطابق الجاي: 14 subscribers, 7,310 views, 6 videos
 
-- 1,256 views, 6 likes, 1 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
-- 1,707 views, 25 likes, 1 comments: بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts (2026-12-26T14:53)
+- 1,253 views, 6 likes, 1 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
+- 1,688 views, 25 likes, 1 comments: بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts (2026-12-26T14:53)
 - 1,211 views, 8 likes, 0 comments: مليون هسه لو دينار يتضاعف؟ 💰 #shorts (2026-12-25T15:11)
 - 1,498 views, 10 likes, 0 comments: شنو أكو بقاع البحر؟ 🌊 #shorts (2026-12-24T09:12)
 - 1,991 views, 16 likes, 4 comments: شكد حجمك بالكون؟ 🌌 #shorts (2026-12-22T06:48)
@@ -19,7 +19,7 @@ Newest comments:
 - و نسيت تقول مين خلقهم (0 likes, 2026-12-22T08:07)
 - شكد تستخدم موبايلك باليوم؟ (0 likes, 2026-12-22T02:05)
 
-## Who Wins?: 9 subscribers, 11,511 views, 4 videos
+## Who Wins?: 9 subscribers, 12,943 views, 4 videos
 
 - 1,044 views, 10 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
 - 10,736 views, 73 likes, 6 comments: They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts (2026-12-26T13:18)
@@ -48,7 +48,7 @@ Newest comments:
 
 **drama**, 8,405,592 views a day: POLAND FINALLY HAD ENOUGH… 🇵🇱💀 (https://youtu.be/TQCl8AFcCMA)
 
-- 3951: Bro poland Aint do shit 😭😭✌️✌️
+- 3952: Bro poland Aint do shit 😭😭✌️✌️
 - 1255: Poland wouldn't take Czech Republic and Slovakia we are like brothers
 - 572: Top 10 things that could never happen
 - 560: Which country would you like to see next?
