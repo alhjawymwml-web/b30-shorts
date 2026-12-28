@@ -90,3 +90,16 @@ draw-21/hy-rooma-7.png ok
 draw-21/hy-shocka-7.png ok
 draw-21/hz-fridgea-7.png ok
 draw-21/hz-fridgeb-11.png ok
+draw-22/ha-pota-7.png ok
+draw-22/ha-potb-11.png ok
+draw-22/ha-potc-23.png ok
+draw-22/ha-samoonc-23.png ok
+draw-22/hm-booka-7.png ok
+draw-22/hm-bookb-11.png ok
+draw-22/hp-carda-7.png ok
+draw-22/hp-cardb-11.png ok
+draw-22/hz-carrya-7.png ok
+draw-22/hz-carryb-11.png ok
+draw-22/hz-carryc-23.png ok
+draw-22/ha-samoona-7.png wrong thing
+draw-22/ha-samoonb-11.png wrong thing

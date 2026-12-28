@@ -59,7 +59,7 @@
    "scene": "what",
    "who": "g",
    "say": "شدتسوي؟!",
-   "after": 0.15,
+   "after": 0.85,
    "act": "under a heavy weight, breathless, shocked",
    "vol": 1,
    "fx": [
@@ -153,13 +153,13 @@
   },
   {
    "at": "what-0.05",
-   "bg": "fridge",
+   "bg": "carry",
    "blur": 0,
    "cam": [
-    560,
-    1000,
+    520,
+    960,
     1.0,
-    1.12
+    1.1
    ],
    "who": [],
    "shake": 10
@@ -188,11 +188,11 @@
   },
   {
    "at": "more.end+0.25",
-   "bg": "fridge",
+   "bg": "carry",
    "blur": 0,
    "cam": [
-    600,
-    760,
+    420,
+    820,
     1.25,
     1.7
    ],

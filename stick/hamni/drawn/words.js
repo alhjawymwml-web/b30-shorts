@@ -1,0 +1,5 @@
+// writing for the pictures of draw-22: node words.js OUTDIR (FONT, NODE_PATH)
+const { createCanvas, GlobalFonts } = require('@napi-rs/canvas'); const fs = require('fs'); GlobalFonts.registerFromPath(process.env.FONT, 'F'); const D = process.argv[2];
+function pic(n, w, h, f) { const c = createCanvas(w, h), x = c.getContext('2d'); x.textAlign = 'center'; x.textBaseline = 'middle'; x.direction = 'rtl'; f(x); fs.writeFileSync(`${D}/${n}.png`, c.toBuffer('image/png')); }
+pic('w-card', 620, 376, x => { x.fillStyle = '#1d1a17'; x.font = '800 104px F'; x.fillText('رقمي', 310, 104); x.fillStyle = '#c8281e'; x.font = '800 92px F'; x.fillText('مفتوح 24 ساعة', 310, 256, 570); });
+pic('w-page', 760, 640, x => { x.fillStyle = '#b3261e'; x.font = '800 190px F'; x.fillText('فيزياء', 380, 130); x.fillStyle = '#23407e'; x.font = '700 104px F'; x.fillText('الفصل الأول', 380, 300, 640); x.strokeStyle = '#7d8696'; x.lineWidth = 9; x.lineCap = 'round'; for (const [y, a, b] of [[410, 90, 670], [480, 150, 670], [550, 270, 670]]) { x.beginPath(); x.moveTo(a, y); x.lineTo(b, y); x.stroke(); } });
