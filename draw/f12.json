@@ -21,16 +21,8 @@
  },
  "shots": [
   {
-   "n": 1,
-   "at": "fine",
-   "draw": "{M} stands behind the counter in {shop} and holds one large white sheet of paper with both hands in front of his chest towards the viewer, the sheet is completely blank, bored tired face, mouth a little open. Medium shot from the front, he is alone in the picture.",
-   "seeds": [
-    7
-   ]
-  },
-  {
    "n": 3,
-   "at": "ugly",
+   "at": "fine",
    "draw": "{F} sits behind the steering wheel of an old plain white car, seen exactly from the front through the big windscreen, both hands on the wheel, an extremely unlucky photo of him: one eye half closed, the other one wide open, mouth crooked and open, skullcap slipped to one side, very angry ugly funny face. Close shot, he is alone in the car.",
    "seeds": [
     7
@@ -38,19 +30,31 @@
    "quiet": 1
   },
   {
+   "n": 1,
+   "at": "fine:صورتك",
+   "draw": "{M} stands behind the counter in {shop} and holds one large white sheet of paper with both hands in front of his chest towards the viewer, the sheet is completely blank, bored tired face, mouth a little open. Medium shot from the front, he is alone in the picture.",
+   "seeds": [
+    7
+   ]
+  },
+  {
    "n": 2,
-   "at": "ugly+0.75",
+   "at": "ugly",
    "draw": "{F} stands in {shop}, he holds one white sheet of paper very close in front of his face with both hands and stares at it, shocked and deeply offended, eyebrows high, mouth open. Medium close-up from the front, he is alone in the picture.",
    "seeds": [
     7
    ]
   },
   {
+   "n": 33,
+   "at": "ugly:طالع",
+   "same": 3,
+   "quiet": 1
+  },
+  {
    "n": 11,
    "at": "pay",
-   "seeds": [
-    7
-   ]
+   "same": 1
   },
   {
    "n": 4,
