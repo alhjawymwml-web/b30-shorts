@@ -64,16 +64,17 @@
    "view": "w",
    "gag": "book",
    "glass": 1,
-   "word": "سبعمية"
+   "word": "سبعمية",
+   "word2": "اكتبلي"
   },
   {
    "n": 6,
-   "at": "dark",
+   "at": "power:الكهرباء-0.12",
    "own": "draw/debate.js",
    "view": "two",
    "pairs": 3,
    "gag": "dark",
-   "word": "الكهرباء",
+   "word": "الكهرباء>",
    "sink": 0.3
   },
   {

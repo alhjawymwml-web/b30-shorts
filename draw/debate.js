@@ -80,9 +80,9 @@ function man(t, m, o = {}) {
   if (o.pen) { const q = Math.sin(t * 2) * 6; x.save(); x.translate(300, 1470 + q); x.rotate(-0.5); D([[-10, -150], [10, -150], [10, 60], [0, 86], [-10, 60]], "#3f7ff0", 5); x.restore(); hand(300, 1500 + q, 0.5, "point", C.skinM, 1.05); }
   x.restore();
 }
-function book(X, Y, z, r, title, sub) {  // a book as thick as its joke
-  x.save(); x.translate(X, Y); x.rotate(r); x.scale(z, z); D([[-250, -330], [210, -330], [320, -290], [320, 370], [210, 330], [-250, 330]], "#f4ead2", 8, () => { for (let i = 0; i < 9; i++) L([[216 + i * 12, -330 + i * 5], [216 + i * 12, 340 + i * 5]], 3, "#cdbd94"); }); D([[-250, -330], [210, -330], [210, 330], [-250, 330]], "#b3243c", 8); L([[-206, -330], [-206, 330]], 8, "#7e1428"); x.strokeStyle = "#ffd65a"; x.lineWidth = 7; x.strokeRect(-176, -290, 346, 580);
-  x.fillStyle = "#ffd65a"; x.textAlign = "center"; x.textBaseline = "middle"; x.direction = "rtl"; x.font = "150px S"; x.fillText(title, -4, -70); x.font = "76px S"; x.fillText(sub, -4, 60); x.restore();
+function book(X, Y, z, r, title, sub, col = "#b3243c", col2 = "#7e1428", ink = "#ffd65a", bolt = 0) {  // a book as thick as its joke
+  x.save(); x.translate(X, Y); x.rotate(r); x.scale(z, z); D([[-250, -330], [210, -330], [320, -290], [320, 370], [210, 330], [-250, 330]], "#f4ead2", 8, () => { for (let i = 0; i < 9; i++) L([[216 + i * 12, -330 + i * 5], [216 + i * 12, 340 + i * 5]], 3, "#cdbd94"); }); D([[-250, -330], [210, -330], [210, 330], [-250, 330]], col, 8); L([[-206, -330], [-206, 330]], 8, col2); x.strokeStyle = ink; x.lineWidth = 7; x.strokeRect(-176, -290, 346, 580);
+  x.fillStyle = ink; x.textAlign = "center"; x.textBaseline = "middle"; x.direction = "rtl"; if (bolt) { D([[36, -262], [-96, -40], [-14, -40], [-52, 128], [92, -112], [6, -112], [66, -262]], "#fff", 8); x.fillStyle = ink; x.font = "118px S"; x.fillText(title, -4, 208); } else { x.font = "150px S"; x.fillText(title, -4, -70); x.font = "76px S"; x.fillText(sub, -4, 60); } x.restore();
 }
 let HOST = {};
 function host(X, Y, w, mood) { const im = HOST[mood], h = (w * im.height) / im.width; x.drawImage(im, X - w / 2, Y - h, w, h); }  // Y = the edge of the desk
@@ -93,7 +93,7 @@ function draw(i) {
   x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = "#000"; x.fillRect(0, 0, W, H);
   if (s.view === "w") {
     const jump = 1 - ease(t / 0.18); cam(0.92 + 0.10 * ease(p) + 0.25 * jump, 540, 760, 540 + (v > 0.5 ? 5 * Math.sin(t * 60) * v : 0), 800); studio(t); woman(t, W1, { glass: s.glass, brow: 1, look: s.look ?? 0.4 });
-    desk(); if (g === "book") { const q = ease((T - (s.show || s.from + 0.2)) / 0.22); book(820, 1330 + 1100 * (1 - q), 0.78, 0.09 + 0.02 * Math.sin(t * 9), "750", "صفحة"); arm(210, 1560, 300, 1180 - 60 * v, C.cloth, 58); hand(300, 1118 - 60 * v, -0.2 + 0.3 * Math.sin(t * 7), "point", C.skinW, -1.05); } else womanHands(t, v, t, { pairs: s.pairs || 1 });
+    desk(); if (g === "book") { const q = ease((T - (s.show || s.from + 0.2)) / 0.22); book(820, 1330 + 1100 * (1 - q), 0.78, 0.09 + 0.02 * Math.sin(t * 9), "750", "صفحة"); if (s.show2) { const q2 = ease((T - s.show2) / 0.2); if (q2 > 0) book(790, 1290 - 900 * (1 - q2), 0.86, -0.06 + 0.02 * Math.sin(t * 9), "750", "", "#ffc928", "#d99a00", "#1b1210", 1); } arm(210, 1560, 300, 1180 - 60 * v, C.cloth, 58); hand(300, 1118 - 60 * v, -0.2 + 0.3 * Math.sin(t * 7), "point", C.skinW, -1.05); } else womanHands(t, v, t, { pairs: s.pairs || 1 });
   } else if (s.view === "m") {
     cam(0.94 + 0.08 * ease(p), 540, 760, 540, 800); studio(t + 9, 0); man(t, M1, { sink: s.sink || 0, look: s.look ?? -0.3, brow: s.brow ? ease((t - 0.15) / 0.25) : 0, smile: s.smile, pen: s.pen, shutEyes: s.shut }); desk();
   } else if (s.view === "two") {  // the picture everybody knows from the show: both of them, she above, he below
@@ -103,15 +103,15 @@ function draw(i) {
     const up = ease((t - (s.delay ?? 0.5)) / 0.7), sh = up > 0.9 ? 1 : 0; x.fillStyle = "#05030d"; x.fillRect(0, 0, W, H); x.save(); cam(1 + 0.10 * ease(p), 540, 1150, 540 + sh * 6 * Math.sin(t * 70), 1150 + sh * 4 * Math.cos(t * 83));
     const g2 = x.createRadialGradient(540, 1150, 60, 540, 1150, 820); g2.addColorStop(0, `rgba(255,70,40,${0.75 * up})`); g2.addColorStop(0.5, `rgba(200,30,40,${0.32 * up})`); g2.addColorStop(1, "rgba(120,10,40,0)"); x.fillStyle = g2; x.fillRect(-200, 0, W + 400, H);
     x.globalAlpha = up; host(540, 1604, 900, up < 0.75 ? "sweat" : "boom"); x.globalAlpha = 1; x.fillStyle = "#0b0716"; x.fillRect(-300, 1600, W + 600, 700); x.fillStyle = `rgba(255,90,60,${0.7 * up})`; x.fillRect(-300, 1600, W + 600, 8); x.restore();
-    for (const [X, d] of [[190, 1], [890, -1]]) for (const k of [-1, 1]) { const Y = 560, b = (t * 0.9 + X) % 1 < 0.07; if (b) { L([[X + k * 58 - 32, Y], [X + k * 58 + 32, Y]], 8, "#fff"); continue; } E(X + k * 58, Y, 40, 36 + 8 * up, "#fff", 0); E(X + k * 58 + d * 14 * up, Y + 16 * up, 17, 17, "#120d18", 0); }
+    for (const [X, d] of [[190, 1], [890, -1]]) for (const k of [-1, 1]) { const Y = 450, b = (t * 0.9 + X) % 1 < 0.07; if (b) { L([[X + k * 58 - 32, Y], [X + k * 58 + 32, Y]], 8, "#fff"); continue; } E(X + k * 58, Y, 40, 36 + 10 * up, "#fff", 0); E(X + k * 58 + d * 14 * up, Y + 18 * up, 17 - 4 * up, 17 - 4 * up, "#120d18", 0); }
   } else {  // the host between two storms: our own figure, he never says a word
     cam(1 + 0.12 * ease(p), 540, 900, 540, 900); studio(t); host(540, 1604, 1040, s.mood || "calm"); desk(); for (let k = 0; k < (s.tea || 0); k++) glass(150 + (k % 6) * 156, 1580 - Math.floor(k / 6) * 118 + (k % 2) * 6);
   }
-  if (g === "dark") { const q = T - (s.show || s.from); if (q > 0) { const f = q < 0.12 ? 0.6 : q < 0.2 ? 0.2 : 0.93; x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = `rgba(4,3,12,${f})`; x.fillRect(0, 0, W, H); if (q > 0.2) eyes(t); } }
+  if (g === "dark") { const q = T - (s.show || s.from); if (q > 0) { const f = q < 0.12 ? 0.6 : q < 0.2 ? 0.2 : 0.89; x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = `rgba(4,3,12,${f})`; x.fillRect(0, 0, W, H); if (q > 0.2) eyes(t, W1, M1); } }
 }
 function glass(X, Y) { D([[X - 34, Y - 104], [X - 22, Y - 60], [X - 34, Y - 4], [X + 34, Y - 4], [X + 22, Y - 60], [X + 34, Y - 104]], "rgba(255,255,255,0.25)", 6); D([[X - 24, Y - 50], [X - 32, Y - 7], [X + 32, Y - 7], [X + 24, Y - 50]], "#a8481a", 0); E(X, Y, 50, 11, "#e9e6f2", 5); }
-function eyes(t) {  // the light is gone: only eyes are left, on both halves of the picture
-  const b = (t * 1.1) % 1 < 0.08; for (const [X, Y, d, r] of s.view === "two" ? [[540, 495, 66, 34], [540, 1365, 84, 34]] : [[540, 720, 82, 44]]) for (const k of [-1, 1]) { if (b) { L([[X + k * d - r, Y], [X + k * d + r, Y]], 8, "#fff"); continue; } E(X + k * d, Y, r, r * 0.86, "#fff", 0); E(X + k * d + 8 * Math.sin(t * 2.2), Y + 2, r * 0.42, r * 0.42, "#120d18", 0); }
+function eyes(t, w, m) {  // the light is gone: only eyes are left, on both halves of the picture
+  const b = (t * 1.1) % 1 < 0.08; for (const [X, Y, d, r] of s.view === "two" ? [[540, 495, 66, 34 + 14 * w], [540, 1365, 84, 34 + 14 * m]] : [[540, 720, 82, 44]]) for (const k of [-1, 1]) { if (b) { L([[X + k * d - r, Y], [X + k * d + r, Y]], 8, "#fff"); continue; } E(X + k * d, Y, r, r * 0.86, "#fff", 0); E(X + k * d + 8 * Math.sin(t * 2.2), Y + 2, r * 0.42, r * 0.42, "#120d18", 0); }
 }
 (async () => {
   const { GlobalFonts } = require("@napi-rs/canvas"); if (process.env.FONT) GlobalFonts.registerFromPath(process.env.FONT, "S");
