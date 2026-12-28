@@ -153,7 +153,7 @@ def before(ep, load):
     A = load("art"); e = json.loads(Path(ep).read_text(encoding="utf-8")); K, P = known(A), pace(A); W = lambda t: set(re.findall(r"[a-z]{4,}", re.sub(r"\{\w+\}", "", t.lower()))) - {"with", "from", "this", "that", "picture", "medium", "shot", "front", "alone", "shop"}
     bank = [(x, W(x["prompt"])) for x in A.values() if x.get("used") == "yes"]; out = {}
     for s in e["shots"]:
-        if s.get("pic"): continue
+        if s.get("pic") or s.get("own"): continue
         d = s["draw"]; w = W(d); names = [e["people"][k].split(",")[0].lower() for k in e["people"] if "{" + k + "}" in d]; full = d + " " + " ".join(v for k, v in e["people"].items() if "{" + k + "}" in d); like = sorted(((len(w & b) / max(1, len(w)), x["id"]) for x, b in bank if all(n in x["prompt"].lower() for n in names)), reverse=True)[:1]
         out[s["n"]] = {"cure": [f for f, v in K.items() if v["say"] and re.search(HAS[f], full, re.I)], "like": like[0] if like and like[0][0] >= 0.45 else None}
     px = math.prod(e.get("size", [720, 1280])); r = 1 if e.get("refs") else 0; p = P.get((e.get("model", "klein3"), r)) or P.get((e.get("model", "klein3"), 0))

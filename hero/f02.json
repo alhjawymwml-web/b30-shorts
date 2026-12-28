@@ -5,20 +5,103 @@
  "music": false,
  "plate": "صيرفة أبو فرحان",
  "rates": "150-300",
- "title": "أبو فرحان صرّاف الدولار 😂💵 #shorts",
+ "title": "كل ما يعصب الدولار يصعد 😂💵 #العراق #تحشيش #ضحك #الدولار #shorts",
  "idea": "The rate board behind him (price of 100 dollars, invented numbers) climbs with his anger. The customer finds out and turns out to be a seller, so he makes him angry on purpose.",
- "board": {"ask": 150, "calm": 150, "up": 155, "angry": 155, "no": 165, "red": 170, "boom": 200, "sell": 200, "again": 300},
- "voices": {"f": ["Fenrir", ""], "j": ["Puck", ""]},
+ "board": {
+  "ask": 150,
+  "calm": 150,
+  "up": 155,
+  "angry": 155,
+  "no": 165,
+  "red": 170,
+  "boom": 200,
+  "sell": 200,
+  "again": 300
+ },
+ "voices": {
+  "f": [
+   "Fenrir",
+   ""
+  ],
+  "j": [
+   "Puck",
+   ""
+  ]
+ },
  "lines": [
-  {"scene": "ask", "who": "j", "say": "حجي، بيش المية دولار اليوم؟", "after": 0.3, "act": "cheerful, friendly young customer, quick and light", "vol": 0},
-  {"scene": "calm", "who": "f", "say": "مية وخمسين عيني، والسوگ نايم!", "after": 0.6, "act": "very relaxed, generous, slow, a trader who has all the time in the world", "vol": -1},
-  {"scene": "up", "who": "j", "say": "بس هسه صارت مية وخمسة وخمسين!", "after": 0.3, "act": "shocked and surprised, fast, voice jumps up", "vol": 1},
-  {"scene": "angry", "who": "j", "say": "حجي، إنت معصب؟", "after": 0.4, "act": "careful, a little afraid, almost whispering, voice goes up at the end", "vol": -2},
-  {"scene": "no", "who": "f", "say": "منو، أني؟ لا عيني، أني مو عصبي.", "after": 0.3, "fx": [["kettle", 0, 0.35]], "act": "fake sweet and calm through clenched teeth, the anger is near", "vol": -1},
-  {"scene": "red", "who": "j", "say": "كل ما تعصب، الدولار يصعد!", "after": 0.2, "fx": [["kettle", 0, 0.7]], "act": "amazed, he just found out something great, excited", "vol": 1},
-  {"scene": "boom", "who": "f", "say": "گتلك أني مو عصبيييي!!", "after": 0.3, "fx": [["thud", 0, 1], ["pop", 0.15, 0.9]], "act": "EXPLODES: screams in rage at the top of his lungs, voice cracks, long stretched last word", "vol": 5},
-  {"scene": "sell", "who": "j", "say": "عاشت ايدك! أني جاي أبيع، عصّب بعد!", "after": 0.25, "mark": "أبيع", "fx": [["cheer", 0, 0.7]], "act": "very happy, laughing, cheering him on", "vol": 1},
-  {"scene": "again", "who": "f", "say": "ولك أني مو عصبيييي!!", "after": 1.3, "fx": [["thud", 0, 1], ["pop", "e+0.1", 0.8]], "act": "screams furious, hoarse, close to crying with rage, long stretched word", "vol": 5}
+  {
+   "scene": "ask",
+   "who": "j",
+   "say": "حجي، بيش المية دولار؟",
+   "after": 0.12,
+   "act": "friendly, quick, everyday question",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "calm",
+   "who": "f",
+   "say": "مية وخمسين، والسوگ نايم.",
+   "after": 0.25,
+   "act": "sleepy and bored, almost a yawn",
+   "vol": -1
+  },
+  {
+   "scene": "up",
+   "who": "j",
+   "say": "هسه صارت مية وستين! معصب؟",
+   "after": 0.2,
+   "act": "surprised, looks up, then teasing and innocent on the last word",
+   "vol": 0
+  },
+  {
+   "scene": "boom",
+   "who": "f",
+   "say": "أني مو عصبيييي!!",
+   "after": 0.45,
+   "act": "EXPLODES: screams in rage at the top of his lungs, voice cracks, long stretched last word",
+   "vol": 5,
+   "fx": [
+    [
+     "thud",
+     0,
+     1
+    ],
+    [
+     "pop",
+     0.15,
+     0.7
+    ]
+   ]
+  },
+  {
+   "scene": "sell",
+   "who": "j",
+   "say": "عاشت ايدك! أني جاي أبيع.",
+   "after": 2.4,
+   "act": "warm, happy, very pleased with himself, like a man who just won",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     "e+0.1",
+     0.6
+    ]
+   ]
+  }
  ],
- "acts": {"f": "He is an old, hot-tempered, funny Baghdad shopkeeper with a rough deep voice. Today he changes dollars.", "j": "He is a cheerful, innocent, slightly silly young man from Baghdad."}
+ "acts": {
+  "f": "He is an old, hot-tempered, funny Baghdad shopkeeper with a rough deep voice. Today he changes dollars.",
+  "j": "He is a cheerful, innocent, slightly silly young man from Baghdad."
+ },
+ "end": [
+  "بيش المية دولار يمكم؟",
+  "اكتب المحافظة"
+ ]
 }

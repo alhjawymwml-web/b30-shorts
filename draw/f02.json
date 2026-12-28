@@ -1,0 +1,97 @@
+{
+ "id": "f02",
+ "sound": "",
+ "model": "klein4",
+ "size": [
+  576,
+  1024
+ ],
+ "title": "كل ما يعصب الدولار يصعد 😂💵 #العراق #تحشيش #ضحك #الدولار #shorts",
+ "idea": "The rate board behind him (price of 100 dollars, invented numbers) climbs with his anger. The customer finds out and turns out to be a seller, so he makes him angry on purpose.",
+ "look": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags.",
+ "shop": "a very small money exchange shop: plain light green wall, one brown wooden counter, two neat piles of plain green paper notes without any writing",
+ "refs": {
+  "F": "draw/ref/F.jpg",
+  "J": "draw/ref/J.jpg"
+ },
+ "people": {
+  "F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen",
+  "J": "a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie"
+ },
+ "shots": [
+  {
+   "n": 1,
+   "at": "ask",
+   "draw": "{J} leans with one arm on the counter of {shop}, friendly open face, one palm up as he asks a question, mouth open. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 2,
+   "at": "calm",
+   "draw": "{F} sits behind the counter of {shop}, half asleep, his cheek rests heavily on one fist, eyes almost closed, mouth a little open. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 3,
+   "at": "up",
+   "draw": "{J} in {shop} looks up with big surprised eyes and points up with one finger over the head of the viewer, sly half smile, mouth open. Medium close-up from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 4,
+   "at": "boom",
+   "draw": "{F} EXPLODES with anger behind the counter of {shop}: he jumps up, whole face bright red like a tomato, huge round eyes, mouth wide open and shouting, thick steam shoots out of both ears, the green paper notes fly through the air. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 5,
+   "at": "sell",
+   "draw": "{J} hugs one huge open sack that is full to the top with plain green paper notes, on the counter of {shop}, very happy sly smile, one eye winks, mouth open. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  }
+ ],
+ "board": {
+  "title": "سعر المية دولار",
+  "money": 1,
+  "at": [
+   [
+    "ask",
+    150000
+   ],
+   [
+    "up",
+    155000,
+    160000
+   ],
+   [
+    "boom",
+    160000,
+    190000
+   ],
+   [
+    "sell",
+    190000
+   ]
+  ]
+ }
+}

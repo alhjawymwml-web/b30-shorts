@@ -4,19 +4,114 @@
  "real": 1,
  "music": false,
  "plate": "وزير الكهرباء",
- "title": "أبو فرحان وزير الكهرباء 😂⚡ #shorts",
- "voices": {"f": ["Fenrir", "", "voice-t01e-804e44cb"], "j": ["Puck", ""]},
+ "title": "وزير الكهرباء: هاي مو انطفت، دتستراح! 😂⚡ #العراق #تحشيش #ضحك #الكهرباء #shorts",
+ "voices": {
+  "f": [
+   "Fenrir",
+   ""
+  ],
+  "j": [
+   "Puck",
+   ""
+  ]
+ },
  "lines": [
-  {"scene": "ask", "who": "j", "say": "معالي الوزير، ليش ماكو كهرباء؟", "after": 0.35, "fx": [["flash", 0, 0.7], ["flash", 0.7, 0.5]], "act": "a polite young reporter who is a little angry, serious", "vol": 0},
-  {"scene": "calm", "who": "f", "say": "شوف عيني، الكهرباء عدنا زينة، وما بيها أي شي!", "after": 1.0, "mark": "شي", "fx": [["off", "e+0.12", 1]], "act": "self-satisfied, fatherly, slow, like a minister on television", "vol": -1},
-  {"scene": "dark", "who": "j", "say": "أستاذ، هسه انطفت!", "after": 0.2, "act": "startled whisper in the dark", "vol": -2},
-  {"scene": "rest", "who": "f", "say": "لا يابه، هاي مو انطفت، هاي دتستراح!", "after": 0.35, "act": "sweet and soothing as if a baby sleeps, soft voice", "vol": -2},
-  {"scene": "angry", "who": "j", "say": "إنت معصب؟", "after": 0.45, "fx": [["on", 0, 0.7]], "act": "careful, a little afraid, almost whispering, voice goes up at the end", "vol": -2},
-  {"scene": "no", "who": "f", "say": "منو، أني؟ لا عيني، أني مو عصبي.", "after": 0.3, "fx": [["kettle", 0, 0.35]], "act": "fake sweet and calm through clenched teeth, the anger is near", "vol": -1},
-  {"scene": "red", "who": "j", "say": "بس وجهك أحمر!", "after": 0.2, "fx": [["kettle", 0, 0.7]], "act": "pointing it out, innocent, a little cheeky", "vol": 0},
-  {"scene": "boom", "who": "f", "say": "گتلك أني مو عصبيييي!!", "after": 0.25, "fx": [["thud", 0, 1], ["zap", 0.1, 0.9], ["pop", 0.15, 0.9]], "act": "EXPLODES: screams in rage at the top of his lungs, voice cracks, long stretched last word", "vol": 5},
-  {"scene": "back", "who": "j", "say": "رجعت الكهرباء! لا توگف، عصّب بعد!", "after": 0.25, "mark": "عصّب", "fx": [["cheer", 0, 0.7], ["ta", 0, 0.6]], "act": "overjoyed, shouting with joy, cheering him on", "vol": 2},
-  {"scene": "again", "who": "f", "say": "ولك أني مو عصبيييي!!", "after": 1.3, "fx": [["thud", 0, 1], ["zap", 0.1, 1], ["zap", 1.0, 0.8], ["pop", "e+0.1", 0.8]], "act": "screams furious, hoarse, close to crying with rage, long stretched word", "vol": 5}
+  {
+   "scene": "ask",
+   "who": "j",
+   "say": "معالي الوزير، وين الكهرباء؟",
+   "after": 0.12,
+   "act": "a reporter, clear and quick, a little fed up",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "calm",
+   "who": "f",
+   "say": "موجودة عيني، وما بيها أي شي!",
+   "after": 0.35,
+   "act": "smooth, sweet, very sure of himself, like a politician on television",
+   "vol": 0,
+   "fx": [
+    [
+     "off",
+     "e+0.1",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "dark",
+   "who": "j",
+   "say": "هسه انطفت!",
+   "after": 0.15,
+   "act": "dry, short",
+   "vol": 0
+  },
+  {
+   "scene": "rest",
+   "who": "f",
+   "say": "لا يابه، هاي دتستراح!",
+   "after": 0.3,
+   "act": "quiet and soothing in the dark, as if somebody sleeps next to him",
+   "vol": -2
+  },
+  {
+   "scene": "angry",
+   "who": "j",
+   "say": "معصب؟",
+   "after": 0.2,
+   "act": "teasing, one word, innocent",
+   "vol": 0
+  },
+  {
+   "scene": "boom",
+   "who": "f",
+   "say": "أني مو عصبيييي!!",
+   "after": 0.35,
+   "act": "EXPLODES: screams in rage at the top of his lungs, voice cracks, long stretched last word",
+   "vol": 5,
+   "fx": [
+    [
+     "thud",
+     0,
+     1
+    ],
+    [
+     "pop",
+     0.15,
+     0.7
+    ]
+   ]
+  },
+  {
+   "scene": "back",
+   "who": "j",
+   "say": "رجعت! عصّب بعد!",
+   "after": 2.4,
+   "act": "overjoyed, cheering",
+   "vol": 1,
+   "fx": [
+    [
+     "pop",
+     "e+0.1",
+     0.6
+    ]
+   ]
+  }
  ],
- "acts": {"f": "He is an old, hot-tempered, funny Baghdad shopkeeper with a rough deep voice. Today he plays the minister of electricity and is very proud of it.", "j": "He is a polite, innocent, slightly cheeky young reporter from Baghdad."}
+ "acts": {
+  "f": "He is an old, hot-tempered, funny Baghdad shopkeeper with a rough deep voice. Today he plays the minister of electricity and is very proud of it.",
+  "j": "He is a polite, innocent, slightly cheeky young reporter from Baghdad."
+ },
+ "end": [
+  "چم ساعة تجيكم الكهرباء؟",
+  "اكتب المحافظة"
+ ]
 }

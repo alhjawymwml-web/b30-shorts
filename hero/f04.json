@@ -7,23 +7,159 @@
  "course": 1,
  "title": "أبو فرحان يعلّم الزيدي شلون ما يعصب 😂 #shorts",
  "idea": "Trend of 27-12: the prime minister asked in a talk of 25-12 whether his face looks like violence (469K on one clip, 520 likes for the comment that repeats it). أبو فرحان gives a course in keeping calm. The pupil only counts electricity, dollar, tomatoes, and the teacher explodes: now the question fits the teacher.",
- "source": ["https://youtu.be/8Ci9QJKHrZQ (the public words: does the look of my face show violence?)", "https://www.collector.com.tr/1035968611 (he answers a question about his tense face: how can I be at ease when the situation in Iraq is not)"],
+ "source": [
+  "https://youtu.be/8Ci9QJKHrZQ (the public words: does the look of my face show violence?)",
+  "https://www.collector.com.tr/1035968611 (he answers a question about his tense face: how can I be at ease when the situation in Iraq is not)"
+ ],
  "rules": "Drawn caricature, his own real question and answer in short form, no insult, no accusation, no copied voice. The one who loses his temper is أبو فرحان.",
  "note": "كارتون ساخر، الكلام من الخيال",
- "voices": {"f": ["Fenrir", ""], "g": ["Orus", ""]},
- "end": ["منو يعصب أكثر؟", "أبو فرحان لو الزيدي؟"],
+ "voices": {
+  "f": [
+   "Fenrir",
+   ""
+  ],
+  "g": [
+   "Orus",
+   ""
+  ]
+ },
+ "end": [
+  "منو يعصب أكثر؟",
+  "أبو فرحان لو الزيدي؟"
+ ],
  "lines": [
-  {"scene": "ask", "who": "g", "say": "حجي، هل إيحاء وجهي يدل على العنف؟", "after": 0.25, "act": "worried and hurt, serious, low voice, slowly, as if he asks a doctor", "vol": 0},
-  {"scene": "calm", "who": "f", "say": "أبد عيني! بس ابتسم شوية.", "after": 0.2, "act": "very sweet and soothing, smiling, soft warm voice, like calming a child", "vol": -1},
-  {"scene": "smile", "who": "g", "say": "هاي أني مبتسم.", "after": 0.7, "fx": [["cricket", "e+0.05", 0.7]], "act": "completely flat and cold, deadpan, no smile at all, very short", "vol": -3},
-  {"scene": "teach", "who": "f", "say": "تعلّم مني، أني أبد ما أعصب!", "after": 0.2, "act": "proud and boasting, very relaxed, slow, enjoying himself", "vol": 0},
-  {"scene": "why", "who": "g", "say": "شلون أرتاح، والوضع مو مريح؟", "after": 0.2, "act": "deep tired sigh in the voice, complaining, heavy, fed up", "vol": -1},
-  {"scene": "what", "who": "f", "say": "ليش، شنو اللي مو مريح؟", "after": 0.25, "act": "light, curious, still smiling, friendly", "vol": 0},
-  {"scene": "red", "who": "g", "say": "الكهرباء، الدولار، الطماطة.", "after": 0.3, "mark": "الطماطة", "fx": [["kettle", 0, 0.7]], "act": "reads a sad list, each word slower and heavier than the one before, bitter", "vol": -1},
-  {"scene": "boom", "who": "f", "say": "الطماااطة؟! أني مو عصبيييي!!", "after": 0.3, "fx": [["thud", 0, 1], ["pop", 0.15, 0.7]], "act": "EXPLODES: screams in rage at the top of his lungs, voice cracks, long stretched words", "vol": 5},
-  {"scene": "flip", "who": "g", "say": "حجي، إيحاء وجهك يدل على العنف.", "after": 0.35, "fx": [["cricket", 0, 0.4]], "act": "almost a whisper, very calm and slow, secretly amused", "vol": -3},
-  {"scene": "again", "who": "f", "say": "ولك هاي أني مبتسسسم!!", "after": 1.6, "fx": [["thud", 0, 1], ["pop", "e+0.1", 0.8]], "act": "screams with clenched teeth, a forced smile in the voice, close to crying with rage", "vol": 5}
+  {
+   "scene": "ask",
+   "who": "g",
+   "say": "حجي، هل إيحاء وجهي يدل على العنف؟",
+   "after": 0.25,
+   "act": "worried and hurt, serious, low voice, slowly, as if he asks a doctor",
+   "vol": 0
+  },
+  {
+   "scene": "calm",
+   "who": "f",
+   "say": "أبد عيني! بس ابتسم شوية.",
+   "after": 0.2,
+   "act": "very sweet and soothing, smiling, soft warm voice, like calming a child",
+   "vol": -1
+  },
+  {
+   "scene": "smile",
+   "who": "g",
+   "say": "هاي أني مبتسم.",
+   "after": 0.7,
+   "fx": [
+    [
+     "cricket",
+     "e+0.05",
+     0.7
+    ]
+   ],
+   "act": "completely flat and cold, deadpan, no smile at all, very short",
+   "vol": -3
+  },
+  {
+   "scene": "teach",
+   "who": "f",
+   "say": "تعلّم مني، أني أبد ما أعصب!",
+   "after": 0.3,
+   "act": "proud and boasting, very relaxed, slow, enjoying himself",
+   "vol": 0
+  },
+  {
+   "scene": "why",
+   "who": "g",
+   "say": "شلون أرتاح، والوضع مو مريح؟",
+   "after": 0.2,
+   "act": "deep tired sigh in the voice, complaining, heavy, fed up",
+   "vol": -1,
+   "cut": 1
+  },
+  {
+   "scene": "what",
+   "who": "f",
+   "say": "ليش، شنو اللي مو مريح؟",
+   "after": 0.25,
+   "act": "light, curious, still smiling, friendly",
+   "vol": 0,
+   "cut": 1
+  },
+  {
+   "scene": "red",
+   "who": "g",
+   "say": "الكهرباء، الدولار، الطماطة.",
+   "after": 0.3,
+   "mark": "الطماطة",
+   "fx": [
+    [
+     "kettle",
+     0,
+     0.7
+    ]
+   ],
+   "act": "reads a sad list, each word slower and heavier than the one before, bitter",
+   "vol": -1
+  },
+  {
+   "scene": "boom",
+   "who": "f",
+   "say": "الطماااطة؟! أني مو عصبيييي!!",
+   "after": 0.3,
+   "fx": [
+    [
+     "thud",
+     0,
+     1
+    ],
+    [
+     "pop",
+     0.15,
+     0.7
+    ]
+   ],
+   "act": "EXPLODES: screams in rage at the top of his lungs, voice cracks, long stretched words",
+   "vol": 5
+  },
+  {
+   "scene": "flip",
+   "who": "g",
+   "say": "حجي، إيحاء وجهك يدل على العنف.",
+   "after": 0.35,
+   "fx": [
+    [
+     "cricket",
+     0,
+     0.4
+    ]
+   ],
+   "act": "almost a whisper, very calm and slow, secretly amused",
+   "vol": -3
+  },
+  {
+   "scene": "again",
+   "who": "f",
+   "say": "ولك هاي أني مبتسسسم!!",
+   "after": 1.6,
+   "fx": [
+    [
+     "thud",
+     0,
+     1
+    ],
+    [
+     "pop",
+     "e+0.1",
+     0.8
+    ]
+   ],
+   "act": "screams with clenched teeth, a forced smile in the voice, close to crying with rage",
+   "vol": 5
+  }
  ],
  "take": "talk-f04-1/f04-take2.wav",
- "acts": {"f": "He is an old, hot-tempered, funny Baghdad shopkeeper with a rough deep voice. He teaches a course in staying calm but he is the angriest man in Iraq.", "g": "He is a stiff, serious man in a suit with a deep tired voice who never smiles."}
+ "acts": {
+  "f": "He is an old, hot-tempered, funny Baghdad shopkeeper with a rough deep voice. He teaches a course in staying calm but he is the angriest man in Iraq.",
+  "g": "He is a stiff, serious man in a suit with a deep tired voice who never smiles."
+ }
 }

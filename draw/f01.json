@@ -1,0 +1,74 @@
+{
+ "id": "f01",
+ "sound": "",
+ "model": "klein4",
+ "size": [
+  576,
+  1024
+ ],
+ "title": "وزير الكهرباء: هاي مو انطفت، دتستراح! 😂⚡ #العراق #تحشيش #ضحك #الكهرباء #shorts",
+ "idea": "",
+ "look": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags.",
+ "shop": "a very simple press room: plain light blue wall, one brown wooden desk with two small plain black microphones, one round lamp hangs from the ceiling",
+ "refs": {
+  "F": "draw/ref/F.jpg",
+  "J": "draw/ref/J.jpg"
+ },
+ "people": {
+  "F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen, over it a dark navy suit jacket and a wide plain red tie",
+  "J": "a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie"
+ },
+ "shots": [
+  {
+   "n": 1,
+   "at": "ask",
+   "draw": "{J} stands in {shop} and holds one small plain black microphone towards the viewer, serious asking face, one eyebrow raised, mouth open. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 2,
+   "at": "calm",
+   "draw": "{F} sits behind the desk in {shop} like a minister, sweet sure smile, one open hand raised, mouth open, the lamp above him shines warm. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 3,
+   "at": "dark",
+   "draw": "The same press room in complete darkness: everything is nearly black dark blue, the lamp is off. In the dark one can only see two big round white cartoon eyes with black pupils, two thick grey eyebrows above them, and very faintly the white skullcap and the outline of {F}. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ],
+   "hush": "boom"
+  },
+  {
+   "n": 4,
+   "at": "boom",
+   "draw": "{F} EXPLODES with anger behind the desk in {shop}: he jumps up, whole face bright red like a tomato, huge round eyes, mouth wide open and shouting, thick steam shoots out of both ears, the lamp above him shines extremely bright yellow with short yellow light rays around it. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 5,
+   "at": "back",
+   "draw": "{J} in {shop} cheers with both arms up, very happy big smile, eyes shining, the room is very bright and sunny yellow. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  }
+ ]
+}

@@ -1,32 +1,8 @@
 [
  {
-  "id": "f08-01",
+  "id": "f04-02",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a clever thin Iraqi schoolboy of about 13, drawn very simply: short neat black hair, big round glasses, smooth face, white shirt under a plain navy blue sweater, dark blue school backpack stands in a simple headmaster's office in a school: plain light green wall, one big brown wooden desk, one window with sun, a small brass hand bell and holds one large empty white sheet of paper with both hands in front of his chest towards the viewer, the sheet is completely blank, hurt proud face, mouth open. Medium shot from the front, he is alone in the picture.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   7,
-   11,
-   23
-  ]
- },
- {
-  "id": "f08-02",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a chubby sleepy Iraqi schoolboy of about 13, drawn very simply: messy black hair, round smooth face, white shirt that hangs out, plain grey sweater sits on a school bench and sleeps with his head on the desk, mouth open, a little drool, one large empty white sheet of paper lies on his back, the sheet is completely blank and faces the viewer, a half-eaten sandwich in his hand. Medium shot from the front, he is alone in the picture.",
-  "w": 576,
-  "h": 1024,
-  "seeds": [
-   7,
-   11,
-   23
-  ]
- },
- {
-  "id": "f08-03",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits behind the brown wooden desk in a simple headmaster's office in a school: plain light green wall, one big brown wooden desk, one window with sun, a small brass hand bell, both arms spread wide like a wise kind king, eyes closed, warm proud smile, mouth open. Medium shot from the front, he is alone in the picture.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits behind the desk in a very simple classroom: plain light teal wall, one brown wooden desk, on the desk one small yellow ball with a smiling face, very sweet soothing smile, head tilted a little, both open palms held low in a calming gesture, mouth open. Medium shot from the front. He is alone in the picture.",
   "w": 576,
   "h": 1024,
   "seeds": [
@@ -39,21 +15,39 @@
   ]
  },
  {
-  "id": "f08-04",
+  "id": "f04-04",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a clever thin Iraqi schoolboy of about 13, drawn very simply: short neat black hair, big round glasses, smooth face, white shirt under a plain navy blue sweater, dark blue school backpack in a simple headmaster's office in a school: plain light green wall, one big brown wooden desk, one window with sun, a small brass hand bell, close-up of his face, sweet innocent smile, one eyebrow raised, he pushes his round glasses up with one finger, looking straight at the viewer. He is alone in the picture.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) leans back very relaxed behind the desk in a very simple classroom: plain light teal wall, one brown wooden desk, on the desk one small yellow ball with a smiling face, one hand flat on his chest, the other finger raised, eyes closed, proud smile, mouth open. Medium shot from the front. He is alone in the picture.",
   "w": 576,
   "h": 1024,
   "seeds": [
    7,
    11,
    23
+  ],
+  "refs": [
+   "draw/ref/F.jpg"
   ]
  },
  {
-  "id": "f08-05",
+  "id": "f04-06",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) jumps up behind the brown wooden desk in a simple headmaster's office in a school: plain light green wall, one big brown wooden desk, one window with sun, a small brass hand bell, face bright red like a tomato, steam comes out of both ears, eyes wide open, mouth wide open and shouting, he presses a small brown wallet to his chest with both hands. Medium shot from the front, he is alone in the picture. The feeling is extreme and clear at first sight, much stronger than in real life.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Close-up of Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in a very simple classroom: plain light teal wall, one brown wooden desk, on the desk one small yellow ball with a smiling face: he tries hard to stay calm, lips pressed together, cheeks puffed out like balloons, eyes wide open, big sweat drops on the forehead, face a little red, mouth closed. From the front. He is alone in the picture.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "f04-07",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) EXPLODES with anger behind the desk in a very simple classroom: plain light teal wall, one brown wooden desk, on the desk one small yellow ball with a smiling face: he jumps up, whole face bright red like a tomato, huge round eyes, mouth wide open and shouting, thick steam shoots out of both ears, both fists in the air. Medium shot from the front. He is alone in the picture. The feeling is extreme and clear at first sight, much stronger than in real life.",
   "w": 576,
   "h": 1024,
   "seeds": [
@@ -69,9 +63,69 @@
   ]
  },
  {
-  "id": "f08-06",
+  "id": "f04-09",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. In a simple headmaster's office in a school: plain light green wall, one big brown wooden desk, one window with sun, a small brass hand bell: the school cleaner, a thin cheerful Iraqi man of about 55, drawn very simply: short grey hair, no hat, smooth shaved face, plain light blue work coat sits like a king in the big chair behind the brown wooden desk, both feet on the desk, a small glass of red tea in his hand, relaxed happy smile. In front of the desk stands Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) and sweeps the floor with a broom, very angry red face. Wide shot from the front, exactly two people in the picture. The feeling is extreme and clear at first sight, much stronger than in real life.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Close-up of Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in a very simple classroom: plain light teal wall, one brown wooden desk, on the desk one small yellow ball with a smiling face: his face is bright red, he pulls the two corners of his own mouth up with his two index fingers into a forced smile, clenched white teeth, wide twitching eyes, steam comes out of both ears. From the front. He is alone in the picture.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "f02-01",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie (exactly the same person as in reference picture 1: same face, nose, eyebrows, glasses and clothes, same drawing style) leans with one arm on the counter of a very small money exchange shop: plain light green wall, one brown wooden counter, two neat piles of plain green paper notes without any writing, friendly open face, one palm up as he asks a question, mouth open. Medium shot from the front. He is alone in the picture.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/J.jpg"
+  ]
+ },
+ {
+  "id": "f02-02",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits behind the counter of a very small money exchange shop: plain light green wall, one brown wooden counter, two neat piles of plain green paper notes without any writing, half asleep, his cheek rests heavily on one fist, eyes almost closed, mouth a little open. Medium shot from the front. He is alone in the picture.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "f02-03",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie (exactly the same person as in reference picture 1: same face, nose, eyebrows, glasses and clothes, same drawing style) in a very small money exchange shop: plain light green wall, one brown wooden counter, two neat piles of plain green paper notes without any writing looks up with big surprised eyes and points up with one finger over the head of the viewer, sly half smile, mouth open. Medium close-up from the front. He is alone in the picture.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/J.jpg"
+  ]
+ },
+ {
+  "id": "f02-04",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) EXPLODES with anger behind the counter of a very small money exchange shop: plain light green wall, one brown wooden counter, two neat piles of plain green paper notes without any writing: he jumps up, whole face bright red like a tomato, huge round eyes, mouth wide open and shouting, thick steam shoots out of both ears, the green paper notes fly through the air. Medium shot from the front. He is alone in the picture. The feeling is extreme and clear at first sight, much stronger than in real life.",
   "w": 576,
   "h": 1024,
   "seeds": [
@@ -84,6 +138,99 @@
   ],
   "refs": [
    "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "f02-05",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie (exactly the same person as in reference picture 1: same face, nose, eyebrows, glasses and clothes, same drawing style) hugs one huge open sack that is full to the top with plain green paper notes, on the counter of a very small money exchange shop: plain light green wall, one brown wooden counter, two neat piles of plain green paper notes without any writing, very happy sly smile, one eye winks, mouth open. Medium shot from the front. He is alone in the picture.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/J.jpg"
+  ]
+ },
+ {
+  "id": "f01-01",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie (exactly the same person as in reference picture 1: same face, nose, eyebrows, glasses and clothes, same drawing style) stands in a very simple press room: plain light blue wall, one brown wooden desk with two small plain black microphones, one round lamp hangs from the ceiling and holds one small plain black microphone towards the viewer, serious asking face, one eyebrow raised, mouth open. Medium shot from the front. He is alone in the picture.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/J.jpg"
+  ]
+ },
+ {
+  "id": "f01-02",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen, over it a dark navy suit jacket and a wide plain red tie (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits behind the desk in a very simple press room: plain light blue wall, one brown wooden desk with two small plain black microphones, one round lamp hangs from the ceiling like a minister, sweet sure smile, one open hand raised, mouth open, the lamp above him shines warm. Medium shot from the front. He is alone in the picture.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "f01-03",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. The same press room in complete darkness: everything is nearly black dark blue, the lamp is off. In the dark one can only see two big round white cartoon eyes with black pupils, two thick grey eyebrows above them, and very faintly the white skullcap and the outline of Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen, over it a dark navy suit jacket and a wide plain red tie (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style). Medium shot from the front. He is alone in the picture.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "f01-04",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen, over it a dark navy suit jacket and a wide plain red tie (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) EXPLODES with anger behind the desk in a very simple press room: plain light blue wall, one brown wooden desk with two small plain black microphones, one round lamp hangs from the ceiling: he jumps up, whole face bright red like a tomato, huge round eyes, mouth wide open and shouting, thick steam shoots out of both ears, the lamp above him shines extremely bright yellow with short yellow light rays around it. Medium shot from the front. He is alone in the picture. The feeling is extreme and clear at first sight, much stronger than in real life.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7,
+   11,
+   23
+  ],
+  "cure": [
+   "weak face"
+  ],
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "f01-05",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie (exactly the same person as in reference picture 1: same face, nose, eyebrows, glasses and clothes, same drawing style) in a very simple press room: plain light blue wall, one brown wooden desk with two small plain black microphones, one round lamp hangs from the ceiling cheers with both arms up, very happy big smile, eyes shining, the room is very bright and sunny yellow. Medium shot from the front. He is alone in the picture.",
+  "w": 576,
+  "h": 1024,
+  "seeds": [
+   7,
+   11,
+   23
+  ],
+  "refs": [
+   "draw/ref/J.jpg"
   ]
  }
 ]
