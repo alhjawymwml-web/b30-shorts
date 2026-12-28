@@ -1,8 +1,8 @@
 [
  {
-  "id": "hy-f1203a",
+  "id": "vg0624a",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but his face is completely different, an extremely unlucky funny photo: the left eye is squeezed shut, the right eye is bulging and huge, the eyebrows are at different heights, the mouth is wide open and pulled to one side with crooked teeth, the tongue hangs out, the white cap has slipped over one ear. Very exaggerated grimace.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same bed, the same blue blanket, the same terrified sweating face and the same white cap. Exactly two arms: one hand holds the black phone at his ear, the other hand lies flat on the blanket. The metal tray lies alone on the blanket in front of him, no hand touches it.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -10,13 +10,13 @@
   ],
   "up": 1,
   "refs": [
-   "release:draw-35/vf12-03-7.png"
+   "release:draw-35/vf06-24-7.png"
   ]
  },
  {
-  "id": "hy-f1203b",
+  "id": "vg0624b",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but his face is completely different, an extremely unlucky funny photo: the left eye is squeezed shut, the right eye is bulging and huge, the eyebrows are at different heights, the mouth is wide open and pulled to one side with crooked teeth, the tongue hangs out, the white cap has slipped over one ear. Very exaggerated grimace.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same bed, the same blue blanket, the same terrified sweating face and the same white cap. Exactly two arms: one hand holds the black phone at his ear, the other hand lies flat on the blanket. The metal tray lies alone on the blanket in front of him, no hand touches it.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -24,13 +24,13 @@
   ],
   "up": 1,
   "refs": [
-   "release:draw-35/vf12-03-7.png"
+   "release:draw-35/vf06-24-7.png"
   ]
  },
  {
-  "id": "hy-f1203c",
+  "id": "vg0624c",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but his face is completely different, an extremely unlucky funny photo: the left eye is squeezed shut, the right eye is bulging and huge, the eyebrows are at different heights, the mouth is wide open and pulled to one side with crooked teeth, the tongue hangs out, the white cap has slipped over one ear. Very exaggerated grimace.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same bed, the same blue blanket, the same terrified sweating face and the same white cap. Exactly two arms: one hand holds the black phone at his ear, the other hand lies flat on the blanket. The metal tray lies alone on the blanket in front of him, no hand touches it.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -38,13 +38,13 @@
   ],
   "up": 1,
   "refs": [
-   "release:draw-35/vf12-03-7.png"
+   "release:draw-35/vf06-24-7.png"
   ]
  },
  {
-  "id": "hy-f1205a",
+  "id": "vg1207a",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but he poses like a film star: his head is tilted, a broad charming smile with shining white teeth under the moustache, one eyebrow raised high, one eye winks, the chin rests on his hand. Very exaggerated and vain.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old white car seen from the front with the same orange cat on the roof, the same old man and the same woman. Only one steering wheel in the whole car, in front of the old man; in front of the woman there is only a plain flat grey dashboard. Both look proudly into the camera and wave with one hand each.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -52,13 +52,13 @@
   ],
   "up": 1,
   "refs": [
-   "release:draw-35/vf12-05-7.png"
+   "release:draw-35/vf12-07-7.png"
   ]
  },
  {
-  "id": "hy-f1205b",
+  "id": "vg1207b",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but he poses like a film star: his head is tilted, a broad charming smile with shining white teeth under the moustache, one eyebrow raised high, one eye winks, the chin rests on his hand. Very exaggerated and vain.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old white car seen from the front with the same orange cat on the roof, the same old man and the same woman. Only one steering wheel in the whole car, in front of the old man; in front of the woman there is only a plain flat grey dashboard. Both look proudly into the camera and wave with one hand each.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -66,235 +66,21 @@
   ],
   "up": 1,
   "refs": [
-   "release:draw-35/vf12-05-7.png"
+   "release:draw-35/vf12-07-7.png"
   ]
  },
  {
-  "id": "hy-f0622a",
+  "id": "vg1207c",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but no blue circles on the face. He plays a car horn with his mouth: his own tanned cheeks are puffed out very round and fat full of air, the lips are pushed forward into a small round O, the eyes are wide open and round. He holds the metal tray tilted with both hands like a steering wheel.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old white car seen from the front with the same orange cat on the roof, the same old man and the same woman. Only one steering wheel in the whole car, in front of the old man; in front of the woman there is only a plain flat grey dashboard. Both look proudly into the camera and wave with one hand each.",
   "w": 432,
   "h": 768,
   "seeds": [
-   7
+   33
   ],
   "up": 1,
   "refs": [
-   "release:draw-35/vf06-22-7.png"
-  ]
- },
- {
-  "id": "hy-f0622b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but no blue circles on the face. He plays a car horn with his mouth: his own tanned cheeks are puffed out very round and fat full of air, the lips are pushed forward into a small round O, the eyes are wide open and round. He holds the metal tray tilted with both hands like a steering wheel.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-35/vf06-22-7.png"
-  ]
- },
- {
-  "id": "hy-f0724a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but he sits wrapped from the neck to the floor in a huge pile of thick colourful blankets like a mountain, no arms can be seen, only his face looks out, his eyes are wide open and stubborn, icicles hang from the moustache, a fat orange cat with a scarf sleeps on top of his cap. The cream heater stands cold beside him.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-35/vf07-24-7.png"
-  ]
- },
- {
-  "id": "hy-f0724b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but he sits wrapped from the neck to the floor in a huge pile of thick colourful blankets like a mountain, no arms can be seen, only his face looks out, his eyes are wide open and stubborn, icicles hang from the moustache, a fat orange cat with a scarf sleeps on top of his cap. The cream heater stands cold beside him.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-35/vf07-24-7.png"
-  ]
- },
- {
-  "id": "hy-hostshocka",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same fat man as in the reference picture, the same face, the same grey moustache, the same light grey dishdasha and brown cardigan, shocked: he holds his head with both hands, very wide open round eyes, eyebrows high, mouth open a little. Seen from the front from the head to the waist, exactly two arms, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-36/hx-hostb-21.png"
-  ]
- },
- {
-  "id": "hy-hostshockb",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same fat man as in the reference picture, the same face, the same grey moustache, the same light grey dishdasha and brown cardigan, shocked: he holds his head with both hands, very wide open round eyes, eyebrows high, mouth open a little. Seen from the front from the head to the waist, exactly two arms, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-36/hx-hostb-21.png"
-  ]
- },
- {
-  "id": "hy-drivershocka",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same man as in the reference picture, the same face, the same black moustache and grey beard, the same green shirt and grey vest, shocked: he holds his head with both hands, very wide open round eyes, eyebrows high, mouth open a little. Seen from the front from the head to the waist, exactly two arms, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-36/hx-driverb-21.png"
-  ]
- },
- {
-  "id": "hy-drivershockb",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same man as in the reference picture, the same face, the same black moustache and grey beard, the same green shirt and grey vest, shocked: he holds his head with both hands, very wide open round eyes, eyebrows high, mouth open a little. Seen from the front from the head to the waist, exactly two arms, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-36/hx-driverb-21.png"
-  ]
- },
- {
-  "id": "hy-groomshocka",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same groom as in the reference picture, the same face, the same black suit, bow tie and white flower, shocked: he holds his head with both hands, very wide open round eyes, eyebrows high, mouth open a little. Seen from the front from the head to the waist, exactly two arms, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-36/hx-grooma-7.png"
-  ]
- },
- {
-  "id": "hy-groomshockb",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same groom as in the reference picture, the same face, the same black suit, bow tie and white flower, shocked: he holds his head with both hands, very wide open round eyes, eyebrows high, mouth open a little. Seen from the front from the head to the waist, exactly two arms, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-36/hx-grooma-7.png"
-  ]
- },
- {
-  "id": "hy-closeta",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene: a tiny storage room under a staircase, very narrow and low, with brooms and buckets. The same fat man as in the reference picture, the same grey moustache, the same light grey dishdasha and brown cardigan, sits squeezed inside on a very small mattress with an old suitcase on his knees, sad eyes, mouth closed, one bare light bulb above him. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-36/hx-hostb-21.png"
-  ]
- },
- {
-  "id": "hy-closetb",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene: a tiny storage room under a staircase, very narrow and low, with brooms and buckets. The same fat man as in the reference picture, the same grey moustache, the same light grey dishdasha and brown cardigan, sits squeezed inside on a very small mattress with an old suitcase on his knees, sad eyes, mouth closed, one bare light bulb above him. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-36/hx-hostb-21.png"
-  ]
- },
- {
-  "id": "hy-drivesa",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A sunny Baghdad street, an old orange and white taxi stands at the side. The same man as in the reference picture, the same face, moustache and green shirt, leans far out of the taxi window with one arm stretched out in despair, mouth open. In the foreground a young man with curly black hair, a thick black moustache and an orange tracksuit walks away calmly towards the viewer with both hands in his pockets, half-closed eyes. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-36/hx-driverb-21.png",
-   "draw/ref/hamni.jpg"
-  ]
- },
- {
-  "id": "hy-drivesb",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A sunny Baghdad street, an old orange and white taxi stands at the side. The same man as in the reference picture, the same face, moustache and green shirt, leans far out of the taxi window with one arm stretched out in despair, mouth open. In the foreground a young man with curly black hair, a thick black moustache and an orange tracksuit walks away calmly towards the viewer with both hands in his pockets, half-closed eyes. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-36/hx-driverb-21.png",
-   "draw/ref/hamni.jpg"
-  ]
- },
- {
-  "id": "hy-shelfa",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene in the living room of a young couple at night: the same young man as in the first reference picture, still wrapped in shiny red gift paper with golden ribbon and the big golden bow on his curly hair, sits on a high wall shelf between a vase and a clock like a decoration, bored tired face, mouth closed. Below him the groom of the second reference picture in his black suit sits on the sofa and looks up at him in despair. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-36/hx-giftheadb-21.png",
-   "release:draw-36/hx-grooma-7.png"
-  ]
- },
- {
-  "id": "hy-shelfb",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene in the living room of a young couple at night: the same young man as in the first reference picture, still wrapped in shiny red gift paper with golden ribbon and the big golden bow on his curly hair, sits on a high wall shelf between a vase and a clock like a decoration, bored tired face, mouth closed. Below him the groom of the second reference picture in his black suit sits on the sofa and looks up at him in despair. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "release:draw-36/hx-giftheadb-21.png",
-   "release:draw-36/hx-grooma-7.png"
+   "release:draw-35/vf12-07-7.png"
   ]
  }
 ]

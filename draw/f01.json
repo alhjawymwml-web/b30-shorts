@@ -26,7 +26,8 @@
    "seeds": [
     7
    ],
-   "quiet": 1
+   "quiet": 1,
+   "pic": "draw-35/vf01-20-7.png"
   },
   {
    "n": 21,
@@ -34,7 +35,8 @@
    "draw": "{J} stands in front of a plain light blue wall, no table, no desk, he stretches one hand with a black microphone with a thick foam ball far towards the viewer, serious asking face, one eyebrow raised, mouth open. Medium shot from the front. He is alone in the picture.",
    "seeds": [
     7
-   ]
+   ],
+   "pic": "draw-35/vf01-21-7.png"
   },
   {
    "n": 2,
@@ -79,7 +81,8 @@
    "draw": "{J} in front of a plain light blue wall, no table, no desk jumps high into the air with joy, both arms up, a black microphone in one hand, laughing with a wide open mouth, eyes shining, the wall is bright and sunny yellow light falls on him. Medium shot from the front. He is alone in the picture.",
    "seeds": [
     7
-   ]
+   ],
+   "pic": "draw-35/vf01-25-7.png"
   }
  ]
 }

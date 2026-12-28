@@ -35,7 +35,8 @@
    "draw": "{M} stands behind the counter in {shop} and holds one large white sheet of paper with both hands in front of his chest towards the viewer, the sheet is completely blank, bored tired face, mouth a little open. Medium shot from the front, he is alone in the picture.",
    "seeds": [
     7
-   ]
+   ],
+   "pic": "draw-35/vf12-01-7.png"
   },
   {
    "n": 2,
@@ -43,7 +44,8 @@
    "draw": "{F} stands in {shop}, he holds one white sheet of paper very close in front of his face with both hands and stares at it, shocked and deeply offended, eyebrows high, mouth open. Medium close-up from the front, he is alone in the picture.",
    "seeds": [
     7
-   ]
+   ],
+   "pic": "draw-35/vf12-02-7.png"
   },
   {
    "n": 33,
@@ -54,7 +56,8 @@
   {
    "n": 11,
    "at": "pay",
-   "same": 1
+   "same": 1,
+   "pic": "draw-35/vf12-01-7.png"
   },
   {
    "n": 4,
@@ -62,7 +65,8 @@
    "draw": "{F} stands in {shop}, he turns his head proudly away like an offended film star, chin up, eyes closed, one finger raised high, mouth open. Medium shot from the front, he is alone in the picture.",
    "seeds": [
     7
-   ]
+   ],
+   "pic": "draw-35/vf12-04-7.png"
   },
   {
    "n": 5,
@@ -80,7 +84,8 @@
    "seeds": [
     7
    ],
-   "quiet": 1
+   "quiet": 1,
+   "pic": "draw-35/vf12-06-7.png"
   },
   {
    "n": 7,
@@ -97,7 +102,8 @@
    "draw": "The counter in {shop} is covered with gigantic high piles of white paper up to the ceiling, only the upper half of the head of {M} looks out between the piles, hair standing up, glasses crooked, exhausted eyes. Medium shot from the front, he is alone in the picture.",
    "seeds": [
     7
-   ]
+   ],
+   "pic": "draw-35/vf12-08-7.png"
   },
   {
    "n": 9,
@@ -105,7 +111,8 @@
    "draw": "{F} stands in {shop} and hugs one big golden empty picture frame tenderly against his cheek like a baby, eyes closed, the happiest softest smile, blushing. Medium close-up from the front, he is alone in the picture.",
    "seeds": [
     7
-   ]
+   ],
+   "pic": "draw-35/vf12-09-7.png"
   }
  ]
 }
