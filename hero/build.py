@@ -140,7 +140,7 @@ for l, s in zip(ep["lines"], S):
 env = low(np.abs(voice), 5000); mixd = voice * 1.6 + fx * (1 - 0.4 * np.clip(env / 0.05, 0, 1)); mixd = np.tanh(mixd * 1.1); mixd *= 0.95 / np.abs(mixd).max()
 with wave.open(f"{out}/raw.wav", "wb") as f:
     f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((mixd * 32767).astype("<i2").tobytes())
-END = "aresample=44100,alimiter=limit=0.75:level=false"
+END = "aresample=44100,alimiter=limit=0.7:level=false"
 if any("vol" in l for l in ep["lines"]):  # feelings stay: a soft compressor and one gain for the whole film
     soft = "acompressor=threshold=-18dB:ratio=1.5:attack=8:release=160"; gain = 0.0
     for _ in range(3):

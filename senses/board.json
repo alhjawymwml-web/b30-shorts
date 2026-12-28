@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 11:37",
+ "made": "2026-12-28 11:38",
  "films": [
   {
    "id": "f03",
@@ -226,11 +226,11 @@
     true,
     true,
     true,
-    true,
+    false,
     false,
     false
    ],
-   "n": 4,
+   "n": 3,
    "posted": false,
    "at": "17:47",
    "due": "2026-12-29",
@@ -1062,7 +1062,7 @@
  },
  "result": {
   "found": {
-   "all": 20,
+   "all": 21,
    "owner": 11,
    "again": 9
   },
@@ -1114,7 +1114,7 @@
    }
   ],
   "lessons_missing": [],
-  "made7": 21
+  "made7": 22
  },
  "asks": [
   {

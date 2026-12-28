@@ -20,4 +20,5 @@ for s in e["shots"]:
     else: assert os.environ.get("DRAFT"), ("no picture for shot", s["n"]); src = ["-f", "lavfi", "-i", f"color=gray:s=1080x1920:r={F}"]; vf = "null"; how = "EMPTY"
     subprocess.run(["ffmpeg", "-v", "error", "-y", *src, "-vf", vf, "-frames:v", str(n), "-start_number", str(a), "-q:v", "2", f"{D}/f/%05d.jpg"], check=True)
     print("SHOT", s["n"], how, a, b, flush=True)
+if any("cap" in s for s in e["shots"]): json.dump([{"t": s["from"], "y": s.get("cap", 1490), "now": 1} for s in e["shots"]], open(D + "/f/caps.json", "w"))  # "cap" of a shot = height of its words, so that they never cover a mouth
 assert at == N, ("the end is missing", at, N); assert all(os.path.exists(f"{D}/f/{i:05d}.jpg") for i in range(N)); print("PICTURES", N)

@@ -1,107 +1,20 @@
 {
  "id": "f10",
  "sound": "",
- "size": [
-  576,
-  1024
- ],
+ "size": [576, 1024],
  "title": "750 صفحة عن الكهرباء 😂 الشابندر ومها الدوري كارتون #العراق #تحشيش #ضحك #كارتون #shorts",
  "idea": "The owner's wish of 28-12: the talk show that Iraqis watch again and again (1.1M on the official video, comments of this month: the best classico of Iraq), with their own words, drawn by us. One story in one sentence: she asks him for 750 pages about electricity instead of Shakira, and at this very word the light goes out.",
  "note": "كارتون: نفس كلامهم بلقاء 2021، والرسم والصوت من عدنا",
- "board": {
-  "title": "نفس كلامهم، دقيقة",
-  "at": {
-   "book": [
-    32
-   ],
-   "power": [
-    33
-   ]
-  },
-  "low": {
-   "book": "مها الدوري",
-   "body": "غالب الشابندر",
-   "fine>": "أبو فرحان، مقدم البرنامج"
-  },
-  "ask": 2.2
- },
+ "board": {"title": "نفس كلامهم، دقيقة", "at": {"book": [32], "power": [33]}, "low": {"book": "مها الدوري", "body": "غالب الشابندر", "fine>": "أبو فرحان، مقدم البرنامج"}, "ask": 2.2},
  "shots": [
-  {
-   "n": 1,
-   "at": "book",
-   "own": "draw/debate.js",
-   "view": "w",
-   "gag": "book",
-   "glass": 1,
-   "word": "سبعمية"
-  },
-  {
-   "n": 2,
-   "at": "body",
-   "own": "draw/debate.js",
-   "view": "m",
-   "brow": 1,
-   "pen": 1
-  },
-  {
-   "n": 3,
-   "at": "more",
-   "own": "draw/debate.js",
-   "view": "two",
-   "smile": 1,
-   "shut": 1,
-   "sink": 0.05
-  },
-  {
-   "n": 4,
-   "at": "wow",
-   "own": "draw/debate.js",
-   "view": "w",
-   "gag": "hands",
-   "pairs": 2
-  },
-  {
-   "n": 5,
-   "at": "fine",
-   "own": "draw/debate.js",
-   "view": "m",
-   "smile": 1,
-   "sink": 0.12
-  },
-  {
-   "n": 6,
-   "at": "fine>+0.1",
-   "own": "draw/debate.js",
-   "view": "host",
-   "mood": "sweat",
-   "tea": 4
-  },
-  {
-   "n": 7,
-   "at": "power",
-   "own": "draw/debate.js",
-   "view": "w",
-   "gag": "book",
-   "glass": 1,
-   "word": "سبعمية",
-   "word2": "اكتبلي"
-  },
-  {
-   "n": 8,
-   "at": "power:الكهرباء-0.12",
-   "own": "draw/debate.js",
-   "view": "two",
-   "pairs": 1,
-   "gag": "dark",
-   "word": "الكهرباء>",
-   "sink": 0.3
-  },
-  {
-   "n": 9,
-   "at": "power>+1.45",
-   "own": "draw/debate.js",
-   "view": "glow",
-   "delay": 0.35
-  }
+  {"n": 1, "at": "book", "own": "draw/debate.js", "view": "w", "gag": "book", "glass": 1, "word": "سبعمية", "cap": 1530},
+  {"n": 2, "at": "body", "own": "draw/debate.js", "view": "m", "brow": 1, "pen": 1},
+  {"n": 3, "at": "more", "own": "draw/debate.js", "view": "two", "smile": 1, "shut": 1, "sink": 0.05, "cap": 926},
+  {"n": 4, "at": "wow", "own": "draw/debate.js", "view": "w", "gag": "hands", "pairs": 2},
+  {"n": 5, "at": "fine", "own": "draw/debate.js", "view": "m", "smile": 1, "sink": 0.12},
+  {"n": 6, "at": "fine>+0.1", "own": "draw/debate.js", "view": "host", "mood": "sweat", "tea": 4},
+  {"n": 7, "at": "power", "own": "draw/debate.js", "view": "w", "gag": "book", "glass": 1, "word": "سبعمية", "word2": "اكتبلي", "cap": 1530},
+  {"n": 8, "at": "power:الكهرباء-0.12", "own": "draw/debate.js", "view": "two", "pairs": 1, "gag": "dark", "word": "الكهرباء>", "sink": 0.3, "cap": 926},
+  {"n": 9, "at": "power>+1.45", "own": "draw/debate.js", "view": "glow", "delay": 0.35}
  ]
 }
