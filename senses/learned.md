@@ -48,7 +48,7 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - speed: 440
 - staff: 2
 - stay: 5
-- steps: 253
+- steps: 254
 - trends: 35
 - voices: 47
 - watched: 15
@@ -57,4 +57,4 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 
 | day | films known | film forecast right | judge pairs | lines in all data bases |
 |---|---|---|---|---|
-| 2026-12-28 | 2906 | 0.517 | 14 | 4,160 |
+| 2026-12-28 | 2906 | 0.517 | 14 | 4,161 |
