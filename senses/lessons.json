@@ -1,0 +1,14 @@
+{
+ "note": "Lessons as questions. A film counts as checked on the board only when every question of its channel has an answer in plan.json (\"checked\": {id: what was SEEN, with the second}). A new fault that anybody finds becomes a question here the same hour, and a line in db/found.jsonl: who found it first, and whether the lesson was already here (again = we knew it and did it anyway).",
+ "ask": [
+  {"id": "first", "q": "Second 0 to 1: is the strangest picture of the film already there and moving? A person who stands, a title or one turning face is a no.", "from": "measured 25-12: two of three leave in the first second; f03 and flash-03 broke it on 28-12"},
+  {"id": "point", "q": "Can somebody who knows nothing say the point in one sentence?", "from": "the owner, story 1: I liked it, but what is the idea?"},
+  {"id": "2d", "q": "Everything drawn in 2D, simple, few lines, no 3D object left?", "from": "the owner, 27-12 and 28-12"},
+  {"id": "music", "q": "Is the voice clearly over the music (pauses at -33 dB or lower)?", "from": "the owner, 27-12"},
+  {"id": "face", "q": "Same face, moustache, clothes and number of fingers in every shot, looked at one by one?", "from": "drawings lose the moustache", "c": [ "abufarhan", "altabiq" ]},
+  {"id": "voice", "q": "Google voice with a feeling for every line, every word read right (listened with senses/listen.py)?", "from": "the owner refused the open voice, 28-12"},
+  {"id": "flag", "q": "No flag with a holy name, no holy text, no outline of a country that quarrels?", "from": "the owner's fixed rule"},
+  {"id": "end", "q": "Last 2 seconds: something still happens, and the question can be answered with one word?", "from": "stranger on h01; under 1 comment for 1,000 views on 8 films"},
+  {"id": "stranger", "q": "Did somebody who saw it for the first time stay after second 3, and what did he not understand?", "from": "rule 11, 28-12"}
+ ]
+}

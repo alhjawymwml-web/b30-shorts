@@ -22,7 +22,9 @@ def releases():
     return out
 
 
-good = lambda f: bool(f.get("ok")) and f.get("swipe", 9) >= 3  # a film that a stranger leaves before second 3 is not checked, however nice the rest is
+ASK = json.loads((HERE / "lessons.json").read_text(encoding="utf-8"))["ask"]
+open_ = lambda f: [q for q in ASK if f["c"] in q.get("c", CH) and not f.get("checked", {}).get(q["id"])] if f["date"] >= "2026-12-29" else []  # the questions nobody has answered yet
+good = lambda f: bool(f.get("ok")) and f.get("swipe", 9) >= 3 and not open_(f)  # a film that a stranger leaves before second 3 is not checked, however nice the rest is
 
 
 def look(f, R, S):
@@ -58,7 +60,9 @@ def result(P, R):
             if len(old) >= 2 and v[k] >= 3 * mid(old): hits.append({"id": x["id"], "c": c, "t": x["t"], "views": v[k], "times": round(v[k] / mid(old), 1), "answered": x["id"] in answered})
             if x["at"][:10] >= P["lessons_from"] and (NOW - D.timedelta(hours=3)).replace(tzinfo=None) - D.datetime.fromisoformat(x["at"][:19]) >= D.timedelta(hours=48) and x["id"] not in P["lessons"]: todo.append({"id": x["id"], "t": x["t"]})
     week = (NOW - D.timedelta(days=7)).strftime("%Y-%m-%dT"); made = {m.group(1) for t, z in R.items() for m in [re.match(r"(farhan-f\d+|hamni-h\d+|floor-e\d+|story-s\d+|long-l\d+|race-20\S+)", t)] if m and z[0] >= week}
-    return {"channels": out, "day": G["day"], "hits": hits, "lessons_missing": todo, "made7": len(made)}
+    found = [json.loads(l) for l in (HERE / "db/found.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]; found = [x for x in found if x["d"] > (NOW - D.timedelta(days=7)).strftime("%Y-%m-%d")]
+    out_found = {"all": len(found), "owner": sum(x["by"] == "owner" for x in found), "again": sum(x["again"] for x in found)}
+    return {"found": out_found, "channels": out, "day": G["day"], "hits": hits, "lessons_missing": todo, "made7": len(made)}
 
 
 def people():
@@ -117,6 +121,7 @@ def md(B):
     L += ["", "## الاحتياطي (أفلام مفحوصة وجاهزة)", ""] + [f"- {CH[c][0]}: {k['have']} من {k['want']} {'✅' if k['have'] >= k['want'] else '🔴'}" for c, k in B["keep"].items()]
     r = B["result"]; L += ["", f"## النتيجة (الهدف لحد {s(r['day'])})", "", "| القناة | المتابعين | الوسط لآخر 5 أفلام | أعلى فيلم |", "|---|---|---|---|"] + [f"| {CH[c][0]} | {x['subs']} من {x['subs_goal']} | {x['middle'] or 'بعده ماكو'} من {x['goal']} | {x['best'] or ''} |" for c, x in r["channels"].items()]
     L += ["", f"أفلام خلصت بآخر 7 أيام: {r['made7']}"] + [f"- 🔥 {h['t']}: {h['views']} مشاهدة، {h['times']} أضعاف الوسط. {'وراه فيلم' if h['answered'] else '🔴 يريد فيلم وراه خلال 3 أيام'}" for h in r["hits"]] + [f"- 🔴 يريد درس بعد 48 ساعة: {x['t']}" for x in r["lessons_missing"]]
+    z = r["found"]; L += [f"- الأخطاء بآخر 7 أيام: {z['all']}، المالك لگه منها {z['owner']} قبلنا، و{z['again']} چنا نعرف درسها وتكررت (الهدف صفر للاثنين)"]
     return "\n".join(L) + "\n"
 
 
@@ -128,10 +133,13 @@ def learn():
 
 
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["check"]:  # the questions of one film that nobody has answered yet
+        f = next(f for f in json.loads((HERE / "plan.json").read_text(encoding="utf-8"))["films"] if f["id"] == sys.argv[2]); [print(q["id"], "|", q["q"], "|", f.get("checked", {}).get(q["id"], "NOT ANSWERED")) for q in ASK if f["c"] in q.get("c", CH)]; sys.exit()
     B = learn()
     for f in B["films"]:
         if f["mark"] in ("late", "today") and not f["posted"]: print(f["mark"].upper(), f["date"], f["id"], "waits for", STAGES[f["n"]][0], "due", f["due"], "| spare:", f.get("spare", "NONE"))
     for o in B["odd"]: print("ORDER", o["date"], "the plan says", o["plan"], "but the queue would post", o["queue"])
+    z = B["result"]["found"]; print("LEARN of", z["all"], "faults in 7 days the owner found", z["owner"], "first (goal 0), and", z["again"], "were known lessons (goal 0). Questions of a film: python3 senses/board.py check ID")
     for h in B["result"]["hits"]:
         if not h["answered"]: print("HIT", h["id"], h["views"], "views,", h["times"], "times the middle: give it a follower within 3 days (\"after\" in plan.json)")
     for x in B["result"]["lessons_missing"]: print("LESSON missing", x["id"], x["t"])
