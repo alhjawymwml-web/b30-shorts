@@ -1,6 +1,6 @@
-"""Hamni 8: the drawing model leaves out his moustache whenever he sits beside the thieves (3 of 3 tries), so it is drawn by code. python3 lip.py IN OUT (bank/thieves.jpg, 1512x2688)"""
+"""Hamni 8: the drawing model leaves out his moustache whenever he sits beside the thieves (3 of 3 tries), so it is drawn by code. python3 lip.py IN OUT [X Y of the face box] (bank/thieves.jpg, 1512x2688; shelf.jpg of Hamni 11: 683 216)"""
 import cv2, numpy as np, sys
-im = cv2.imread(sys.argv[1]); k = 8; X, Y, W, H = 635, 1344, 272, 376  # the face; points below are in a four times larger view of it
+im = cv2.imread(sys.argv[1]); k = 8; X, Y, W, H = (int(sys.argv[3]) if len(sys.argv) > 3 else 635), (int(sys.argv[4]) if len(sys.argv) > 4 else 1344), 272, 376  # the face; points below are in a four times larger view of it
 def curve(p, n=24):
     p = np.float32(p); o = []
     for i in range(0, len(p) - 1, 3):

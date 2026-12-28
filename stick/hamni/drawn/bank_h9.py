@@ -4,7 +4,7 @@ S = os.environ["SC"] + "/"; H = "/home/user/b30-shorts/stick/hamni/"; B = H + "b
 for k, v in {"host": "hosta", "driver": "driver", "groom": "groom", "gift": "gift", "host-shock": "hostshock", "driver-shock": "drivershock", "groom-shock": "groomshock"}.items():
     a = cv2.imread(f"{S}cut/{v}.png", -1)
     if a is not None: cv2.imwrite(B + k + ".webp", a, [cv2.IMWRITE_WEBP_QUALITY, 92])
-for n, f in {"dash": "hx36/hx-metera-7", "car": "hx36/hx-cara-7", "moth": "hx36/hx-motha-7", "present": "hx36/hx-giftb-21", "hall": "hx36/hx-halla-7", "closet": "hy37/CLOSET", "drives": "hy37/DRIVES", "shelf": "hy37/SHELF"}.items():
+for n, f in {"dash": "hx36/hx-metera-7", "car": "hx36/hx-cara-7", "moth": "hx36/hx-motha-7", "present": "hx36/hx-giftb-21", "hall": "hx36/hx-halla-7", "closet": "hy37/hy-closetb-21", "drives": "hy37/hy-drivesa-7", "shelf": "hy37/hy-shelfa-7"}.items():
     a = cv2.imread(S + f + "-big.png")
     if a is not None: cv2.imwrite(B + n + ".jpg", cv2.resize(a, (1512, 2688), interpolation=cv2.INTER_AREA), [1, 88])
 K = json.load(open(B + "marks.json")); K.update({
@@ -12,6 +12,7 @@ K = json.load(open(B + "marks.json")); K.update({
 "driver": {"mouth": [297, 350.5, 327, 354, 357, 349.5], "chin": 430, "neck": [330, 440], "brows": [[282, 208], [372, 207]], "open": 22, "drop": 10, "skin": [300, 368], "hands": []},
 "groom": {"mouth": [274, 380, 318, 384, 362, 379], "chin": 460, "neck": [318, 470], "brows": [[262, 234], [368, 232]], "open": 22, "drop": 10, "skin": [300, 396], "hands": []},
 "gift": {"mouth": [295, 441.5, 322, 439, 348, 441.5], "chin": 511, "neck": [322, 520], "eyes": [[236, 331, 294, 330, 350], [351, 330, 411, 332, 349]], "brows": [[266, 292], [372, 286]], "open": 22, "drop": 11, "skin": [322, 470], "hands": []}})
+K.update({"host-shock": {**K["seller-shock"], "mouth": [300, 366, 312, 356, 324, 366], "chin": 400, "neck": [312, 412], "brows": [[285, 308], [342, 306]]}, "driver-shock": {**K["seller-shock"], "mouth": [300, 400, 330, 390, 355, 400], "chin": 455, "neck": [330, 470], "brows": [[285, 212], [375, 212]]}, "groom-shock": {**K["seller-shock"], "mouth": [290, 396, 312, 384, 335, 396], "chin": 455, "neck": [315, 470], "brows": [[270, 230], [360, 230]]}})
 for n in ("host", "driver", "groom", "gift"): K[n]["ink"] = 1
 json.dump(K, open(B + "marks.json", "w"), indent=0)
 C = lambda *a: list(a); W = lambda p, x, y, z, act, talk=0: {"p": p, "x": x, "y": y, "z": z, "act": act, **({"talk": 1} if talk else {})}
