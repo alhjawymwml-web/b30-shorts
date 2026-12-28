@@ -4,7 +4,7 @@
  "music": false,
  "plate": "",
  "title": "خريج جديد وخبرة عشر سنين؟ 😂 #حمني #العراق #تحشيش #خريجين #ضحك #shorts",
- "idea": "Every job wants a new graduate with ten years of experience. Hamni only does the sum: then I start at twelve. Then he says his nephew is twelve and would not take that pay, sips his tea and walks off.",
+ "idea": "Every job wants a new graduate with ten years of experience. First picture: a baby with a moustache and a graduation cap in the manager's chair, tea in his bottle. Hamni only does the sum: then I start at twelve. Then he says his nephew is twelve and would not take that pay, sips his tea and walks off.",
  "end": [
   "شگد طلبوا منك خبرة؟",
   "اكتبها بالتعليقات"
@@ -86,13 +86,25 @@
  "stage": [
   {
    "at": "ask",
+   "bg": "baby",
+   "blur": 0,
+   "cam": [
+    540,
+    900,
+    1.42,
+    1.12
+   ],
+   "who": []
+  },
+  {
+   "at": "ask+1.2",
    "bg": "office",
    "blur": 2.5,
    "cam": [
     540,
     900,
-    1.0,
-    1.07
+    1.06,
+    1.0
    ],
    "who": [
     {
@@ -128,11 +140,11 @@
   },
   {
    "at": "sum+1.15",
-   "bg": "kid",
+   "bg": "crib",
    "blur": 0,
    "cam": [
-    525,
-    820,
+    555,
+    1000,
     1.0,
     1.18
    ],
