@@ -65,7 +65,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (78 conclusions)
+## What we know (79 conclusions)
 
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
 - **floor-watch** (measured, 2026-12-27): Floor 9 with 47 s was watched 24.6 s (52%), floor 8 with 82 s 29.4 s (36%). Proof: Instagram 27-12, first hours
@@ -87,6 +87,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **draw-size** (measured, 2026-12-28): Draw at 432x768 and enlarge four times: 17 minutes a picture and sharper than 576x1024 with 34 minutes. Proof: draw-14 and draw-15
 - **ink-cut** (seen, not measured, 2026-12-28): People drawn on a plain wall are cut out best by flooding the wall up to the ink line (stick/hamni/drawn/ink.py): exact to the line, keeps a phone or a paper in the hand. The learned cutter (cut.py) took the phone and the arm away. Give a seed for every gap between arm and body.. Proof: ha-showa-7 with both ways, and ten people of films 2 to 5 on 28-12, looked at
 - **fresh-eyes** (only a guess, 2026-12-28): Somebody who knows nothing about a film finds what the maker cannot see: at h01 the blank paper and the salary that came from nowhere.. Proof: 28-12, one film, one stranger, both faults were real and mended
+- **owner-wants-loop** (the owner said it, 2026-12-28): This is how the owner wants the firm to grow: the scout finds the topic that grows right now, the manager picks one, a film is written and drawn the same hour with a day to go out, the old film moves back, and the owner sees a short table: topic, numbers, what we made of it. The tool gets better on the way, when a real film needs it.. Proof: the owner, 28-12, after the hot list and the pupils film: this is how I want the firm to develop
 - **follow-answer** (seen, not measured, 2026-12-28): On Instagram, posts whose owner answers comments do about 21 % better than the usual of the same account (Threads 42 %, Facebook 9.5 %, X 8 %). It goes together, it is not proved that the answers cause it. Nothing measured for YouTube or TikTok.. Proof: Buffer, more than 700,000 Instagram posts of 68,000 accounts, https://buffer.com/resources/instagram-comments-engagement/
 - **follow-profile** (measured, 2026-12-28): Picture, name and text of a channel have no clear effect on followers. Middle 1.17 followers for 1,000 views, best quarter from 2.33. Films and series make followers. Proof: 69 Iraqi channels
 - **follow-series** (measured, 2026-12-26): A series with fixed people brings about five times more followers for a view than clips without a hero. Proof: one comparison: 9.6M views 24.5K against 22.5M views 11.1K
