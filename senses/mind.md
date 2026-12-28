@@ -62,7 +62,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (76 conclusions)
+## What we know (77 conclusions)
 
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
 - **floor-watch** (measured, 2026-12-27): Floor 9 with 47 s was watched 24.6 s (52%), floor 8 with 82 s 29.4 s (36%). Proof: Instagram 27-12, first hours
@@ -132,6 +132,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **zapier-end** (official, 2026-12-28): The Zapier link (numbers and first comments of channel 1) ends on 2027-01-05: another free way must stand before. Proof: trial
 - **tomato-wave** (measured, 2026-12-27): A price wave runs for days, not weeks: 779K in 3 days for 15 s of tomatoes; news films 5K to 90K; a common joke by small channels under 100. Proof: YouTube 27-12
 - **trend-rule** (seen, not measured, 2026-12-27): A trend = the same everyday thing with 5 or more Iraqi channels and one film over 200K in 4 days. Then it goes before the planned film, within a day, with a twist only our person can do. Proof: rule of the manager, 27-12
+- **open-voices** (measured, 2026-12-28): Two free speech models without a daily limit run on GitHub machines. VoxCPM2: Arabic and English, a voice made from a description, directions for each line, about 45 s of work for 1 s of sound (a Hamni film in 8 to 12 minutes, many machines side by side); Whisper understood the boss 100 %, Hamni 61 %, English 80 to 87 %; movement 7 to 11 half tones, the Google voices 17 to 19. ZONOS3-Mini: only English is usable (83 to 100 % understood), 1.6 s of work for 1 s, no directions, flatter. The owner has to hear if the dialect is Iraqi.. Proof: open-voice-4, 5 and 6, 28-12; h01 built with VoxCPM2 and sent to the owner
 - **voice-act** (measured, 2026-12-27): Feelings go into the style of each line, never into the text: the model reads the text word for word. Proof: tested 26-12 and 27-12
 - **voice-batch** (seen, not measured, 2026-12-28): One free voice file can hold several films with the same two voices (up to about 10 minutes of sound): voices/talk.txt "hero/f06.json,hero/f07.json 2". Seven films need 3 files for one take in place of 7. Give new partners one of the voices already used, the age and mood go into the style.. Proof: cutter tested on 28-12 with two joined recordings of known length: cuts 0.01 and 0.5 s from the truth, in silence. Not yet tried with a new Google recording
 - **voice-limit** (measured, 2026-12-28): About 10 free voice files a day for each of two models, new at 11:00 Baghdad. One file = one person of one film. Proof: many runs
