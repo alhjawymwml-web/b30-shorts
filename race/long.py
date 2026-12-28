@@ -36,7 +36,7 @@ def quality(d, e, t, cast):
     ok(p.returncode == 0, "the file does not decode"); num = lambda r: float((re.findall(r, log) or ["nan"])[-1])
     for k in ("black_start", "freeze_start", "silence_start"): q = re.findall(k + r": ?([\d.]+)", log); ok(not q, f"{k[:-6]} at {', '.join(q[:6])} s")
     I, P = num(r"I:\s+(-?[\d.]+) LUFS"), num(r"Peak:\s+(-?[\d.]+) dBFS"); ok(-17 <= I <= -12, f"loudness {I} LUFS"); ok(P <= -0.9, f"peak {P} dB")
-    ok(cast["flags"] and not D.NO_FLAG & set(cast["flags"]), "a forbidden or a missing flag"); ok(len([x for x in e["lines"] if not x.get("with")]) == len([s for s in t["scenes"] if not s.get("with")]), "a scene is missing"); ok(len(t["words"]) > 300, "too few words")
+    ok(cast["flags"] and not D.NO_FLAG & set(cast["flags"]), "a forbidden or a missing flag"); ok(len([x for x in e["lines"] if not x.get("with") and not x.get("cut")]) == len([s for s in t["scenes"] if not s.get("with")]), "a scene is missing"); ok(len(t["words"]) > 300, "too few words")
     ok(20 <= len(e["title"]) <= 100 and "#shorts" not in e["title"].lower(), "the title"); ok(len(text(e, t)) < 4900, "the text is too long"); ok(10_000 < (d / "thumb.jpg").stat().st_size < 2_000_000, "the outside picture")
     print(f"QUALITY {'BAD' if bad else 'OK'}: {clock(sec)}, {I} LUFS, peak {P} dB, {len(t['words'])} words. {'; '.join(bad)}"); return bad
 

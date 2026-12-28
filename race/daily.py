@@ -129,7 +129,7 @@ def quality(folder, job, state):
     elif drama:
         e = story(job["theme"])
         ok(r.get("engine") == "drama" and r["flags"] and not NO_FLAG & set(r["flags"]), "a forbidden or a missing flag")
-        ok(r["words"] >= 30 and r["scenes"] == len([x for x in e["lines"] if not x.get("with")]), "a scene or the voices are missing")
+        ok(r["words"] >= 30 and r["scenes"] == len([x for x in e["lines"] if not x.get("with") and not x.get("cut")]), "a scene or the voices are missing")
         ok(r["lastSeconds"] >= 1.0, "the last scene is too short")
         ok(all(e.get(k) for k in ("true", "source", "intro", "ask", "hashtags", "tags")), "the story has no source or no text")
     else:
