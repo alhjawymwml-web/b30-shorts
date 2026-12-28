@@ -35,29 +35,48 @@
    "scene": "z1",
    "who": "g",
    "say": "شِدْ عينِ النَّوارِسْ لِلشَّواطي تْروووح",
-   "after": 0.65,
+   "after": 0.5,
    "vol": 0,
    "act": "FIRST HALF LINE: pitch and loudness RISE to the end, the last vowel hangs in the air. He loves this line: warm, a light smile in the voice, he draws out na-WAA-ris and sha-WAA-ti",
    "show": "شد عين النوارس للشواطي تروح",
    "fake": 9,
    "poem": 1,
    "hall": 0.16,
-   "beat": 3.1,
-   "group": 3
+   "beat": 2.9,
+   "group": 3,
+   "fx": [
+    [
+     "boing",
+     "w2+0.40",
+     0.35
+    ],
+    [
+     "pop",
+     "w2+0.42",
+     0.5
+    ]
+   ]
   },
   {
    "scene": "z2",
    "who": "g",
    "say": "شِدْ عينِ الغُرابْ ويْروحْ لِلمووتَه",
-   "after": 0.35,
+   "after": 0.25,
    "vol": 0,
    "act": "SECOND HALF LINE: pitch and loudness FALL to the end, the last word is long, dark and closed. Heavier than the line before, he draws out ghu-RAAB, the last word MOO-ta like a door that closes",
    "show": "شد عين الغراب ويروح للموتى",
    "fake": 9,
    "poem": 1,
    "hall": 0.16,
-   "beat": 2.7,
-   "group": 3
+   "beat": 2.6,
+   "group": 3,
+   "fx": [
+    [
+     "pop",
+     "w2+0.36",
+     0.5
+    ]
+   ]
   },
   {
    "scene": "reply",
@@ -71,11 +90,11 @@
   {
    "scene": "v1a",
    "who": "f",
-   "say": "شِدْ عينِ العِراقي لِلطَّماطَة تْروووح",
+   "say": "شِدْ عينِ العِراقي لِلطَّماطَة يْرووح",
    "after": 0.5,
    "vol": 0,
    "act": "FIRST HALF LINE: pitch and loudness RISE to the end, the last vowel hangs in the air. Too much passion, chest out, the same beat as the statesman: he draws out i-RAA-qi, then ta-MAA-ta as if it were the name of his beloved",
-   "show": "شد عين العراقي للطماطة تروح",
+   "show": "شد عين العراقي للطماطة يروح",
    "fake": 9,
    "poem": 1,
    "hall": 0.16,
@@ -98,11 +117,11 @@
   {
    "scene": "v2a",
    "who": "f",
-   "say": "شِدْ عينِ المُوَظَّفْ لِلرَّواتِبْ تْروووح",
+   "say": "شِدْ عينِ المُوَظَّفْ لِلرَّواتِبْ يْرووح",
    "after": 0.5,
    "vol": 1,
    "act": "FIRST HALF LINE: pitch and loudness RISE to the end, the last vowel hangs in the air. Louder and prouder, he feels the listeners: he draws out mu-WADH-dhaf and ra-WAA-tib",
-   "show": "شد عين الموظف للرواتب تروح",
+   "show": "شد عين الموظف للرواتب يروح",
    "fake": 9,
    "poem": 1,
    "hall": 0.16,
@@ -112,11 +131,11 @@
   {
    "scene": "v2b",
    "who": "f",
-   "say": "يِجي الرّاتِبْ يِسَلِّمْ.. وِينْخِفي صووتَه",
+   "say": "يْعِدّ شْگَدْ بُقالَه.. ويْطووول سْكووتَه",
    "after": 0.4,
    "vol": 1,
-   "act": "SECOND HALF LINE: pitch and loudness FALL to the end, the last word is long, dark and closed. Bitter and slower: ysallim is a short friendly greeting, a short silence, then the last word SOO-ta fades away until nothing is left",
-   "show": "يجي الراتب يسلم.. وينخفي صوته",
+   "act": "SECOND HALF LINE: pitch and loudness FALL to the end, the last word is long, dark and closed. Bitter: he counts coins with the first three words, a short silence, then very slowly wi-TOOL sKOO-ta, until nothing is left of the voice",
+   "show": "يعد شگد بقاله.. ويطول سكوته",
    "fake": 9,
    "poem": 1,
    "hall": 0.16,

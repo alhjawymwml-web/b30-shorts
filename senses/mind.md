@@ -75,7 +75,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (91 conclusions)
+## What we know (93 conclusions)
 
 - **all-2d** (the owner said it, 2026-12-28): The owner wants every drawing on every channel in 2D (28-12). No new 3D film. Abu Farhan: the simple 2D look of f03. Hamni: warm 2D. Who Wins: flat balls, the 3D race of 6-1 is out of the plan. Channel 1: flat icons; a new floor only in 2D. A finished 3D film may go out only when its 2D version is not ready.. Proof: the owner, 28-12: make all drawings in 2D, it is better
 - **pay-ai-label** (official, 2026-12-28): A drawn film that is clearly not real needs no AI label. A realistic scene, or a real person who seems to say something, needs it. The label costs neither viewers nor money. An AI figure that gives advice on health, money, law or politics as an expert earns nothing.. Proof: support.google.com/youtube/answer/14328491 and 1311392, read 28-12-2026
@@ -137,6 +137,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **own-phone** (the owner said it, 2026-12-24): The owner works by phone only, wants short answers in Iraqi Arabic, no paid tools, and never wants to paste code. Proof: from the start
 - **own-politics** (the owner said it, 2026-12-27): Politics is allowed on all channels, real politicians only as our own drawn caricature. The owner knows the risk (penal code 226). No insult, no accusation, no party, sect, faith, war, police, courts, death. Proof: 27-12
 - **own-simple** (the owner said it, 2026-12-27): أبو فرحان: simple 2D, one clear message, few words, voices that fit the feeling. Proof: 27-12
+- **verse-agrees** (seen, not measured, 2026-12-28): In a verse of the pattern «shid ain X ... yruh Y» the verb follows X, not the eye: al-iraqi yruh, al-gulubat truh. A first listener must read every verse before the voice is recorded.. Proof: stranger of 28-12 11:08 on f11; the original has al-nawaris truh and al-ghurab yruh
 - **country-not-man** (measured, 2026-12-27): In political films the country carries it, not the man: America and Indian rice 574K, Trump and India 91K. Proof: YouTube 27-12
 - **ai-label** (seen, not measured, 2026-12-25): Instagram and TikTok get the AI label, YouTube does not need it for a cartoon. Proof: 25-12
 - **buffer-comment** (measured, 2026-12-28): A first comment through Buffer needs a paid plan; through Zernio it is free (Who Wins?); channel 1 by the YouTube API until 5-1. Proof: tests 27 and 28-12
@@ -145,6 +146,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **no-copy** (seen, not measured, 2026-12-26): Learn how others build films, never copy person, words or pictures; no match pictures, no club signs. Proof: from the start
 - **first-second** (measured, 2026-12-25): About two of three viewers swipe in the first second. The first sentence is the subject, no lift, no logo before it. Proof: engaged views 34% and 43% of the first two films
 - **leave-4-6** (measured, 2026-12-28): People leave our films most between second 4 and 6 (food race: 93% at 5 s, 66% at 8 s, 50% at 12 s). The first turn must stand there. Proof: 5 films, two kinds: early
+- **two-savers** (measured, 2026-12-28): A robot that saves by itself must be able to join its lines with work saved in the same minute (senses/join.py, .github/bot.sh). A green step inside is not enough: a run counts only when its commit stands on main.. Proof: eye run 13 of 28-12 07:59 UTC: LEARN_OK, then five failed saves; the same clash with two copies joined after the repair
 - **timers-late** (measured, 2026-12-28): The timers of GitHub start our work 4 to 7 hours late. So every post has a timer 7 hours early that waits, and a trend look planned for 04:11 comes about 08:00 to 11:00.. Proof: six timers of race.yml on 27-12: 4:20 to 7:00 hours late; farhan-post 6:52
 - **tool-button** (measured, 2026-12-28): One button: a line in studio/make.txt makes a film from script, voice and pictures, with check and contact sheet. Proof: f03 made with it as a test, 28-12
 - **tool-check** (measured, 2026-12-28): Checking: gate.py (technical), listen.py (feelings in a voice), laugh.py --check (words and joke of a script), radar/viewer.py (is it understood), hold.py and stay.py (where people leave). Proof: running since 26 to 28-12

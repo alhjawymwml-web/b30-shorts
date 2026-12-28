@@ -10,7 +10,7 @@
   "https://youtu.be/M1Z-RUgb8Zk (live talk of 27-6-2021; minutes 31, 32, 33 and 99)"
  ],
  "rules": "Only words that they really said, the minute stands on the sign; no picture and no sound of the channel; our own voices, not like theirs. Left out: faith, the party and its leader, the accusations (drugs, certificates). Both are drawn kindly. The guest is Ghalib, not his brother Izzat. The host in the film is Abu Farhan: he never says a word.",
- "words": "Three hearings (YouTube captions of the full talk, the light model twice, 28-12 08:00) agree on: 32:25 she: 750 pages about Shakira; 32:30 he: not about Shakira, about the body; 33:40 she: instead of 750 pages ... about electricity. NOT YET SURE: who says 'I wish it was about Shakira' (32:34), who says 'excellent' (32:40), and the exact words and speaker of the member of parliament (99:17). The strong model hears these after 11:00.",
+ "words": "Heard six times: the light model three times (28-12 08:00) and gemini-3.6-flash twice for each place (28-12 11:05). They agree on every sentence used here. 'Excellent' four times is HIS answer, not hers; 'well done, so there will be another 750 pages' is hers. Left out because the hearings differ: her words while she laughs (32:34), and 'I am a soldier, not a leader' (99:26, it is about her party).",
  "voices": {
   "w": [
    "Kore",
@@ -45,29 +45,38 @@
   {
    "scene": "body",
    "who": "m",
-   "say": "مو عن شاكيرا. عن الجسد. يا ريت عن شاكيرا!",
+   "say": "مو شاكيرا. عن الجسد! مو عن شاكيرا.",
    "min": 32,
-   "after": 0.2,
-   "act": "very calm, slow, deep, dry; the last words with a small sigh, as if he really wished it",
+   "after": 0.15,
+   "act": "very calm, slow, deep, dry, he corrects a detail as if it were science",
    "vol": 0
   },
   {
    "scene": "more",
    "who": "m",
-   "say": "سوف أكتب أكثر.",
+   "say": "إي إي، عن الجسد. وسوف أكتب أكثر!",
    "min": 32,
-   "after": 0.15,
-   "act": "calm and proud, a promise",
+   "after": 0.12,
+   "act": "calm and proud, the last words a solemn promise",
    "vol": 0
   },
   {
    "scene": "wow",
    "who": "w",
-   "say": "ممتاز! ممتاز! ممتاز! ممتاز!",
+   "say": "أحسنت! إذن راح يكون هناك سبعمية وخمسين صفحة أخرى!",
+   "min": 32,
+   "after": 0.1,
+   "act": "laughs out loud, sarcastic praise, then quick and amused",
+   "vol": 1
+  },
+  {
+   "scene": "fine",
+   "who": "m",
+   "say": "ممتاز، ممتاز، ممتاز، ممتاز!",
    "min": 32,
    "after": 0.15,
-   "act": "sarcastic, each word a little louder and faster than the one before",
-   "vol": 1
+   "act": "waves it away, polite and bored, each word a little quicker",
+   "vol": 0
   },
   {
    "scene": "power",
@@ -96,34 +105,52 @@
    "vol": 3
   },
   {
-   "scene": "seat",
+   "scene": "dont",
    "who": "w",
-   "say": "أصير نائبة؟",
+   "say": "مها.. لا تگلي مها!",
    "min": 99,
-   "after": 0.2,
-   "act": "surprised, curious, half whispering in the dark",
+   "after": 0.15,
+   "act": "in the dark, offended, sharp whisper",
+   "vol": -1
+  },
+  {
+   "scene": "name",
+   "who": "m",
+   "say": "گوليلي غالب.",
+   "min": 99,
+   "after": 0.3,
+   "act": "in the dark, relaxed, a little smile, generous",
    "vol": -1
   },
   {
    "scene": "yes",
    "who": "m",
-   "say": "لا تخافين، تصيرين نائبة.",
+   "say": "راح تصيرين نائبة.. راح تصيرين نائبة..",
    "min": 99,
-   "after": 2.6,
+   "after": 0.1,
+   "act": "teasing her in the dark, sing-song, sleepy and warm",
+   "vol": -1
+  },
+  {
+   "scene": "seat",
+   "who": "w",
+   "say": "أصير نائبة.. ما أصير نائبة!",
+   "min": 99,
+   "after": 2.5,
+   "act": "in the dark, stubborn, does not stop arguing",
+   "vol": 0,
    "fx": [
     [
      "kettle",
-     "e+0.55",
+     "e+0.45",
      1.1
     ],
     [
      "pop",
-     "e+1.75",
+     "e+1.65",
      0.8
     ]
-   ],
-   "act": "warm, sleepy, comforting a child in the dark",
-   "vol": -1
+   ]
   }
  ],
  "acts": {

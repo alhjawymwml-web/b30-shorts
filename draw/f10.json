@@ -17,7 +17,7 @@
    "power": [
     33
    ],
-   "seat": [
+   "dont": [
     99
    ]
   },
@@ -63,6 +63,14 @@
   },
   {
    "n": 5,
+   "at": "fine",
+   "own": "draw/debate.js",
+   "view": "m",
+   "smile": 1,
+   "sink": 0.12
+  },
+  {
+   "n": 6,
    "at": "power",
    "own": "draw/debate.js",
    "view": "w",
@@ -72,7 +80,7 @@
    "word2": "اكتبلي"
   },
   {
-   "n": 6,
+   "n": 7,
    "at": "power:الكهرباء-0.12",
    "own": "draw/debate.js",
    "view": "two",
@@ -82,14 +90,14 @@
    "sink": 0.3
   },
   {
-   "n": 7,
-   "at": "seat",
+   "n": 8,
+   "at": "dont",
    "own": "draw/debate.js",
    "view": "two",
    "gag": "dark"
   },
   {
-   "n": 8,
+   "n": 9,
    "at": null,
    "own": "draw/debate.js",
    "view": "glow"

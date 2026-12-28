@@ -21,7 +21,8 @@
    "n": 1,
    "at": "z1",
    "own": "draw/guest2.js",
-   "face": "poem"
+   "face": "poem",
+   "birds": 1
   },
   {
    "n": 2,
@@ -134,7 +135,8 @@
    "n": 10,
    "at": "bravo",
    "own": "draw/guest2.js",
-   "face": "bravo"
+   "face": "bravo",
+   "birds": 1
   },
   {
    "n": 11,

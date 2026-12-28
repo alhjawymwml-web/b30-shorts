@@ -1,0 +1,22 @@
+// Two blindfolded birds that miss their goal: a gull and a crow, drawn by our own code (f11: the verse says "blindfold the gull and it still finds the beach"; ours lands on his hair).
+// bird(x, X, Y, z, kind, {air: 0..1 flying, w: wing phase, k: 1 looks right / -1 left, sq: squash, a: angle})   X, Y = where its feet stand
+const INK = "#17110f", TAU = Math.PI * 2;
+function bird(x, X, Y, z, kind, o = {}) {
+  const G = kind === "gull", c = G ? { body: "#ffffff", low: "#cfd9e4", wing: "#a9b7c6", wing2: "#8494a6", tip: "#23262d", beak: "#f7a823", leg: "#ee8a1d", cloth: "#d8313c", cloth2: "#a81f2b" } : { body: "#30343f", low: "#1b1e27", wing: "#3d4250", wing2: "#262a35", tip: "#14161c", beak: "#4a4e58", leg: "#3a3d46", cloth: "#fbfaf4", cloth2: "#d5d2c6" };
+  const air = o.air || 0, w = Math.sin(o.w || 0), sq = o.sq || 0; x.save(); x.translate(X, Y); x.rotate(o.a || 0); x.scale(z * (o.k || 1) * (1 + 0.25 * sq), z * (1 - 0.35 * sq)); x.lineJoin = x.lineCap = "round"; x.strokeStyle = INK; x.lineWidth = 6;
+  const shape = (f, fill) => { x.beginPath(); f(); x.closePath(); x.fillStyle = fill; x.fill(); x.stroke(); };
+  const wing = (back) => {  // folded on the side, or stretched and beating
+    if (air < 0.5 && !o.clap) { if (!back) { shape(() => { x.moveTo(34, -104); x.bezierCurveTo(-10, -128, -70, -100, -120, -44); x.bezierCurveTo(-80, -44, -20, -40, 22, -62); x.bezierCurveTo(40, -74, 44, -92, 34, -104); }, c.wing); shape(() => { x.moveTo(-78, -76); x.lineTo(-138, -34); x.lineTo(-66, -44); }, c.tip); } return; }
+    const u = o.clap ? 0.35 + 0.65 * w : w, s = back ? 0.86 : 1, tx = -60 - 30 * Math.abs(u), ty = -96 - 150 * u; x.save(); if (back) x.translate(26, -6);
+    shape(() => { x.moveTo(40, -92); x.quadraticCurveTo(10 * s, -100 - 96 * u, tx * s, ty); x.quadraticCurveTo(-66 * s, -84 - 40 * u, -52, -70); }, back ? c.wing2 : c.wing); shape(() => { x.moveTo(tx * s, ty); x.lineTo(tx * s + 46, ty + 26 * Math.sign(u || 1) + 10); x.lineTo(tx * s + 14, ty + 50 * (u > 0 ? 1 : -0.6)); }, c.tip); x.restore();
+  };
+  x.strokeStyle = c.leg; x.lineWidth = 9; for (const q of [-14, 16]) { x.beginPath(); if (air > 0.5) { x.moveTo(q, -34); x.lineTo(q - 26, -8); } else { x.moveTo(q, -34); x.lineTo(q + 2, 0); x.lineTo(q + 18, 0); x.moveTo(q + 2, 0); x.lineTo(q - 10, 2); } x.stroke(); } x.strokeStyle = INK; x.lineWidth = 6; wing(true);
+  shape(() => { x.moveTo(-70, -74); x.lineTo(-140, -58); x.lineTo(-132, -30); x.lineTo(-60, -40); }, G ? c.body : c.low); const g = x.createLinearGradient(0, -130, 0, -20); g.addColorStop(0, c.body); g.addColorStop(0.55, c.body); g.addColorStop(1, c.low);
+  shape(() => { x.moveTo(62, -112); x.bezierCurveTo(74, -60, 44, -22, -10, -22); x.bezierCurveTo(-62, -22, -92, -48, -84, -74); x.bezierCurveTo(-60, -104, 0, -120, 24, -134); }, g);  // body
+  shape(() => { x.moveTo(112, -158); x.quadraticCurveTo(168, -160, G ? 170 : 178, -140); x.quadraticCurveTo(150, -132, 108, -134); }, c.beak); x.beginPath(); x.moveTo(110, -146); x.lineTo(152, -145); x.lineWidth = 4; x.stroke(); x.lineWidth = 6;
+  const h = x.createRadialGradient(62, -176, 8, 68, -156, 60); h.addColorStop(0, G ? "#ffffff" : "#454b59"); h.addColorStop(1, G ? "#dfe6ee" : c.body); shape(() => { x.ellipse(68, -154, 52, 50, 0, 0, TAU); }, h);  // head
+  const f = 6 * Math.sin((o.w || 0) * 0.8); shape(() => { x.moveTo(20, -170); x.quadraticCurveTo(-22, -190 + f, -44, -168 + f); x.quadraticCurveTo(-24, -166 + f, 16, -154); }, c.cloth2); shape(() => { x.moveTo(20, -164); x.quadraticCurveTo(-10, -156 + f, -30, -128 + f); x.quadraticCurveTo(0, -136, 22, -152); }, c.cloth);  // the ends of the knot
+  shape(() => { x.moveTo(17, -178); x.quadraticCurveTo(66, -196, 116, -178); x.lineTo(119, -148); x.quadraticCurveTo(66, -164, 17, -150); }, c.cloth); x.lineWidth = 3; x.beginPath(); x.moveTo(28, -168); x.quadraticCurveTo(66, -180, 104, -168); x.stroke(); wing(false); x.restore();
+}
+function feathers(x, X, Y, t, col, z = 1) { if (t < 0 || t > 1.1) return; for (let i = 0; i < 6; i++) { const q = -2.6 + i * 0.42, d = 150 * (1 - Math.exp(-t * 4)) * z, px = X + Math.cos(q) * d + 14 * Math.sin(t * 7 + i), py = Y + Math.sin(q) * d * 0.7 + 150 * t * t; x.save(); x.globalAlpha = Math.min(1, (1.1 - t) * 3); x.translate(px, py); x.rotate(q + t * 4 + i); x.beginPath(); x.ellipse(0, 0, 17 * z, 6 * z, 0, 0, TAU); x.fillStyle = col; x.fill(); x.strokeStyle = INK; x.lineWidth = 3; x.stroke(); x.restore(); } }
+module.exports = { bird, feathers };

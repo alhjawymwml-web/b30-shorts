@@ -135,7 +135,7 @@ for l, s in zip(ep["lines"], S):
     if s["name"] == "mom":
         put(s["t"], 0.05 * sum(np.sin(2 * np.pi * f * x) for f in (220, 261.6, 329.6)) * np.minimum(1, x * 3) * np.minimum(1, (s["len"] - x) * 3))
     for k, w, v in l.get("fx", []):
-        if isinstance(w, str) and w[0] == "w": w = [q["t"] for q in W if s["t"] - 0.01 <= q["t"] < s["t"] + s["len"]][int(w[1:])] - s["t"]  # "w3" = together with the fourth word
+        if isinstance(w, str) and w[0] == "w": w = [q["t"] for q in W if s["t"] - 0.01 <= q["t"] < s["t"] + s["len"]][int(w[1:].split("+")[0])] - s["t"] + float((w + "+0").split("+")[1])  # "w3" = together with the fourth word, "w3+0.4" = a little later
         put(s["t"] + (s.get("mark", 0) if w == "m" else s["end"] + float(w[1:]) if isinstance(w, str) else w), kinds[k](), v)
 env = low(np.abs(voice), 5000); mixd = voice * 1.6 + fx * (1 - 0.4 * np.clip(env / 0.05, 0, 1)); mixd = np.tanh(mixd * 1.1); mixd *= 0.95 / np.abs(mixd).max()
 with wave.open(f"{out}/raw.wav", "wb") as f:

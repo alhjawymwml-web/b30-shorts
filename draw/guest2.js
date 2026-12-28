@@ -129,6 +129,15 @@ function chin(t, m) {  // the picture everybody has seen: the whole hand holds t
   soft(560, 1080, 190, 60, "40,14,8", 0.35); D(HD, lin(380, 900, 740, 1300, [[0, "#f0bd9f"], [0.45, "#e6ab8b"], [1, "#b06b47"]]), 4, () => { soft(560, 1160, 130, 90, "255,232,216", 0.45); line([[640, 1060], [690, 1080, 716, 1160]], 26, "120,54,32", 0.45); line([[452, 1016], [470, 1100, 520, 1170]], 24, "130,60,38", 0.42); line([[500, 1330], [560, 1296, 680, 1322]], 20, "110,48,28", 0.4); soft(706, 1190, 60, 150, "110,48,28", 0.42); soft(706, 900, 20, 34, "255,234,220", 0.6); soft(376, 930, 18, 34, "255,234,220", 0.6); });
   for (const [X, Y] of [[708, 930], [702, 1000]]) L([[X - 20, Y - 2], [X, Y + 5, X + 22, Y - 4]], 2.5, "rgba(138,74,48,0.7)"); L([[368, 968], [388, 962, 412, 944]], 2.5, "rgba(138,74,48,0.7)"); D([[364, 928], [360, 902, 376, 898], [392, 898, 394, 924], [380, 936, 364, 928]], "#f8d9c8", 2, null, FINE); for (const [X, Y, r] of [[560, 1096, 0.1], [604, 1092, 0.0], [642, 1080, -0.2]]) line([[X, Y], [X + 6, Y + 26, X - 2, Y + 52]], 9, "130,60,38", 0.45); x.restore();
 }
+const { bird, feathers } = require("./birds.js"), nth = (sc, k) => { const q = tm.scenes.find((v) => v.name === sc); return q ? (tm.words.filter((w) => w.t >= q.t - 0.01 && w.t < q.t + q.len)[k] || q).t : 0; };
+function birds(t, T, f) {  // "birds": 1: the gull and the crow of the verse come blindfolded and land on his hair, not at their goal; when he claps, they clap
+  const sit = [384, 702], Y = 210; if (f === "bravo") { bird(x, sit[0], Y, 0.98, "gull", { clap: 1, w: t * 22, k: 1 }); bird(x, sit[1], Y, 0.98, "crow", { clap: 1, w: t * 22 + 1, k: -1 }); return; }
+  for (const [kind, at, i, k, x0, y0, col] of [["gull", nth("z1", 2) + 0.42, 0, 1, 90, 640, "#ffffff"], ["crow", nth("z2", 2) + 0.36, 1, -1, 1180, 620, "#30343f"]]) {
+    const from = i ? at - 0.95 : -0.35, u = cl((T - from) / (at - from)), v = T - at; if (T < from) continue;
+    if (v < 0) { const X = x0 + (sit[i] - x0) * u ** 1.15, y = y0 + (Y - y0) * u - 120 * Math.sin(u * Math.PI) ** 0.8 * u + 26 * Math.sin(T * 11) * (1 - u); bird(x, X, y, 0.98, kind, { air: 1, w: T * 24, k, a: k * (0.25 * Math.sin(T * 6) + 0.45 * Math.max(0, u - 0.75) * 4 * 0.5) }); }
+    else { bird(x, sit[i], Y, 0.98, kind, { k: v > 1.1 && v < 1.7 ? -k : k, sq: Math.exp(-v * 7) * Math.cos(v * 26), a: 0.05 * Math.sin(v * 3 + i) }); feathers(x, sit[i], Y - 40, v, col); }
+  }
+}
 function draw(i) {
   const t = i / F; let m = 0; for (let k = 0; k <= i; k++) { const v = tm.mouth[a + k] || 0; m += (v - m) * (v > m ? 0.75 : 0.5); } const p = i / n, f = s.face, z = f === "ask" ? 0.9 + 0.05 * ease(p) : f === "smile" ? 1 + 0.04 * ease(p) : f === "list" ? 0.9 + 0.03 * ease(p) : 0.92 + 0.2 * ease((t - 0.2) / 2.2);
   const q = s.close, k = q ? ease((t - q[2]) / 0.22) : 1, Z = q ? mixn(q[0] + 0.12 * t, z, k) : z;
@@ -136,7 +145,7 @@ function draw(i) {
     const zz = f === "poem" ? 0.98 + 0.10 * ease(p) : 1.06 + 0.04 * ease(p), hold = () => { x.setTransform(1, 0, 0, 1, 0, 0); x.translate(W / 2, 330); x.scale(zz, zz); x.translate(-W / 2, -222); };
     x.setTransform(1, 0, 0, 1, 0, 0); x.save(); x.translate(W / 2, 960); x.scale(1.02 + 0.03 * p, 1.02 + 0.03 * p); x.translate(-W / 2, -960); put(poemRoomL, 300); x.restore(); hold(); put(chairL, 60);
     const b2 = Math.sin(t * 2.2) * 3, T = t + s.from, w = WALL.filter((v) => v.t <= T + 0.12), j = w.length - 1, sc = tm.scenes.findLast((v) => v.t <= T + 0.05), u = cl((T - sc.t) / sc.end), sway = f === "poem" ? 0.035 * Math.sin((u + (sc.name === "z2" ? 1 : 0)) * Math.PI) : 0.02 * Math.sin(t * 9), beat = j < 0 ? 0 : Math.max(0, 1 - Math.abs(T - w[j].t - 0.10) / 0.26);
-    x.save(); x.translate(0, b2); put(bodyL, 60); x.fillStyle = lin(0, 1560, 0, 1712, [[0, "rgba(15,17,22,0)"], [1, "#0f1116"]]); x.fillRect(-40, 1560, 1160, 800); x.restore(); x.save(); x.translate(540, 1060); x.rotate(sway); x.translate(-540, -1060 + b2 * 1.4 + m * 3 + (f === "poem" ? -14 * Math.sin(u * Math.PI) : 5 * Math.abs(Math.sin(t * 7)))); head(t, m); x.restore();
+    x.save(); x.translate(0, b2); put(bodyL, 60); x.fillStyle = lin(0, 1560, 0, 1712, [[0, "rgba(15,17,22,0)"], [1, "#0f1116"]]); x.fillRect(-40, 1560, 1160, 800); x.restore(); x.save(); x.translate(540, 1060); x.rotate(sway); x.translate(-540, -1060 + b2 * 1.4 + m * 3 + (f === "poem" ? -14 * Math.sin(u * Math.PI) : 5 * Math.abs(Math.sin(t * 7)))); head(t, m); if (s.birds) birds(t, T, f); x.restore();
     const rise = f === "poem" ? Math.sin(cl(u * 1.05) * Math.PI) ** 0.7 : ease((t + 0.12) / 0.3), H = f === "poem" ? [214 - 40 * rise, 1370 - 150 * rise - 26 * beat, -0.30 + 0.20 * rise + 0.05 * beat] : [176, 1500 - 330 * rise, -0.10 + 0.10 * Math.sin(t * 11)]; sleeve(...H, 1.06); openHand(...H, 1.06, -1);  // his right hand: the thumb is on the side of his face
     return;
   }

@@ -65,7 +65,16 @@
    ],
    "hush": "where",
    "pic": "draw/pic/f09-04.png",
-   "hd": "draw/pic/f09-04-hd.jpg"
+   "hd": "draw/pic/f09-04-hd.jpg",
+   "quiet": 1
+  },
+  {
+   "n": 8,
+   "at": "where",
+   "pic": "draw/pic/f09-04.png",
+   "hd": "draw/pic/f09-04-hd.jpg",
+   "tight": 1,
+   "note": "the same picture closer: now he speaks"
   },
   {
    "n": 5,
