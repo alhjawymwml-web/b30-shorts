@@ -1,5 +1,6 @@
-# Trial of free speech models on GitHub's machines (voices/open.py). No key, no secret, posts nothing. Sound = pre-release open-voice-N
-name: open-voice  # voices/open.txt on the work branch starts it: one engine per line
+# Trial of free speech models on GitHub's machines (voices/open.py). No key, posts nothing.
+# voices/open.txt on the work branch starts it: "zonos" and/or "voxcpm" = make the samples; "out RUN_ID RUN_ID" = put the samples of these runs into the pre-release open-voice-N, with what Whisper understands
+name: open-voice
 on:
   push:
     branches: [claude/wonderful-pascal-u19bq2]
@@ -19,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
       - run: |
-          grep -q "${{ matrix.engine }}" voices/open.txt || { echo "not asked for"; exit 0; }
+          grep -q "^${{ matrix.engine }}" voices/open.txt || { echo "not asked for"; exit 0; }
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc; sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
           python3 -m venv .venv; .venv/bin/pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           if [ ${{ matrix.engine }} = voxcpm ]; then .venv/bin/pip install -q voxcpm; else .venv/bin/pip install -q -U torch torchaudio --index-url https://download.pytorch.org/whl/cpu; .venv/bin/pip install -q soundfile librosa zyphra-textnorm safetensors accelerate git+https://github.com/huggingface/transformers; fi
@@ -28,3 +29,21 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: "voice-${{ matrix.engine }}", path: out, retention-days: 14, if-no-files-found: ignore}
+  out:
+    needs: say
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          IDS=$(grep "^out" voices/open.txt | cut -d' ' -f2- || true); mkdir -p all
+          for r in ${IDS:-$GITHUB_RUN_ID}; do gh run download $r -D all/$r || echo "nothing in $r"; done
+          find all -name "*.wav" | grep -q . || exit 0
+          python3 -m venv .venv; .venv/bin/pip install -q faster-whisper; .venv/bin/python voices/hear.py all voices/open.json | tee heard.txt
+          gh release create "open-voice-$GITHUB_RUN_NUMBER" $(find all -name "*.mp3") $(find all -name "*.json") heard.txt --prerelease --title "Speech trial $GITHUB_RUN_NUMBER" --notes "Samples of free speech models. Not posted."
+        env:
+          GH_TOKEN: ${{ github.token }}
