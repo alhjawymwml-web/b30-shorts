@@ -3,7 +3,7 @@
 60 asks since 2026-12-25: 23 done with proof, 21 still owed, 13 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
-- **2026-12-28** `a011` تجربة EffectCraft: المستودع الرسمي بس، بدون أسرار، أول فحص الكتابة العربية، وبعدها 10 ثواني ووقت الرندر | now: ما انعملت من 25-12. اليوم 12:20
+- **2026-12-28** `a011` تجربة EffectCraft: المستودع الرسمي بس، بدون أسرار، أول فحص الكتابة العربية، وبعدها 10 ثواني ووقت الرندر | now: چانت ضايعة من 25-12. الفحص الأول نجح: يكتب العربي متصل وصحيح. العشر ثواني دا تنصنع
 - **2026-12-28** `a029` فيلم الطماطة لأبو فرحان | now: جاهز، ينزل 14:17
 - **2026-12-28** `a046` كل أداة تتعلم وعدها قاعدة بيانات | now: القواعد موجودة، بس مؤقت التعلم بعده ما اشتغل وحده ولا مرة. الفحص 11:20
 - **2026-12-28** `a052` أصوات مجانية أكثر وإنتاج أسرع | now: الصوت المفتوح مرفوض. تسجيل عدة أفلام بملف واحد ينجرب اليوم بعد 11:06
