@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T02:44:35.201231+00:00",
+ "at": "2026-12-28T09:25:10.383142+00:00",
  "ours": [
   {
    "on": "youtube",
@@ -85,13 +85,13 @@
    "banner": true,
    "country": false,
    "look": {
-    "light": 0.63,
-    "contrast": 0.19,
-    "colour": 0.52,
-    "stands_out": 0.44,
-    "detail": 0.109
+    "light": 0.65,
+    "contrast": 0.24,
+    "colour": 0.53,
+    "stands_out": 0.55,
+    "detail": 0.186
    },
-   "picture_match": 0.99
+   "picture_match": 0.96
   },
   {
    "on": "tiktok",
@@ -104,7 +104,7 @@
    ],
    "seen": true,
    "name": "ب30 ثانية",
-   "followers": 6,
+   "followers": 7,
    "bio": "عمارة عراقية، وكل طابق إله قانون غريب 🛗\nفيديو جديد كل يوم",
    "name_letters": 9,
    "emoji_in_name": false,

@@ -57,3 +57,57 @@
 {"id":"talk-f04-6 f04-take1.wav 7","say":"الدولار صعد.","act":"dry, a little slower, watching him","dB":-17.5,"letters_s":13.2,"fits":6,"natural":8}
 {"id":"talk-f04-6 f04-take1.wav 8","say":"عااادي.","act":"through clenched teeth, trembling, the anger is boiling under the word, voice shakes","dB":-22.0,"letters_s":6.6,"fits":7,"natural":9}
 {"id":"talk-f04-6 f04-take1.wav 9","say":"والطماطة غلت.","act":"very quiet, slow, almost a whisper, he knows what will happen","dB":-21.9,"letters_s":12.1,"fits":7,"natural":8}
+{"id":"talk-f08-9 f08-take1.wav 1","say":"أستاذ، آني مية وهذا خمسين. شلون سوة؟","act":"polite but hurt, quick, proud on the word for hundred","dB":-15.1,"letters_s":7.1,"fits":8,"natural":9}
+{"id":"talk-f08-9 f08-take1.wav 2","say":"بابا، كلكم سواسية!","act":"very kind and wise, slow, like a big speech, pleased with himself","dB":-16.7,"letters_s":5.9,"fits":5,"natural":10}
+{"id":"talk-f08-9 f08-take1.wav 3","say":"زين أستاذ، وراتبك ويا راتب الفرّاش؟","act":"innocent and sweet, small pause after the first two words, he knows exactly what he does","dB":-17.4,"letters_s":10.9,"fits":2,"natural":9}
+{"id":"talk-f08-9 f08-take1.wav 4","say":"لااا! هاي غير شي!","act":"explodes at once, loud, panic for his money","dB":-18.5,"letters_s":8.0,"fits":1,"natural":10}
+{"id":"talk-f08-9 f08-take2.wav 1","say":"أستاذ، آني مية وهذا خمسين. شلون سوة؟","act":"polite but hurt, quick, proud on the word for hundred","dB":-17.2,"letters_s":7.0,"fits":6,"natural":8}
+{"id":"talk-f08-9 f08-take2.wav 2","say":"بابا، كلكم سواسية!","act":"very kind and wise, slow, like a big speech, pleased with himself","dB":-19.9,"letters_s":5.6,"fits":4,"natural":7}
+{"id":"talk-f08-9 f08-take2.wav 3","say":"زين أستاذ، وراتبك ويا راتب الفرّاش؟","act":"innocent and sweet, small pause after the first two words, he knows exactly what he does","dB":-18.0,"letters_s":11.0,"fits":5,"natural":8}
+{"id":"talk-f08-9 f08-take2.wav 4","say":"لااا! هاي غير شي!","act":"explodes at once, loud, panic for his money","dB":-18.2,"letters_s":6.1,"fits":2,"natural":9}
+{"id":"talk-f10-9 f10-take1.wav 1","say":"وانت حضرتك كتبت سبعمية وخمسين صفحة عن شاكيرا!","act":"lively, quick, sure of herself, accusing with a smile, like a teacher who caught a pupil","dB":-13.0,"letters_s":9.4,"fits":8,"natural":9}
+{"id":"talk-f10-9 f10-take1.wav 2","say":"مو شاكيرا. عن الجسد! مو عن شاكيرا.","act":"very calm, slow, deep, dry, he corrects a detail as if it were science","dB":-19.5,"letters_s":6.8,"fits":8,"natural":8}
+{"id":"talk-f10-9 f10-take1.wav 3","say":"إي إي، عن الجسد. وسوف أكتب أكثر!","act":"calm and proud, the last words a solemn promise","dB":-18.3,"letters_s":5.9,"fits":9,"natural":7}
+{"id":"talk-f10-9 f10-take1.wav 4","say":"أحسنت! إذن راح يكون هناك سبعمية وخمسين صفحة أخرى!","act":"laughs out loud, sarcastic praise, then quick and amused","dB":-15.7,"letters_s":12.6,"fits":7,"natural":8}
+{"id":"talk-f10-9 f10-take1.wav 5","say":"ممتاز، ممتاز، ممتاز، ممتاز!","act":"waves it away, polite and bored, each word a little quicker","dB":-15.8,"letters_s":8.2,"fits":6,"natural":8}
+{"id":"talk-f10-9 f10-take1.wav 6","say":"بدال ما تكتبلي سبعمية وخمسين صفحة تصف بيها مفاتن وجسد شاكيرا، اكتبلي سبعمية وخمسين صفحة عن الكهرباء!","act":"starts quick, then every word heavier, the last word shouted","dB":-13.8,"letters_s":12.8,"fits":4,"natural":9}
+{"id":"talk-f10-9 f10-take2.wav 1","say":"وانت حضرتك كتبت سبعمية وخمسين صفحة عن شاكيرا!","act":"lively, quick, sure of herself, accusing with a smile, like a teacher who caught a pupil","dB":-16.7,"letters_s":9.4,"fits":9,"natural":9}
+{"id":"talk-f10-9 f10-take2.wav 2","say":"مو شاكيرا. عن الجسد! مو عن شاكيرا.","act":"very calm, slow, deep, dry, he corrects a detail as if it were science","dB":-19.9,"letters_s":7.0,"fits":8,"natural":8}
+{"id":"talk-f10-9 f10-take2.wav 3","say":"إي إي، عن الجسد. وسوف أكتب أكثر!","act":"calm and proud, the last words a solemn promise","dB":-20.0,"letters_s":7.4,"fits":9,"natural":6}
+{"id":"talk-f10-9 f10-take2.wav 4","say":"أحسنت! إذن راح يكون هناك سبعمية وخمسين صفحة أخرى!","act":"laughs out loud, sarcastic praise, then quick and amused","dB":-14.2,"letters_s":8.2,"fits":10,"natural":7}
+{"id":"talk-f10-9 f10-take2.wav 5","say":"ممتاز، ممتاز، ممتاز، ممتاز!","act":"waves it away, polite and bored, each word a little quicker","dB":-19.1,"letters_s":6.3,"fits":4,"natural":8}
+{"id":"talk-f10-9 f10-take2.wav 6","say":"بدال ما تكتبلي سبعمية وخمسين صفحة تصف بيها مفاتن وجسد شاكيرا، اكتبلي سبعمية وخمسين صفحة عن الكهرباء!","act":"starts quick, then every word heavier, the last word shouted","dB":-16.5,"letters_s":9.3,"fits":3,"natural":9}
+{"id":"talk-h01-8 h01-take1.wav 1","say":"نريد خريج جديد، وخبرة عشر سنين.","act":"proud and official, as if it was the most normal wish in the world","dB":-16.1,"letters_s":8.6,"fits":5,"natural":8}
+{"id":"talk-h01-8 h01-take1.wav 2","say":"يعني أبدي شغل، وعمري اثنعش؟","act":"calm, dry, really doing the sum in his head, a small lift at the end","dB":-17.7,"letters_s":7.8,"fits":8,"natural":9}
+{"id":"talk-h01-8 h01-take1.wav 3","say":"بالضبط!","act":"delighted that he finally understands, short and bright","dB":-14.1,"letters_s":13.5,"fits":8,"natural":8}
+{"id":"talk-h01-8 h01-take1.wav 4","say":"ابن أختي عمره اثنعش، بس ما يقبل بهيچ راتب.","act":"very relaxed and friendly, the last word falls like a stone, no laughing","dB":-20.8,"letters_s":10.7,"fits":9,"natural":9}
+{"id":"talk-h01-8 h01-take2.wav 1","say":"نريد خريج جديد، وخبرة عشر سنين.","act":"proud and official, as if it was the most normal wish in the world","dB":-16.9,"letters_s":9.6,"fits":8,"natural":9}
+{"id":"talk-h01-8 h01-take2.wav 2","say":"يعني أبدي شغل، وعمري اثنعش؟","act":"calm, dry, really doing the sum in his head, a small lift at the end","dB":-16.3,"letters_s":7.7,"fits":5,"natural":9}
+{"id":"talk-h01-8 h01-take2.wav 3","say":"بالضبط!","act":"delighted that he finally understands, short and bright","dB":-14.3,"letters_s":12.6,"fits":3,"natural":10}
+{"id":"talk-h01-8 h01-take2.wav 4","say":"ابن أختي عمره اثنعش، بس ما يقبل بهيچ راتب.","act":"very relaxed and friendly, the last word falls like a stone, no laughing","dB":-16.4,"letters_s":11.6,"fits":4,"natural":9}
+{"id":"talk-h02-8 h02-take1.wav 1","say":"السستم واگع، تعال باچر.","act":"bored, automatic, does not even look up","dB":-16.6,"letters_s":12.7,"fits":9,"natural":8}
+{"id":"talk-h02-8 h02-take1.wav 2","say":"وشوكت يگوم بالسلامة؟","act":"calm and honestly worried, as if he asks about a sick uncle","dB":-18.5,"letters_s":12.1,"fits":4,"natural":8}
+{"id":"talk-h02-8 h02-take1.wav 3","say":"ما أدري. جيبلي چاي!","act":"annoyed, then a short order","dB":-15.9,"letters_s":8.7,"fits":5,"natural":8}
+{"id":"talk-h02-8 h02-take1.wav 4","say":"القوري واگع، تعال باچر.","act":"very relaxed and friendly, exactly the melody of the clerk before, no laughing","dB":-18.0,"letters_s":10.2,"fits":7,"natural":9}
+{"id":"talk-h02-8 h02-take2.wav 1","say":"السستم واگع، تعال باچر.","act":"bored, automatic, does not even look up","dB":-16.1,"letters_s":12.7,"fits":9,"natural":9}
+{"id":"talk-h02-8 h02-take2.wav 2","say":"وشوكت يگوم بالسلامة؟","act":"calm and honestly worried, as if he asks about a sick uncle","dB":-16.5,"letters_s":12.2,"fits":7,"natural":9}
+{"id":"talk-h02-8 h02-take2.wav 3","say":"ما أدري. جيبلي چاي!","act":"annoyed, then a short order","dB":-19.6,"letters_s":9.9,"fits":6,"natural":9}
+{"id":"talk-h02-8 h02-take2.wav 4","say":"القوري واگع، تعال باچر.","act":"very relaxed and friendly, exactly the melody of the clerk before, no laughing","dB":-19.0,"letters_s":8.5,"fits":4,"natural":9}
+{"id":"talk-h03-8 h03-take1.wav 1","say":"انتخبني، وأعيّنك أول يوم! هذا رقمي.","act":"big warm promise, very friendly, fast and sure","dB":-16.0,"letters_s":10.8,"fits":9,"natural":8}
+{"id":"talk-h03-8 h03-take1.wav 2","say":"خزنته.","act":"calm, short, polite, typing","dB":-17.7,"letters_s":8.8,"fits":10,"natural":8}
+{"id":"talk-h03-8 h03-take1.wav 3","say":"شسميتني؟","act":"flattered and curious, smiling","dB":-16.4,"letters_s":14.0,"fits":4,"natural":7}
+{"id":"talk-h03-8 h03-take1.wav 4","say":"مغلق.","act":"dead calm, one short word, turns the telephone round","dB":-17.9,"letters_s":8.6,"fits":10,"natural":9}
+{"id":"talk-h03-8 h03-take2.wav 1","say":"انتخبني، وأعيّنك أول يوم! هذا رقمي.","act":"big warm promise, very friendly, fast and sure","dB":-15.7,"letters_s":9.9,"fits":4,"natural":8}
+{"id":"talk-h03-8 h03-take2.wav 2","say":"خزنته.","act":"calm, short, polite, typing","dB":-18.9,"letters_s":8.2,"fits":8,"natural":9}
+{"id":"talk-h03-8 h03-take2.wav 3","say":"شسميتني؟","act":"flattered and curious, smiling","dB":-16.3,"letters_s":11.3,"fits":6,"natural":7}
+{"id":"talk-h03-8 h03-take2.wav 4","say":"مغلق.","act":"dead calm, one short word, turns the telephone round","dB":-14.5,"letters_s":10.4,"fits":3,"natural":8}
+{"id":"talk-h05-8 h05-take1.wav 1","say":"بيش الثلاجة؟","act":"calm, short, ordinary question","dB":-18.5,"letters_s":14.2,"fits":9,"natural":9}
+{"id":"talk-h05-8 h05-take1.wav 2","say":"عيب، خليها علينا!","act":"very warm and over-polite, hand on the heart","dB":-15.7,"letters_s":10.0,"fits":6,"natural":8}
+{"id":"talk-h05-8 h05-take1.wav 3","say":"تدلل.","act":"calm, short, obedient","dB":-17.3,"letters_s":7.9,"fits":8,"natural":9}
+{"id":"talk-h05-8 h05-take1.wav 4","say":"شدتسوي؟!","act":"under a heavy weight, breathless, shocked","dB":-14.6,"letters_s":13.0,"fits":5,"natural":8}
+{"id":"talk-h05-8 h05-take1.wav 5","say":"خليتها عليك. بعد أكو غسالة.","act":"very calm and helpful, no laughing","dB":-20.2,"letters_s":9.2,"fits":6,"natural":8}
+{"id":"talk-h05-8 h05-take2.wav 1","say":"بيش الثلاجة؟","act":"calm, short, ordinary question","dB":-14.6,"letters_s":13.8,"fits":9,"natural":8}
+{"id":"talk-h05-8 h05-take2.wav 2","say":"عيب، خليها علينا!","act":"very warm and over-polite, hand on the heart","dB":-14.7,"letters_s":9.2,"fits":9,"natural":8}
+{"id":"talk-h05-8 h05-take2.wav 3","say":"تدلل.","act":"calm, short, obedient","dB":-14.3,"letters_s":9.0,"fits":8,"natural":9}
+{"id":"talk-h05-8 h05-take2.wav 4","say":"شدتسوي؟!","act":"under a heavy weight, breathless, shocked","dB":-17.5,"letters_s":10.4,"fits":4,"natural":8}
+{"id":"talk-h05-8 h05-take2.wav 5","say":"خليتها عليك. بعد أكو غسالة.","act":"very calm and helpful, no laughing","dB":-16.8,"letters_s":9.3,"fits":4,"natural":null}
