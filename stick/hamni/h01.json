@@ -71,7 +71,7 @@
    "scene": "pay",
    "who": "f",
    "say": "ابن أختي عمره اثنعش، بس ما يقبل بهيچ راتب.",
-   "after": 2.5,
+   "after": 2.0,
    "act": "very relaxed and friendly, the last word falls like a stone, no laughing",
    "vol": -1,
    "fx": [
@@ -82,6 +82,14 @@
     ]
    ],
    "group": 3
+  },
+  {
+   "scene": "moral",
+   "who": "f",
+   "say": "يريدون خبرة، ومحد يريد يكون الأول.",
+   "after": 2.2,
+   "act": "quiet and warm, straight to the listener, like an old proverb that he has just understood himself; every word clear, a small smile at the end",
+   "vol": 0
   }
  ],
  "stage": [
@@ -265,9 +273,44 @@
     540,
     900,
     1.12,
-    1.4
+    1.232
    ],
    "who": []
+  },
+  {
+   "at": "moral-0.05",
+   "cap": 1175,
+   "bg": "office2",
+   "blur": 3,
+   "cam": [
+    540,
+    800,
+    1.18,
+    1.32
+   ],
+   "who": [
+    {
+     "p": "tea",
+     "x": 545,
+     "y": 1945,
+     "z": 1.72,
+     "act": "sly",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "moral.end+0.1",
+   "bg": "baby",
+   "blur": 0,
+   "cam": [
+    540,
+    900,
+    1.232,
+    1.4
+   ],
+   "who": [],
+   "ask": 1
   }
  ]
 }

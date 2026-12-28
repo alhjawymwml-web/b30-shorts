@@ -74,7 +74,7 @@
    "scene": "more",
    "who": "f",
    "say": "خليتها عليك. بعد أكو غسالة.",
-   "after": 2.2,
+   "after": 1.1,
    "act": "very calm and helpful, no laughing",
    "vol": -1,
    "fx": [
@@ -84,6 +84,14 @@
      0.4
     ]
    ]
+  },
+  {
+   "scene": "moral",
+   "who": "f",
+   "say": "كلمة المجاملة، يجي يوم وتشيلها على ظهرك.",
+   "after": 2.2,
+   "act": "quiet and warm, straight to the listener, like an old proverb that he has just understood himself; every word clear, a small smile at the end",
+   "vol": 0
   }
  ],
  "stage": [
@@ -184,10 +192,45 @@
     560,
     900,
     1.0,
-    1.08
+    1.032
    ],
    "who": [],
    "shake": 8
+  },
+  {
+   "at": "moral-0.05",
+   "bg": "shop",
+   "blur": 3,
+   "cam": [
+    540,
+    800,
+    1.18,
+    1.32
+   ],
+   "who": [
+    {
+     "p": "tea",
+     "x": 560,
+     "y": 2040,
+     "z": 1.8,
+     "act": "sly",
+     "talk": 1
+    }
+   ],
+   "cap": 1175
+  },
+  {
+   "at": "moral.end+0.1",
+   "bg": "stack",
+   "blur": 0,
+   "cam": [
+    560,
+    900,
+    1.032,
+    1.08
+   ],
+   "who": [],
+   "ask": 1
   }
  ]
 }

@@ -71,7 +71,7 @@
    "scene": "hole",
    "who": "f",
    "say": "هذا مزروف.",
-   "after": 2.5,
+   "after": 1.9,
    "act": "dry, after a short look, like a doctor who gives bad news",
    "vol": 0,
    "fx": [
@@ -91,6 +91,14 @@
      0.5
     ]
    ]
+  },
+  {
+   "scene": "moral",
+   "who": "f",
+   "say": "اللعبة تنلعب بالملعب، مو بالجيب.",
+   "after": 2.2,
+   "act": "quiet and warm, straight to the listener, like an old proverb that he has just understood himself; every word clear, a small smile at the end",
+   "vol": 0
   }
  ],
  "stage": [
@@ -225,6 +233,40 @@
     540,
     760,
     1.12,
+    1.1600000000000001
+   ],
+   "who": []
+  },
+  {
+   "at": "moral-0.05",
+   "bg": "street",
+   "blur": 4,
+   "cam": [
+    540,
+    800,
+    1.18,
+    1.32
+   ],
+   "who": [
+    {
+     "p": "tea",
+     "x": 560,
+     "y": 2040,
+     "z": 1.8,
+     "act": "calm",
+     "talk": 1
+    }
+   ],
+   "cap": 1175
+  },
+  {
+   "at": "moral.end+0.1",
+   "bg": "torn",
+   "blur": 0,
+   "cam": [
+    540,
+    760,
+    1.1600000000000001,
     1.22
    ],
    "who": [],

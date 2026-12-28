@@ -66,7 +66,7 @@
    "scene": "show",
    "who": "f",
    "say": "مغلق.",
-   "after": 3.9,
+   "after": 2.4,
    "act": "dead calm, one short word, turns the telephone round",
    "vol": -1,
    "fx": [
@@ -76,6 +76,14 @@
      0.45
     ]
    ]
+  },
+  {
+   "scene": "moral",
+   "who": "f",
+   "say": "لا تخزّن الوعد. خزّن الفعل.",
+   "after": 2.2,
+   "act": "quiet and warm, straight to the listener, like an old proverb that he has just understood himself; every word clear, a small smile at the end",
+   "vol": 0
   }
  ],
  "stage": [
@@ -187,6 +195,49 @@
     540,
     820,
     1.0,
+    1.1
+   ],
+   "who": [
+    {
+     "p": "cand-shock",
+     "x": 550,
+     "y": 1970,
+     "z": 1.78,
+     "act": "shock"
+    }
+   ],
+   "shake": 6
+  },
+  {
+   "at": "moral-0.05",
+   "bg": "street",
+   "blur": 3,
+   "cam": [
+    540,
+    800,
+    1.18,
+    1.32
+   ],
+   "who": [
+    {
+     "p": "show",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "still",
+     "talk": 1
+    }
+   ],
+   "cap": 1330
+  },
+  {
+   "at": "moral.end+0.1",
+   "bg": "street",
+   "blur": 2,
+   "cam": [
+    540,
+    820,
+    1.1,
     1.25
    ],
    "who": [
@@ -198,7 +249,6 @@
      "act": "shock"
     }
    ],
-   "shake": 6,
    "ask": 1
   }
  ]

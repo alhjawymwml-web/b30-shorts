@@ -59,7 +59,7 @@
    "scene": "open",
    "who": "f",
    "say": "أبو الفلافل فتحها.",
-   "after": 2.9,
+   "after": 1.8,
    "act": "relaxed and happy for her, chewing a little, as if it is good news",
    "vol": -1,
    "fx": [
@@ -69,6 +69,14 @@
      0.5
     ]
    ]
+  },
+  {
+   "scene": "moral",
+   "who": "f",
+   "say": "الملزمة اللي ما تفتحها، غيرك يفتحها.",
+   "after": 2.2,
+   "act": "quiet and warm, straight to the listener, like an old proverb that he has just understood himself; every word clear, a small smile at the end",
+   "vol": 0
   }
  ],
  "stage": [
@@ -191,6 +199,49 @@
     540,
     860,
     1.0,
+    1.08
+   ],
+   "who": [
+    {
+     "p": "sister-shock",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "shock"
+    }
+   ],
+   "shake": 6
+  },
+  {
+   "at": "moral-0.05",
+   "bg": "home",
+   "blur": 3,
+   "cam": [
+    540,
+    800,
+    1.18,
+    1.32
+   ],
+   "who": [
+    {
+     "p": "samoon",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "sly",
+     "talk": 1
+    }
+   ],
+   "cap": 1600
+  },
+  {
+   "at": "moral.end+0.1",
+   "bg": "home",
+   "blur": 2,
+   "cam": [
+    540,
+    860,
+    1.08,
     1.2
    ],
    "who": [
@@ -202,7 +253,6 @@
      "act": "shock"
     }
    ],
-   "shake": 6,
    "ask": 1
   }
  ]

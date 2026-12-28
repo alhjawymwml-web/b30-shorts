@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 15:12",
+ "made": "2026-12-28 15:30",
  "films": [
   {
    "id": "f03",
@@ -100,14 +100,14 @@
     true,
     true,
     true,
-    true,
+    false,
     true
    ],
-   "n": 6,
+   "n": 4,
    "posted": false,
    "at": "14:17",
-   "due": null,
-   "mark": "ready"
+   "due": "2026-12-28",
+   "mark": "today"
   },
   {
    "id": "hole",
@@ -175,7 +175,7 @@
     true,
     true,
     false,
-    true,
+    false,
     false
    ],
    "n": 3,
@@ -210,14 +210,14 @@
     true,
     true,
     true,
-    true,
+    false,
     true
    ],
-   "n": 6,
+   "n": 4,
    "posted": false,
    "at": "16:07",
-   "due": null,
-   "mark": "ready"
+   "due": "2026-12-29",
+   "mark": "fine"
   },
   {
    "id": "h02",
@@ -245,14 +245,15 @@
     true,
     true,
     true,
-    true,
+    false,
     true
    ],
-   "n": 6,
+   "n": 4,
    "posted": false,
    "at": "17:47",
-   "due": null,
-   "mark": "ready"
+   "due": "2026-12-29",
+   "mark": "fine",
+   "spare": "المعلومة الجاية بالطابور"
   },
   {
    "id": "f10",
@@ -281,7 +282,7 @@
     true,
     true,
     false,
-    true,
+    false,
     false
    ],
    "n": 3,
@@ -316,14 +317,14 @@
     true,
     true,
     true,
-    true,
+    false,
     true
    ],
-   "n": 6,
+   "n": 4,
    "posted": false,
    "at": "16:07",
-   "due": null,
-   "mark": "ready"
+   "due": "2026-12-30",
+   "mark": "fine"
   },
   {
    "id": "h03",
@@ -351,7 +352,7 @@
     true,
     true,
     false,
-    true,
+    false,
     true
    ],
    "n": 3,
@@ -387,14 +388,14 @@
     true,
     true,
     true,
-    true,
+    false,
     true
    ],
-   "n": 6,
+   "n": 4,
    "posted": false,
    "at": "14:17",
-   "due": null,
-   "mark": "ready"
+   "due": "2026-12-31",
+   "mark": "fine"
   },
   {
    "id": "d04",
@@ -421,14 +422,14 @@
     true,
     true,
     true,
-    true,
+    false,
     true
    ],
-   "n": 6,
+   "n": 4,
    "posted": false,
    "at": "16:07",
-   "due": null,
-   "mark": "ready"
+   "due": "2026-12-31",
+   "mark": "fine"
   },
   {
    "id": "flash-08-75",
@@ -1082,15 +1083,15 @@
  ],
  "keep": {
   "whowins": {
-   "have": 4,
+   "have": 1,
    "want": 4
   },
   "altabiq": {
-   "have": 19,
+   "have": 18,
    "want": 7
   },
   "abufarhan": {
-   "have": 2,
+   "have": 0,
    "want": 3
   }
  },
@@ -1692,6 +1693,14 @@
    "ask": "قناة أبو فرحان: عوف شغلة «أني مو عصبي»، وخلي أبو فرحان أربعيني مو شايب",
    "state": "open",
    "due": "2026-12-29",
+   "now": "written down"
+  },
+  {
+   "id": "a066",
+   "day": "2026-12-28",
+   "ask": "الأفلام ما بيهن عبرة ولا نتيجة قوية: كل فيلم لازم يخلي المشاهد يريد يكمله للأخير، وينتهي بنتيجة قوية وعبرة",
+   "state": "rule",
+   "due": "2026-12-28",
    "now": "written down"
   }
  ]

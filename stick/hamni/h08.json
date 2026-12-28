@@ -81,7 +81,7 @@
    "scene": "saw",
    "who": "f",
    "say": "باگوها. شفتهم بعيني.",
-   "after": 1.9,
+   "after": 1.15,
    "act": "calm, exact, like a good witness, a little proud",
    "vol": 0,
    "fx": [
@@ -91,6 +91,14 @@
      0.5
     ]
    ]
+  },
+  {
+   "scene": "moral",
+   "who": "f",
+   "say": "مو كل من يشوف، يحرس.",
+   "after": 2.2,
+   "act": "quiet and warm, straight to the listener, like an old proverb that he has just understood himself; every word clear, a small smile at the end",
+   "vol": 0
   }
  ],
  "stage": [
@@ -238,6 +246,49 @@
     540,
     820,
     1.05,
+    1.118
+   ],
+   "who": [
+    {
+     "p": "seller-shock",
+     "x": 545,
+     "y": 1990,
+     "z": 1.75,
+     "act": "shock"
+    }
+   ],
+   "shake": 6
+  },
+  {
+   "at": "moral-0.05",
+   "bg": "bare",
+   "blur": 3,
+   "cam": [
+    540,
+    800,
+    1.18,
+    1.32
+   ],
+   "who": [
+    {
+     "p": "eye",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "proud",
+     "talk": 1
+    }
+   ],
+   "cap": 1650
+  },
+  {
+   "at": "moral.end+0.1",
+   "bg": "bare",
+   "blur": 2,
+   "cam": [
+    540,
+    820,
+    1.118,
     1.22
    ],
    "who": [
@@ -249,7 +300,6 @@
      "act": "shock"
     }
    ],
-   "shake": 6,
    "ask": 1
   }
  ]

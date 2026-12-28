@@ -77,8 +77,16 @@
    "scene": "firm",
    "who": "f",
    "say": "ثبّتته. السستم يوگع، هو لا.",
-   "after": 2.3,
+   "after": 1.07,
    "act": "dry, proud of clean work, no smile",
+   "vol": 0
+  },
+  {
+   "scene": "moral",
+   "who": "f",
+   "say": "السستم يروح ويجي، واسمك يبقى.",
+   "after": 2.2,
+   "act": "quiet and warm, straight to the listener, like an old proverb that he has just understood himself; every word clear, a small smile at the end",
    "vol": 0
   }
  ],
@@ -254,6 +262,40 @@
     540,
     900,
     1.0,
+    1.024
+   ],
+   "who": []
+  },
+  {
+   "at": "moral-0.05",
+   "bg": "office",
+   "blur": 3,
+   "cam": [
+    540,
+    800,
+    1.18,
+    1.32
+   ],
+   "who": [
+    {
+     "p": "hammer",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "proud",
+     "talk": 1
+    }
+   ],
+   "cap": 1650
+  },
+  {
+   "at": "moral.end+0.1",
+   "bg": "form4",
+   "blur": 0,
+   "cam": [
+    540,
+    900,
+    1.024,
     1.06
    ],
    "who": [],

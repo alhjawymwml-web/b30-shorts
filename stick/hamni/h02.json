@@ -66,7 +66,7 @@
    "scene": "pot",
    "who": "f",
    "say": "القوري واگع، تعال باچر.",
-   "after": 2.4,
+   "after": 1.07,
    "act": "very relaxed and friendly, exactly the melody of the clerk before, no laughing",
    "vol": -1,
    "fx": [
@@ -76,6 +76,14 @@
      0.5
     ]
    ]
+  },
+  {
+   "scene": "moral",
+   "who": "f",
+   "say": "اللي ما يمشّيلك معاملة، لا تمشّيله چاي.",
+   "after": 2.2,
+   "act": "quiet and warm, straight to the listener, like an old proverb that he has just understood himself; every word clear, a small smile at the end",
+   "vol": 0
   }
  ],
  "stage": [
@@ -196,7 +204,7 @@
     540,
     840,
     1.0,
-    1.2
+    1.08
    ],
    "shake": 6,
    "who": [
@@ -208,6 +216,49 @@
      "act": "shock"
     }
    ]
+  },
+  {
+   "at": "moral-0.05",
+   "cap": 1130,
+   "bg": "office2",
+   "blur": 3,
+   "cam": [
+    540,
+    800,
+    1.18,
+    1.32
+   ],
+   "who": [
+    {
+     "p": "pot",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "sly",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "moral.end+0.1",
+   "bg": "files",
+   "blur": 2,
+   "cam": [
+    540,
+    840,
+    1.08,
+    1.2
+   ],
+   "who": [
+    {
+     "p": "clerk-shock",
+     "x": 520,
+     "y": 2030,
+     "z": 1.78,
+     "act": "shock"
+    }
+   ],
+   "ask": 1
   }
  ]
 }

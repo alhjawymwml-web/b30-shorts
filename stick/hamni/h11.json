@@ -66,7 +66,7 @@
    "scene": "bill",
    "who": "f",
    "say": "إذا ما عجبتك، الوصل وياي.",
-   "after": 2.3,
+   "after": 1.8,
    "act": "helpful and serious like a shop assistant, very dry",
    "vol": 0,
    "fx": [
@@ -76,6 +76,14 @@
      0.7
     ]
    ]
+  },
+  {
+   "scene": "moral",
+   "who": "f",
+   "say": "لا تكتب بالبطاقة، غير اللي بگلبك.",
+   "after": 2.2,
+   "act": "quiet and warm, straight to the listener, like an old proverb that he has just understood himself; every word clear, a small smile at the end",
+   "vol": 0
   }
  ],
  "stage": [
@@ -207,6 +215,40 @@
     540,
     960,
     1.2,
+    1.1199999999999999
+   ],
+   "who": []
+  },
+  {
+   "at": "moral-0.05",
+   "bg": "hall",
+   "blur": 3,
+   "cam": [
+    540,
+    800,
+    1.18,
+    1.32
+   ],
+   "who": [
+    {
+     "p": "gift",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "proud",
+     "talk": 1
+    }
+   ],
+   "cap": 1650
+  },
+  {
+   "at": "moral.end+0.1",
+   "bg": "shelf",
+   "blur": 0,
+   "cam": [
+    540,
+    960,
+    1.1199999999999999,
     1.0
    ],
    "who": [],

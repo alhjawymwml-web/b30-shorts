@@ -96,7 +96,7 @@
    "scene": "thanks",
    "who": "f",
    "say": "شكراً.",
-   "after": 2.2,
+   "after": 1.1,
    "act": "one warm polite word, as if it was a great present",
    "vol": 0,
    "fx": [
@@ -106,6 +106,14 @@
      0.6
     ]
    ]
+  },
+  {
+   "scene": "moral",
+   "who": "f",
+   "say": "اتفق گبل ما تصعد، ترتاح من تنزل.",
+   "after": 2.2,
+   "act": "quiet and warm, straight to the listener, like an old proverb that he has just understood himself; every word clear, a small smile at the end",
+   "vol": 0
   }
  ],
  "stage": [
@@ -250,6 +258,40 @@
     540,
     960,
     1.15,
+    1.0899999999999999
+   ],
+   "who": []
+  },
+  {
+   "at": "moral-0.05",
+   "bg": "car",
+   "blur": 3,
+   "cam": [
+    540,
+    800,
+    1.18,
+    1.32
+   ],
+   "who": [
+    {
+     "p": "tea",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "proud",
+     "talk": 1
+    }
+   ],
+   "cap": 1650
+  },
+  {
+   "at": "moral.end+0.1",
+   "bg": "drives",
+   "blur": 0,
+   "cam": [
+    540,
+    960,
+    1.0899999999999999,
     1.0
    ],
    "who": [],
