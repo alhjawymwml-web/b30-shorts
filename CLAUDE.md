@@ -1,0 +1,13 @@
+# Work here starts from what we already know
+
+This repository runs three video channels (الطابق الجاي, Who Wins?, أبو فرحان). The manager is Claude; the owner reads and decides from a phone, in Iraqi Arabic, briefly.
+
+1. **Before anything else:** `git pull origin main`, then read `senses/mind.md` (what we know, what we decided, what came out) and the top of `HANDOFF-publish.md`. `senses/brain.md` holds the daily order of work.
+2. **Before every decision, and before a number goes to the owner:** `python3 senses/mind.py about WORD` (Arabic or English). Do not find out again what is already there, and do not repeat a choice that failed.
+3. **Write it down the same hour:**
+   - a decision, before its result is known: `python3 senses/mind.py new '{...}'` (with something to measure and a day to look)
+   - its result: `python3 senses/mind.py result ID yes|no|partly "what happened" "lesson"`
+   - a conclusion: `python3 senses/mind.py know '{...}'` (with its proof and how sure it is)
+4. Questions of taste (look, voice, name) are answered by making both small and looking, not by opinion.
+5. Nothing is ever deleted from `senses/db/`. A conclusion that turns out wrong is replaced; its old text stays in `was`.
+6. This repository is public: no keys, no private data of the owner, no names of commenters.

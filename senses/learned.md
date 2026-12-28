@@ -15,7 +15,7 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - Drawing time of one 576x1024 picture: klein4 with 0 model picture(s) 16 min (15), klein3 with 0 model picture(s) 24 min (2), klein4 with 1 model picture(s) 25 min (23)
 - Moving: the free model gave 9 of 22 clips that were asked for (its minutes run out), our own code moved 23 of 23.
 - Machine time goes to: render 5.5 h (middle 2 min), farhan 5.2 h (middle 34 min), draw 4.6 h (middle 41 min), race 2.5 h (middle 2 min), floor 2.1 h (middle 21 min); fails most: remix 3 of 3, talk 1 of 3, render 13 of 73
-- Decisions: opinion right 0 of 10, test right 4 of 4, numbers right 1 of 1; 0 to look at today, 8 running (senses/mind.md)
+- Decisions: opinion right 0 of 10, test right 4 of 4, numbers right 1 of 1; 0 to look at today, 8 running, 67 conclusions kept (senses/mind.md)
 
 ## School report
 
@@ -32,6 +32,7 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - forecasts: 31
 - ideas: 6
 - judge: 14
+- knowledge: 67
 - moves: 53
 - other-platforms: 56
 - ours: 10
@@ -47,4 +48,4 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 
 | day | films known | film forecast right | judge pairs | lines in all data bases |
 |---|---|---|---|---|
-| 2026-12-28 | 2906 | 0.517 | 14 | 3,933 |
+| 2026-12-28 | 2906 | 0.517 | 14 | 4,000 |

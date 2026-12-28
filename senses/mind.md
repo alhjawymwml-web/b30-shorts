@@ -20,7 +20,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **Show a drawn, moving person, not a list of names.** (2026-12-27, hamni-names)
 - **A question about style means very different techniques, not variants of one.** (2026-12-28, hamni-style-ask)
 - **Never recommend a look before the same sentence was moved in both. The test took half an hour, the wrong opinion took a night.** (2026-12-28, hamni-felt)
-- **Count with the watch time people really give, never with the best case.** (2026-12-28, long-hours)
+- **Before a number goes to the owner, look it up in our own base (mind.py about WORD). Count with the watch time people really give.** (2026-12-28, long-hours)
 - **Answer with something finished to look at. Ask for one thing at most, only if there is no other way.** (2026-12-28, owner-list)
 
 ## Look today
@@ -43,13 +43,13 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | Day | Question | Choice | How | Result |
 |---|---|---|---|---|
 | 2026-12-28 | Can our puppet engine move a drawn 2D person? | our own code | test | right: clean in 27 of 27 pictures looked at, free and without a daily limit |
-| 2026-12-28 | The owner asks what we need | a list of tasks for him | opinion | WRONG: he felt left alone with the work |
-| 2026-12-28 | How many long views give 4,000 hours? | 48,000 (5 minutes each) | opinion | WRONG: nobody watches 5 of 7 minutes on average; corrected to 80,000 for the owner |
+| 2026-12-28 | The owner asks what we need | a list of tasks for him | opinion | WRONG: the owner felt left alone with the work |
+| 2026-12-28 | How many long views give 4,000 hours? | 48,000 (5 minutes each) | opinion | WRONG: wrong twice: nobody watches 5 of 7 minutes, and from 2027-02-01 the goal is 8,000 hours, not 4,000 (it stood in brain.md since 27-12). About 160,000 views of 3 minutes |
 | 2026-12-28 | Does a person need a reference picture to keep his face? | same words only | test | right: the same face in 5 of 5 pictures without a reference |
 | 2026-12-28 | How to draw faster for free? | 432x768 and enlarge | test | right: 17 instead of 34 minutes and sharper |
 | 2026-12-28 | Felt puppet or the drawn 2D look of the reel for Hamni? | felt | opinion | WRONG: same sentence moved in both looks: 2D better, same face in 5 of 5 pictures, not like أبو فرحان; the owner chose 2D |
-| 2026-12-28 | The owner asks for looks for Hamni | variants of the stick man | opinion | WRONG: he meant techniques: felt, paper, 3D, 2D |
-| 2026-12-27 | Name of the new channel 1 | show a list of names | opinion | WRONG: about ten names were refused; the owner then chose the person first and named him himself |
+| 2026-12-28 | The owner asks for looks for Hamni | variants of the stick man | opinion | WRONG: techniques were meant: felt, paper, 3D, 2D |
+| 2026-12-27 | Name of the new channel 1 | show a list of names | opinion | WRONG: about ten names were refused; the owner then chose the person first and gave the name |
 | 2026-12-28 | Can title, length and hour forecast a film? | only as a hint | numbers | right: 52 of 100, a coin: rightly not used |
 | 2026-12-27 | Can the five pretended viewers say which film will run? | trust their marks | opinion | WRONG: right in 39 of 100 real pairs |
 | 2026-12-27 | Record again with a feeling for every line? | yes | test | right: calm 123 Hz, shout 285 Hz and 5 dB louder |
@@ -57,3 +57,88 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-25 | How loud is the music under the floor stories? | as mixed by feeling | opinion | WRONG: the owner: the music is far too loud |
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
+
+## What we know (67 conclusions)
+
+- **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
+- **floor-watch** (measured, 2026-12-27): Floor 9 with 47 s was watched 24.6 s (52%), floor 8 with 82 s 29.4 s (36%). Proof: Instagram 27-12, first hours
+- **iq-absurd** (measured, 2026-12-28): One absurd picture is the strongest kind of joke: 9 of 22 films that made people laugh, 1 of 10 cold ones. Films that make people laugh have x1.47 views. Proof: 18,309 Iraqi comments
+- **iq-family** (measured, 2026-12-28): Brothers, sisters and children x1.8, husband and wife x1.5 of the channel's own middle. Proof: 2,900 short films of 46 Iraqi channels
+- **iq-hour** (measured, 2026-12-28): Posted 12:00 to 17:00 x1.2, after 22:00 x0.8. Proof: 2,900 films of 46 Iraqi channels
+- **iq-length** (measured, 2026-12-28): 4 to 12 seconds x1.7; 35 to 60 seconds x0.8. Proof: 2,900 films of 46 Iraqi channels
+- **iq-scary** (measured, 2026-12-28): Scary films x0.5. Proof: 2,900 films of 46 Iraqi channels
+- **iq-title** (measured, 2026-12-28): Four or more hashtags x1.7, a laughing sign x1.4. A question in the title, prices, politics, food and school have no clear effect. It goes together, it proves no cause. Proof: 2,900 films of 46 Iraqi channels
+- **iq-trick** (seen, not measured, 2026-12-28): Hits are a small human trick or lie from home, school or work that turns against its owner, told in one sentence. Proof: 14 pairs of a hit and a flop of the same channel
+- **cal-cup** (seen, not measured, 2026-12-27): Asian Cup opens 7-1; Tajikistan and Iraq 10-1, Iraq and Australia 14-1. Proof: calendar of 27-12, check before use
+- **cal-mourn** (seen, not measured, 2026-12-28): Nothing funny in Arabic on 2, 3 and 4-1 (25 Rajab). Proof: moon calendar, one day more or less
+- **cal-ramadan** (seen, not measured, 2026-12-28): Ramadan begins about 8-2, the feast about 9-3: the biggest weeks for Arabic video. A series must be ready by 5-2. Proof: moon calendar
+- **comment-none** (measured, 2026-12-27): Four films without a question had no comment at all. Every film ends with one easy question that all can answer. Proof: channel 1, 27-12
+- **draw-cut** (measured, 2026-12-28): A plain light grey background is cut out cleanly; a coloured one stains the edge, a shelf that touches him sticks. Proof: felt-11, hr-handa
+- **draw-eye** (measured, 2026-12-28): The automatic eye for drawings failed its test (9 of 18): the manager looks at every picture himself until it passes. Proof: exam 2
+- **draw-face** (measured, 2026-12-28): The same words give the same face for Hamni without a reference picture (5 of 5). A reference costs 9 more minutes. Proof: draw-18
+- **draw-moustache** (measured, 2026-12-28): The model loses the moustache or gives it to a woman or guest: look at every picture. About three tries for 90% sure. Proof: 42 judged pictures
+- **draw-size** (measured, 2026-12-28): Draw at 432x768 and enlarge four times: 17 minutes a picture and sharper than 576x1024 with 34 minutes. Proof: draw-14 and draw-15
+- **follow-answer** (seen, not measured, 2026-12-28): Answering comments goes with 21% more reactions. Proof: study of Buffer over 700,000 posts
+- **follow-profile** (measured, 2026-12-28): Picture, name and text of a channel have no clear effect on followers. Middle 1.17 followers for 1,000 views, best quarter from 2.33. Films and series make followers. Proof: 69 Iraqi channels
+- **follow-series** (measured, 2026-12-26): A series with fixed people brings about five times more followers for a view than clips without a hero. Proof: one comparison: 9.6M views 24.5K against 22.5M views 11.1K
+- **no-spam** (official, 2026-12-28): No automatic comments on others' films, no follow for follow, nothing bought: YouTube punishes it. Proof: YouTube's spam rules
+- **first-idea** (measured, 2026-12-27): The first film of an idea carries the channel; the same idea every day dies in two weeks. Proof: three new stick-figure channels
+- **salt-reel** (measured, 2026-12-27): The reel «ناقص ملح»: 22M plays, more shares than likes. The same account with the same look: 13K to 65K each. So the situation carries it, not the drawing. Shape: one short sentence, silent growing trouble, back to the same place with the opposite sentence, shots of one second, "tag who". Proof: watched and counted 27-12
+- **long-form** (seen, not measured, 2026-12-27): Long films that ran (353K to 1.5M): the question stands within 60 s, something is counted on the screen, 3 to 8 questions to the viewer, a new picture every 3.5 to 6.5 s, at most four same jokes in a row, the proud one becomes small, one last gag. 7 to 14 minutes. Proof: five films watched 27-12
+- **long-luck** (measured, 2026-12-27): A two-week-old channel can reach 480K with a long film, but most stay under 20K. Judge after five films, not after one. Proof: YouTube 27-12: four new channels
+- **long-title** (seen, not measured, 2026-12-27): Titles that work: Nobody ... except one; USA laughed at ... then. "Took back" alone does not carry a long film. Outside picture: one huge crying ball, 1 to 3 words. Proof: YouTube 27-12
+- **shorts-pay** (official, 2026-12-28): Shorts hours in the feed do not count for the watch hours, and Shorts pay very little. Shorts bring people, long films open the door. Proof: support.google.com 72851; guides name 0.02 to 0.33 dollars for 1,000 views
+- **sponsors** (only a guess, 2026-12-28): Sponsors need none of these numbers: with a steady Iraqi audience they can come before the ads. Proof: thought, not tried
+- **ypp-iraq** (official, 2026-12-28): Iraq is on the list for ads, but not on the list for the small step (500 subscribers, fan funding). Proof: support.google.com 7101720 and 7636690
+- **ypp-new** (official, 2026-12-28): From 2027-02-01 a new channel needs 1,000 subscribers AND 8,000 watch hours of long films in 365 days, or 20M Shorts views in 90 days. Until 31-1 it is 4,000 hours or 10M, which we cannot reach in a month. So the goal is 8,000 hours = about 160,000 views of 3 minutes. Proof: support.google.com/youtube/answer/12843009, read 27-12 and again 28-12
+- **ypp-same** (official, 2026-12-28): Mass-made or repeated stories get no money. Every film needs its own story; no film where the same person has the same situation and the same end. Proof: support.google.com 1311392 and 9277801
+- **move-one** (measured, 2026-12-27): In the free video model the speaker must be alone in the picture and the sound longer than 1.3 s. Proof: 22 clips
+- **move-own** (measured, 2026-12-28): Our own engine (felt.py: jaw, lids, brows, head, hands) moves drawn and felt people for free and without limit. The free video model has about 5 minutes a day. Proof: Hamni test 28-12
+- **music-low** (the owner said it, 2026-12-27): Music about 10 dB lower than it was; the owner found the old level far too loud. Proof: 27-12
+- **name-14** (official, 2026-12-25): YouTube lets the name of channel 1 change again about 8-1; the change to «حمني» comes on all platforms on one day (9-1) if his first films win. Proof: told 25-12
+- **own-base** (the owner said it, 2026-12-28): The owner wants everything we did and learned to be kept, and every decision to use it. Proof: 28-12
+- **own-decide** (the owner said it, 2026-12-26): All decisions are the manager's: decide, do, write down, show the result. Only paying, deleting and renaming wait for the owner. Proof: 26-12 and 27-12
+- **own-flag** (the owner said it, 2026-12-25): No flag with the name of God or a religious text (Iraq, Saudi Arabia, Iran, Afghanistan, Brunei, El Salvador, Dominican Republic). Iraq is a plain ball with IRAQ. One exception: the game The hole. Proof: 25-12, fixed rule
+- **own-hamni** (the owner said it, 2026-12-28): Hamni is drawn in warm 2D like the reel the owner showed; chosen after seeing both looks move. Proof: 28-12
+- **own-no** (the owner said it, 2026-12-28): Refused: animals and leagues in Who Wins?, the shirt mascot, the clock, حسوني, بيبي وعلاوي والبزون, أبو الحلول, taxi and generator men, names of real people. Proof: 24 to 28-12
+- **own-phone** (the owner said it, 2026-12-24): The owner works by phone only, wants short answers in Iraqi Arabic, no paid tools, and never wants to paste code. Proof: from the start
+- **own-politics** (the owner said it, 2026-12-27): Politics is allowed on all channels, real politicians only as our own drawn caricature. The owner knows the risk (penal code 226). No insult, no accusation, no party, sect, faith, war, police, courts, death. Proof: 27-12
+- **own-simple** (the owner said it, 2026-12-27): أبو فرحان: simple 2D, one clear message, few words, voices that fit the feeling. Proof: 27-12
+- **country-not-man** (measured, 2026-12-27): In political films the country carries it, not the man: America and Indian rice 574K, Trump and India 91K. Proof: YouTube 27-12
+- **ai-label** (seen, not measured, 2026-12-25): Instagram and TikTok get the AI label, YouTube does not need it for a cartoon. Proof: 25-12
+- **buffer-comment** (measured, 2026-12-28): A first comment through Buffer needs a paid plan; through Zernio it is free (Who Wins?); channel 1 by the YouTube API until 5-1. Proof: tests 27 and 28-12
+- **one-post** (measured, 2026-12-27): More posts a day do not go with more views (82 channels). One good film a day on each channel. Proof: radar; big channels may just post less
+- **timer-late** (measured, 2026-12-28): GitHub timers can start 5 to 6 hours late: three early timers wait for the real minute, nothing new goes out before noon, nothing is posted twice. Proof: 25 to 28-12
+- **no-copy** (seen, not measured, 2026-12-26): Learn how others build films, never copy person, words or pictures; no match pictures, no club signs. Proof: from the start
+- **first-second** (measured, 2026-12-25): About two of three viewers swipe in the first second. The first sentence is the subject, no lift, no logo before it. Proof: engaged views 34% and 43% of the first two films
+- **leave-4-6** (measured, 2026-12-28): People leave our films most between second 4 and 6 (food race: 93% at 5 s, 66% at 8 s, 50% at 12 s). The first turn must stand there. Proof: 5 films, two kinds: early
+- **tool-button** (measured, 2026-12-28): One button: a line in studio/make.txt makes a film from script, voice and pictures, with check and contact sheet. Proof: f03 made with it as a test, 28-12
+- **tool-check** (measured, 2026-12-28): Checking: gate.py (technical), listen.py (feelings in a voice), laugh.py --check (words and joke of a script), radar/viewer.py (is it understood), hold.py and stay.py (where people leave). Proof: running since 26 to 28-12
+- **tool-draw** (measured, 2026-12-28): Making pictures: draw/ (free picture model on GitHub machines), stick/hamni/cut.py, felt.py, film.py (cut out, move, stage), hero/farhan.py (3D caricature), drama/ (country balls), floor/ (3D building), flash/ (facts). Proof: all used in finished films, film.py only in tests
+- **tool-engine** (measured, 2026-12-28): Learning: learn.py (18 data bases, three times a day), judge.py (five pretended viewers), mind.py (decisions and conclusions). Proof: running since 28-12
+- **tool-eyes** (measured, 2026-12-28): Watching: radar/ (87 channels, daily), senses/eye.py and hot.py (trends of Iraq, 3 times a day), people.py (watches the clips themselves), ear.py (numbers and comments). Proof: running since 26 and 27-12
+- **tool-post** (measured, 2026-12-28): Posting works alone: Who Wins? 16:07 (race.yml, Zernio), channel 1 17:47 (b30.yml, Buffer), أبو فرحان 14:17 on planned days (farhan-post.yml, second Buffer account), long films 18:37 (long.yml). Proof: posts of 25 to 27-12 went out; farhan and long only tested
+- **zapier-end** (official, 2026-12-28): The Zapier link (numbers and first comments of channel 1) ends on 2027-01-05: another free way must stand before. Proof: trial
+- **tomato-wave** (measured, 2026-12-27): A price wave runs for days, not weeks: 779K in 3 days for 15 s of tomatoes; news films 5K to 90K; a common joke by small channels under 100. Proof: YouTube 27-12
+- **trend-rule** (seen, not measured, 2026-12-27): A trend = the same everyday thing with 5 or more Iraqi channels and one film over 200K in 4 days. Then it goes before the planned film, within a day, with a twist only our person can do. Proof: rule of the manager, 27-12
+- **voice-act** (measured, 2026-12-27): Feelings go into the style of each line, never into the text: the model reads the text word for word. Proof: tested 26-12 and 27-12
+- **voice-limit** (measured, 2026-12-28): About 10 free voice files a day for each of two models, new at 11:00 Baghdad. One file = one person of one film. Proof: many runs
+- **voice-owner** (the owner said it, 2026-12-26): Voices the owner chose: Puck for channel 1, Fenrir for أبو فرحان. The older Microsoft voice is refused: it sounded Egyptian. Proof: the owner 24-12 and 26-12
+- **ball-form** (measured, 2026-12-26): Ball dramas: first words insult somebody, one absurd object, the quiet one gets strong at 40 to 50% of the time, 20 to 36 s. Middle of the field 505K against 31K for marble races. Proof: 73 channels, 14 days
+- **ball-people** (seen, not measured, 2026-12-28): People defend their own country and write its name. So choose countries with many viewers, end with a question for the viewer's country, take the next country from the comments. Proof: comments under hits and under Mexico
+- **ball-shape** (official, 2026-12-27): d01 to d05 all go: you gave nothing, take back, sorry. From d06 every drama has another shape, and nobody says sorry twice in a row. Proof: YouTube's rule on repeated stories
+
+## What we posted on YouTube (10 films, newest number)
+
+| Day | Channel | Film | Seconds | Views | After hours |
+|---|---|---|---|---|---|
+| 2026-12-27 | altabiq | بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts | 48 | 1,239 | 8 |
+| 2026-12-27 | whowins | They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #c | 33 | 1,044 | 10 |
+| 2026-12-26 | altabiq | بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts | 83 | 1,668 | 32 |
+| 2026-12-26 | whowins | They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #sho | 34 | 10,455 | 34 |
+| 2026-12-25 | altabiq | مليون هسه لو دينار يتضاعف؟ 💰 #shorts | 20 | 1,210 | 56 |
+| 2026-12-25 | whowins | 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts | 28 | 1,176 | 57 |
+| 2026-12-24 | whowins | Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts | 40 | 1,200 | 74 |
+| 2026-12-24 | altabiq | شنو أكو بقاع البحر؟ 🌊 #shorts | 34 | 1,496 | 86 |
+| 2026-12-22 | altabiq | شكد حجمك بالكون؟ 🌌 #shorts | 33 | 1,991 | 136 |
+| 2026-12-22 | altabiq | موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts | 26 | 923 | 141 |

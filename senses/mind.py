@@ -1,6 +1,7 @@
 """The memory of the manager's thinking: every decision with its reason, what was expected, what really happened and the lesson. So nothing starts from zero again.
   python3 senses/mind.py about WORD [WORD..]   -> BEFORE a decision: what we decided and learned about it, and how often that way of deciding was right
   python3 senses/mind.py new '{"id":"..","ask":"..","options":["..",".."],"choice":"..","how":"test","why":"..","expect":"..","look":"2027-01-09","tags":["hamni"],"test":{..}}'
+  python3 senses/mind.py know '{"id":"..","about":["hamni"],"say":"..","proof":"..","sure":"measured"}'      -> a conclusion that is not a decision (sure: measured | official | owner | seen | guess; an old id is replaced and its old text kept)
   python3 senses/mind.py result ID yes|no|partly "what happened" "lesson"
   python3 senses/mind.py                       -> checks what can be checked from our numbers, writes senses/mind.md (also run by learn.py three times a day)
 how: opinion (only thought) | test (made both and looked) | numbers (measured before) | owner (the owner chose).
@@ -8,10 +9,12 @@ test, checked alone from senses/db/ours.jsonl at 48 hours: {"c":"whowins","match
 import collections, datetime as D, json, sys
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent; FILE = HERE / "db" / "decisions.jsonl"; DAY = (D.datetime.now(D.timezone.utc) + D.timedelta(hours=3)).strftime("%Y-%m-%d"); HOWS = ("opinion", "test", "numbers", "owner")
+HERE = Path(__file__).resolve().parent; FILE = HERE / "db" / "decisions.jsonl"; KNOW = HERE / "db" / "knowledge.jsonl"; DAY = (D.datetime.now(D.timezone.utc) + D.timedelta(hours=3)).strftime("%Y-%m-%d"); HOWS = ("opinion", "test", "numbers", "owner")
 WORD = {"yes": "right", "no": "WRONG", "partly": "partly right"}
-load = lambda: [json.loads(l) for l in FILE.read_text(encoding="utf-8").splitlines() if l.strip()] if FILE.exists() else []
-save = lambda r: FILE.write_text("".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) + "\n" for x in r), encoding="utf-8")
+ALSO = {"حمني": "hamni", "فرحان": "farhan", "طابق": "altabiq", "فلوس": "money", "ربح": "money", "ارباح": "money", "طماطة": "tomato", "صوت": "voice", "علم": "flag", "اعلام": "flag", "رسم": "drawing", "تحريك": "moving", "متابعين": "followers", "مشتركين": "followers", "تعليقات": "comments", "نشر": "posting", "وقت": "hour", "طول": "length", "عنوان": "title", "اسم": "name", "ترند": "trend", "سياسة": "politics", "موسيقى": "music", "رمضان": "ramadan", "كرة": "football", "ضحك": "laugh", "بداية": "hook", "مالك": "owner", "ادوات": "tools", "طويل": "long"}
+SURE = {"official": "official", "measured": "measured", "owner": "the owner said it", "seen": "seen, not measured", "guess": "only a guess"}
+load = lambda f=None: [json.loads(l) for l in (f or FILE).read_text(encoding="utf-8").splitlines() if l.strip()] if (f or FILE).exists() else []
+save = lambda r, f=None: (f or FILE).write_text("".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) + "\n" for x in r), encoding="utf-8")
 mid = lambda v: (sorted(v)[len(v) // 2] + sorted(v)[(len(v) - 1) // 2]) / 2 if v else None
 
 
@@ -44,13 +47,21 @@ def learn(films=(), at_age=None):
     md += ["", "## Rules we paid for", ""] + [f"- **{x['lesson']}** ({x['d']}, {x['id']})" for x in done if x.get("lesson")]
     md += ["", "## Look today", ""] + ([f"- {x['id']}: {x['ask']} We chose: {x['choice']}. Expected: {x['expect']}" for x in due] or ["- nothing"]) + ["", "## Still running", ""] + [f"- {x['look']} {x['id']}: {x['choice']}. Expected: {x['expect']}" for x in sorted(wait, key=lambda x: x["look"])]
     md += ["", "## All decisions with a result", "", "| Day | Question | Choice | How | Result |", "|---|---|---|---|---|"] + [f"| {x['d']} | {x['ask']} | {x['choice']} | {x['how']} | {WORD[x['right']]}: {x['real']} |" for x in done[::-1]]
+    kn = load(KNOW); old = [k for k in kn if k.get("again", "9") <= DAY]; md += ["", f"## What we know ({len(kn)} conclusions)", ""] + [f"- **{k['id']}** ({SURE[k['sure']]}, {k['d']}): {k['say']}. Proof: {k['proof']}" for k in sorted(kn, key=lambda k: (k["about"][0], k["id"]))]
+    if old: md += ["", "## Measure again, it may have changed", ""] + [f"- {k['id']}: {k['say']}" for k in old]
+    got = sorted(load(HERE / "db" / "ours.jsonl"), key=lambda f: f["at"], reverse=True)
+    if got: md += ["", f"## What we posted on YouTube ({len(got)} films, newest number)", "", "| Day | Channel | Film | Seconds | Views | After hours |", "|---|---|---|---|---|---|"] + [f"| {f['at'][:10]} | {f['c']} | {f['t'].replace('|', '/').splitlines()[0][:70]} | {f['s']} | {f['v'][-1][1]:,} | {f['v'][-1][0]:.0f} |" for f in got if f.get("v")]
+    last = max([x["d"] for x in rows + kn] + [x.get("done", "") for x in rows] or [""]); quiet = (D.date.fromisoformat(DAY) - D.date.fromisoformat(last)).days if last else 0
     (HERE / "mind.md").write_text("\n".join(md) + "\n", encoding="utf-8")
-    lines = ["Decisions: " + ", ".join(f"{k} right {a:g} of {n}" for k, (a, n) in s.items()) + f"; {len(due)} to look at today, {len(wait)} running (senses/mind.md)"] if rows else []
+    lines = ["Decisions: " + ", ".join(f"{k} right {a:g} of {n}" for k, (a, n) in s.items()) + f"; {len(due)} to look at today, {len(wait)} running, {len(kn)} conclusions kept (senses/mind.md)"] + ([f"- NOTHING WRITTEN INTO mind.py FOR {quiet} DAYS: write down what was decided and learned"] if quiet > 2 else []) if rows else []
     return {"made": len(rows), "right": {k: [a, n] for k, (a, n) in s.items()}, "due": [x["id"] for x in due], "new": new}, lines
 
 
 def about(words):
-    rows = load(); w = [q.lower() for q in words]; hit = [x for x in rows if any(q in json.dumps(x, ensure_ascii=False).lower() for q in w)]
+    rows = load(); w = [q.lower() for q in words]; w += [e for q in w for e in ALSO.get(q.removeprefix("ال"), "").split()]
+    for k in load(KNOW):
+        if any(q in json.dumps(k, ensure_ascii=False).lower() for q in w): print(f"KNOWN [{SURE[k['sure']]}, {k['d']}] {k['say']}. ({k['proof']})")
+    hit = [x for x in rows if any(q in json.dumps(x, ensure_ascii=False).lower() for q in w)]
     for x in hit: print(f"{x['d']} [{x['how']}] {x['ask']}\n   chose: {x['choice']} | why: {x['why']}\n   " + (f"{WORD[x['right']]}: {x['real']}" + (f"\n   LESSON: {x['lesson']}" if x.get("lesson") else "") if x.get("right") else f"running until {x.get('look')}: {x['expect']}"))
     print(f"-- {len(hit)} decisions about it. Right so far: " + ", ".join(f"{k} {a:g} of {n}" for k, (a, n) in score(rows).items()))
 
@@ -63,7 +74,16 @@ def new(x):
         a, n = score(rows).get("opinion", (0, 0)); print(f"CAREFUL: opinion alone was right {a:g} of {n} times. Can it be tested cheaply first?")
     for r in rows:
         if r.get("lesson") and set(r["tags"]) & set(x["tags"]): print("REMEMBER:", r["lesson"])
+    for k in load(KNOW):
+        if set(k["about"]) & set(x["tags"]): print("KNOWN:", k["say"])
     save(rows + [{"d": DAY, **x}]); print("NOTED", x["id"])
+
+
+def know(x):
+    miss = [k for k in ("id", "about", "say", "proof", "sure") if not x.get(k)]
+    if miss or x["sure"] not in SURE: raise SystemExit("missing or wrong: " + ", ".join(miss or ["sure"]))
+    kn = load(KNOW); o = next((k for k in kn if k["id"] == x["id"]), None); was = (o.get("was", []) + [[o["d"], o["say"]]]) if o and o["say"] != x["say"] else (o or {}).get("was", [])
+    save([k for k in kn if k is not o] + [{"d": DAY, **x, **({"was": was} if was else {})}], KNOW); print("KNOWN NOW", x["id"], "(it was different before)" if o and was else "")
 
 
 def result(i, right, real, lesson=""):
@@ -76,6 +96,7 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["about"]: about(a[1:])
     elif a[:1] == ["new"]: new(json.loads(a[1])); learn()
+    elif a[:1] == ["know"]: know(json.loads(a[1])); learn()
     elif a[:1] == ["result"]: result(*a[1:5]); learn()
     else:
         sys.path.insert(0, str(HERE)); import learn as T
