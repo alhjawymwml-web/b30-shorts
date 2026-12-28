@@ -3,7 +3,7 @@
  "fps": 60,
  "intro": "Six countries, one photo, and only ONE place in the middle. The smallest one had the camera.",
  "true": "China's own name, Zhongguo, really means \"middle country\". Ecuador is really the Spanish word for equator. India really has over 1.4 billion people. And per person, Luxembourg is richer than all the others in this photo. After the last big summit people argued for days about who stood where in the group photo. Cartoon satire.",
- "ask": "Which row is YOUR country in? Write your country and the row: 1, 2 or 3.",
+ "ask": "Who belongs in the middle? One country, one word.",
  "hashtags": "#countryballs #groupphoto #g20 #india #china #usa #geography #whowins #shorts",
  "tags": [
   "countryballs",
@@ -136,7 +136,7 @@
    "scene": "name",
    "who": "cn",
    "say": "My name MEANS middle.",
-   "after": 0.45,
+   "after": 0.3,
    "mood": "duel",
    "fx": [
     [
@@ -160,7 +160,7 @@
    "scene": "equator",
    "who": "ec",
    "say": "MY name means EQUATOR!",
-   "after": 0.4,
+   "after": 0.25,
    "mood": "fun",
    "fx": [
     [
@@ -184,7 +184,7 @@
    "scene": "row",
    "who": "in",
    "say": "One point four BILLION people! In row THREE?!",
-   "after": 0.35,
+   "after": 0.2,
    "mood": "dhol",
    "fx": [
     [
@@ -208,7 +208,7 @@
    "scene": "back",
    "who": "uk",
    "say": "And why am I at the BACK?!",
-   "after": 1.55,
+   "after": 1.1,
    "mood": "fun",
    "fx": [
     [
@@ -218,32 +218,32 @@
     ],
     [
      "hit",
-     "e+0.12",
+     "e+0.08",
      1.0
     ],
     [
      "clank",
-     "e+0.32",
+     "e+0.22",
      1.0
     ],
     [
      "hit",
-     "e+0.55",
+     "e+0.39",
      0.9
     ],
     [
      "boing",
-     "e+0.72",
+     "e+0.50",
      0.8
     ],
     [
      "thud",
-     "e+0.9",
+     "e+0.63",
      1.0
     ],
     [
      "star",
-     "e+1.15",
+     "e+0.80",
      0.8
     ]
    ]

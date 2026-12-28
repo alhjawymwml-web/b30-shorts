@@ -37,7 +37,7 @@ const name = (s, X, Y, u, c = "#8FE3FF") => { if (u <= 0) return; const q = back
 const heart = (X, Y, z, al = 1) => { x.save(); x.globalAlpha *= al; x.translate(X, Y); x.scale(z, z); poly(x, [[0, 0.9], [-1.5, -0.1, -0.9, -1.1, 0, -0.35], [0.9, -1.1, 1.5, -0.1, 0, 0.9]], "#FF3E6C", 0.14); x.restore(); };
 // the photo itself: one big happy face, the big ones are cut off
 function photo(X, Y, z, a = 0) {
-  x.save(); x.translate(X, Y); x.rotate(a); x.scale(z, z); box(-400, -430, 800, 900, "#fff", 18, 14); x.save(); x.beginPath(); x.rect(-360, -390, 720, 690); x.clip(); const g = x.createLinearGradient(0, -390, 0, 300); g.addColorStop(0, "#2B5AC8"); g.addColorStop(1, "#7FB0FF"); x.fillStyle = g; x.fillRect(-360, -390, 720, 690); text("RLD SUMM", 0, -330, 92, { line: 22 });
+  x.save(); x.translate(X, Y); x.rotate(a); x.scale(z, z); box(-400, -430, 800, 900, "#fff", 18, 14); x.save(); x.beginPath(); x.rect(-360, -390, 720, 690); x.clip(); const g = x.createLinearGradient(0, -390, 0, 300); g.addColorStop(0, "#2B5AC8"); g.addColorStop(1, "#7FB0FF"); x.fillStyle = g; x.fillRect(-360, -390, 720, 690); text("WORLD SUMMIT", 0, -335, 74, { line: 18 });
   ball("uk", 105, -72, 92, { mood: "worry", ground: false }); x.fillStyle = "#D6283E"; x.fillRect(-360, 190, 720, 120); ball("in", 235, 60, 112, { mood: "rage", ground: false, a: 0.2 }); ball("ec", -250, -170, 104, { mood: "shock", ground: false, a: 2.5 }); ball("cn", 330, -170, 150, { mood: "angry", ground: false, look: [-0.8, 0] }); ball("us", -392, 90, 215, { mood: "shock", ground: false, look: [0.9, 0], ...BARE }); ball("lu", -5, 95, 262, { mood: "happy", ground: false, a: -0.06 }); hand("lu", 262, 268, 52); x.restore(); text("ME + SOME COUNTRIES", 0, 385, 62, { color: INK, line: 1, lc: INK, max: 690 }); x.restore();
 }
 // money per person (IMF, order and size are right, no figures): the smallest one has the longest bar
@@ -45,9 +45,9 @@ const MONEY = [["in", 26], ["ec", 58], ["cn", 112], ["uk", 440], ["us", 690], ["
 
 const shots = {
   tiny(u, s) {
-    S.capY = 1560; const p = s.word("photo", -0.12), k = ease((u - p + 0.12) / 0.16), t = s.word("tiny"), b = Math.exp(-u * 9); hall(560, 800, 1.06 + 0.03 * u, { sh: 12 * b + 7 * (u > p + 0.04) * Math.exp(-(u - p - 0.04) * 8), dy: 90 }); crowd({}, ["us", "cn"]); const LX = 800, LY = 1085, sq = u > p + 0.04 ? 0.26 * Math.exp(-(u - p - 0.04) * 5) + 0.10 : 0;
+    S.capY = 1560; const p = s.word("photo", -0.12), k = ease((u - p + 0.12) / 0.16), t = s.word("tiny"), b = Math.exp(-u * 9); hall(560, 800, 1.06 + 0.03 * u, { star: 0, sh: 12 * b + 7 * (u > p + 0.04) * Math.exp(-(u - p - 0.04) * 8), dy: 90 }); crowd({}, ["us", "cn"]); const LX = 800, LY = 1085, sq = u > p + 0.04 ? 0.26 * Math.exp(-(u - p - 0.04) * 5) + 0.10 : 0;
     ball("lu", LX, LY + 24 * sq, 122, { mood: feel(u, [[0, "calm"], [t, "flat"]]), look: [-0.7, -0.7], q: sq }); ball("us", 330, 760 + 14 * wob(u, 28, 6), 300, { mood: u < s.end ? "smug" : "happy", look: [0.7, 0.7], a: 0.13, talk: s.talk("us") }); const hx = mix(610, 690, k), hy = mix(760, 830, k); if (u < p) hand("us", hx + 24 * Math.sin(u * 26) * (u < t + 0.3), hy + 90, 54);
-    name("LUXEMBOURG", LX - 20, 1262, u - 0.12);
+    name("LUXEMBOURG", LX - 10, 1268, u + 0.1);
     if (u > p - 0.1) { const cx = mix(500, LX, k), cy = mix(700, LY - 170, k) + 24 * sq; prop("camera", cx, cy, 330, 0.10 * Math.sin(u * 20) * (1 - k)); if (k < 1) hand("us", cx - 150, cy + 40, 54); }
   },
   ready(u, s) {
@@ -73,7 +73,7 @@ const shots = {
     if (u > th - 0.02) { const k = back((u - th + 0.02) / 0.16, 2.4); x.save(); x.translate(745, 893); x.rotate(-0.05); x.scale(k, k); box(-150, -58, 300, 116, "#fff", 16, 10); text("ROW 3", 0, 0, 82, { color: "#D8232A", line: 1, lc: "#D8232A" }); x.restore(); }
   },
   back(u, s) {
-    const w = s.word("back", -0.06), e = s.end, v = u - e - 0.1; if (v > 0) { hall(540, 800, 1.0 + 0.05 * v, { sh: 15, star: v < 0.85 ? 1 : 0, dy: 110 }); lines(540, 780, 0.25); fight(540, 800, v); if (v > 0.8) { const q = clamp((v - 0.8) / 0.5); star(540 + 210 * q, 700 - 520 * Math.sin(q * 2.2) + 700 * q * q, 70 + 90 * q, 1, v * 9); } return; }
+    const w = s.word("back", -0.06), e = s.end, v = u - e - 0.1; if (v > 0) { hall(540, 800, 1.0 + 0.05 * v, { sh: 15, star: v < 0.6 ? 1 : 0, dy: 110 }); lines(540, 780, 0.25); fight(540, 800, v); if (v > 0.55) { const q = clamp((v - 0.55) / 0.45); star(540 + 210 * q, 700 - 520 * Math.sin(q * 2.2) + 700 * q * q, 70 + 90 * q, 1, v * 9); } return; }
     hall(300, 640, 1.38 + 0.04 * u, { dy: 90 }); const J = 250 * Math.sin(clamp((u - w + 0.04) / 0.42) * Math.PI) + 24 * jump(u, 14); ball("uk", 300, 800 - J, 150, { mood: "rage", talk: s.talk("uk"), look: [0.1, 0.4], ground: false, monocle: J > 120 ? -0.25 : 0 }); hand("uk", 150, 740 - J, 32); hand("uk", 452, 740 - J, 32);
     for (let i = 0; i < 11; i++) ball("in", -120 + i * 92, 850 - 12 * jump(S.T + i, 9) + 26 * (i % 2), 84, { mood: "angry", look: [0, 0.4], ground: false, glasses: false }); ball("ec", 640, 990, 128, { mood: "worry", look: [-0.5, -0.8], ground: false }); ball("us", 100, 1010, 150, { mood: "flat", look: [0.6, -0.9], ground: false, ...BARE });
   },
@@ -97,7 +97,7 @@ const shots = {
   cut(u, s) { const k = back(u / 0.22, 1.5), c = s.word("where", -0.04), v = u - c; hall(540, 850, 1.0, { dim: 0.62 }); photo(570, 610, 1.0 * k, -0.04 + 0.5 * (1 - k)); ball("uk", 165, 1215 - 26 * jump(u, 15), 140, { mood: "rage", look: [0.7, -0.9], talk: s.talk("uk"), monocle: v > 0 ? -0.2 : 0 }); hand("uk", 330 + 14 * Math.sin(u * 30) * (v > 0), 1130, 40); if (v > 0.1) { const q = back((v - 0.1) / 0.18, 2); x.save(); x.translate(668, 412); x.scale(q, q); x.lineWidth = 16; x.strokeStyle = "#FF3B30"; x.beginPath(); x.ellipse(0, 0, 112, 84, 0.1, 0, TAU); x.stroke(); x.restore(); } flash(0.8 * Math.exp(-u * 9)); },
   posted(u, s) {
     hall(540, 850, 1.0, { dim: 0.62 }); const k = back(u / 0.2, 1.6); x.save(); x.translate(540, 650); x.scale(k, k); box(-385, -560, 770, 1130, "#0F1226", 70, 16); box(-352, -500, 704, 1010, "#fff", 34); photo(0, -80, 0.84, 0); x.restore(); for (let i = 0; i < 16; i++) { const q = (u - 0.25 - i * 0.1) / 1.0; if (q > 0 && q < 1) heart(250 + 620 * hash(i + 2) + 30 * Math.sin(q * 7 + i), 1100 - 900 * q, 34 + 26 * hash(i), 1 - q * q); }
-    ball("lu", 850, 1190, 135, { mood: "smug", look: [-0.5, -0.4], talk: s.talk("lu") }); const v = u - s.end - 0.25; if (v > 0) screen(() => { S.capY = 1780; const z = back(v / 0.2, 2); x.translate(540, 1395); x.scale(z, z); text("WHICH ROW IS", 0, -56, 100, { line: 28, max: 960 }); text("YOUR COUNTRY IN?", 0, 54, 100, { color: GOLD, line: 28, max: 960 }); });
+    ball("lu", 850, 1190, 135, { mood: "smug", look: [-0.5, -0.4], talk: s.talk("lu") }); const v = u - s.end - 0.25; if (v > 0) screen(() => { S.capY = 1780; const z = back(v / 0.2, 2); x.translate(540, 1395); x.scale(z, z); text("WHO BELONGS", 0, -56, 100, { line: 28, max: 960 }); text("IN THE MIDDLE?", 0, 54, 104, { color: GOLD, line: 28, max: 960 }); });
   },
 };
 show({
