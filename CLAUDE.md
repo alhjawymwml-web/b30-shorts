@@ -9,5 +9,5 @@ This repository runs three video channels (الطابق الجاي, Who Wins?, �
    - its result: `python3 senses/mind.py result ID yes|no|partly "what happened" "lesson"`
    - a conclusion: `python3 senses/mind.py know '{...}'` (with its proof and how sure it is)
 4. Questions of taste (look, voice, name) are answered by making both small and looking, not by opinion.
-5. Nothing is ever deleted from `senses/db/`. A conclusion that turns out wrong is replaced; its old text stays in `was`.
+5. Save with `bash .github/save.sh "message"` (merges with the bot, pushes to both branches). Nothing is ever deleted from `senses/db/`. A conclusion that turns out wrong is replaced; its old text stays in `was`.
 6. This repository is public: no keys, no private data of the owner, no names of commenters.
