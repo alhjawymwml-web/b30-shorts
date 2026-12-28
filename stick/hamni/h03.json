@@ -81,6 +81,7 @@
  "stage": [
   {
    "at": "vote",
+   "cap": 1180,
    "bg": "polish",
    "blur": 0,
    "cam": [

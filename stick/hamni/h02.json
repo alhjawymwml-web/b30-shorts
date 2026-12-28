@@ -6,7 +6,7 @@
  "title": "السستم واگع، تعال باچر 😂 #حمني #العراق #تحشيش #معاملة #ضحك #shorts",
  "idea": "The clerk says the system is down (in Iraqi: has fallen). Hamni takes it word for word: when will it get well? The old computer lies in a hospital bed. The clerk wants tea; Hamni stands there with the full tray and says the teapot is down, come tomorrow.",
  "end": [
-  "شكد مرة گالولك تعال باچر؟",
+  "شگد مرة گالولك تعال باچر؟",
   "اكتب الرقم بالتعليقات"
  ],
  "voices": {
@@ -58,7 +58,7 @@
    "scene": "tea",
    "who": "g",
    "say": "ما أدري. جيبلي چاي!",
-   "after": 0.12,
+   "after": 0.62,
    "act": "annoyed, then a short order",
    "vol": 0
   },
@@ -167,7 +167,7 @@
    ]
   },
   {
-   "at": "pot",
+   "at": "tea.end+0.12",
    "cap": 1130,
    "bg": "office2",
    "blur": 3,

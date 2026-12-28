@@ -15,10 +15,11 @@
 | المنتج | يركب الفيلم ويرندره | 54 من 60 | ⭐ يشتغل بدون فحص كل قطعة |
 | الناشر | ينشر بالوقت على كل المنصات | 6 من 6 | 🟡 أرقام قليلة، نفحص وراه |
 | كاتب النكات | يجيب أفكار ما تخطر على بال المدير | 1 من 1 | 🟡 بالتجربة |
-| المشاهد الغريب | يشوف الفيلم وما يعرف عنه شي، ويگول شنو ما افتهم | 9 من 9 | ⭐ ينطلب بكل فيلم |
+| المشاهد الغريب | يشوف الفيلم وما يعرف عنه شي، ويگول شنو ما افتهم | 10 من 10 | ⭐ ينطلب بكل فيلم |
 
 ## شغل الموظفين المؤقتين
 
+- 2026-12-28 المشاهد الغريب: Hamni: ranked four films, found the caption over the card, bare legs, a word in the wrong colour for one picture, salary nobody says (استخدمناه)
 - 2026-12-28 المشاهد الغريب: coach film: match on the TV, spoken words of a fan, darker blackout (استخدمناه)
 - 2026-12-28 المشاهد الغريب: interview: dark end cut, host named (استخدمناه)
 - 2026-12-28 المشاهد الغريب: d08: stays to the end; did not know that it is a true story, dull at 8 to 10 s, needle not clear: all three changed, tank became a truck (استخدمناه)

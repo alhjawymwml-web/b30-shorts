@@ -39,6 +39,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-02 ww-drama: stories. Expected: middle of the first five over 5,000 at 48 h
 - 2027-01-02 talkshow-2d: our own voices, their exact words in the real order with the minute on a sign, faces drawn by our own code, 5 moments of 25 seconds. Expected: over 5,000 views at 48 hours, more comments than f03 and f04
 - 2027-01-03 hamni-early: from 30-12: h01 30-12, h02 31-12, h03 1-1, h04 5-1, h05 6-1 (nothing funny on 2, 3 and 4-1); daily from 9-1. Expected: the middle of the first three is twice the last six films of the channel at 48 h
+- 2027-01-03 hamni-opens-with-system: h02 first (30-12), h03 (31-12), h01 (1-1, with the boss saying the salary). Expected: h02 more views after 48 h than the middle of the last five of channel 1 (1498) and more than h01
 - 2027-01-04 films-not-tools: results of our own audience: finish and publish more films, no new tool until 4-1 except to mend something broken. Expected: by 4-1 at least six new drawn films (Hamni or أبو فرحان) are finished with sound and at least 20 of our films are measured
 - 2027-01-08 hamni-12s: about 12 s. Expected: watched over 70% of its length
 - 2027-01-09 hamni-2d: 2D, at least two weeks. Expected: middle of his first three films at least double the last six films of the channel

@@ -27,7 +27,7 @@
   {
    "scene": "ask",
    "who": "g",
-   "say": "نريد خريج جديد، وخبرة عشر سنين.",
+   "say": "نريد خريج جديد، وخبرة عشر سنين، والراتب ميتين ألف.",
    "after": 0.12,
    "act": "proud and official, as if it was the most normal wish in the world",
    "vol": 0,
@@ -42,7 +42,7 @@
   {
    "scene": "sum",
    "who": "f",
-   "say": "يعني أبدي شغل، وعمري اثنعش؟",
+   "say": "يعني بديت أشتغل وعمري اثنعش؟",
    "after": 0.1,
    "act": "calm, dry, really doing the sum in his head, a small lift at the end",
    "vol": -1
