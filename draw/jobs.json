@@ -1,44 +1,90 @@
 [
  {
-  "id": "m-f04-12a",
+  "id": "n-a7",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. The man of the reference picture, the same face and clothes: Abu Farhan, a stocky Iraqi father of 42: short jet-black hair, no cap, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes, bare tanned forearms. He stands in a simple Baghdad street behind a huge mountain of wooden crates full of red tomatoes that reaches up to his chest. With both hands he holds one open brown wallet upside down, it is completely empty, one small grey moth flies out of it. Tired honest face, looking straight at the viewer, mouth a little open. Seen from the front, exactly two arms, he is alone.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. One original invented comic character, a poor cheerful Iraqi everyman of 42 from a small southern market town: very thin and lanky, long neck, a big long drooping nose, thick black eyebrows, a big black moustache, black stubble, one gap between his front teeth, big round lively eyes, NOT old, no grey hair, no wrinkles. He wears a plain light grey dishdasha and a black and white checked scarf wound loosely around his head like a turban, black hair shows at the forehead. He stands in a sunny simple market street, seen from the front from the knees up, one long arm raised high with the finger pointing at the sky as if he scolds somebody very powerful up there, the other hand on his hip, mouth open in a passionate speech, funny and lovable. Exactly two arms, he is alone.",
   "w": 432,
   "h": 768,
   "seeds": [
    7
   ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F40.jpg"
-  ]
+  "up": 1
  },
  {
-  "id": "m-f04-12b",
+  "id": "n-a21",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. The man of the reference picture, the same face and clothes: Abu Farhan, a stocky Iraqi father of 42: short jet-black hair, no cap, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes, bare tanned forearms. He stands in a simple Baghdad street behind a huge mountain of wooden crates full of red tomatoes that reaches up to his chest. With both hands he holds one open brown wallet upside down, it is completely empty, one small grey moth flies out of it. Tired honest face, looking straight at the viewer, mouth a little open. Seen from the front, exactly two arms, he is alone.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. One original invented comic character, a poor cheerful Iraqi everyman of 42 from a small southern market town: very thin and lanky, long neck, a big long drooping nose, thick black eyebrows, a big black moustache, black stubble, one gap between his front teeth, big round lively eyes, NOT old, no grey hair, no wrinkles. He wears a plain light grey dishdasha and a black and white checked scarf wound loosely around his head like a turban, black hair shows at the forehead. He stands in a sunny simple market street, seen from the front from the knees up, one long arm raised high with the finger pointing at the sky as if he scolds somebody very powerful up there, the other hand on his hip, mouth open in a passionate speech, funny and lovable. Exactly two arms, he is alone.",
   "w": 432,
   "h": 768,
   "seeds": [
    21
   ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F40.jpg"
-  ]
+  "up": 1
  },
  {
-  "id": "m-f04-12c",
+  "id": "n-b7",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. The man of the reference picture, the same face and clothes: Abu Farhan, a stocky Iraqi father of 42: short jet-black hair, no cap, thick black eyebrows, a big thick black moustache, short black stubble, a big nose in normal skin colour, a dark green polo shirt with thin light green stripes, bare tanned forearms. He stands in a simple Baghdad street behind a huge mountain of wooden crates full of red tomatoes that reaches up to his chest. With both hands he holds one open brown wallet upside down, it is completely empty, one small grey moth flies out of it. Tired honest face, looking straight at the viewer, mouth a little open. Seen from the front, exactly two arms, he is alone.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. One original invented comic character, a poor cheerful Iraqi everyman of 42 from a small southern market town: very thin and lanky, long neck, a big long drooping nose, thick black eyebrows, a big black moustache, black stubble, one gap between his front teeth, big round lively eyes, NOT old, no grey hair, no wrinkles. Bare head with messy short black hair, a plain beige dishdasha with rolled up sleeves, and a black and white checked scarf hangs around his neck and shoulders. He stands in a sunny simple market street, seen from the front from the knees up, one long arm raised high with the finger pointing at the sky as if he scolds somebody very powerful up there, the other hand on his hip, mouth open in a passionate speech, funny and lovable. Exactly two arms, he is alone.",
   "w": 432,
   "h": 768,
   "seeds": [
-   33
+   7
   ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F40.jpg"
-  ]
+  "up": 1
+ },
+ {
+  "id": "n-b21",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. One original invented comic character, a poor cheerful Iraqi everyman of 42 from a small southern market town: very thin and lanky, long neck, a big long drooping nose, thick black eyebrows, a big black moustache, black stubble, one gap between his front teeth, big round lively eyes, NOT old, no grey hair, no wrinkles. Bare head with messy short black hair, a plain beige dishdasha with rolled up sleeves, and a black and white checked scarf hangs around his neck and shoulders. He stands in a sunny simple market street, seen from the front from the knees up, one long arm raised high with the finger pointing at the sky as if he scolds somebody very powerful up there, the other hand on his hip, mouth open in a passionate speech, funny and lovable. Exactly two arms, he is alone.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1
+ },
+ {
+  "id": "n-c7",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. One original invented comic character, a poor cheerful Iraqi everyman of 42 from a small southern market town: very thin and lanky, long neck, a big long drooping nose, thick black eyebrows, a big black moustache, black stubble, one gap between his front teeth, big round lively eyes, NOT old, no grey hair, no wrinkles. He wears a cream dishdasha, over it an old brown suit jacket that is too big and too short in the sleeves with three pens in the chest pocket, and a red and white checked scarf wound loosely around his head. He stands in a sunny simple market street, seen from the front from the knees up, one long arm raised high with the finger pointing at the sky as if he scolds somebody very powerful up there, the other hand on his hip, mouth open in a passionate speech, funny and lovable. Exactly two arms, he is alone.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1
+ },
+ {
+  "id": "n-c21",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. One original invented comic character, a poor cheerful Iraqi everyman of 42 from a small southern market town: very thin and lanky, long neck, a big long drooping nose, thick black eyebrows, a big black moustache, black stubble, one gap between his front teeth, big round lively eyes, NOT old, no grey hair, no wrinkles. He wears a cream dishdasha, over it an old brown suit jacket that is too big and too short in the sleeves with three pens in the chest pocket, and a red and white checked scarf wound loosely around his head. He stands in a sunny simple market street, seen from the front from the knees up, one long arm raised high with the finger pointing at the sky as if he scolds somebody very powerful up there, the other hand on his hip, mouth open in a passionate speech, funny and lovable. Exactly two arms, he is alone.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1
+ },
+ {
+  "id": "n-d7",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. One original invented comic character, a poor cheerful Iraqi everyman of 42 from a small southern market town: very thin and lanky, long neck, a big long drooping nose, thick black eyebrows, a big black moustache, black stubble, one gap between his front teeth, big round lively eyes, NOT old, no grey hair, no wrinkles. He wears a sky blue dishdasha, a small black and white checked scarf wound around his head with one end sticking up like a feather. He stands in a sunny simple market street, seen from the front from the knees up, one long arm raised high with the finger pointing at the sky as if he scolds somebody very powerful up there, the other hand on his hip, mouth open in a passionate speech, funny and lovable. Exactly two arms, he is alone.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1
+ },
+ {
+  "id": "n-d21",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. One original invented comic character, a poor cheerful Iraqi everyman of 42 from a small southern market town: very thin and lanky, long neck, a big long drooping nose, thick black eyebrows, a big black moustache, black stubble, one gap between his front teeth, big round lively eyes, NOT old, no grey hair, no wrinkles. He wears a sky blue dishdasha, a small black and white checked scarf wound around his head with one end sticking up like a feather. He stands in a sunny simple market street, seen from the front from the knees up, one long arm raised high with the finger pointing at the sky as if he scolds somebody very powerful up there, the other hand on his hip, mouth open in a passionate speech, funny and lovable. Exactly two arms, he is alone.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1
  }
 ]
