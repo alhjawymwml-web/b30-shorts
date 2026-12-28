@@ -75,7 +75,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (93 conclusions)
+## What we know (94 conclusions)
 
 - **all-2d** (the owner said it, 2026-12-28): The owner wants every drawing on every channel in 2D (28-12). No new 3D film. Abu Farhan: the simple 2D look of f03. Hamni: warm 2D. Who Wins: flat balls, the 3D race of 6-1 is out of the plan. Channel 1: flat icons; a new floor only in 2D. A finished 3D film may go out only when its 2D version is not ready.. Proof: the owner, 28-12: make all drawings in 2D, it is better
 - **pay-ai-label** (official, 2026-12-28): A drawn film that is clearly not real needs no AI label. A realistic scene, or a real person who seems to say something, needs it. The label costs neither viewers nor money. An AI figure that gives advice on health, money, law or politics as an expert earns nothing.. Proof: support.google.com/youtube/answer/14328491 and 1311392, read 28-12-2026
@@ -137,6 +137,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **own-phone** (the owner said it, 2026-12-24): The owner works by phone only, wants short answers in Iraqi Arabic, no paid tools, and never wants to paste code. Proof: from the start
 - **own-politics** (the owner said it, 2026-12-27): Politics is allowed on all channels, real politicians only as our own drawn caricature. The owner knows the risk (penal code 226). No insult, no accusation, no party, sect, faith, war, police, courts, death. Proof: 27-12
 - **own-simple** (the owner said it, 2026-12-27): أبو فرحان: simple 2D, one clear message, few words, voices that fit the feeling. Proof: 27-12
+- **poem-author** (seen, not measured, 2026-12-28): The verse «شد عين النوارس» is by the poet Dr. Wisam al-Rubaie; al-Zaidi recited it on 25-12. The trend still grows on 28-12: poets answer with «شد عين ...», a mawwal of it came out on 26 and 27-12. Hashtag used: #شد_عين_النوارس.. Proof: YouTube: LUZ1yACVxBY and 3YGdqRJ5WAA (both name the poet), 8fgugQi4Z2s (AlHadath), jHDym57-NmQ (answer)
 - **verse-agrees** (seen, not measured, 2026-12-28): In a verse of the pattern «shid ain X ... yruh Y» the verb follows X, not the eye: al-iraqi yruh, al-gulubat truh. A first listener must read every verse before the voice is recorded.. Proof: stranger of 28-12 11:08 on f11; the original has al-nawaris truh and al-ghurab yruh
 - **country-not-man** (measured, 2026-12-27): In political films the country carries it, not the man: America and Indian rice 574K, Trump and India 91K. Proof: YouTube 27-12
 - **ai-label** (seen, not measured, 2026-12-25): Instagram and TikTok get the AI label, YouTube does not need it for a cartoon. Proof: 25-12
