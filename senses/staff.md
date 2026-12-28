@@ -15,10 +15,11 @@
 | المنتج | يركب الفيلم ويرندره | 53 من 60 | 🟡 كل قطعة تنفحص |
 | الناشر | ينشر بالوقت على كل المنصات | 6 من 6 | 🟡 أرقام قليلة، نفحص وراه |
 | كاتب النكات | يجيب أفكار ما تخطر على بال المدير | 1 من 1 | 🟡 بالتجربة |
-| المشاهد الغريب | يشوف الفيلم وما يعرف عنه شي، ويگول شنو ما افتهم | 13 من 13 | ⭐ ينطلب بكل فيلم |
+| المشاهد الغريب | يشوف الفيلم وما يعرف عنه شي، ويگول شنو ما افتهم | 14 من 14 | ⭐ ينطلب بكل فيلم |
 
 ## شغل الموظفين المؤقتين
 
+- 2026-12-28 المشاهد الغريب: Hamni 1, 4, 5, 6, 7: found the friend with three hands, the shop that became a kitchen, a title that told the joke, a slow boss shot; all changed or drawn again (استخدمناه)
 - 2026-12-28 المشاهد الغريب: Abu Farhan 1, 2, 5, 6, 7 before the voices: the dollar joke had no cause, three films had no last turn; five new endings and 17 new pictures came from it (استخدمناه)
 - 2026-12-28 المشاهد الغريب: Long film 2 (Anguilla): bored in the vote part and lost at line 62; the missing no-vote of 1969, missing pictures of the banner, the Nevis lid and the thrown-out minister; eleven new shots and two lines came from it (استخدمناه)
 - 2026-12-28 المشاهد الغريب: found four hands on a real woman (would have been read as an insult), two wrong words, a dead wallet scene; all mended before posting (استخدمناه)
