@@ -6,7 +6,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 - opinion: 0 of 10
 - test: 4 of 4
-- numbers: 1 of 1
+- numbers: 2 of 2
 
 (15 of these were filled in on 28-12 from memory, and mistakes are remembered better: only the later ones are a fair count.)
 
@@ -22,10 +22,11 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **Never recommend a look before the same sentence was moved in both. The test took half an hour, the wrong opinion took a night.** (2026-12-28, hamni-felt)
 - **Before a number goes to the owner, look it up in our own base (mind.py about WORD). Count with the watch time people really give.** (2026-12-28, long-hours)
 - **Answer with something finished to look at. Ask for one thing at most, only if there is no other way.** (2026-12-28, owner-list)
+- **Films with the same two voices are recorded together, at most four short ones; a film whose shout must be strong is recorded alone or gets the full order for a shout** (2026-12-28, voice-more)
 
 ## Look today
 
-- voice-more: How do we get more free voices and finish films faster? We chose: several films with the same two voices in one Google recording; the open models are tried now for the English channel first. Expected: on 28-12 at least 7 of the 9 films get a usable voice out of 7 files; an open model is only taken if it sounds as good as the Google voice
+- nothing
 
 ## Still running
 
@@ -60,6 +61,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 | Day | Question | Choice | How | Result |
 |---|---|---|---|---|
+| 2026-12-28 | How do we get more free voices and finish films faster? | several films with the same two voices in one Google recording; the open models are tried now for the English channel first | numbers | right: 28-12: four Hamni films in one recording, 2 takes = 2 requests in place of 8; all lines of h01, h02, h03, h05 cut at the right place, films hamni-h01-1, h02-2, h03-2, h05-1 made from them. Same day: 8 films recorded instead of 3 or 4 |
 | 2026-12-28 | Can our puppet engine move a drawn 2D person? | our own code | test | right: clean in 27 of 27 pictures looked at, free and without a daily limit |
 | 2026-12-28 | The owner asks what we need | a list of tasks for him | opinion | WRONG: the owner felt left alone with the work |
 | 2026-12-28 | How many long views give 4,000 hours? | 48,000 (5 minutes each) | opinion | WRONG: wrong twice: nobody watches 5 of 7 minutes, and from 2027-02-01 the goal is 8,000 hours, not 4,000 (it stood in brain.md since 27-12). About 160,000 views of 3 minutes |
