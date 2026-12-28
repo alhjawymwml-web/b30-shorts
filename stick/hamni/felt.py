@@ -20,10 +20,18 @@ class Puppet:
         for i, b in enumerate(s.m.get("brows", [])):
             v = brow[i] if isinstance(brow, (list, tuple)) else brow
             if v: y = y + v * u * np.exp(-((X - b[0] * u) / (30 * u)) ** 2 - ((Y - b[1] * u) / (14 * u)) ** 4)
-        if blink > 0.02:
+        if blink > 0.02 and not s.m.get("ink"):
             for a in s.m.get("eyes", []):
                 ex0, ey0, ex1, ey1, eb = [v * u for v in a]; t = (X - ex0) / (ex1 - ex0); inside = (t > 0) & (t < 1); line = ey0 + (ey1 - ey0) * t; bot = line + (eb - (ey0 + ey1) / 2) * np.sqrt(np.clip(1 - (2 * t - 1) ** 2, 0, 1)); crease = line - 11 * u * np.sqrt(np.clip(1 - (2 * t - 1) ** 2, 0, 1)); L = line + 1.6 * u; new = L + blink * (bot - L); th = 5 * u; n = np.maximum(L - th - crease, 2 * u); v = (new - th - Y) % (2 * n); y = np.where(inside & (Y > crease) & (Y < new) & (new > L + 0.5), np.where(Y > new - th, L - (new - Y), L - th - np.where(v < n, v, 2 * n - v)), y)  # the lash line moves down as it is, cloth of the lid follows
         o = cv2.remap(s.im, X, y.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT)
+        if blink > 0.02 and s.m.get("ink"):  # drawn people: the lid is a flat piece of skin with an ink line at its edge
+            o = o.astype(np.float32)
+            for a in s.m.get("eyes", []):
+                ex0, ey0, ex1, ey1, eb = [v * u for v in a]; ex0 -= 2 * u; ex1 += 2 * u; t = (X - ex0) / (ex1 - ex0); r = np.sqrt(np.clip(1 - np.abs(2 * t - 1) ** 3, 0, 1)); line = ey0 + (ey1 - ey0) * t; new = line + blink * (eb + 1.5 * u - (ey0 + ey1) / 2) * r; ins = ss(t * (ex1 - ex0) / (1.5 * u)) * ss((1 - t) * (ex1 - ex0) / (1.5 * u))
+                sx, sy = int((ex0 + ex1) / 2), int((ey0 + ey1) / 2 - 7 * u); skin = np.median(s.im[sy - int(2 * u):sy + int(2 * u) + 1, sx - int(14 * u):sx + int(14 * u), :3].reshape(-1, 3), 0); up = line - 4.5 * u * r - 1 * u
+                m = (ss((Y - up) / (1.2 * u)) * ss((new - Y) / (1.2 * u)) * ins)[..., None]; w = (1.0 + 1.5 * r) * u; k = (ss((w - np.abs(Y - new)) / (1.0 * u) + 0.3) * ins)[..., None]
+                o[..., :3] = (o[..., :3] * (1 - m) + skin * m) * (1 - k) + np.array([20, 16, 18], np.float32) * k
+            o = o.astype(np.uint8)
         if talk > 0.02:
             v = np.clip((Y - top) / np.maximum(H, 1), 0, 1)[..., None]; c = np.array([26, 12, 58], np.float32) * (0.55 + 0.75 * v) + s.grain * 0.5
             t = (((X - s.mx) / (wide * 0.62)) ** 2 + ((Y - (low + 3 * u)) / np.maximum(H * 0.52, 1)) ** 2)[..., None]; c = np.where(t < 1, (np.array([108, 92, 214], np.float32) + s.grain * 1.4) * (1 - 0.22 * t), c)

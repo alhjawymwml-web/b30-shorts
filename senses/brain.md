@@ -7,6 +7,13 @@
 4. **Two ideas side by side.** Never judge one idea alone: write at least two, choose, note why. Blind test 28-12: 43 of 60 right.
 5. **Ten blind pairs a week** (`senses/guess.py ask 10`, then `answer`), look at the wrong ones and write one conclusion. If the count falls to half, trust the choice less.
 
+## The firm (28-12, the owner: "a company with a data base and staff, you place them, reward them, with a work system")
+Twelve posts in `senses/staff.json`; `senses/staff.py` (runs in learn.py) gives each a score from its own data base and writes `senses/staff.md`. Reward = power and budget, penalty = not asked until it passes an exam. Praise does nothing to a program.
+1. **Who may decide:** only a post with a star. A suspended judge is not quoted in a decision, however sure it sounds.
+2. **Hired for a task (agents without our memory, about 90,000 words of budget each, so never for small things):** the *writer* once a week, six ideas, gets our measured facts and the list of used jokes, chooses nothing. The *stranger* once for every new film before it goes out, gets only the pictures, is asked what it did not understand and where it would swipe away. Write the result down: `python3 senses/staff.py hired writer|stranger yes|no "what it brought"`.
+3. **A new post** is opened only when a task comes back every week and nobody does it. Three results unused in a row close a hired post.
+4. **Way of a film:** scout and writer bring ideas, the manager chooses from a pair, artist draws, manager looks at every drawing (until the picture check has 70 of 100), voice, mover, builder (one button), stranger looks, publisher posts, learn.py writes the result to everyone who worked on it.
+
 ## Every day in this order
 **Before every decision** (the owner, 28-12: "keep a data base of your thinking and of what came out, so that we do not start from zero again"): `python3 senses/mind.py about WORD`, then `senses/mind.md`. Write the decision down with `mind.py new` before the result is known, with something that can be measured and a day to look. A question of taste (look, voice, name) is never answered by opinion: make both small, look, then recommend. When the day comes: `mind.py result`.
 0. **The eye of a person**: read `senses/people.md` first (the tool watched the clips Iraq passes around, with sound and comments: what they talk about, why it runs, ideas with points, changes for our coming films) and `senses/grow.md` (followers, the film that runs now, comments that wait).

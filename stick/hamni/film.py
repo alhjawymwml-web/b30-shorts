@@ -11,6 +11,7 @@ EP, TM, DIR = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")), json.lo
 def when(a):  # "yes", "yes.end", "yes.end+0.18"
     n, e, p = re.fullmatch(r"(\w+?)(\.end)?([+-][\d.]+)?", a).groups(); return S[n]["t"] + (S[n]["end"] if e else 0) + float(p or 0)
 shots = sorted([{**s, "t": when(s["at"])} for s in EP["stage"]], key=lambda s: s["t"])
+DIR.mkdir(parents=True, exist_ok=True); (DIR / "caps.json").write_text(json.dumps([{"t": s["t"], "y": s.get("cap", 1490)} for s in shots]))  # "cap" of a shot: height of its captions, so they never cover a cup or a hand
 for a, b in zip(shots, shots[1:] + [{"t": TM["total"]}]): a["len"] = b["t"] - a["t"]
 sin, rnd = np.sin, lambda n: float((np.sin(n * 127.1 + 11.7) * 43758.5) % 1)
 loud = lambda q: float(np.mean(M[max(0, int(q * 24) - 5):int(q * 24) + 1] or [0]))

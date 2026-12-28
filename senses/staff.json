@@ -1,0 +1,14 @@
+[
+ {"id":"manager","name":"المدير","does":"يقرر، يختار الفكرة، يوزع الشغل","tool":"mind.py, guess.py","kind":"judge","score":"guesses"},
+ {"id":"forecaster","name":"المتنبئ","does":"يتوقع المشاهدات من العنوان والطول والساعة","tool":"learn.py","kind":"judge","exam":[52,100],"exam_at":"2026-12-28"},
+ {"id":"viewers","name":"لجنة المشاهدين","does":"خمس مشاهدين وهميين يگولون يا فيلم يصعد","tool":"judge.py","kind":"judge","exam":[5.5,14],"exam_at":"2026-12-28"},
+ {"id":"scout","name":"الكشّاف","does":"يراقب ترندات العراق ويگول شنو يبقى حار","tool":"eye.py, hot.py, people.py","kind":"judge","score":"trends"},
+ {"id":"artist","name":"الرسام","does":"يرسم الشخصيات والأماكن","tool":"draw/","kind":"maker","score":"art"},
+ {"id":"picture-check","name":"فاحص الرسم","does":"يلگي الغلط بالرسمة وحده","tool":"studio.py look","kind":"judge","exam":[9,18],"exam_at":"2026-12-28"},
+ {"id":"voice","name":"المعلّق","does":"يسوي الأصوات والانفعالات","tool":"voices/, listen.py","kind":"maker","score":"voices"},
+ {"id":"mover","name":"المحرّك","does":"يحرك الحلگ والعيون والجسم","tool":"felt.py, film.py, puppet.js","kind":"maker","score":"moves"},
+ {"id":"builder","name":"المنتج","does":"يركب الفيلم ويرندره","tool":"make.yml, render.yml, floor.yml, farhan.yml","kind":"maker","score":"builds"},
+ {"id":"publisher","name":"الناشر","does":"ينشر بالوقت على كل المنصات","tool":"b30.yml, race.yml, farhan-post.yml","kind":"maker","score":"days"},
+ {"id":"writer","name":"كاتب النكات","does":"يجيب أفكار ما تخطر على بال المدير","tool":"hired for a task","kind":"hired","score":"hired"},
+ {"id":"stranger","name":"المشاهد الغريب","does":"يشوف الفيلم وما يعرف عنه شي، ويگول شنو ما افتهم","tool":"hired for a task","kind":"hired","score":"hired"}
+]

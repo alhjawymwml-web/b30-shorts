@@ -42,3 +42,22 @@ draw-11/f07-04-11.png ok
 draw-11/f07-05-7.png wrong thing
 draw-11/f07-05-11.png double part
 draw-11/f07-05-23.png ok
+draw-19/ho-rooma-7.png ok
+draw-19/ho-roomb-11.png ok
+draw-19/hd-room-7.png ok
+draw-19/ha-sipa-7.png ok
+draw-19/ha-sipb-11.png ok
+draw-19/ha-suma-7.png ok
+draw-19/ha-sumb-11.png ok
+draw-19/ha-teaa-7.png ok
+draw-19/ha-teab-11.png ok
+draw-19/ha-traya-7.png ok
+draw-19/ha-trayb-11.png ok
+draw-19/hb-aska-7.png ok
+draw-19/hb-askb-11.png ok
+draw-19/hb-yesa-7.png ok
+draw-19/hb-yesb-11.png ok
+draw-19/hb-shocka-7.png ok
+draw-19/hb-shockb-11.png ok
+draw-19/hc-deska-7.png ok
+draw-19/hc-deskb-11.png ok

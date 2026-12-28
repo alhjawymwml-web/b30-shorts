@@ -301,6 +301,9 @@ def learn():
         import tries; L["tries"], x = tries.learn(load, at_age); les += x
     except Exception as e: print("tries:", type(e).__name__, str(e)[:120])
     try:
+        import staff; L["staff"], x = staff.learn(); les += x
+    except Exception as e: print("staff:", type(e).__name__, str(e)[:120])
+    try:
         import mind; L["mind"], x = mind.learn(list(load("ours").values()), at_age); les += x
     except Exception as e: print("mind:", type(e).__name__, str(e)[:120])
     md = [f"# What our tools have learned, {DAY}", "", "Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only grows. A forecast is written down before the result is known and checked later.", "", "## Lessons now", ""] + [f"- {x}" for x in les] + ["", "## School report", ""] + [f"- {k}: {v['made']} forecasts, {v['checked']} checked" + (f", {100 * v['right']:.0f} of 100 right" if v["right"] is not None else ", no result yet") for k, v in L["school"].items()] + ["", "## Data bases", ""] + [f"- {k}: {n:,}" for k, n in L["db"].items()] + ["", "## Day by day", "", "| day | films known | film forecast right | judge pairs | lines in all data bases |", "|---|---|---|---|---|"] + [f"| {x['d']} | {x['films']} | {x['film_skill']} | {x['judge_pairs']} | {x['db']:,} |" for x in L["history"][-30:]]

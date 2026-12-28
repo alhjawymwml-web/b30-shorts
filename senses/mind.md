@@ -37,6 +37,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-09 hamni-2d: 2D, at least two weeks. Expected: middle of his first three films at least double the last six films of the channel
 - 2027-01-09 long-first: the long film. Expected: 2,000 views after 7 days, 35% watched
 - 2027-01-10 one-a-day: one. Expected: followers grow each week
+- 2027-01-11 firm: twelve posts: ten tools we already have, scored from their own data, and two agents hired only for a task. Expected: by 11-1 the hired writer or stranger changed at least 3 of 4 films, and one suspended judge passed an exam or was let go
 - 2027-01-25 tries-10: at about 10 of each kind, earlier only when the difference is more than luck. Expected: by 25-1 at least one of the five open tries has a clear answer
 
 ## All decisions with a result
@@ -59,7 +60,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (70 conclusions)
+## What we know (71 conclusions)
 
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
 - **floor-watch** (measured, 2026-12-27): Floor 9 with 47 s was watched 24.6 s (52%), floor 8 with 82 s 29.4 s (36%). Proof: Instagram 27-12, first hours
@@ -79,6 +80,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **draw-face** (measured, 2026-12-28): The same words give the same face for Hamni without a reference picture (5 of 5). A reference costs 9 more minutes. Proof: draw-18
 - **draw-moustache** (measured, 2026-12-28): The model loses the moustache or gives it to a woman or guest: look at every picture. About three tries for 90% sure. Proof: 42 judged pictures
 - **draw-size** (measured, 2026-12-28): Draw at 432x768 and enlarge four times: 17 minutes a picture and sharper than 576x1024 with 34 minutes. Proof: draw-14 and draw-15
+- **fresh-eyes** (only a guess, 2026-12-28): Somebody who knows nothing about a film finds what the maker cannot see: at h01 the blank paper and the salary that came from nowhere.. Proof: 28-12, one film, one stranger, both faults were real and mended
 - **follow-answer** (seen, not measured, 2026-12-28): Answering comments goes with 21% more reactions. Proof: study of Buffer over 700,000 posts
 - **follow-profile** (measured, 2026-12-28): Picture, name and text of a channel have no clear effect on followers. Middle 1.17 followers for 1,000 views, best quarter from 2.33. Films and series make followers. Proof: 69 Iraqi channels
 - **follow-series** (measured, 2026-12-26): A series with fixed people brings about five times more followers for a view than clips without a hero. Proof: one comparison: 9.6M views 24.5K against 22.5M views 11.1K
