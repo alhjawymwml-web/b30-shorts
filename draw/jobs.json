@@ -1,8 +1,8 @@
 [
  {
-  "id": "hp-posea",
+  "id": "fh-basea",
   "model": "klein4",
-  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. Exactly the same paper man as in reference picture 1: same tall black curly paper hair, cream face, thick black eyebrows, short thin black moustache, orange tracksuit jacket with zip and two white stripes on the sleeves, black trousers, green slippers. He stands straight, seen from the front, both arms stretched out straight to the left and right, both hands open with five fingers, legs a little apart, eyes wide open looking at the viewer, mouth closed. The hands are empty, nothing covers the jacket. Plain pink paper background. No writing, no letters, no logos, no flags.",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. Both arms hang down at the sides, hands empty, sleepy bored half-closed eyes, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
   "w": 640,
   "h": 896,
   "seeds": [
@@ -14,9 +14,9 @@
   ]
  },
  {
-  "id": "hp-poseb",
+  "id": "fh-baseb",
   "model": "klein4",
-  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. Exactly the same paper man as in reference picture 1: same tall black curly paper hair, cream face, thick black eyebrows, short thin black moustache, orange tracksuit jacket with zip and two white stripes on the sleeves, black trousers, green slippers. He stands straight, seen from the front, both arms stretched out straight to the left and right, both hands open with five fingers, legs a little apart, eyes wide open looking at the viewer, mouth closed. The hands are empty, nothing covers the jacket. Plain pink paper background. No writing, no letters, no logos, no flags.",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. Both arms hang down at the sides, hands empty, sleepy bored half-closed eyes, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
   "w": 640,
   "h": 896,
   "seeds": [
@@ -28,9 +28,9 @@
   ]
  },
  {
-  "id": "hp-headsa",
+  "id": "fh-teaa",
   "model": "klein4",
-  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. A sheet with six separate paper heads of the same man in two columns and three rows, only heads and necks, no bodies, same hair and moustache as in reference picture 1: 1 sleepy and bored with half-closed eyes, 2 very surprised with huge round eyes, 3 furious with frowning eyebrows, 4 laughing out loud, 5 sly sideways look with one raised eyebrow, 6 sad. Plain pink paper background with much space between the heads. No writing, no letters, no logos, no flags.",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. One hand holds a small glass of dark red tea on a white saucer in front of the chest, the other arm hangs down, sleepy bored half-closed eyes, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
   "w": 640,
   "h": 896,
   "seeds": [
@@ -42,9 +42,9 @@
   ]
  },
  {
-  "id": "hp-headsb",
+  "id": "fh-teab",
   "model": "klein4",
-  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. A sheet with six separate paper heads of the same man in two columns and three rows, only heads and necks, no bodies, same hair and moustache as in reference picture 1: 1 sleepy and bored with half-closed eyes, 2 very surprised with huge round eyes, 3 furious with frowning eyebrows, 4 laughing out loud, 5 sly sideways look with one raised eyebrow, 6 sad. Plain pink paper background with much space between the heads. No writing, no letters, no logos, no flags.",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. One hand holds a small glass of dark red tea on a white saucer in front of the chest, the other arm hangs down, sleepy bored half-closed eyes, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
   "w": 640,
   "h": 896,
   "seeds": [
@@ -56,9 +56,121 @@
   ]
  },
  {
-  "id": "hp-bossa",
+  "id": "fh-sipa",
   "model": "klein4",
-  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. A pompous Iraqi office manager of about 50 made of cut paper: bald with a little black hair at the sides, thick black moustache, round glasses, round belly, dark blue suit, white shirt, golden yellow tie. He stands straight, seen from the front, both arms hanging a little away from the body, empty open hands, eyes open, proud smile, full body visible from head to shoes. Plain light blue paper background. No writing, no letters, no logos, no flags.",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. He drinks from a small glass of dark red tea, the glass touches his mouth, eyes closed with pleasure, the other hand holds the white saucer. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/H.jpg"
+  ]
+ },
+ {
+  "id": "fh-sipb",
+  "model": "klein4",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. He drinks from a small glass of dark red tea, the glass touches his mouth, eyes closed with pleasure, the other hand holds the white saucer. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
+  "seeds": [
+   11
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/H.jpg"
+  ]
+ },
+ {
+  "id": "fh-suma",
+  "model": "klein4",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. He counts on the fingers of one raised hand, eyes look up to the side, one eyebrow raised, puzzled, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/H.jpg"
+  ]
+ },
+ {
+  "id": "fh-sumb",
+  "model": "klein4",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. He counts on the fingers of one raised hand, eyes look up to the side, one eyebrow raised, puzzled, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
+  "seeds": [
+   11
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/H.jpg"
+  ]
+ },
+ {
+  "id": "fh-shocka",
+  "model": "klein4",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. Very surprised, huge round wide open eyes, eyebrows high, both open hands raised beside the head, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/H.jpg"
+  ]
+ },
+ {
+  "id": "fh-shockb",
+  "model": "klein4",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. Very surprised, huge round wide open eyes, eyebrows high, both open hands raised beside the head, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
+  "seeds": [
+   11
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/H.jpg"
+  ]
+ },
+ {
+  "id": "fh-walka",
+  "model": "klein4",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Full body from the side, walking to the right with one leg in front, green felt slippers on the feet, holding a small glass of dark red tea on a white saucer in the front hand, calm sly smile. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/H.jpg"
+  ]
+ },
+ {
+  "id": "fh-walkb",
+  "model": "klein4",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Full body from the side, walking to the right with one leg in front, green felt slippers on the feet, holding a small glass of dark red tea on a white saucer in the front hand, calm sly smile. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
+  "seeds": [
+   11
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/H.jpg"
+  ]
+ },
+ {
+  "id": "fb-papera",
+  "model": "klein4",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. A felt puppet of a pompous Iraqi office manager of about 50: bald head with a little black yarn hair at the sides, big thick black felt moustache, round black glasses, big nose, round belly, brown felt suit, white shirt, golden yellow tie. Seen from the front, from the head down to the hips, looking straight at the camera. He holds up one blank white sheet of paper in one hand, the other hand on his belly, proud face, eyes open, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
   "w": 640,
   "h": 896,
   "seeds": [
@@ -67,9 +179,9 @@
   "up": 1
  },
  {
-  "id": "hp-bossb",
+  "id": "fb-paperb",
   "model": "klein4",
-  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. A pompous Iraqi office manager of about 50 made of cut paper: bald with a little black hair at the sides, thick black moustache, round glasses, round belly, dark blue suit, white shirt, golden yellow tie. He stands straight, seen from the front, both arms hanging a little away from the body, empty open hands, eyes open, proud smile, full body visible from head to shoes. Plain light blue paper background. No writing, no letters, no logos, no flags.",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. A felt puppet of a pompous Iraqi office manager of about 50: bald head with a little black yarn hair at the sides, big thick black felt moustache, round black glasses, big nose, round belly, brown felt suit, white shirt, golden yellow tie. Seen from the front, from the head down to the hips, looking straight at the camera. He holds up one blank white sheet of paper in one hand, the other hand on his belly, proud face, eyes open, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
   "w": 640,
   "h": 896,
   "seeds": [
@@ -78,9 +190,20 @@
   "up": 1
  },
  {
-  "id": "hp-office",
+  "id": "fb-paperc",
   "model": "klein4",
-  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. Empty office room of a manager seen from the front, everything made of cut paper: light blue wall, a brown framed picture with a green paper landscape, a green paper plant in an orange pot at the right side, a grey filing cabinet at the left side, empty wall in the middle, floor of darker blue paper. Nobody is there. No writing, no letters, no logos, no flags.",
+  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. A felt puppet of a pompous Iraqi office manager of about 50: bald head with a little black yarn hair at the sides, big thick black felt moustache, round black glasses, big nose, round belly, brown felt suit, white shirt, golden yellow tie. Seen from the front, from the head down to the hips, looking straight at the camera. He holds up one blank white sheet of paper in one hand, the other hand on his belly, proud face, eyes open, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
+  "w": 640,
+  "h": 896,
+  "seeds": [
+   23
+  ],
+  "up": 1
+ },
+ {
+  "id": "fr-office",
+  "model": "klein4",
+  "prompt": "Photo of an empty miniature film set for a stop-motion puppet film, everything handmade from wool felt and cardboard: office of a manager, light blue felt wall, an empty brown picture frame at the upper left, a green felt plant in an orange pot at the right, a brown wooden desk across the whole width at the bottom of the picture, empty middle. Soft studio light. Nobody is there. No writing, no letters, no flags.",
   "w": 640,
   "h": 1136,
   "seeds": [
@@ -89,9 +212,9 @@
   "up": 1
  },
  {
-  "id": "hp-street",
+  "id": "fr-cafe",
   "model": "klein4",
-  "prompt": "Layered cut-paper collage, every part cut from coloured paper with slightly uneven scissor edges, small real shadows between the layers, visible paper grain. Empty street of an old Baghdad quarter seen from the front, everything made of cut paper: sand-coloured houses with wooden balconies, tangled black electric wires between the houses, two date palms, a small shop with a striped awning, a warm orange sky, an empty pavement in front. Nobody is there. No writing, no letters, no logos, no flags.",
+  "prompt": "Photo of an empty miniature film set for a stop-motion puppet film, everything handmade from wool felt and cardboard: an old popular Baghdad tea house, warm yellow wall, a shelf with small tea glasses and a brass samovar at the left, a wooden bench, a hanging lamp, warm evening light, empty middle. Nobody is there. No writing, no letters, no pictures of people, no flags.",
   "w": 640,
   "h": 1136,
   "seeds": [
