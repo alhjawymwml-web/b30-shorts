@@ -7,7 +7,7 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - Forecast from title, length and hour: right in 52 of 100 pairs of films it had never seen (coin 50, range 48 to 56). NOT better than a coin for sure: do not use it to decide.
 - A film grows from one age to the next (middle): 6-12 h x2.0 (352 films), 12-24 h x1.72 (282 films), 24-48 h x1.29 (120 films), 48-72 h x1.09 (83 films)
 - Judge marks better than a coin (14 pairs; under 30 pairs this is a guess): drawing 0.68 of 14, surprise 0.64 of 14, laughs 0.61 of 14, funny 0.61 of 14, comments 0.57 of 14, tags 0.54 of 14
-- Voices: 113 lines heard, middle 7.1 of 10; feelings that come out best: crying 8.8, smile 8.3, child 8.2, stretched 8.2, rage 8.1, screams 8.1; worst: explodes 6.1, laughing 6.3, relaxed 6.7, sweet 6.8
+- Voices: 113 lines heard, middle 7.1 of 10; feelings that come out best: crying 8.8, smile 8.3, child 8.2, stretched 8.2, screams 8.1, rage 8.1; worst: explodes 6.1, laughing 6.3, relaxed 6.7, sweet 6.8
 - Followers: Who Wins?: 9 (+0 in 1 days); أبو فرحان: 0 (+0 in 1 days); الطابق الجاي: 14 (+0 in 1 days)
 - Drawings: 16 of 100 are used as they are (154 judged), 107 were corrected, 22 drawn again. One shot needs about 13 tries to be 90% sure.
 - Faults that come back: wrong thing 8x, wrong moustache 5x, double part 4x, weak face 3x (0% with our sentence against 40% without), moustache lost 2x, missing hand 2x, broken body 1x
@@ -39,7 +39,7 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - films: 2,906
 - followers: 3
 - forecasts: 34
-- found: 21
+- found: 22
 - guesses: 60
 - ideas: 17
 - judge: 14
@@ -61,4 +61,4 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 
 | day | films known | film forecast right | judge pairs | lines in all data bases |
 |---|---|---|---|---|
-| 2026-12-28 | 2906 | 0.517 | 14 | 4,811 |
+| 2026-12-28 | 2906 | 0.517 | 14 | 4,812 |

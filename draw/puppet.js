@@ -1,9 +1,10 @@
 // A drawn picture speaks without any model: the mouth is drawn new for every frame from the sound (t.json), eyes blink, the camera moves. For days when the free minutes of the moving model are used up.
 // node draw/puppet.js draw/f03.json 9 t.json OUT.mp4     In the shot: "puppet": {"mouth": [x, y, width, height], "cover": [x, y, w, h], "skin": [x, y] (colour taken there), "stache": [x, y, w] or "over": cut-out PNG, "face": [[y, left, right], ..], "eyes": [[x, y, r], ..], "big": 1, "zoom": [from, to, x, y], "shake": 0..1}   (numbers in pixels of the picture)
-const { createCanvas, loadImage } = require("@napi-rs/canvas"), fs = require("fs"), { spawn } = require("child_process"), [EP, N, TM, OUT] = process.argv.slice(2);
+const { createCanvas, loadImage, GlobalFonts } = require("@napi-rs/canvas"), fs = require("fs"), { spawn } = require("child_process"), [EP, N, TM, OUT] = process.argv.slice(2);
 const e = JSON.parse(fs.readFileSync(EP)), s = e.shots.find((q) => q.n === +N), p = s.puppet, tm = JSON.parse(fs.readFileSync(TM)), F = 24, W = 1080, H = 1920, INK = "#0d0b0b", a = Math.round(s.from * F), n = Math.round(s.to * F) - a;
 const ease = (t) => { t = Math.max(0, Math.min(1, t)); return t * t * (3 - 2 * t); }, hash = (k) => { const v = Math.sin(k * 127.1 + 11.7) * 43758.5; return v - Math.floor(v); };
 (async () => {
+  if (process.env.FONT) GlobalFonts.registerFromPath(process.env.FONT, "S"); const MW = tm.words.filter((w) => w.t >= s.from - 0.02 && w.t < s.to).map((w) => w.t - s.from);
   const im = await loadImage(s.pic), k = Math.max(W / im.width, H / im.height), c = createCanvas(W, H), x = c.getContext("2d"), t = createCanvas(im.width, im.height).getContext("2d"); t.drawImage(im, 0, 0); x.imageSmoothingQuality = "high"; x.lineJoin = x.lineCap = "round";
   const col = (q) => { const d = t.getImageData(q[0], q[1], 1, 1).data; return `rgb(${d[0]},${d[1]},${d[2]})`; }, skin = p.skin && col(p.skin);
   const hd = s.hd ? await loadImage(s.hd) : im, cut = p.over && await loadImage(p.over); let over = cut;  // hd = the same picture made big and sharp; all numbers stay in pixels of the small one
@@ -25,7 +26,8 @@ const ease = (t) => { t = Math.max(0, Math.min(1, t)); return t * t * (3 - 2 * t
     if (over) x.drawImage(over, 0, -m * (p.big ? 4 : 1.5), im.width, im.height); else if (p.stache) stache(p.stache, m * (p.big ? 9 : 3));
     for (const [X, Y, at, r] of p.glint || []) { const g = (T - at) / .45; if (g > 0 && g < 1) { const R = r * Math.sin(g * Math.PI); x.save(); x.translate(X, Y); x.rotate(g * .8); x.fillStyle = "#fffbe8"; x.strokeStyle = "#ffb52e"; x.lineWidth = 2; x.beginPath(); for (let j = 0; j < 8; j++) { const q = j * Math.PI / 4, u = j % 2 ? R * .16 : R; x.lineTo(Math.cos(q) * u, Math.sin(q) * u); } x.closePath(); x.stroke(); x.fill(); x.restore(); } }  // "glint": [[x, y, second, size], ..]
     if (p.rage) { x.setTransform(1, 0, 0, 1, 0, 0); const g = Math.min(1, T / 0.1), A = 0.35 + 0.65 * m; for (let j = 0; j < 26; j++) { const w = hash(j * 7 + Math.floor(T * 12)), q0 = (j + 0.6 * w) / 26 * Math.PI * 2, d0 = 0.018 + 0.03 * w, R0 = (760 + 260 * hash(j + 3 + Math.floor(T * 12))) / (0.7 + 0.45 * A * g); x.beginPath(); x.moveTo(540 + Math.cos(q0) * R0 * 0.72, 860 + Math.sin(q0) * R0); x.lineTo(540 + Math.cos(q0 - d0) * 1700, 860 + Math.sin(q0 - d0) * 1700); x.lineTo(540 + Math.cos(q0 + d0) * 1700, 860 + Math.sin(q0 + d0) * 1700); x.closePath(); x.fillStyle = j % 2 ? "#e5261c" : "#ffb21f"; x.fill(); } }  // "rage": 1: comic lines burst from the edges as loud as the voice
-    if (s.off && s.show) { const g = s.from + T - s.show; if (g > 0) { x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = `rgba(6,8,34,${g < 0.08 ? 0.7 : g < 0.16 ? 0.15 : 0.84})`; x.fillRect(0, 0, W, H); } }  // "off": 1 with "word": the light goes out at this word
+    if (s.moth) require("./moth.js").wallet(x, T, MW);  // "moth": 1: the empty wallet of f11
+    if (s.off && s.show) { const g = s.from + T - s.show; if (g > 0) { x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = `rgba(6,8,34,${g < 0.08 ? 0.7 : g < 0.16 ? 0.15 : 0.76})`; x.fillRect(0, 0, W, H); } }  // "off": 1 with "word": the light goes out at this word
     if (!ff.stdin.write(c.toBuffer("image/jpeg", 95))) await new Promise((r) => ff.stdin.once("drain", r));
   }
   ff.stdin.end(); ff.on("close", (q) => console.log("PUPPET", s.n, n, "pictures", q));
