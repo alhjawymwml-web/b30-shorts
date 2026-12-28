@@ -67,7 +67,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (82 conclusions)
+## What we know (83 conclusions)
 
 - **all-2d** (the owner said it, 2026-12-28): The owner wants every drawing on every channel in 2D (28-12). No new 3D film. Abu Farhan: the simple 2D look of f03. Hamni: warm 2D. Who Wins: flat balls, the 3D race of 6-1 is out of the plan. Channel 1: flat icons; a new floor only in 2D. A finished 3D film may go out only when its 2D version is not ready.. Proof: the owner, 28-12: make all drawings in 2D, it is better
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
@@ -151,6 +151,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **question-everybody** (only a guess, 2026-12-28): The question at the end must be answerable by somebody whose country is NOT in the film (which row is your country in?), not only by the fans of the countries shown (who should stand in the middle?). And every small country gets its name on the picture when it is important: Luxembourg looks like the Netherlands, Ecuador like Colombia.. Proof: stranger on drama 7, 28-12; not measured yet: compare comments of d07 with d01 to d05
 - **rename-hamni** (the owner said it, 2026-12-28): Channel 1 becomes «حمني» for certain (the owner, 28-12), no longer only if the test films win. All platforms on one day, 9-1: YouTube allows two name changes in 14 days and the owner was locked on 25-12, so it opens about 8-1. From 9-1 only Hamni films there, no facts. Old films stay. Picture and banner are ready: brand/hamni-avatar.png, brand/hamni-banner.png, made by brand/hamni.js. User name: @hamni.iq was free on YouTube and TikTok on 28-12.. Proof: the owner, 28-12; https://support.google.com/youtube/answer/2657964 (read 28-12: twice within a 14-day period)
 - **farhan-face-2d** (the owner said it, 2026-12-28): The owner chose the picture of Abu Farhan 28-12: number 1, red, skullcap flying, steam (brand/farhan-avatar-2d.png, drawn by brand/farhan-face.js); banner brand/farhan-banner-2d.png with the calm and the exploding face. Refused before: a picture cut out of a film scene. A channel picture is drawn for itself, few big shapes, one strong feeling, looked at round and at 48 px; four faces in one sheet and one number as answer works well. Name and sentence stay. The owner puts it on the page by hand.. Proof: the owner's answer 28-12: 1
+- **farhan-page-live** (seen, not measured, 2026-12-28): New 2D picture and banner of Abu Farhan are live on YouTube since 28-12 06:18, before his first film (0 films, 0 followers then). So all numbers of this channel belong to the 2D page. Instagram picture not seen from here.. Proof: looked at the live avatar and banner 28-12 06:20
 
 ## What we posted on YouTube (10 films, newest number)
 
