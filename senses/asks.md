@@ -1,13 +1,12 @@
 # What the owner asked for (loaded in every session, made by senses/asks.py)
 
-62 asks since 2026-12-25: 25 done with proof, 21 still owed, 13 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
+62 asks since 2026-12-25: 26 done with proof, 20 still owed, 13 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
 - **2026-12-28** `a029` فيلم الطماطة لأبو فرحان | now: جاهز، ينزل 14:17
 - **2026-12-28** `a046` كل أداة تتعلم وعدها قاعدة بيانات | now: القواعد موجودة، بس مؤقت التعلم بعده ما اشتغل وحده ولا مرة. الفحص 11:20
 - **2026-12-28** `a052` أصوات مجانية أكثر وإنتاج أسرع | now: الصوت المفتوح مرفوض. تسجيل عدة أفلام بملف واحد ينجرب اليوم بعد 11:06
 - **2026-12-29** `a008` علم العراق الحقيقي بلعبة الفتحة، ووعدته تنزل 29-12 | now: چانت ضايعة: فيلم الصين أخذ مكانها. رجعت لموعدها، والفيلم جاهز ومفحوص، وعلم العراق بي
-- **2026-12-29** `a062` فيلم الزيدي: ينفهم من أول نظرة، الرسم يشبه علي الزيدي بالضبط، الصوت يتضبط وخصوصا عصبية أبو فرحان، تنشال الكتابة اللي فوگ (كارتون ساخر من الخيال)، وينكتب جوه: رئيس الوزراء علي الزيدي | now: written down
 - **2026-12-30** `a044` حمني شخصية مرسومة 2D، بمواضيع الشارع والجامعات والسياسة وبجرأة | now: أول فيلم يحتاج بداية أقوى وصوت. ينرسل للمالك اليوم بعد 11:00 قبل النشر
 - **2026-12-30** `a054` الشركة تطور نفسها: كشاف، اختيار، فيلم، مشاهد غريب، نشر، أرقام | now: أول فيلم بهالطريقة «المية والخمسين»، الرسم يخلص اليوم
 - **2026-12-30** `a061` فيديو للقاء عزت الشابندر ومها الدوري: نفس كلامهم بالضبط بس مرسوم 2D، لأن العراقيين يرجعون يشوفونه ويتونسون عليه | now: مرسوم كامل، باقي كلامهم الحرفي والأصوات بعد 11:00، ويشوفه المالك قبل ما ينزل 31-12

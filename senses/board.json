@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 08:42",
+ "made": "2026-12-28 08:43",
  "films": [
   {
    "id": "f03",
@@ -1525,9 +1525,11 @@
    "id": "a062",
    "day": "2026-12-28",
    "ask": "فيلم الزيدي: ينفهم من أول نظرة، الرسم يشبه علي الزيدي بالضبط، الصوت يتضبط وخصوصا عصبية أبو فرحان، تنشال الكتابة اللي فوگ (كارتون ساخر من الخيال)، وينكتب جوه: رئيس الوزراء علي الزيدي",
-   "state": "open",
+   "state": "done",
    "due": "2026-12-29",
-   "now": "written down"
+   "now": "written down",
+   "proof": "farhan-f04-2i: face redrawn after 9 real pictures, name below from second 0, label off, new voice; in the queue for 29-12 14:17; stronger takes after 11:00",
+   "closed": "2026-12-28"
   }
  ]
 }
