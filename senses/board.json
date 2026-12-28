@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 06:51",
+ "made": "2026-12-28 06:57",
  "films": [
   {
    "id": "f03",
@@ -95,25 +95,24 @@
    "mark": "late"
   },
   {
-   "id": "d04",
+   "id": "hole",
    "c": "whowins",
    "date": "2026-12-29",
-   "name": "الصين ترجع كلشي",
-   "ok": "2026-12-27",
-   "files": 0,
+   "name": "لعبة الفتحة بعلم العراق (طلب المالك)",
+   "auto": 1,
    "done": [
     true,
     true,
     true,
     true,
-    false,
+    true,
     true
    ],
-   "n": 4,
+   "n": 6,
    "posted": false,
    "at": "16:07",
-   "due": "2026-12-28",
-   "mark": "today"
+   "due": null,
+   "mark": "ready"
   },
   {
    "id": "flash-05-75",
@@ -263,24 +262,25 @@
    "mark": "fine"
   },
   {
-   "id": "newyear",
+   "id": "d04",
    "c": "whowins",
    "date": "2027-01-01",
-   "name": "2026 ضد 2027",
-   "auto": 1,
+   "name": "الصين ترجع كلشي",
+   "ok": "2026-12-27",
+   "files": 0,
    "done": [
     true,
     true,
     true,
-    true,
-    true,
+    false,
+    false,
     true
    ],
-   "n": 6,
+   "n": 3,
    "posted": false,
    "at": "16:07",
-   "due": null,
-   "mark": "ready"
+   "due": "2026-12-31",
+   "mark": "fine"
   },
   {
    "id": "h03",
@@ -384,9 +384,10 @@
    "mark": "fine"
   },
   {
-   "id": "flash-06-75",
+   "id": "story-s02-2m",
    "c": "altabiq",
    "date": "2027-01-04",
+   "name": "قصة: المصعد وگف بالسابع (عجبت المالك)",
    "done": [
     true,
     true,
@@ -397,7 +398,6 @@
    ],
    "n": 6,
    "posted": false,
-   "name": "شيصير بيك إذا ما نمت؟ 😵",
    "at": "17:47",
    "due": null,
    "mark": "ready"
@@ -422,6 +422,26 @@
    "at": "14:17",
    "due": "2027-01-03",
    "mark": "fine"
+  },
+  {
+   "id": "game",
+   "c": "whowins",
+   "date": "2027-01-05",
+   "name": "لعبة كرات (تنصنع وحدها)",
+   "auto": 1,
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "at": "16:07",
+   "due": null,
+   "mark": "ready"
   },
   {
    "id": "h04",
@@ -508,7 +528,7 @@
    "mark": "fine"
   },
   {
-   "id": "flash-08-75",
+   "id": "flash-06-75",
    "c": "altabiq",
    "date": "2027-01-07",
    "done": [
@@ -521,33 +541,13 @@
    ],
    "n": 6,
    "posted": false,
-   "name": "سافرت 940 مليون كيلو بـ2026 وما حسيت 🚀",
+   "name": "شيصير بيك إذا ما نمت؟ 😵",
    "at": "17:47",
    "due": null,
    "mark": "ready"
   },
   {
-   "id": "game",
-   "c": "whowins",
-   "date": "2027-01-08",
-   "name": "لعبة كرات (تنصنع وحدها)",
-   "auto": 1,
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": false,
-   "at": "16:07",
-   "due": null,
-   "mark": "ready"
-  },
-  {
-   "id": "flash-07-75",
+   "id": "flash-08-75",
    "c": "altabiq",
    "date": "2027-01-08",
    "done": [
@@ -560,7 +560,7 @@
    ],
    "n": 6,
    "posted": false,
-   "name": "هذا الحيوان عنده 3 قلوب ودمه أزرق 🐙",
+   "name": "سافرت 940 مليون كيلو بـ2026 وما حسيت 🚀",
    "at": "17:47",
    "due": null,
    "mark": "ready"
@@ -628,6 +628,26 @@
    "mark": "fine"
   },
   {
+   "id": "f09",
+   "c": "abufarhan",
+   "date": "2027-01-10",
+   "name": "أبو فرحان مدرب المنتخب (يوم لعبة العراق)",
+   "files": 1,
+   "done": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 0,
+   "posted": false,
+   "at": "14:17",
+   "due": "2027-01-07",
+   "mark": "fine"
+  },
+  {
    "id": "d05",
    "c": "whowins",
    "date": "2027-01-10",
@@ -669,26 +689,6 @@
    "spare": "المعلومة الجاية بالطابور"
   },
   {
-   "id": "f05",
-   "c": "abufarhan",
-   "date": "2027-01-11",
-   "name": "معصب؟ لا",
-   "files": 1,
-   "done": [
-    true,
-    true,
-    false,
-    false,
-    false,
-    false
-   ],
-   "n": 2,
-   "posted": false,
-   "at": "14:17",
-   "due": "2027-01-09",
-   "mark": "fine"
-  },
-  {
    "id": "h08",
    "c": "altabiq",
    "date": "2027-01-11",
@@ -705,6 +705,66 @@
    "posted": false,
    "at": "17:47",
    "due": "2027-01-08",
+   "mark": "fine",
+   "spare": "المعلومة الجاية بالطابور"
+  },
+  {
+   "id": "f05",
+   "c": "abufarhan",
+   "date": "2027-01-12",
+   "name": "معصب؟ لا",
+   "files": 1,
+   "done": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 2,
+   "posted": false,
+   "at": "14:17",
+   "due": "2027-01-10",
+   "mark": "fine"
+  },
+  {
+   "id": "game",
+   "c": "whowins",
+   "date": "2027-01-12",
+   "name": "لعبة كرات (تنصنع وحدها)",
+   "auto": 1,
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "at": "16:07",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "?",
+   "c": "altabiq",
+   "date": "2027-01-12",
+   "name": "ماكو فيلم",
+   "done": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 0,
+   "posted": false,
+   "at": "17:47",
+   "due": "2027-01-09",
    "mark": "fine",
    "spare": "المعلومة الجاية بالطابور"
   }
