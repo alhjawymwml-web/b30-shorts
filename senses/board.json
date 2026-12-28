@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 11:26",
+ "made": "2026-12-28 11:28",
  "films": [
   {
    "id": "f03",
@@ -86,9 +86,9 @@
     "first": "the prime minister's face with his hand on his chin, as in the clip everybody saw, his full name below, speaks at 0.0",
     "point": "the teacher of calm is tested with three bad news and explodes at the tomatoes; the angry-looking one stays calm",
     "2d": "all drawn, he by our own code; both now sit in the same golden hall",
-    "music": "no music, -14.5 LUFS",
+    "music": "no music, -14.5 LUFS, pauses -42.8 dB",
     "face": "redrawn after 9 public pictures: hair brushed up, thick brows, black moustache, short beard, broad face, open white collar, white pocket square",
-    "voice": "Google take 2 of talk-f04-1",
+    "voice": "Google take 1 of talk-f04-8 chosen by measure: calm at 137 Hz, the first shout 0.84 s at 272 Hz, I am not angry 2.1 s at 244 Hz, last shout 1.75 s at 302 Hz; the shouts 4 to 5 dB louder than the calm lines",
     "flag": "none",
     "end": "what makes you angry more: electricity, dollar or tomatoes",
     "money": "new: a test of calm with three news, a sign that counts the calm days, two persons, he fails his own lesson; f03 was a jewel shop with a customer",
@@ -99,15 +99,15 @@
     true,
     true,
     true,
-    false,
+    true,
     true,
     true
    ],
-   "n": 3,
+   "n": 6,
    "posted": false,
    "at": "14:17",
-   "due": "2026-12-28",
-   "mark": "today"
+   "due": null,
+   "mark": "ready"
   },
   {
    "id": "hole",
@@ -225,11 +225,11 @@
     true,
     true,
     true,
-    false,
+    true,
     false,
     false
    ],
-   "n": 3,
+   "n": 4,
    "posted": false,
    "at": "17:47",
    "due": "2026-12-29",
@@ -992,7 +992,7 @@
    "want": 7
   },
   "abufarhan": {
-   "have": 1,
+   "have": 2,
    "want": 3
   }
  },
@@ -1117,7 +1117,7 @@
    }
   ],
   "lessons_missing": [],
-  "made7": 19
+  "made7": 20
  },
  "asks": [
   {
@@ -1564,9 +1564,11 @@
    "id": "a062",
    "day": "2026-12-28",
    "ask": "فيلم الزيدي: ينفهم من أول نظرة، الرسم يشبه علي الزيدي بالضبط، الصوت يتضبط وخصوصا عصبية أبو فرحان، تنشال الكتابة اللي فوگ (كارتون ساخر من الخيال)، وينكتب جوه: رئيس الوزراء علي الزيدي",
-   "state": "open",
+   "state": "done",
    "due": "2026-12-29",
-   "now": "الوجه والاسم وشيل الكتابة خلصن، والفيلم الكامل بالوجه الجديد انرسل إله 9:14. باقي بس صوت أبو فرحان: محاولات أقوى بعد 11:00"
+   "now": "الوجه والاسم وشيل الكتابة خلصن، والفيلم الكامل بالوجه الجديد انرسل إله 9:14. باقي بس صوت أبو فرحان: محاولات أقوى بعد 11:00",
+   "proof": "farhan-f04-2k: وجه جديد يشبهه، الاسم والمنصب جوه، الكتابة اللي فوگ انشالت، صياح أبو فرحان 1.75 ثانية وأعلى 4-5 دي بي من الكلام الهادئ. انرسل للمالك 28-12 الساعة 11:29",
+   "closed": "2026-12-28"
   },
   {
    "id": "a063",
