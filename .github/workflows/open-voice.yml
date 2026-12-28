@@ -1,5 +1,5 @@
 # Trial of free speech models on GitHub's machines (voices/open.py). No key, posts nothing.
-# voices/open.txt on the work branch starts it: "zonos" and/or "voxcpm" = make the samples; "out RUN_ID RUN_ID" = put the samples of these runs into the pre-release open-voice-N, with what Whisper understands
+# voices/open.txt on the work branch starts it: "zonos voices/open-d06.json" and/or "voxcpm FILE" = make the samples; "out RUN_ID RUN_ID" = put the samples of these runs into the pre-release open-voice-N, with what Whisper understands
 name: open-voice
 on:
   push:
@@ -24,7 +24,7 @@ jobs:
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc; sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
           python3 -m venv .venv; .venv/bin/pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           if [ ${{ matrix.engine }} = voxcpm ]; then .venv/bin/pip install -q voxcpm; else .venv/bin/pip install -q -U torch torchaudio --index-url https://download.pytorch.org/whl/cpu; .venv/bin/pip install -q soundfile librosa zyphra-textnorm safetensors accelerate git+https://github.com/huggingface/transformers; fi
-          df -h / | tail -1; .venv/bin/python voices/open.py ${{ matrix.engine }} voices/open.json out
+          df -h / | tail -1; F=$(grep "^${{ matrix.engine }}" voices/open.txt | cut -d" " -f2); .venv/bin/python voices/open.py ${{ matrix.engine }} ${F:-voices/open.json} out
           cd out; for f in *.wav; do ffmpeg -v error -y -i "$f" -b:a 160k "${f%.wav}.mp3"; done; ls -la
       - uses: actions/upload-artifact@v4
         if: always()
@@ -44,7 +44,7 @@ jobs:
           for r in ${IDS:-$GITHUB_RUN_ID}; do gh run download $r -D all/$r || echo "nothing in $r"; done
           find all -name "*.wav" | grep -q . || exit 0
           which ffmpeg > /dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; }
-          python3 -m venv .venv; .venv/bin/pip install -q faster-whisper; .venv/bin/python voices/hear.py all voices/open.json | tee heard.txt || echo "no listener" >> heard.txt
+          python3 -m venv .venv; .venv/bin/pip install -q faster-whisper; .venv/bin/python voices/hear.py all $(ls voices/open*.json | grep -F -f <(cut -d" " -f2 voices/open.txt) || echo voices/open.json) | tee heard.txt || echo "no listener" >> heard.txt
           gh release create "open-voice-$GITHUB_RUN_NUMBER" $(find all -name "*.mp3") $(find all -name "*.json") heard.txt --prerelease --title "Speech trial $GITHUB_RUN_NUMBER" --notes "Samples of free speech models. Not posted."
         env:
           GH_TOKEN: ${{ github.token }}

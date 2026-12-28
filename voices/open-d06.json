@@ -1,0 +1,102 @@
+[
+ {
+  "id": "us",
+  "lang": "en",
+  "zonos": "Jett",
+  "design": "Say like a loud, very excited American party host who later gets desperate:",
+  "lines": [
+   {
+    "say": "Three! Two! One!",
+    "act": ""
+   },
+   {
+    "say": "WHO stopped midnight?!",
+    "act": ""
+   },
+   {
+    "say": "What do you WANT?!",
+    "act": ""
+   },
+   {
+    "say": "ZERO! Happy New Year!",
+    "act": ""
+   }
+  ]
+ },
+ {
+  "id": "uk",
+  "lang": "en",
+  "zonos": "Rupert",
+  "design": "Say like a posh, offended English gentleman:",
+  "lines": [
+   {
+    "say": "Nonsense! Time is BRITISH!",
+    "act": ""
+   }
+  ]
+ },
+ {
+  "id": "de",
+  "lang": "en",
+  "zonos": "Wolfgang",
+  "design": "Say like a strict German man with a German accent, exhausted and furious:",
+  "lines": [
+   {
+    "say": "It has been five HOURS!",
+    "act": ""
+   }
+  ]
+ },
+ {
+  "id": "ch",
+  "lang": "en",
+  "zonos": "Wolfgang",
+  "design": "Say like a very precise Swiss man with a Swiss German accent who panics:",
+  "lines": [
+   {
+    "say": "My watch says... NOTHING!",
+    "act": ""
+   }
+  ]
+ },
+ {
+  "id": "nz",
+  "lang": "en",
+  "zonos": "Cillian",
+  "design": "Say like a sleepy, relaxed New Zealander lying on a beach:",
+  "lines": [
+   {
+    "say": "Again? We did this last night.",
+    "act": ""
+   }
+  ]
+ },
+ {
+  "id": "iq",
+  "lang": "en",
+  "zonos": "Thaddeus",
+  "design": "Say in a deep, dry, completely relaxed voice with an Iraqi Arabic accent, never in a hurry:",
+  "lines": [
+   {
+    "say": "No.",
+    "act": ""
+   },
+   {
+    "say": "Sixty seconds. My idea.",
+    "act": ""
+   },
+   {
+    "say": "Five minutes. My tea is hot.",
+    "act": ""
+   },
+   {
+    "say": "Iraqi minutes.",
+    "act": ""
+   },
+   {
+    "say": "Good tea. Continue.",
+    "act": ""
+   }
+  ]
+ }
+]
