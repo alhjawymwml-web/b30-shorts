@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 12:34",
+ "made": "2026-12-28 12:35",
  "films": [
   {
    "id": "f03",
@@ -374,7 +374,7 @@
     true,
     true,
     false,
-    false
+    true
    ],
    "n": 4,
    "posted": false,
@@ -589,7 +589,7 @@
     true,
     true,
     false,
-    false
+    true
    ],
    "n": 4,
    "posted": false,
@@ -631,7 +631,7 @@
     true,
     true,
     false,
-    false
+    true
    ],
    "n": 4,
    "posted": false,
@@ -1017,8 +1017,8 @@
  },
  "odd": [
   {
-   "date": "2027-01-05",
-   "plan": "حمني: خبرة عشر سنين",
+   "date": "2027-01-07",
+   "plan": "حمني: خليها علينا",
    "queue": "flash-06-75"
   }
  ],
