@@ -48,7 +48,7 @@
    "who": "g",
    "say": "هاي أني مبتسم.",
    "after": 0.6,
-   "act": "completely flat and cold, deadpan, no smile at all, very short",
+   "act": "completely flat and cold, deadpan, no smile at all, very short, a statement that falls at the end, never a question",
    "vol": -2,
    "fx": [
     [
@@ -71,8 +71,9 @@
    "who": "g",
    "say": "زين. الكهرباء طفت.",
    "after": 0.12,
-   "act": "dry, like a doctor who begins a test",
-   "vol": -1
+   "act": "dry, like a doctor who begins a test, quick, no pause after the first word",
+   "vol": -1,
+   "tight": 0.22
   },
   {
    "scene": "ok1",

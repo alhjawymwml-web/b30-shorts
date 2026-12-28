@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 08:35",
+ "made": "2026-12-28 08:39",
  "films": [
   {
    "id": "f03",
@@ -79,35 +79,35 @@
    "c": "abufarhan",
    "date": "2026-12-29",
    "name": "الزيدي وشلون ما يعصب",
-   "spare": "farhan-f04-11",
+   "spare": "farhan-f04-2g",
    "ok": "2026-12-28",
    "swipe": 25,
    "checked": {
-    "first": "giant face of al-Zaidi speaks at 0.0, yellow plank: the pupil, al-Zaidi",
-    "point": "the man who teaches calm explodes over tomatoes, the angry-looking one stays calm (stranger said it alone)",
-    "2d": "all drawn, he by our own code",
+    "first": "the prime minister's face with his hand on his chin, as in the clip everybody saw, his full name below, speaks at 0.0",
+    "point": "the teacher of calm is tested with three bad news and explodes at the tomatoes; the angry-looking one stays calm",
+    "2d": "all drawn, he by our own code; both now sit in the same golden hall",
     "music": "no music, -14.5 LUFS",
-    "face": "looked at 24 pictures of the final film: moustaches, fingers 1-2-3, sign 120 to 0",
+    "face": "redrawn after 9 public pictures: hair brushed up, thick brows, black moustache, short beard, broad face, open white collar, white pocket square",
     "voice": "Google take 2 of talk-f04-1",
     "flag": "none",
     "end": "what makes you angry more: electricity, dollar or tomatoes",
-    "money": "new: a course in keeping calm with a sign that counts the calm days, two persons, he fails his own lesson; f03 was a jewel shop with a customer",
-    "ours": "drawings, voices and sounds ours; al-Zaidi an obvious caricature with the label (satire, words invented), his only real sentence is public and sourced, voice not his",
+    "money": "new: a test of calm with three news, a sign that counts the calm days, two persons, he fails his own lesson; f03 was a jewel shop with a customer",
+    "ours": "drawings, voices and sounds ours; al-Zaidi an obvious caricature, his only real sentence is public and sourced, voice not his; the satire line stands in the text of the video (label in the picture taken off at the owner's wish 28-12)",
     "stranger": "stays to the end; asked for a name in the picture (done) and a question about the viewer (done)"
    },
    "done": [
     true,
     true,
     true,
-    false,
+    true,
     true,
     true
    ],
-   "n": 3,
+   "n": 6,
    "posted": false,
    "at": "14:17",
-   "due": "2026-12-28",
-   "mark": "today"
+   "due": null,
+   "mark": "ready"
   },
   {
    "id": "hole",
@@ -943,7 +943,7 @@
    "want": 7
   },
   "abufarhan": {
-   "have": 1,
+   "have": 2,
    "want": 3
   }
  },
