@@ -32,3 +32,13 @@ draw-8/f03-10-11.png moustache lost
 draw-9/f05-01-11.png ok
 draw-9/f05-03-11.png ok
 draw-9/f05-12-11.png ok
+draw-11/f07-01-7.png wrong moustache
+draw-11/f07-01-11.png ok
+draw-11/f07-01-23.png wrong moustache
+draw-11/f07-02-7.png wrong thing
+draw-11/f07-02-11.png ok
+draw-11/f07-03-11.png ok
+draw-11/f07-04-11.png ok
+draw-11/f07-05-7.png wrong thing
+draw-11/f07-05-11.png double part
+draw-11/f07-05-23.png ok
