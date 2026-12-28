@@ -25,7 +25,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 ## Look today
 
-- nothing
+- voice-more: How do we get more free voices and finish films faster? We chose: several films with the same two voices in one Google recording; the open models are tried now for the English channel first. Expected: on 28-12 at least 7 of the 9 films get a usable voice out of 7 files; an open model is only taken if it sounds as good as the Google voice
 
 ## Still running
 
