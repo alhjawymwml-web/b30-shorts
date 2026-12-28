@@ -1,5 +1,5 @@
 """Watches public YouTube Shorts with the free Gemini API and writes down how they are built (hook, cuts, sound, ending).
-Input: radar/watch.txt, one line for each video: ID note (a note that starts with "long" = a long video, story questions). Output: one JSON line for each video in the log and radar/watched.jsonl.
+Input: radar/watch.txt, one line for each video: ID note (a note that starts with "long" = a long video, story questions; "words" = the exact words of a public talk show). Output: one JSON line for each video in the log and radar/watched.jsonl.
 We learn how a video is built. We never copy its pictures, words or sound. The key is the GitHub secret GEMINI_API_KEY."""
 import json, os, re, sys, time, urllib.error, urllib.request
 from pathlib import Path
@@ -44,6 +44,15 @@ weak_points: at most 4, what we could do better;
 why_it_got_views: at most 4 reasons based on what you saw."""
 
 
+WORDS = """This is a clip of an Iraqi television talk show (a man, a woman and a host who all speak Iraqi Arabic). Write down exactly what is said, word for word in Iraqi dialect with Arabic letters, nothing corrected, nothing left out, nothing added. If you cannot hear a word, write [?].
+Answer only with JSON with these keys:
+lines: list of {t: start in seconds, e: end in seconds, who: "man" or "woman" or "host", say: the exact words, how: the feeling and the way it is said, hands_and_face: what the speaker does};
+look: what the man, the woman and the host look like and wear, the studio, in simple words for somebody who draws a cartoon;
+funniest: list of {t, e, why} for at most 4 moments at which people laugh, the best first;
+talks_about_religion_or_party: list of {t, e} of moments that speak about faith, holy persons, a religious leader or a party;
+accuses: list of {t, e} of moments in which somebody is accused of a crime, a lie or a false paper."""
+
+
 def call(path, body=None):
     q = urllib.request.Request(API + path, data=json.dumps(body).encode() if body else None, headers={"x-goog-api-key": KEY, "Content-Type": "application/json"})
     try:
@@ -72,7 +81,7 @@ def main():
     names, out = models(), HERE / "watched.jsonl"
     rows = [l.split(None, 1) for l in (HERE / "watch.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith(("#", "viewer "))]
     for vid, *note in rows:
-        body = {"contents": [{"parts": [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + vid, "mimeType": "video/mp4"}}, {"text": LONG if note and note[0].startswith("long") else ASK}]}],
+        body = {"contents": [{"parts": [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + vid, "mimeType": "video/mp4"}}, {"text": LONG if note and note[0].startswith("long") else WORDS if note and note[0].startswith("words") else ASK}]}],
                 "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2, **({"mediaResolution": "MEDIA_RESOLUTION_LOW"} if note and note[0].startswith("long") else {})}}
         for k in range(8):
             if not names:
