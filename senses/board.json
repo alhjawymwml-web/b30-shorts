@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 11:30",
+ "made": "2026-12-28 11:31",
  "films": [
   {
    "id": "f03",
@@ -195,32 +195,33 @@
     "end": "the photo is posted, hearts fly, WHO BELONGS IN THE MIDDLE? is answered with one country",
     "money": "new against d01 to d04: nobody gives anything back, nobody comes for food; six want one place and the smallest wins by a number",
     "ours": "all drawn by our code, voices Google, numbers with sources in the text",
-    "stranger": "stays to the end, danger at 8 to 11 s: 1.2 s cut there; did not understand the question about the row and the cut sign: both changed"
+    "stranger": "stays to the end, danger at 8 to 11 s: 1.2 s cut there; did not understand the question about the row and the cut sign: both changed",
+    "voice": "two viewers with sound (3.8 and 3.7 flash) wrote down every line word for word, voices distinct, accents 9/10; score 8 and 8"
    },
    "swipe": 23,
+   "ok": "2026-12-28",
    "files": 0,
    "done": [
     true,
     true,
     true,
     true,
-    false,
+    true,
     true
    ],
-   "n": 4,
+   "n": 6,
    "posted": false,
    "at": "16:07",
-   "due": "2026-12-29",
-   "mark": "fine"
+   "due": null,
+   "mark": "ready"
   },
   {
-   "id": "h01",
+   "id": "h02",
    "c": "altabiq",
    "date": "2026-12-30",
-   "name": "حمني: خبرة عشر سنين",
+   "name": "حمني: السستم واگع",
    "art": 1,
    "files": 1,
-   "swipe": 2,
    "done": [
     true,
     true,
@@ -257,15 +258,15 @@
    "done": [
     true,
     true,
-    false,
+    true,
     false,
     false,
     false
    ],
-   "n": 2,
+   "n": 3,
    "posted": false,
    "at": "14:17",
-   "due": "2026-12-29",
+   "due": "2026-12-30",
    "mark": "fine"
   },
   {
@@ -304,10 +305,10 @@
    "mark": "ready"
   },
   {
-   "id": "h02",
+   "id": "h03",
    "c": "altabiq",
    "date": "2026-12-31",
-   "name": "حمني: السستم واگع",
+   "name": "حمني: رقم المرشح",
    "art": 1,
    "files": 1,
    "done": [
@@ -361,30 +362,33 @@
     "money": "no other country comes for its food any more, as in d01 to d03; the end is the viewer's own phone",
     "ours": "balls, sticker, tower ours, small things from the free Fluent set, voices Google",
     "stranger": "stays to 0:25, would leave when Italy comes: Italy is out, the film ends 3 s after NOT CHEAP",
-    "music": "-14.2 LUFS, music under the voices (gate)"
+    "music": "-14.2 LUFS, music under the voices (gate)",
+    "voice": "two viewers with sound (3.6 and 3.5 flash) wrote down every line word for word; accents 7 and 6, sound a little synthetic; score 6 and 6"
    },
+   "ok": "2026-12-28",
    "files": 0,
    "done": [
     true,
     true,
     true,
     true,
-    false,
+    true,
     true
    ],
-   "n": 4,
+   "n": 6,
    "posted": false,
    "at": "16:07",
-   "due": "2026-12-31",
-   "mark": "fine"
+   "due": null,
+   "mark": "ready"
   },
   {
-   "id": "h03",
+   "id": "h01",
    "c": "altabiq",
    "date": "2027-01-01",
-   "name": "حمني: رقم المرشح",
+   "name": "حمني: خبرة عشر سنين",
    "art": 1,
    "files": 1,
+   "swipe": 2,
    "done": [
     true,
     true,
@@ -898,13 +902,6 @@
  ],
  "voice": [
   {
-   "id": "f10",
-   "name": "الشابندر ومها الدوري: 750 صفحة عن الكهرباء (طلب المالك)",
-   "files": 1,
-   "day": "2026-12-28",
-   "in_time": true
-  },
-  {
    "id": "f08",
    "name": "المية والخمسين",
    "files": 2,
@@ -929,7 +926,7 @@
    "id": "f02",
    "name": "الدولار",
    "files": 1,
-   "day": "2026-12-29",
+   "day": "2026-12-28",
    "in_time": true
   },
   {
@@ -984,7 +981,7 @@
  ],
  "keep": {
   "whowins": {
-   "have": 2,
+   "have": 4,
    "want": 4
   },
   "altabiq": {
@@ -999,7 +996,7 @@
  "odd": [
   {
    "date": "2026-12-30",
-   "plan": "حمني: خبرة عشر سنين",
+   "plan": "حمني: السستم واگع",
    "queue": "flash-02-75"
   },
   {
