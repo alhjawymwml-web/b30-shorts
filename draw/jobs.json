@@ -1,36 +1,8 @@
 [
  {
-  "id": "hw-torna",
+  "id": "hx-salea",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same bearded man as in the reference picture, the same face, the same short black hair, the same dark blue denim jacket, the same white shirt. Seen from the front from the head to the waist in a sunny old Baghdad street. He looks down at his own chest, shocked, wide open round eyes. The chest pocket of his jacket is torn off at the bottom and hangs down open on its last threads, and he pokes the index finger of one hand out through the big hole of the pocket towards the viewer. Exactly two arms: the other arm hangs behind his back and cannot be seen. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/friend.jpg"
-  ]
- },
- {
-  "id": "hw-tornb",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same bearded man as in the reference picture, the same face, the same short black hair, the same dark blue denim jacket, the same white shirt. Seen from the front from the head to the waist in a sunny old Baghdad street. He looks down at his own chest, shocked, wide open round eyes. The chest pocket of his jacket is torn off at the bottom and hangs down open on its last threads, and he pokes the index finger of one hand out through the big hole of the pocket towards the viewer. Exactly two arms: the other arm hangs behind his back and cannot be seen. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/friend.jpg"
-  ]
- },
- {
-  "id": "hw-hita",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Extreme close view of a wooden office desk from above at an angle: a big steel hammer in the fist of a man with an orange tracksuit sleeve with two white stripes hits a thick iron nail right through one white empty sheet of paper into the desk, bright yellow star-shaped sparks, wood splinters fly, cracks in the wood. The sheet of paper is completely empty and fills the middle of the picture. No writing, no letters, no signs, no flags.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny scene: he sits very relaxed on a white plastic chair in front of an old two-floor Baghdad brick house with a blue iron door and holds a small glass of tea. A gigantic plain red board without any writing hangs from the roof on two ropes and covers half of the house front. Mouth closed. The board is completely empty. No letters, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -42,9 +14,9 @@
   ]
  },
  {
-  "id": "hw-hitb",
+  "id": "hx-saleb",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Extreme close view of a wooden office desk from above at an angle: a big steel hammer in the fist of a man with an orange tracksuit sleeve with two white stripes hits a thick iron nail right through one white empty sheet of paper into the desk, bright yellow star-shaped sparks, wood splinters fly, cracks in the wood. The sheet of paper is completely empty and fills the middle of the picture. No writing, no letters, no signs, no flags.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny scene: he sits very relaxed on a white plastic chair in front of an old two-floor Baghdad brick house with a blue iron door and holds a small glass of tea. A gigantic plain red board without any writing hangs from the roof on two ropes and covers half of the house front. Mouth closed. The board is completely empty. No letters, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -56,65 +28,75 @@
   ]
  },
  {
-  "id": "hw-carsa",
+  "id": "hx-hosta",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same picture as the reference picture: the same shopkeeper with the black moustache, light blue shirt and brown apron carries the same tall white fridge on his bent back with a rope around the fridge and around his shoulders, the same terrified sweating face, the same pose. Only the place is new: instead of a kitchen he walks in a bright electrical shop with a plain wall and rows of white fridges and washing machines behind him. No writing, no letters, no signs, no flags.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A fat warm Iraqi man of about 55 with a round face, a big grey moustache, short grey hair, a light grey long dishdasha robe and a brown cardigan, both arms wide open for a hearty welcome, big friendly smile with closed lips. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
    7
   ],
-  "up": 1,
-  "refs": [
-   "stick/hamni/bank/carry.jpg"
-  ]
+  "up": 1
  },
  {
-  "id": "hw-carsb",
+  "id": "hx-hostb",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same picture as the reference picture: the same shopkeeper with the black moustache, light blue shirt and brown apron carries the same tall white fridge on his bent back with a rope around the fridge and around his shoulders, the same terrified sweating face, the same pose. Only the place is new: instead of a kitchen he walks in a bright electrical shop with a plain wall and rows of white fridges and washing machines behind him. No writing, no letters, no signs, no flags.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A fat warm Iraqi man of about 55 with a round face, a big grey moustache, short grey hair, a light grey long dishdasha robe and a brown cardigan, both arms wide open for a hearty welcome, big friendly smile with closed lips. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
    21
   ],
-  "up": 1,
-  "refs": [
-   "stick/hamni/bank/carry.jpg"
-  ]
+  "up": 1
  },
  {
-  "id": "hw-stasa",
+  "id": "hx-metera",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same picture as the reference picture: the same shopkeeper with the black moustache, light blue shirt and brown apron, bent down under the same tall white fridge on his back with a washing machine on top of it, the same terrified face, the same pose. Only the place is new: instead of a kitchen he stands in a bright electrical shop with a plain wall and rows of white fridges and washing machines behind him. No writing, no letters, no signs, no flags.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Close view of the dashboard of an old Baghdad taxi seen from the back seat, the empty street behind the windscreen. In the middle on the dashboard stands an old taxi meter like a small sleeping creature: closed eyes with lashes, a tiny open snoring mouth, a small blue nightcap, a small blanket over it. Absurd and cute. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
    7
   ],
-  "up": 1,
-  "refs": [
-   "stick/hamni/bank/stack.jpg"
-  ]
+  "up": 1
  },
  {
-  "id": "hw-stasb",
+  "id": "hx-cara",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same picture as the reference picture: the same shopkeeper with the black moustache, light blue shirt and brown apron, bent down under the same tall white fridge on his back with a washing machine on top of it, the same terrified face, the same pose. Only the place is new: instead of a kitchen he stands in a bright electrical shop with a plain wall and rows of white fridges and washing machines behind him. No writing, no letters, no signs, no flags.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The inside of an old Baghdad taxi seen from the front through the windscreen: two empty front seats with worn brown leather and the empty back seat, a small decoration of blue beads hangs from the mirror at the top, a sunny street behind the rear window. No people in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1
+ },
+ {
+  "id": "hx-drivera",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A thin clever Iraqi taxi driver of about 50 with a long face, grey stubble, a thick black moustache, short grey-black hair, a worn dark green shirt and a grey vest, one hand flat on his heart, a sweet sly smile with closed lips, the other arm hangs down. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1
+ },
+ {
+  "id": "hx-driverb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A thin clever Iraqi taxi driver of about 50 with a long face, grey stubble, a thick black moustache, short grey-black hair, a worn dark green shirt and a grey vest, one hand flat on his heart, a sweet sly smile with closed lips, the other arm hangs down. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
    21
   ],
-  "up": 1,
-  "refs": [
-   "stick/hamni/bank/stack.jpg"
-  ]
+  "up": 1
  },
  {
-  "id": "hw-hugsa",
+  "id": "hx-motha",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache clearly visible, the same orange tracksuit. Absurd funny scene in a shop full of washing machines: he hugs a tall white fridge with both arms like an old friend and lays one cheek on its door, his whole face is turned towards the viewer, tired half-closed eyes, mouth closed under the moustache. No writing, no letters, no signs, no flags.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny close scene in the back seat of an old taxi: he sits upright with closed eyes, mouth closed, and concentrates. On the chest of his orange jacket at the place of the heart a small wooden cupboard door stands open, the little cupboard behind it is completely empty and dark, one single grey moth flies out of it. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -126,9 +108,23 @@
   ]
  },
  {
-  "id": "hw-bookca",
+  "id": "hx-mothb",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same thick stack of paper with the black spiral and the light yellow cover as in the reference picture, lying on the same low wooden table before the same sofa, but now perfectly clean and new: no spider, no cobwebs, no dust, bright sparkles of light on the cover, the cover is completely empty light yellow paper. A small glass of tea stands beside it. No writing, no letters, no signs, no flags.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny close scene in the back seat of an old taxi: he sits upright with closed eyes, mouth closed, and concentrates. On the chest of his orange jacket at the place of the heart a small wooden cupboard door stands open, the little cupboard behind it is completely empty and dark, one single grey moth flies out of it. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg"
+  ]
+ },
+ {
+  "id": "hx-gifta",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny scene in a festive Baghdad wedding hall with warm lamps and flowers: he stands upright and is wrapped from the neck down to the feet like a present in shiny red gift paper with a wide golden ribbon, only his head and his white shoes look out, a very big golden bow sits on top of his curly hair. Bored tired face, half-closed eyes, mouth closed. Beside him stand a fridge and a washing machine with small golden bows. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -136,112 +132,55 @@
   ],
   "up": 1,
   "refs": [
-   "draw/ref/web.jpg"
+   "draw/ref/hamni.jpg"
   ]
  },
  {
-  "id": "vf12-01",
+  "id": "hx-giftb",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a tired polite Iraqi clerk of about 40, drawn very simply: short black hair, clean-shaved oval face, heavy bags under the eyes, thin black glasses, plain white shirt and a loose dark green tie stands behind the counter in a very simple old office: plain light green wall, one brown wooden counter and holds one large white sheet of paper with both hands in front of his chest towards the viewer, the sheet is completely blank, bored tired face, mouth a little open. Medium shot from the front, he is alone in the picture.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny scene in a festive Baghdad wedding hall with warm lamps and flowers: he stands upright and is wrapped from the neck down to the feet like a present in shiny red gift paper with a wide golden ribbon, only his head and his white shoes look out, a very big golden bow sits on top of his curly hair. Bored tired face, half-closed eyes, mouth closed. Beside him stand a fridge and a washing machine with small golden bows. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
-   7
+   21
   ],
-  "up": 1
- },
- {
-  "id": "vf12-03",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits behind the steering wheel of an old plain white car, seen exactly from the front through the big windscreen, both hands on the wheel, an extremely unlucky photo of him: one eye half closed, the other one wide open, mouth crooked and open, skullcap slipped to one side, very angry ugly funny face. Close shot, he is alone in the car. The feeling is extreme and clear at first sight, much stronger than in real life.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "cure": [
-   "weak face"
-  ],
+  "up": 1,
   "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
+   "draw/ref/hamni.jpg"
+  ]
  },
  {
-  "id": "vf12-02",
+  "id": "hx-giftheada",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) stands in a very simple old office: plain light green wall, one brown wooden counter, he holds one white sheet of paper very close in front of his face with both hands and stares at it, shocked and deeply offended, eyebrows high, mouth open. Medium close-up from the front, he is alone in the picture.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. He is wrapped from the neck down like a present in shiny red gift paper with a wide golden ribbon across his chest, no arms can be seen, a very big golden bow sits on top of his curly hair. Bored tired face, half-closed eyes, looking at the viewer. Seen from the front from the head to the waist, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
    7
   ],
+  "up": 1,
   "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
+   "draw/ref/hamni.jpg"
+  ]
  },
  {
-  "id": "vf12-04",
+  "id": "hx-giftheadb",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) stands in a very simple old office: plain light green wall, one brown wooden counter, he turns his head proudly away like an offended film star, chin up, eyes closed, one finger raised high, mouth open. Medium shot from the front, he is alone in the picture.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. He is wrapped from the neck down like a present in shiny red gift paper with a wide golden ribbon across his chest, no arms can be seen, a very big golden bow sits on top of his curly hair. Bored tired face, half-closed eyes, looking at the viewer. Seen from the front from the head to the waist, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
-   7
+   21
   ],
+  "up": 1,
   "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
+   "draw/ref/hamni.jpg"
+  ]
  },
  {
-  "id": "vf12-05",
+  "id": "hx-grooma",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits behind the steering wheel of an old plain white car, seen exactly from the front through the big windscreen, he poses for a photo like a film star: sweet charming smile, one eyebrow up, his chin rests on one hand, moustache combed, very relaxed. Close shot, he is alone in the car.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf12-06",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits behind the steering wheel of an old plain white car, seen exactly from the front through the big windscreen, he wears very big dark sunglasses and a flower behind his ear, he shows thumbs up with a cool wide grin. Close shot, he is alone in the car.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf12-07",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) behind the steering wheel and Um Farhan, his sharp and clever Iraqi wife of about 60, drawn very simply: round face with smooth tanned skin, two thick dark eyebrows, small nose, plain black headscarf that covers all the hair, plain long purple house dress with small white dots (exactly the same person as in reference picture 2: same face, nose, eyebrows, headscarf and clothes, same drawing style) beside him in an old plain white car, seen exactly from the front through the big windscreen, both smile broadly and wave at the viewer like in a family photo, a fat orange cat sits on the roof of the car. Only these two people in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg",
-   "draw/ref/W.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf12-08",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. The counter in a very simple old office: plain light green wall, one brown wooden counter is covered with gigantic high piles of white paper up to the ceiling, only the upper half of the head of a tired polite Iraqi clerk of about 40, drawn very simply: short black hair, clean-shaved oval face, heavy bags under the eyes, thin black glasses, plain white shirt and a loose dark green tie looks out between the piles, hair standing up, glasses crooked, exhausted eyes. Medium shot from the front, he is alone in the picture.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A nervous thin young Iraqi groom of about 28 with a narrow face, short neat black hair combed back, a short black beard, a black wedding suit with a white shirt, a black bow tie and a small white flower on the lapel, an embarrassed polite smile with closed lips, sweat drops on the forehead, both hands folded in front of his belly. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -250,254 +189,24 @@
   "up": 1
  },
  {
-  "id": "vf12-09",
+  "id": "hx-groomb",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) stands in a very simple old office: plain light green wall, one brown wooden counter and hugs one big golden empty picture frame tenderly against his cheek like a baby, eyes closed, the happiest softest smile, blushing. Medium close-up from the front, he is alone in the picture.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A nervous thin young Iraqi groom of about 28 with a narrow face, short neat black hair combed back, a short black beard, a black wedding suit with a white shirt, a black bow tie and a small white flower on the lapel, an embarrassed polite smile with closed lips, sweat drops on the forehead, both hands folded in front of his belly. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
+   21
   ],
   "up": 1
  },
  {
-  "id": "vf07-21",
+  "id": "hx-halla",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Um Farhan, his sharp and clever Iraqi wife of about 60, drawn very simply: round face with smooth tanned skin, two thick dark eyebrows, small nose, plain black headscarf that covers all the hair, plain long purple house dress with small white dots (exactly the same person as in reference picture 1: same face, nose, eyebrows, headscarf and clothes, same drawing style) stands in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside beside one classic old kerosene heater (a short round cream-coloured tin cylinder on a round base with a small dark round window in the front and a thin wire handle on top, switched off, cold), she holds one big old blue metal jerrycan with a handle upside down with both hands, one single last yellow drop falls out of it, annoyed face, mouth open, looking at the viewer. Medium shot from the front, she is alone in the picture.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. An empty festive wedding hall in Baghdad, soft focus: a big white sofa for the couple on a small stage, white and red flowers, warm golden lamps hang from the ceiling, round tables with white cloths. No people in the picture. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
    7
-  ],
-  "refs": [
-   "draw/ref/W.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf07-22",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) stands very straight in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, chest out, one finger raised high like a man who gives a big speech on television, chin up, eyes closed with pride, mouth open. Medium shot from the front, he is alone in the picture, nothing stands on the floor.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf07-24",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits on the floor in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside rolled up like a big sausage inside many thick colourful blankets, only his face with the white skullcap looks out, small icicles hang from his big grey moustache, blue cheeks, wide open stubborn eyes, mouth closed, a fat orange cat with a scarf sits on top of his head, in front of him stands one classic old kerosene heater (a short round cream-coloured tin cylinder on a round base with a small dark round window in the front and a thin wire handle on top, switched off, cold). Wide shot from the front, he is the only person in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf07-25",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in the middle of an enormous sneeze in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, rolled up in thick colourful blankets, mouth wide open, eyes pressed shut, head thrown forward, small icicles fly away from his moustache, an orange cat jumps up in panic. Medium shot from the front, he is the only person in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf07-26",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Close-up of Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) in a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, wrapped in a thick colourful blanket up to his chin, one long icicle hangs from his big grey moustache and one from his nose, blue cheeks, chin raised proudly, one eyebrow up, mouth open, talking. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf06-22",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits up in the bed in a simple cosy bedroom: plain warm orange wall, one small window with bright midday sun, one lamp, a bed with a big plain blue blanket, the blanket around his legs, a mobile phone clamped between his ear and his shoulder, with both hands he holds one big round shiny metal tea tray in front of him like the steering wheel of a car, both cheeks blown up like two balloons, lips pushed forward, eyes wide open, he plays a man in a traffic jam. Medium shot from the front, he is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf06-24",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits in the bed in a simple cosy bedroom: plain warm orange wall, one small window with bright midday sun, one lamp, a bed with a big plain blue blanket, caught and terrified: eyes huge and round looking to the side, mouth pulled into a crooked guilty smile with teeth, sweat drops on the forehead, a mobile phone at his ear, one hand still holds one big round shiny metal tea tray like a steering wheel. Medium close-up from the front, he is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf06-26",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. The bed in a simple cosy bedroom: plain warm orange wall, one small window with bright midday sun, one lamp, a bed with a big plain blue blanket from the front: a big plain blue blanket is pulled up completely over a hiding person, only the top of a white skullcap and two big guilty round eyes look out above the edge of the blanket, one old tanned hand comes out from under the blanket and holds one single small half-eaten boat-shaped bread towards the viewer. Nobody else is in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf01-20",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. A press room at night, nearly completely dark, dark blue: one big round lamp hangs from the ceiling and is switched off, clearly visible in the middle at the top. Under it in the dark Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen, over it a dark navy suit jacket and a wide plain red tie (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits behind a desk, one mainly sees his two big round white eyes, his white skullcap and his big grey moustache, he looks up at the dead lamp. Medium shot from the front. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf01-21",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie (exactly the same person as in reference picture 1: same face, nose, eyebrows, glasses and clothes, same drawing style) stands in front of a plain light blue wall, no table, no desk, he stretches one hand with a black microphone with a thick foam ball far towards the viewer, serious asking face, one eyebrow raised, mouth open. Medium shot from the front. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/J.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf01-25",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie (exactly the same person as in reference picture 1: same face, nose, eyebrows, glasses and clothes, same drawing style) in front of a plain light blue wall, no table, no desk jumps high into the air with joy, both arms up, a black microphone in one hand, laughing with a wide open mouth, eyes shining, the wall is bright and sunny yellow light falls on him. Medium shot from the front. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/J.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf02-21",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie (exactly the same person as in reference picture 1: same face, nose, eyebrows, glasses and clothes, same drawing style) stands in front of a plain light green wall, no table, no counter, friendly open face, mouth open, one palm up as he asks a question, with the other arm he hides a huge full brown sack behind his back, a few plain green paper notes stick out of the sack. Medium shot from the front. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/J.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf02-23",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie (exactly the same person as in reference picture 1: same face, nose, eyebrows, glasses and clothes, same drawing style) stands in front of a plain light green wall, no table, no counter, he leans forward with a very innocent sly smile, one eyebrow raised, one finger on his cheek, mouth a little open. Medium close-up from the front. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/J.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf02-25",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a slim cheerful Iraqi man of about 25, drawn very simply, with short curly black hair as one shape, round glasses, and a plain mustard-yellow hoodie (exactly the same person as in reference picture 1: same face, nose, eyebrows, glasses and clothes, same drawing style) stands in front of a plain light green wall, no table, no counter, he holds one huge open brown sack that is full to the top with plain green paper notes high up in both arms like a trophy, notes fly around him, he laughs with a wide open mouth. Medium shot from the front. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/J.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf05-22",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits cross-legged on a red cushion in a simple cosy Iraqi living room: plain warm wall, two floor cushions, one patterned rug, one lamp, seen from the front, one hand holds a small tea glass on a white saucer, perfectly calm sleepy face, mouth closed under the moustache, looking straight at the viewer. Medium close-up, he is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf05-20",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. The same living room, now completely messed up by a storm: the rug hangs from the lamp, torn cushions, feathers in the air. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits in exactly the same calm pose cross-legged on the red cushion in the middle, in his hand only a white saucer with small pieces of a broken glass, perfectly calm sleepy face, mouth a little open. Medium shot from the front, he is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/F.jpg"
-  ],
-  "up": 1
- },
- {
-  "id": "vf05-21",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. his grandson, a slim Iraqi man of about 22, drawn very simply, with short curly black hair as one shape, a thin moustache and a plain green T-shirt (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache and clothes, same drawing style) kneels in a living room that a storm has messed up, torn cushions and feathers behind him, his curly hair blown straight back, dusty face, both hands pressed together in front of his chest, a very guilty frightened smile, mouth open, eyes looking up. Medium close-up from the front, he is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "refs": [
-   "draw/ref/S.jpg"
   ],
   "up": 1
  }

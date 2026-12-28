@@ -9,7 +9,7 @@ def cover(src, out, quad, texts):
     cv2.imwrite(B + out, (im * w).clip(0, 255).astype(np.uint8), [1, 88])
 q = lambda pts, dy: [[a / .62, b / .62 + dy] for a, b in pts]; R, N = "#b3261e", "#1d3a7a"
 cover("hv-weba-7-big.png", "web.jpg", q([(48, 165), (632, 43), (1126, 189), (520, 368)], 1100), [["فيزياء", 255, 770, 180, R, 1.25]])
-cover("hv-notesa-7-big.png", "book.jpg", q([(83, 175), (466, 46), (889, 238), (496, 415)], 1250), [["فيزياء", 535, 410, 275, R, 1.05], ["الفصل الأول", 560, 690, 125, N, 1.1]])
+cover("../hw35/hw-bookca-7-big.png", "book.jpg", q([(48, 165), (632, 43), (1126, 189), (520, 368)], 1100), [["فيزياء", 255, 770, 180, R, 1.25]])
 cover("hv-naila-7-big.png", "nails.jpg", [[205, 1565], [760, 1472], [1165, 1600], [690, 1750]], [["استمارة تبديل اسم", 500, 200, 92, "#222831", 1.0], ["حمني", 500, 560, 340, "#1f4fc4", 1.1]])  # Hamni 6: the form he nails down
 k = 1512 / 390
 cover("../hw35/hw-hita-7-big.png", "hit.jpg", [[a * k, b * k] for a, b in ((205, 155), (410, 337), (210, 562), (5, 380))], [["حمني", 560, 760, 250, "#1f4fc4", 1.0]])  # Hamni 6: first picture
