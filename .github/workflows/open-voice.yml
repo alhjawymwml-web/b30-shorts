@@ -43,7 +43,8 @@ jobs:
           IDS=$(grep "^out" voices/open.txt | cut -d' ' -f2- || true); mkdir -p all
           for r in ${IDS:-$GITHUB_RUN_ID}; do gh run download $r -D all/$r || echo "nothing in $r"; done
           find all -name "*.wav" | grep -q . || exit 0
-          python3 -m venv .venv; .venv/bin/pip install -q faster-whisper; .venv/bin/python voices/hear.py all voices/open.json | tee heard.txt
+          which ffmpeg > /dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; }
+          python3 -m venv .venv; .venv/bin/pip install -q faster-whisper; .venv/bin/python voices/hear.py all voices/open.json | tee heard.txt || echo "no listener" >> heard.txt
           gh release create "open-voice-$GITHUB_RUN_NUMBER" $(find all -name "*.mp3") $(find all -name "*.json") heard.txt --prerelease --title "Speech trial $GITHUB_RUN_NUMBER" --notes "Samples of free speech models. Not posted."
         env:
           GH_TOKEN: ${{ github.token }}
