@@ -79,7 +79,7 @@
 - Found lost and given their day back: the game "The hole" with the real Iraqi flag (29-12, made again: `race-2026-12-29`), the lift story (4-1), أبو فرحان as a football coach (f09, 10-1), the EffectCraft trial (28-12).
 - China (d04) moved from 29-12 to 1-1 (`race-2027-01-01`), the automatic game of 1-1 rests.
 - YouTube's earning rules read again on the official pages: rules 16 to 19 in `senses/system.md`.
-- EffectCraft: `.github/workflows/effectcraft.yml` (the job that runs it has no rights and no keys), releases `effectcraft-N`. It writes Arabic joined and from right to left; a line needs `direction: rtl`, otherwise the last mark stands on the wrong side.
+- EffectCraft: `.github/workflows/effectcraft.yml` (the job that runs it has no rights and no keys), releases `effectcraft-N`. It writes Arabic joined and from right to left; a line needs `direction: rtl`, otherwise the last mark stands on the wrong side. Ten seconds of the tomato film (`effectcraft-3`) look the same as ours, but take 18 to 23 s against 7 to 12 s. Decision: we stay with our own program.
 
 ## What we know now (research of 2026-12-26, own numbers + public YouTube data; read `radar/report.md` for the newest)
 - Shorts of the last 14 days in 73 watched channels (middle / share over 100K / share over 1M): ball dramas 505K / 70% / 36%; who has more 84K / 44% / 8%; Arabic stories with one strange rule 43K / 35% / 13%; marble races 31K / 20% / 2%; curiosity 29K / 34% / 3%; Iraqi comedy 27K / 21% / 4%; Iraqi stories 8K / 7% / 0%. Ours at that time: 0.9K to 2K a video.
@@ -162,7 +162,7 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - `story/build.py` (voice, sounds, times) then `story/draw.js` (picture). `run.txt`: `story N ep1` makes the pre-release `story-s01-RUN` and posts nothing. The voice link must be in `voices/flash.json` under `s01`.
 - State: the picture and the sounds work with a fake voice. Next: make the real voice after the Gemini day limit resets (11:00 Baghdad), render, show the owner, and post only after a yes.
 
-## To do, not urgent: try EffectCraft for b30 (asked by the owner on 2026-12-25)
+## DONE 28-12: EffectCraft tried (asked by the owner on 2026-12-25, result at the top)
 - Start only after the daily posting has worked for some days. Do not change the present system or `queue.json`.
 - Only the official repository `storytold/effectcraft`, no forks or copies. Read the code before running it.
 - A separate workflow without any keys or secrets, with read-only permissions (`contents: read`).

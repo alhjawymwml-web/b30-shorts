@@ -51,6 +51,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-15 tag-dahik: #ضحك in place of #كارتون, and added to Hamni. Expected: a small help at best: the film decides, not the tag
 - 2027-01-25 tries-10: at about 10 of each kind, earlier only when the difference is more than luck. Expected: by 25-1 at least one of the five open tries has a clear answer
 - 2027-01-25 own-stories: three or four stories of our own a week, one game in 7 days, one long film. Expected: views of a week do not fall by more than a fifth, and the middle of the stories is at least twice that of the games
+- 2027-02-01 effectcraft: no, keep our own program, EffectCraft stays ready for one effect a film needs. Expected: no film waits for it until 1-2
 
 ## All decisions with a result
 
@@ -72,7 +73,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (86 conclusions)
+## What we know (87 conclusions)
 
 - **all-2d** (the owner said it, 2026-12-28): The owner wants every drawing on every channel in 2D (28-12). No new 3D film. Abu Farhan: the simple 2D look of f03. Hamni: warm 2D. Who Wins: flat balls, the 3D race of 6-1 is out of the plan. Channel 1: flat icons; a new floor only in 2D. A finished 3D film may go out only when its 2D version is not ready.. Proof: the owner, 28-12: make all drawings in 2D, it is better
 - **pay-ai-label** (official, 2026-12-28): A drawn film that is clearly not real needs no AI label. A realistic scene, or a real person who seems to say something, needs it. The label costs neither viewers nor money. An AI figure that gives advice on health, money, law or politics as an expert earns nothing.. Proof: support.google.com/youtube/answer/14328491 and 1311392, read 28-12-2026
@@ -95,6 +96,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **draw-moustache** (measured, 2026-12-28): The model loses the moustache or gives it to a woman or guest: look at every picture. About three tries for 90% sure. Proof: 42 judged pictures
 - **draw-size** (measured, 2026-12-28): Draw at 432x768 and enlarge four times: 17 minutes a picture and sharper than 576x1024 with 34 minutes. Proof: draw-14 and draw-15
 - **ink-cut** (seen, not measured, 2026-12-28): People drawn on a plain wall are cut out best by flooding the wall up to the ink line (stick/hamni/drawn/ink.py): exact to the line, keeps a phone or a paper in the hand. The learned cutter (cut.py) took the phone and the arm away. Give a seed for every gap between arm and body.. Proof: ha-showa-7 with both ways, and ten people of films 2 to 5 on 28-12, looked at
+- **effectcraft-arabic** (measured, 2026-12-28): EffectCraft 0.26.0 writes Arabic joined and from right to left without a screen (effectcraft-cli). Two catches: set direction rtl, or the last mark goes to the wrong side; an outline cuts joined letters, so it goes into its own layer below. 10 s of film take 18 to 23 s, our own program 7 to 12 s. .github/ec.py shows how.. Proof: releases effectcraft-1 to effectcraft-3, 28-12-2026
 - **fresh-eyes** (only a guess, 2026-12-28): Somebody who knows nothing about a film finds what the maker cannot see: at h01 the blank paper and the salary that came from nowhere.. Proof: 28-12, one film, one stranger, both faults were real and mended
 - **owner-wants-loop** (the owner said it, 2026-12-28): This is how the owner wants the firm to grow: the scout finds the topic that grows right now, the manager picks one, a film is written and drawn the same hour with a day to go out, the old film moves back, and the owner sees a short table: topic, numbers, what we made of it. The tool gets better on the way, when a real film needs it.. Proof: the owner, 28-12, after the hot list and the pupils film: this is how I want the firm to develop
 - **follow-answer** (seen, not measured, 2026-12-28): On Instagram, posts whose owner answers comments do about 21 % better than the usual of the same account (Threads 42 %, Facebook 9.5 %, X 8 %). It goes together, it is not proved that the answers cause it. Nothing measured for YouTube or TikTok.. Proof: Buffer, more than 700,000 Instagram posts of 68,000 accounts, https://buffer.com/resources/instagram-comments-engagement/

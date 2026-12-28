@@ -1,0 +1,349 @@
+{
+ "id": "d09",
+ "fps": 60,
+ "intro": "One olive too many, six countries, one bill. And two of them would rather break the restaurant than let the other one pay.",
+ "true": "In Germany it is normal that everybody pays only for what he ate (\"getrennt\"). In the Netherlands people send each other small payment requests by phone, and English even has the expression \"going Dutch\". In Iraq, Turkey and many other countries friends really argue loudly because each of them wants to pay for everybody. Cartoon satire.",
+ "plot": "New shape: nobody takes anything back and nobody says sorry. Two friends fight to GIVE. The end is a phone that asks for ten cents and runs into the first picture again.",
+ "ask": "Who pays in YOUR country? Write your country and: SPLIT or I PAY.",
+ "hashtags": "#countryballs #iraq #turkey #germany #netherlands #italy #usa #whowins #shorts",
+ "tags": [
+  "countryballs",
+  "country balls",
+  "countryball animation",
+  "iraq",
+  "turkey",
+  "germany",
+  "netherlands",
+  "italy",
+  "who pays",
+  "split the bill",
+  "going dutch",
+  "who wins",
+  "shorts"
+ ],
+ "source": "https://en.wikipedia.org/wiki/Going_Dutch",
+ "tempo": 1.2,
+ "gold": [
+  "ONE",
+  "OLIVE",
+  "PAY",
+  "INSULT",
+  "RESTAURANT",
+  "GUESTS",
+  "FREE",
+  "CENTS"
+ ],
+ "voices": {
+  "de": [
+   "Charon",
+   "Say like a very exact German accountant with a German accent, strict, dry, pressing every number:"
+  ],
+  "us": [
+   "Puck",
+   "Say like a loud, very self-confident American showman who is offended:"
+  ],
+  "iq": [
+   "Algenib",
+   "Say in a deep, warm, slow, generous Iraqi voice with an Arabic accent, calm like a king:"
+  ],
+  "tr": [
+   "Fenrir",
+   "Say like a loud, big-hearted Turkish uncle with a Turkish accent, exploding:"
+  ],
+  "it": [
+   "Sadachbia",
+   "Say like a dramatic Italian restaurant owner with an Italian accent, close to tears:"
+  ],
+  "nl": [
+   "Vindemiatrix",
+   "Say in a small, friendly, completely calm voice with a Dutch accent, dry:"
+  ]
+ },
+ "lines": [
+  {
+   "scene": "olive",
+   "who": "de",
+   "say": "You ate ONE more olive! PAY!",
+   "after": 0.12,
+   "mood": "fun",
+   "fx": [
+    [
+     "hit",
+     0,
+     1
+    ],
+    [
+     "tink",
+     "w:olive",
+     0.9
+    ],
+    [
+     "thud",
+     "w:pay",
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "one",
+   "who": "us",
+   "say": "One OLIVE?!",
+   "after": 0.3,
+   "mood": "stop",
+   "fx": [
+    [
+     "boing",
+     "w:olive",
+     0.8
+    ],
+    [
+     "cricket",
+     "e+0.05",
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "calm",
+   "who": "iq",
+   "say": "Put your money away. I pay.",
+   "after": 0.35,
+   "mood": "duel",
+   "fx": [
+    [
+     "gong",
+     0,
+     0.7
+    ],
+    [
+     "whoosh",
+     "w:pay",
+     0.7
+    ]
+   ]
+  },
+  {
+   "scene": "no",
+   "who": "tr",
+   "say": "NO! I pay!",
+   "after": 0.15,
+   "mood": "fun",
+   "fx": [
+    [
+     "scratch",
+     0,
+     1
+    ],
+    [
+     "stomp",
+     "w:pay",
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "insult",
+   "who": "iq",
+   "say": "You... INSULT me?!",
+   "after": 0.15,
+   "mood": "dark",
+   "fx": [
+    [
+     "boom",
+     "w:insult",
+     1
+    ],
+    [
+     "whip",
+     "e+0.02",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "fight",
+   "who": "tr",
+   "say": "GIVE me the bill!",
+   "after": 1.55,
+   "mood": "dhol",
+   "fx": [
+    [
+     "hit",
+     0,
+     1
+    ],
+    [
+     "clank",
+     "e+0.1",
+     1
+    ],
+    [
+     "hit",
+     "e+0.4",
+     0.9
+    ],
+    [
+     "boing",
+     "e+0.65",
+     0.8
+    ],
+    [
+     "clank",
+     "e+0.9",
+     1
+    ],
+    [
+     "boom",
+     "e+1.2",
+     1
+    ]
+   ]
+  },
+  {
+   "scene": "ruin",
+   "who": "it",
+   "say": "My RESTAURANT!",
+   "after": 0.4,
+   "mood": "stop",
+   "fx": [
+    [
+     "thud",
+     0,
+     0.8
+    ],
+    [
+     "cricket",
+     "e+0.05",
+     0.5
+    ]
+   ]
+  },
+  {
+   "scene": "add",
+   "who": "iq",
+   "say": "Add the restaurant. I pay.",
+   "after": 0.45,
+   "mood": "duel",
+   "fx": [
+    [
+     "kaching",
+     "w:restaurant",
+     0.9
+    ],
+    [
+     "gong",
+     "w:pay",
+     0.7
+    ]
+   ]
+  },
+  {
+   "scene": "guests",
+   "who": "it",
+   "say": "No! You are my GUESTS! NOBODY pays!",
+   "after": 0.2,
+   "mood": "fiesta",
+   "fx": [
+    [
+     "pop",
+     0,
+     0.8
+    ],
+    [
+     "star",
+     "w:guests",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "both",
+   "who": "tr",
+   "say": "WHAT did he say?!",
+   "after": 0.7,
+   "mood": "dark",
+   "fx": [
+    [
+     "scratch",
+     0,
+     0.9
+    ],
+    [
+     "stomp",
+     "e+0.05",
+     1
+    ],
+    [
+     "stomp",
+     "e+0.35",
+     1
+    ]
+   ]
+  },
+  {
+   "scene": "free",
+   "who": "de",
+   "say": "So... it is free?",
+   "after": 0.35,
+   "mood": "stop",
+   "fx": [
+    [
+     "star",
+     "w:free",
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "ping",
+   "who": "nl",
+   "say": "I sent you a request. Ten cents.",
+   "after": 0.5,
+   "mood": "stop",
+   "fx": [
+    [
+     "blip",
+     0,
+     0.9
+    ],
+    [
+     "tink",
+     "w:ten",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "end",
+   "who": "us",
+   "say": "For WHAT?!",
+   "after": 0.1,
+   "mood": "fun",
+   "fx": [
+    [
+     "boing",
+     "w:what",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "last",
+   "who": "nl",
+   "say": "The olive.",
+   "after": 1.2,
+   "fx": [
+    [
+     "blip",
+     "e+0.1",
+     0.9
+    ],
+    [
+     "thud",
+     "e+0.5",
+     1
+    ]
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 07:08",
+ "made": "2026-12-28 07:11",
  "films": [
   {
    "id": "f03",
@@ -368,19 +368,19 @@
    "c": "whowins",
    "date": "2027-01-04",
    "name": "دراما كرات بقصة وشكل جديد",
-   "files": 0,
+   "files": 6,
    "done": [
-    false,
+    true,
     false,
     false,
     false,
     false,
     false
    ],
-   "n": 0,
+   "n": 1,
    "posted": false,
    "at": "16:07",
-   "due": "2027-01-01",
+   "due": "2027-01-02",
    "mark": "fine"
   },
   {
@@ -820,6 +820,13 @@
    "in_time": true
   },
   {
+   "id": "d09",
+   "name": "دراما كرات بقصة وشكل جديد",
+   "files": 6,
+   "day": "2026-12-29",
+   "in_time": true
+  },
+  {
    "id": "f02",
    "name": "الدولار",
    "files": 1,
@@ -1073,9 +1080,11 @@
    "id": "a011",
    "day": "2026-12-25",
    "ask": "تجربة EffectCraft: المستودع الرسمي بس، بدون أسرار، أول فحص الكتابة العربية، وبعدها 10 ثواني ووقت الرندر",
-   "state": "open",
+   "state": "done",
    "due": "2026-12-28",
-   "now": "چانت ضايعة من 25-12. الفحص الأول نجح: يكتب العربي متصل وصحيح. العشر ثواني دا تنصنع"
+   "now": "چانت ضايعة من 25-12. الفحص الأول نجح: يكتب العربي متصل وصحيح. العشر ثواني دا تنصنع",
+   "proof": "releases effectcraft-1 to -3: Arabic is right, 10 s of the tomato film next to ours, render 18 to 23 s against 7 to 12 s; sent to the owner 28-12",
+   "closed": "2026-12-28"
   },
   {
    "id": "a012",
