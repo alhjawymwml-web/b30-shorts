@@ -7,7 +7,7 @@
  },
  "voice_files_a_day": 20,
  "films": [
-  {"id": "f03", "c": "abufarhan", "date": "2026-12-28", "name": "الطماطة بالمثقال", "ok": "2026-12-28"},
+  {"id": "f03", "c": "abufarhan", "date": "2026-12-28", "name": "الطماطة بالمثقال", "ok": "2026-12-28", "swipe": 4, "checked": {"first": "tomato on gold with a glint at 0.0, loupe at 0.8", "point": "a tomato as dear as a jewel, joke on prices (stranger said it alone)", "2d": "all drawn", "music": "no music, voice and effects, -14.5 LUFS", "face": "looked at all ten shots", "voice": "Google take 12", "flag": "none", "end": "he screams until 26.5, question: price and province", "stranger": "left the old opening at 1.2, stays 4 to 5 with the new one"}},
   {"id": "d03", "c": "whowins", "date": "2026-12-28", "name": "الهند ترجع الصفر", "ok": "2026-12-27", "after": "E2ICU0FCPsY"},
   {"id": "f04", "c": "abufarhan", "date": "2026-12-29", "name": "الزيدي وشلون ما يعصب", "spare": "farhan-f04-11"},
   {"id": "d04", "c": "whowins", "date": "2026-12-29", "name": "الصين ترجع كلشي", "ok": "2026-12-27"},

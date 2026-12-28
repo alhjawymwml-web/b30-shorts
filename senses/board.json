@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 06:34",
+ "made": "2026-12-28 06:43",
  "films": [
   {
    "id": "f03",
@@ -7,6 +7,18 @@
    "date": "2026-12-28",
    "name": "الطماطة بالمثقال",
    "ok": "2026-12-28",
+   "swipe": 4,
+   "checked": {
+    "first": "tomato on gold with a glint at 0.0, loupe at 0.8",
+    "point": "a tomato as dear as a jewel, joke on prices (stranger said it alone)",
+    "2d": "all drawn",
+    "music": "no music, voice and effects, -14.5 LUFS",
+    "face": "looked at all ten shots",
+    "voice": "Google take 12",
+    "flag": "none",
+    "end": "he screams until 26.5, question: price and province",
+    "stranger": "left the old opening at 1.2, stays 4 to 5 with the new one"
+   },
    "done": [
     true,
     true,
@@ -44,7 +56,7 @@
    "mark": "ready"
   },
   {
-   "id": "flash-03-32hm",
+   "id": "flash-04-75",
    "c": "altabiq",
    "date": "2026-12-28",
    "done": [
@@ -57,7 +69,7 @@
    ],
    "n": 6,
    "posted": false,
-   "name": "أقدم شكوى زبون بالتاريخ طلعت عراقية 😂",
+   "name": "أخطر حيوان بالعالم موجود بغرفتك 😱",
    "at": "17:47",
    "due": null,
    "mark": "ready"
@@ -94,17 +106,17 @@
     true,
     true,
     true,
-    true,
+    false,
     true
    ],
-   "n": 6,
+   "n": 4,
    "posted": false,
    "at": "16:07",
-   "due": null,
-   "mark": "ready"
+   "due": "2026-12-28",
+   "mark": "today"
   },
   {
-   "id": "flash-02-36m",
+   "id": "flash-05-75",
    "c": "altabiq",
    "date": "2026-12-29",
    "done": [
@@ -117,7 +129,7 @@
    ],
    "n": 6,
    "posted": false,
-   "name": "لو حفرت جوه رجلك، وين توصل؟ 🌍",
+   "name": "اطوي ورقة 42 مرة وتوصل للقمر 🌙",
    "at": "17:47",
    "due": null,
    "mark": "ready"
@@ -345,7 +357,7 @@
     true,
     true,
     false,
-    true,
+    false,
     true
    ],
    "n": 3,
@@ -355,7 +367,7 @@
    "mark": "fine"
   },
   {
-   "id": "flash-04-33hm",
+   "id": "flash-02-75",
    "c": "altabiq",
    "date": "2027-01-03",
    "done": [
@@ -368,7 +380,7 @@
    ],
    "n": 6,
    "posted": false,
-   "name": "أخطر حيوان بالعالم موجود بغرفتك 😱",
+   "name": "لو حفرت جوه رجلك، وين توصل؟ 🌍",
    "at": "17:47",
    "due": null,
    "mark": "ready"
@@ -394,7 +406,7 @@
    "mark": "ready"
   },
   {
-   "id": "flash-05-33m",
+   "id": "flash-06-75",
    "c": "altabiq",
    "date": "2027-01-04",
    "done": [
@@ -407,7 +419,7 @@
    ],
    "n": 6,
    "posted": false,
-   "name": "اطوي ورقة 42 مرة وتوصل للقمر 🌙",
+   "name": "شيصير بيك إذا ما نمت؟ 😵",
    "at": "17:47",
    "due": null,
    "mark": "ready"
@@ -558,7 +570,7 @@
    "mark": "ready"
   },
   {
-   "id": "flash-06-33hm",
+   "id": "flash-08-75",
    "c": "altabiq",
    "date": "2027-01-07",
    "done": [
@@ -571,7 +583,7 @@
    ],
    "n": 6,
    "posted": false,
-   "name": "شيصير بيك إذا ما نمت؟ 😵",
+   "name": "سافرت 940 مليون كيلو بـ2026 وما حسيت 🚀",
    "at": "17:47",
    "due": null,
    "mark": "ready"
@@ -597,7 +609,7 @@
    "mark": "ready"
   },
   {
-   "id": "flash-08-33m",
+   "id": "flash-07-75",
    "c": "altabiq",
    "date": "2027-01-08",
    "done": [
@@ -610,7 +622,7 @@
    ],
    "n": 6,
    "posted": false,
-   "name": "سافرت 940 مليون كيلو بـ2026 وما حسيت 🚀",
+   "name": "هذا الحيوان عنده 3 قلوب ودمه أزرق 🐙",
    "at": "17:47",
    "due": null,
    "mark": "ready"
@@ -872,7 +884,7 @@
  ],
  "keep": {
   "whowins": {
-   "have": 2,
+   "have": 1,
    "want": 4
   },
   "altabiq": {
@@ -888,7 +900,7 @@
   {
    "date": "2026-12-30",
    "plan": "حمني: خبرة عشر سنين",
-   "queue": "flash-04-33hm"
+   "queue": "flash-02-75"
   },
   {
    "date": "2026-12-30",
@@ -952,6 +964,11 @@
   ]
  },
  "result": {
+  "found": {
+   "all": 12,
+   "owner": 8,
+   "again": 6
+  },
   "channels": {
    "whowins": {
     "subs": 9,

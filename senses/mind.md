@@ -46,6 +46,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-11 community-post: only answers on our own films now (already part of the 17:58 and 20:52 rounds); stories of the day's film when an account has about 100 followers; never messages, likes or comments to strangers. Expected: no loss of growth: new viewers come from the films
 - 2027-01-11 system-board: one plan and one board that reads the real files, six stages with a last day, a spare for every film. Expected: at least 9 of 10 planned films go out on their day, no empty day, reserve full by 5-1
 - 2027-01-11 system-wins: goals in views, followers for hits, a gate for the first 3 seconds, a lesson after 48 h, 7:2:1 work. Expected: the middle film at 48 h: Who Wins? from 1,190 to 5,000, channel 1 from 1,498 to 3,000, 100 followers each by 31-1
+- 2027-01-11 lessons-ask: lessons as questions that block a film until answered, and a count of who found each fault first. Expected: by 11-1 the owner finds at most 1 fault a week before us and no known lesson is broken again
 - 2027-01-15 tag-dahik: #ضحك in place of #كارتون, and added to Hamni. Expected: a small help at best: the film decides, not the tag
 - 2027-01-25 tries-10: at about 10 of each kind, earlier only when the difference is more than luck. Expected: by 25-1 at least one of the five open tries has a clear answer
 
