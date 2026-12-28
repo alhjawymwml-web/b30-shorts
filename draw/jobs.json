@@ -1,222 +1,65 @@
 [
  {
-  "id": "fh-basea",
+  "id": "hr-teaa",
   "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. Both arms hang down at the sides, hands empty, sleepy bored half-closed eyes, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/H.jpg"
-  ]
- },
- {
-  "id": "fh-baseb",
-  "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. Both arms hang down at the sides, hands empty, sleepy bored half-closed eyes, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   11
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/H.jpg"
-  ]
- },
- {
-  "id": "fh-teaa",
-  "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. One hand holds a small glass of dark red tea on a white saucer in front of the chest, the other arm hangs down, sleepy bored half-closed eyes, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/H.jpg"
-  ]
- },
- {
-  "id": "fh-teab",
-  "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. One hand holds a small glass of dark red tea on a white saucer in front of the chest, the other arm hangs down, sleepy bored half-closed eyes, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   11
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/H.jpg"
-  ]
- },
- {
-  "id": "fh-sipa",
-  "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. He drinks from a small glass of dark red tea, the glass touches his mouth, eyes closed with pleasure, the other hand holds the white saucer. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/H.jpg"
-  ]
- },
- {
-  "id": "fh-sipb",
-  "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. He drinks from a small glass of dark red tea, the glass touches his mouth, eyes closed with pleasure, the other hand holds the white saucer. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   11
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/H.jpg"
-  ]
- },
- {
-  "id": "fh-suma",
-  "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. He counts on the fingers of one raised hand, eyes look up to the side, one eyebrow raised, puzzled, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/H.jpg"
-  ]
- },
- {
-  "id": "fh-sumb",
-  "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. He counts on the fingers of one raised hand, eyes look up to the side, one eyebrow raised, puzzled, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   11
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/H.jpg"
-  ]
- },
- {
-  "id": "fh-shocka",
-  "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. Very surprised, huge round wide open eyes, eyebrows high, both open hands raised beside the head, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/H.jpg"
-  ]
- },
- {
-  "id": "fh-shockb",
-  "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Seen from the front, from the head down to the hips, looking straight at the camera. Very surprised, huge round wide open eyes, eyebrows high, both open hands raised beside the head, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   11
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/H.jpg"
-  ]
- },
- {
-  "id": "fh-walka",
-  "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Full body from the side, walking to the right with one leg in front, green felt slippers on the feet, holding a small glass of dark red tea on a white saucer in the front hand, calm sly smile. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/H.jpg"
-  ]
- },
- {
-  "id": "fh-walkb",
-  "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. Exactly the same felt puppet as in reference picture 1: black curly yarn hair, thick black felt eyebrows, thick black felt moustache, big ears, orange felt tracksuit jacket with zip and two white stripes on the sleeves, black felt trousers. Full body from the side, walking to the right with one leg in front, green felt slippers on the feet, holding a small glass of dark red tea on a white saucer in the front hand, calm sly smile. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
-  "seeds": [
-   11
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/H.jpg"
-  ]
- },
- {
-  "id": "fb-papera",
-  "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. A felt puppet of a pompous Iraqi office manager of about 50: bald head with a little black yarn hair at the sides, big thick black felt moustache, round black glasses, big nose, round belly, brown felt suit, white shirt, golden yellow tie. Seen from the front, from the head down to the hips, looking straight at the camera. He holds up one blank white sheet of paper in one hand, the other hand on his belly, proud face, eyes open, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: natural adult proportions, clean thin dark ink outlines, soft two-tone shading, warm golden sunlight, slightly blurred painted background. A young Iraqi man of about 24: messy black curly hair, thick black eyebrows, tired half-closed eyes, short black moustache, no beard, orange tracksuit jacket with zip and two white stripes on the sleeves. He sits in an old popular Baghdad tea house with a wooden bench, brass samovar, small tea glasses on a shelf and a big window with a palm tree outside. He holds a small glass of dark red tea on a white saucer in one hand and looks at the viewer completely unimpressed, mouth closed. Medium shot from the front, head and chest, he is alone in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
   "seeds": [
    7
   ],
   "up": 1
  },
  {
-  "id": "fb-paperb",
+  "id": "hr-teab",
   "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. A felt puppet of a pompous Iraqi office manager of about 50: bald head with a little black yarn hair at the sides, big thick black felt moustache, round black glasses, big nose, round belly, brown felt suit, white shirt, golden yellow tie. Seen from the front, from the head down to the hips, looking straight at the camera. He holds up one blank white sheet of paper in one hand, the other hand on his belly, proud face, eyes open, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: natural adult proportions, clean thin dark ink outlines, soft two-tone shading, warm golden sunlight, slightly blurred painted background. A young Iraqi man of about 24: messy black curly hair, thick black eyebrows, tired half-closed eyes, short black moustache, no beard, orange tracksuit jacket with zip and two white stripes on the sleeves. He sits in an old popular Baghdad tea house with a wooden bench, brass samovar, small tea glasses on a shelf and a big window with a palm tree outside. He holds a small glass of dark red tea on a white saucer in one hand and looks at the viewer completely unimpressed, mouth closed. Medium shot from the front, head and chest, he is alone in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
   "seeds": [
    11
   ],
   "up": 1
  },
  {
-  "id": "fb-paperc",
+  "id": "hr-teac",
   "model": "klein4",
-  "prompt": "Photo of a handmade felt puppet for a stop-motion film, soft wool felt with visible fibres and stitched seams, soft studio light, sharp focus. A felt puppet of a pompous Iraqi office manager of about 50: bald head with a little black yarn hair at the sides, big thick black felt moustache, round black glasses, big nose, round belly, brown felt suit, white shirt, golden yellow tie. Seen from the front, from the head down to the hips, looking straight at the camera. He holds up one blank white sheet of paper in one hand, the other hand on his belly, proud face, eyes open, mouth closed. Plain empty light grey background without any shadow on it. No writing, no letters, no logos, no flags.",
-  "w": 640,
-  "h": 896,
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: natural adult proportions, clean thin dark ink outlines, soft two-tone shading, warm golden sunlight, slightly blurred painted background. A young Iraqi man of about 24: messy black curly hair, thick black eyebrows, tired half-closed eyes, short black moustache, no beard, orange tracksuit jacket with zip and two white stripes on the sleeves. He sits in an old popular Baghdad tea house with a wooden bench, brass samovar, small tea glasses on a shelf and a big window with a palm tree outside. He holds a small glass of dark red tea on a white saucer in one hand and looks at the viewer completely unimpressed, mouth closed. Medium shot from the front, head and chest, he is alone in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
   "seeds": [
    23
   ],
   "up": 1
  },
  {
-  "id": "fr-office",
+  "id": "hr-handa",
   "model": "klein4",
-  "prompt": "Photo of an empty miniature film set for a stop-motion puppet film, everything handmade from wool felt and cardboard: office of a manager, light blue felt wall, an empty brown picture frame at the upper left, a green felt plant in an orange pot at the right, a brown wooden desk across the whole width at the bottom of the picture, empty middle. Soft studio light. Nobody is there. No writing, no letters, no flags.",
-  "w": 640,
-  "h": 1136,
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: natural adult proportions, clean thin dark ink outlines, soft two-tone shading, warm golden sunlight, slightly blurred painted background. A young Iraqi man of about 24: messy black curly hair, thick black eyebrows, tired half-closed eyes, short black moustache, no beard, orange tracksuit jacket with zip and two white stripes on the sleeves. He sits in an old popular Baghdad tea house with a wooden bench, brass samovar, small tea glasses on a shelf and a big window with a palm tree outside. One eyebrow raised, one open hand stretched out to the viewer as if asking what is this, mouth closed. Medium shot from the front, head and chest, he is alone in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
   "seeds": [
    7
   ],
   "up": 1
  },
  {
-  "id": "fr-cafe",
+  "id": "hr-handb",
   "model": "klein4",
-  "prompt": "Photo of an empty miniature film set for a stop-motion puppet film, everything handmade from wool felt and cardboard: an old popular Baghdad tea house, warm yellow wall, a shelf with small tea glasses and a brass samovar at the left, a wooden bench, a hanging lamp, warm evening light, empty middle. Nobody is there. No writing, no letters, no pictures of people, no flags.",
-  "w": 640,
-  "h": 1136,
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: natural adult proportions, clean thin dark ink outlines, soft two-tone shading, warm golden sunlight, slightly blurred painted background. A young Iraqi man of about 24: messy black curly hair, thick black eyebrows, tired half-closed eyes, short black moustache, no beard, orange tracksuit jacket with zip and two white stripes on the sleeves. He sits in an old popular Baghdad tea house with a wooden bench, brass samovar, small tea glasses on a shelf and a big window with a palm tree outside. One eyebrow raised, one open hand stretched out to the viewer as if asking what is this, mouth closed. Medium shot from the front, head and chest, he is alone in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   11
+  ],
+  "up": 1
+ },
+ {
+  "id": "hr-room",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: natural adult proportions, clean thin dark ink outlines, soft two-tone shading, warm golden sunlight, slightly blurred painted background. Empty room: an old popular Baghdad tea house with a wooden bench, brass samovar, small tea glasses on a shelf and a big window with a palm tree outside. Nobody is there. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
   "seeds": [
    7
   ],
