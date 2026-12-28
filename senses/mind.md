@@ -67,7 +67,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (81 conclusions)
+## What we know (82 conclusions)
 
 - **all-2d** (the owner said it, 2026-12-28): The owner wants every drawing on every channel in 2D (28-12). No new 3D film. Abu Farhan: the simple 2D look of f03. Hamni: warm 2D. Who Wins: flat balls, the 3D race of 6-1 is out of the plan. Channel 1: flat icons; a new floor only in 2D. A finished 3D film may go out only when its 2D version is not ready.. Proof: the owner, 28-12: make all drawings in 2D, it is better
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
@@ -150,6 +150,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **ball-shape** (official, 2026-12-27): d01 to d05 all go: you gave nothing, take back, sorry. From d06 every drama has another shape, and nobody says sorry twice in a row. Proof: YouTube's rule on repeated stories
 - **question-everybody** (only a guess, 2026-12-28): The question at the end must be answerable by somebody whose country is NOT in the film (which row is your country in?), not only by the fans of the countries shown (who should stand in the middle?). And every small country gets its name on the picture when it is important: Luxembourg looks like the Netherlands, Ecuador like Colombia.. Proof: stranger on drama 7, 28-12; not measured yet: compare comments of d07 with d01 to d05
 - **rename-hamni** (the owner said it, 2026-12-28): Channel 1 becomes «حمني» for certain (the owner, 28-12), no longer only if the test films win. All platforms on one day, 9-1: YouTube allows two name changes in 14 days and the owner was locked on 25-12, so it opens about 8-1. From 9-1 only Hamni films there, no facts. Old films stay. Picture and banner are ready: brand/hamni-avatar.png, brand/hamni-banner.png, made by brand/hamni.js. User name: @hamni.iq was free on YouTube and TikTok on 28-12.. Proof: the owner, 28-12; https://support.google.com/youtube/answer/2657964 (read 28-12: twice within a 14-day period)
+- **farhan-face-2d** (seen, not measured, 2026-12-28): Abu Farhan keeps his name and his sentence; his page gets the 2D look: brand/farhan-avatar-2d.png (forced smile, steam) and brand/farhan-banner-2d.png (calm, then tomato), made by brand/farhan2d.js; cut figures in brand/farhan/. The picture of a YouTube page cannot be changed by our keys, so the owner does it by hand. The 3D picture and banner are old.. Proof: made 28-12 after the wish for 2D everywhere
 
 ## What we posted on YouTube (10 films, newest number)
 
