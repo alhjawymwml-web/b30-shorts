@@ -1,0 +1,111 @@
+{
+ "id": "f11",
+ "sound": "",
+ "model": "klein4",
+ "size": [
+  576,
+  1024
+ ],
+ "title": "شد عين النوارس.. وأبو فرحان يرد بنفس الوزن 😂 #العراق #شعر #تحشيش #ضحك #shorts",
+ "idea": "The owner's wish of 28-12: the prime minister recited one line of a poem on 25-12 (304K on one clip, 243K on another, and everybody writes his own version: 'blindfold the ..., he goes to the ...'). Abu Farhan answers in the same metre and the same rhyme, about tomatoes, the salary and the generator. The joke: the line says that everybody finds his way blindfolded; the Iraqi finds the tomatoes by nose, the lamps find the dark, and the generator is known by its voice. In the end Abu Farhan has lost his own voice: exactly his rhyme.",
+ "look": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags.",
+ "shop": "a small poetry evening on a stage: one plain dark blue curtain as background, warm light from above, a simple brown wooden lectern with one black microphone in front of him",
+ "refs": {
+  "F": "draw/ref/F.jpg"
+ },
+ "people": {
+  "F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen"
+ },
+ "shots": [
+  {
+   "n": 1,
+   "at": "z1",
+   "own": "draw/guest2.js",
+   "face": "poem"
+  },
+  {
+   "n": 2,
+   "at": "reply",
+   "draw": "{F} stands behind the lectern in {shop}, one open palm raised towards the viewer like a stop sign, the other hand on his hip, sly self-assured smile, one eyebrow raised, mouth open. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 3,
+   "at": "v1a",
+   "draw": "{F} stands behind the lectern in {shop} and recites a poem with great passion like a famous poet: eyes closed, one hand flat on his heart, the other arm stretched out high to the side with an open hand, head leaned back a little, mouth wide open. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 4,
+   "at": "v1b",
+   "draw": "{F} with a folded white cloth tied over both his eyes as a blindfold, eyes completely covered by the white cloth, he bends forward over a wooden crate full of round red tomatoes and sniffs with his large nose at one big red tomato that he holds in front of his nose, happy smile, mouth closed. Plain warm yellow wall behind. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 5,
+   "at": "v1b",
+   "draw": "{F} with a folded white cloth tied over both his eyes as a blindfold, eyes completely covered by the white cloth, shocked: both hands on his own throat, mouth wide open without a sound, sweat drops on the forehead, one red tomato falls down in front of him. Plain warm yellow wall behind. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 6,
+   "at": "v2a",
+   "draw": "{F} stands behind the lectern in {shop} and recites a poem: looks straight at the viewer, one finger raised beside his face, the other hand open in front of his chest, wise mocking smile, mouth open. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 7,
+   "at": "v2b",
+   "own": "draw/verse.js",
+   "view": "salary"
+  },
+  {
+   "n": 8,
+   "at": "v3a",
+   "own": "draw/verse.js",
+   "view": "lamps"
+  },
+  {
+   "n": 9,
+   "at": "v3b",
+   "own": "draw/verse.js",
+   "view": "generator"
+  },
+  {
+   "n": 10,
+   "at": "again",
+   "own": "draw/guest2.js",
+   "face": "clap"
+  },
+  {
+   "n": 11,
+   "at": "lost",
+   "draw": "{F} stands behind the lectern in {shop}, completely exhausted and hoarse: one hand holds his own throat, eyes wide open, eyebrows raised high, sweat drops on his forehead, mouth only a little open, he can only whisper. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  }
+ ]
+}
