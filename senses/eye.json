@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T02:38:07.421843+00:00",
+ "at": "2026-12-28T02:43:37.236716+00:00",
  "trends IQ": [
   {
    "t": "شيرين عبد الوهاب",
@@ -44,7 +44,7 @@
   {
    "t": "كريستال بالاس ضد آرسنال",
    "n": "10000+",
-   "why": "أرسنال يتعثر ومانشستر يونايتد يغادر مراكز الهبوط"
+   "why": "هدف هافرتز يشعل الجدل.. آرسنال يتلقى ضربة مفاجئة ويهدي مانشستر سيتي فرصة ذهبية"
   },
   {
    "t": "الطقس غدًا",
@@ -56,7 +56,7 @@
   {
    "t": "محام",
    "n": "200+",
-   "why": "وزارة العدل تشطب محاميين وتلغي ترخيصيهما وتحيل 56 محاميًا للتحقيق خلال ديسمبر"
+   "why": "وزارة العدل: شطب محاميين وإلغاء ترخيصيهما وإحالة محامٍ آخر إلى التحقيق"
   },
   {
    "t": "pyramids fc vs zamalek sc standings",
@@ -71,7 +71,7 @@
   {
    "t": "ترتيبات نادى بيراميدز – نادى الزمالك",
    "n": "20000+",
-   "why": "بث مباشر مباراة الزمالك وبيراميدز فى قمة الجولة 13 للدورى المصرى"
+   "why": "الزمالك أمام بيراميدز.. مدرب مطرود ومهاجمان موقوفان"
   },
   {
    "t": "كرياتين",
@@ -121,9 +121,9 @@
    "why": "حذف مشهد من فيلم شاروخان King بعد إنذار قانونى"
   },
   {
-   "t": "premier league",
-   "n": "500+",
-   "why": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea"
+   "t": "crystal palace f.c. vs arsenal f.c. standings",
+   "n": "10000+",
+   "why": "Team news: Dowman one of four changes for Palace trip"
   },
   {
    "t": "ترتيب الدوري الانجليزي",
@@ -151,12 +151,22 @@
    "why": "ترتيب الدوري وصراع الهدافين يشتعلان قبل قمة الزمالك وبيراميدز الليلة"
   },
   {
-   "t": "بوستر مسلسل عشماوي",
-   "n": "100+",
-   "why": "محمد رمضان يثير الجدل حول «عشماوي».. هل يتأجل إلى 2028؟"
+   "t": "pyramids fc vs zamalek sc standings",
+   "n": "20000+",
+   "why": "Video: \"Zamalek surprised everyone\" as Pyramids snatch narrow win"
   }
  ],
  "trends US": [
+  {
+   "t": "florida",
+   "n": "1000+",
+   "why": "Suspect in Florida stabbing that killed 3 children and woman had filed for divorce, records show"
+  },
+  {
+   "t": "is lebron playing tonight",
+   "n": "1000+",
+   "why": "Bronny James defends LeBron, bests dad in NBA's first father-son duel"
+  },
   {
    "t": "terence steele",
    "n": "200+",
@@ -173,14 +183,19 @@
    "why": "Nik Bonitto Joins Von Miller, Simon Fletcher in Exclusive Broncos Sack Club"
   },
   {
-   "t": "law and order svu",
-   "n": "200+",
-   "why": "Dick Wolf's Law & Order: SVU Revelation Makes Benson & Stabler's Season 28 Fate Worse"
+   "t": "cowboys coach",
+   "n": "2000+",
+   "why": "Jason Garrett stumps for Mike Tomlin as next Cowboys coach on SNF pregame show - The Athletic"
   },
   {
    "t": "who plays dumbledore in the new harry potter series",
    "n": "500+",
    "why": "How John Lithgow Mastered Dumbledore’s Voice in New ‘Harry Potter’ Series (Exclusive)"
+  },
+  {
+   "t": "law and order svu",
+   "n": "200+",
+   "why": "Mariska Hargitay Poses With Rarely Seen Daughter Amaya, 15, on Family Christmas Getaway"
   },
   {
    "t": "shavon revel",
@@ -191,21 +206,6 @@
    "t": "cam little",
    "n": "5000+",
    "why": "Jake Moody makes 64-yard field goal, Chad Ryland makes 62-yard field goal minutes apart"
-  },
-  {
-   "t": "cowboys injury",
-   "n": "2000+",
-   "why": "Luke Schoonmaker Injury: Injures ankle on SNF"
-  },
-  {
-   "t": "celine dion",
-   "n": "1000+",
-   "why": "Celine Dion Reunites With Beauty and the Beast in 2017"
-  },
-  {
-   "t": "brevyn spann-ford",
-   "n": "500+",
-   "why": "Young Cowboys backup getting audition for starting role in 2027"
   }
  ],
  "wiki en": [
@@ -304,10 +304,10 @@
    "t": "محمد السيد وناصر منسي.. دكة بدلاء الزمالك أمام بيراميدز في الدوري - يلاكورة"
   },
   {
-   "t": "أخبار قائمة الأهلي – عودة إمام عاشور أمام الاتحاد السكندري.. وغيابات بالجملة - FilGoal"
+   "t": "مانشستر يونايتد يحقق فوزاً ثميناً أمام نوتينغهام فورست - beIN SPORTS"
   },
   {
-   "t": "مانشستر يونايتد يحقق فوزاً ثميناً أمام نوتينغهام فورست - beIN SPORTS"
+   "t": "أخبار قائمة الأهلي – عودة إمام عاشور أمام الاتحاد السكندري.. وغيابات بالجملة - FilGoal"
   },
   {
    "t": "أرتيتا يفتح النار على لاعبي آرسنال.. ويعترف بالأخطاء القاتلة - Kooora"
@@ -342,13 +342,13 @@
    "t": "NASA Says Its Moon Base Will Need Military Protection - Futurism"
   },
   {
+   "t": "Has Planet 9 finally shown up? Why astronomers may have fresh evidence of a new world in our Solar System - BBC Sky at Night Magazine"
+  },
+  {
    "t": "A new AI find in a 1968 photo from space: The flash of a nuclear test - The Seattle Times"
   },
   {
    "t": "Texas Man Buys 193-Acre Ranch to Flip It, Discovers 100-Million-Year-Old Dinosaur Tracks Instead - Yahoo"
-  },
-  {
-   "t": "Has Planet 9 finally shown up? Why astronomers may have fresh evidence of a new world in our Solar System - BBC Sky at Night Magazine"
   },
   {
    "t": "NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images - SciTechDaily"
