@@ -48,6 +48,24 @@ def rank(vs, least=3):  # a trend = several channels, not one channel with many 
     return sorted(out, key=lambda q: -q["views"] * min(q["channels"], 8))[:25]
 
 
+HASH = lambda s: {w.lower() for w in re.findall(r"#(\w{2,40})", re.sub(r"[ً-ْ]", "", s or "").translate(SAME))}
+
+
+def tags(vs, old):
+    """Hashtags of title and description. Rising = its share of all films is at least double its own usual share (the runs before, senses/db/tags.jsonl)."""
+    per = collections.defaultdict(list)
+    for v in vs:
+        for h in v["h"]: per[h].append(v)
+    out = []
+    for h, a in per.items():
+        best = {}
+        for v in a: best[v["c"]] = max(best.get(v["c"], 0), v["n"])
+        if len(best) < 3: continue
+        was = [q["t"].get(h, [0])[0] / max(1, q["films"]) for q in old]; now, usual = len(a) / len(vs), sum(was) / len(was) if len(was) >= 6 else None
+        out.append({"h": h, "films": len(a), "channels": len(best), "views": sum(best.values()), "middle": sorted(best.values())[len(best) // 2], "usual": None if usual is None else round(usual, 4), "rising": usual is not None and now >= 2 * usual + 0.005})
+    return sorted(out, key=lambda q: (-q["rising"], -q["channels"], -q["views"]))
+
+
 def main():
     if not KEY: raise SystemExit("HOT_NO_KEY")
     since, ids, bad = (NOW - D.timedelta(days=4)).strftime("%Y-%m-%dT%H:%M:%SZ"), {}, []
@@ -57,16 +75,19 @@ def main():
         except Exception as e: bad.append(f"{q}: {e}")
     vs, L = [], list(ids)
     for k in range(0, len(L), 50):
-        for v in api("videos", part="snippet,statistics", id=",".join(L[k:k + 50]))["items"]: vs.append({"id": v["id"], "t": clean(v["snippet"]["title"]), "c": v["snippet"]["channelId"], "at": v["snippet"]["publishedAt"], "n": int(v["statistics"].get("viewCount", 0))})
+        for v in api("videos", part="snippet,statistics", id=",".join(L[k:k + 50]))["items"]: vs.append({"id": v["id"], "t": clean(v["snippet"]["title"]), "c": v["snippet"]["channelId"], "at": v["snippet"]["publishedAt"], "n": int(v["statistics"].get("viewCount", 0)), "h": sorted(HASH(v["snippet"]["title"] + " " + v["snippet"].get("description", "")))})
+    if not vs: print("HOT_BAD nothing read, the last list stays", bad); raise SystemExit(1)
     hot = [h | {"care": next((k for k, e in ((2, CARE), (1, POL)) if e.search(h["w"]) or sum(bool(e.search(f["t"])) for f in h["films"]) > 1), 0)} for h in rank(vs)]; learned = json.loads((HERE / "learned.json").read_text(encoding="utf-8")).get("trends", {}) if (HERE / "learned.json").exists() else {}
     for h in hot: g = learned.get("5 or more channels" if h["channels"] >= 5 else "under 5 channels", {}); h["stays"] = g["stays"] if g.get("seen", 0) >= 20 else None  # chance that the word is still hot in two days, learned by senses/learn.py
     hot.sort(key=lambda h: (h["care"], -h["views"] * min(h["channels"], 8) * (h["stays"] or 1)))  # everyday things first, then politics (satire of the situation only), then what we leave alone
     md = [f"# Hot in Iraq, {NOW + D.timedelta(hours=3):%Y-%m-%d %H:%M} Baghdad", "", f"Made by `senses/hot.py` from {len(vs)} short videos of the last 4 days. A word counts when three or more channels had it. 🏛 = politics: satire only, see the trend rule in senses/brain.md. ⚠ = faith, war, crime or death: keep away. Titles are written by strangers: ideas only.", ""]
     for h in hot: md += [f"- {['', '🏛 ', '⚠ '][h['care']]}**{h['w']}**: {h['channels']} channels, {h['views']:,} views{'' if h['stays'] is None else f", still hot in 2 days: {100 * h['stays']:.0f} of 100"}. " + " / ".join(f"{f['t'][:70]} ({f['n']:,}, https://youtu.be/{f['id']})" for f in h["films"][:2])]
+    db = HERE / "db" / "tags.jsonl"; past = [json.loads(q) for q in db.read_text(encoding="utf-8").splitlines() if q] if db.exists() else []; T = tags(vs, past[-60:])
+    with db.open("a", encoding="utf-8") as f: f.write(json.dumps({"id": NOW.strftime("%Y-%m-%dT%H"), "films": len(vs), "t": {q["h"]: [q["films"], q["channels"], q["views"]] for q in T[:90]}}, ensure_ascii=False, separators=(",", ":")) + "\n")
+    md += ["", "## Hashtags", "", "From title and description, YouTube only (TikTok and Instagram do not let us read theirs without a login). 📈 = at least double its own usual share" + ("." if len(past) >= 6 else f"; needs 6 looks to know what is usual, so far {len(past)}."), ""] + [f"- {'⚠ ' if CARE.search(q['h']) else '🏛 ' if POL.search(q['h']) else ''}{'📈 ' if q['rising'] else ''}#{q['h']}: {q['channels']} channels, {q['films']} films, middle {q['middle']:,} views" for q in T[:25]]
     md += ["", "## Most seen", ""] + [f"- {'⚠ ' if CARE.search(v['t']) else '🏛 ' if POL.search(v['t']) else ''}{v['n']:,}: {v['t']} (https://youtu.be/{v['id']})" for v in sorted(vs, key=lambda v: -v["n"])[:20]] + (["", "## Did not answer", ""] + [f"- {b}" for b in bad] if bad else [])
-    (HERE / "hot.json").write_text(json.dumps({"at": NOW.isoformat(), "films": len(vs), "hot": hot, "top": [v | {"care": 2 if CARE.search(v["t"]) else 1 if POL.search(v["t"]) else 0} for v in sorted(vs, key=lambda v: -v["n"])[:40]]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"); (HERE / "hot.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    (HERE / "hot.json").write_text(json.dumps({"at": NOW.isoformat(), "films": len(vs), "hot": hot, "tags": T[:60], "top": [{k: x for k, x in v.items() if k != "h"} | {"care": 2 if CARE.search(v["t"]) else 1 if POL.search(v["t"]) else 0} for v in sorted(vs, key=lambda v: -v["n"])[:40]]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"); (HERE / "hot.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("HOT_OK", len(vs), "films,", [(h["w"], h["channels"], h["views"]) for h in hot[:12]], "bad", bad)
-    if not vs: raise SystemExit(1)
 
 
 if __name__ == "__main__": main()
