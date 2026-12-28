@@ -56,34 +56,19 @@
    "vol": -1
   },
   {
-   "scene": "angry",
+   "scene": "when",
    "who": "j",
-   "say": "إنت عصبي؟",
-   "after": 0.15,
-   "act": "teasing, innocent",
+   "say": "وشوكت ترجع؟",
+   "after": 0.45,
+   "act": "tired, without hope",
    "vol": 0
-  },
-  {
-   "scene": "boom",
-   "who": "f",
-   "say": "أني مو عصبيييييي!!!",
-   "after": 0.35,
-   "act": "EXPLODES: A HUGE EXPLOSION OF RAGE, he screams as loud as a human can, voice breaks, hoarse, high pitched, every vowel dragged out",
-   "vol": 4,
-   "fx": [
-    [
-     "on",
-     0.2,
-     0.9
-    ]
-   ]
   },
   {
    "scene": "back",
    "who": "j",
-   "say": "إجت! إجت! محد يراضيه!",
-   "after": 1.9,
-   "act": "overjoyed, cheering, he shouts it to everybody",
+   "say": "إجت! إجت!",
+   "after": 0.15,
+   "act": "overjoyed, he shouts",
    "vol": 1,
    "fx": [
     [
@@ -92,14 +77,30 @@
      0.6
     ]
    ]
+  },
+  {
+   "scene": "forgot",
+   "who": "f",
+   "say": "لا تفرح، ناسية الچارجر.",
+   "after": 2.2,
+   "act": "dry, calm, very sure of himself",
+   "vol": 0,
+   "fx": [
+    [
+     "thud",
+     "e+0.45",
+     0.8
+    ]
+   ]
   }
  ],
  "acts": {
-  "f": "He is an old, hot-tempered, funny Baghdad shopkeeper with a rough deep voice. Today he plays the minister of electricity and is very proud of it.",
+  "f": "He is a man of 42 from Baghdad in his best years, father of a family, with a warm, strong, full chest voice, NOT old, not cracked, not trembling. He believes that he knows everything better than everybody. Quick, sure, charming, very Iraqi. Today he plays the minister of electricity and is very proud of it.",
   "j": "He is a polite, innocent, slightly cheeky young reporter from Baghdad."
  },
  "end": [
   "چم ساعة تجيكم الوطنية؟",
   "اكتبوا العدد"
- ]
+ ],
+ "idea": "The electricity has moods like a guest: it rests, it comes back only for its charger. Light goes out again at the end = the first picture (loop)."
 }

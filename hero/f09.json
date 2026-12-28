@@ -20,7 +20,7 @@
   ]
  },
  "acts": {
-  "f": "He is an old, lovable Baghdad grandfather with a rough deep voice who believes that he is the coach of the national football team, although he only sits in front of his television.",
+  "f": "He is a man of 42 from Baghdad in his best years, father of a family, with a warm, strong, full chest voice, NOT old, not cracked, not trembling. He believes that he knows everything better than everybody. Quick, sure, charming, very Iraqi. He believes that he is the coach of the national football team, although he only sits in front of his television.",
   "w": "She is his clever wife of 60, an Iraqi housewife with a dry, sharp tongue."
  },
  "lines": [
@@ -42,7 +42,7 @@
   {
    "scene": "deaf",
    "who": "w",
-   "say": "حجي، التلفزيون ما يسمعك.",
+   "say": "أبو فرحان، التلفزيون ما يسمعك.",
    "after": 0.12,
    "act": "dry, tired, she has said it a thousand times",
    "vol": -1
@@ -117,7 +117,7 @@
   {
    "scene": "dark",
    "who": "w",
-   "say": "راحت الكهرباء. مبروك حجي، دخل الگول.",
+   "say": "راحت الكهرباء. مبروك أبو فرحان، دخل الگول.",
    "after": 2.6,
    "act": "in complete darkness, very calm, a small pause after the first sentence, then nearly tender",
    "vol": -1,

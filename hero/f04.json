@@ -29,7 +29,7 @@
   {
    "scene": "ask",
    "who": "g",
-   "say": "حجي، هل إيحاء وجهي يدل على العنف؟",
+   "say": "أبو فرحان، هل إيحاء وجهي يدل على العنف؟",
    "after": 0.2,
    "act": "worried and a little hurt, serious, asks an honest question, natural speed, no pause after the first word",
    "vol": 0,
@@ -118,7 +118,7 @@
   {
    "scene": "boom",
    "who": "f",
-   "say": "الطماااااطة؟!! أني مو عصبيييييي!!!",
+   "say": "الطماااااطة؟!! لاااااا!!!",
    "after": 0.3,
    "act": "A HUGE EXPLOSION OF RAGE. He screams as loud as a human can, the voice breaks and becomes hoarse, high pitched, out of control, every vowel is dragged out and shaking, like a furious father who is heard in the whole street",
    "vol": 6,
@@ -139,7 +139,7 @@
   {
    "scene": "flip",
    "who": "g",
-   "say": "حجي، إيحاء وجهك يدل على العنف.",
+   "say": "أبو فرحان، إيحاء وجهك يدل على العنف.",
    "after": 0.3,
    "act": "very calm and slow, secretly amused, he won",
    "vol": -2,
@@ -174,7 +174,7 @@
   }
  ],
  "acts": {
-  "f": "He is an old Baghdad shopkeeper with a rough, deep, cracked voice, the most hot-tempered man in Iraq, funny because he fights to stay calm and always loses. His anger is real street anger, not theatre.",
+  "f": "He is a man of 42 from Baghdad in his best years, father of a family, with a warm, strong, full chest voice, NOT old, not cracked, not trembling. He believes that he knows everything better than everybody. Quick, sure, charming, very Iraqi. He teaches calm like a great master and loses it over the price of tomatoes. Real street anger, not theatre.",
   "g": "He is a serious statesman of forty with a deep, firm, calm voice, he never raises it and never smiles."
  },
  "low": 1330

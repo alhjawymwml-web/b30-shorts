@@ -20,14 +20,14 @@
   ]
  },
  "acts": {
-  "f": "He is an old, lovable Baghdad grandfather with a rough deep voice, vain, proud and stubborn.",
+  "f": "He is a man of 42 from Baghdad in his best years, father of a family, with a warm, strong, full chest voice, NOT old, not cracked, not trembling. He believes that he knows everything better than everybody. Quick, sure, charming, very Iraqi. Vain, proud and stubborn; he looks after his moustache.",
   "m": "He is a tired, polite clerk of about 40 behind a counter window, he has heard everything."
  },
  "lines": [
   {
    "scene": "fine",
    "who": "m",
-   "say": "حجي، الكاميرا صورتك مسرع.",
+   "say": "أستاذ، الكاميرا صورتك مسرع.",
    "after": 0.12,
    "act": "tired and official, he pushes a paper over the counter",
    "vol": 0,
@@ -42,7 +42,7 @@
   {
    "scene": "ugly",
    "who": "f",
-   "say": "هاي شنو؟! طالع معصب!",
+   "say": "هاي شنو؟! مطلعني شايب!",
    "after": 0.15,
    "act": "shocked and offended about his own picture",
    "vol": 1
@@ -50,7 +50,7 @@
   {
    "scene": "pay",
    "who": "m",
-   "say": "حجي، ادفع الغرامة.",
+   "say": "أستاذ، ادفع الغرامة.",
    "after": 0.1,
    "act": "tired, slowly, one more time",
    "vol": 0
@@ -98,7 +98,7 @@
   {
    "scene": "many",
    "who": "m",
-   "say": "حجي... صارن عشر غرامات.",
+   "say": "أستاذ... صارن عشر غرامات.",
    "after": 0.2,
    "act": "his voice comes from behind a mountain of paper, exhausted",
    "vol": 0,

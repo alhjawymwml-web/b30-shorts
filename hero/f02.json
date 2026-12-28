@@ -5,8 +5,8 @@
  "music": false,
  "plate": "صيرفة أبو فرحان",
  "rates": "150-300",
- "title": "كل ما يعصب الدولار يصعد 😂💵 #العراق #تحشيش #ضحك #الدولار #shorts",
- "idea": "The rate board behind him (price of 100 dollars, invented numbers) climbs with his anger. The customer finds out and turns out to be a seller, so he makes him angry on purpose.",
+ "title": "لا تگعّد الدولار، نايم 😂💵 #العراق #تحشيش #ضحك #الدولار #shorts",
+ "idea": "The dollar sleeps; one sneeze wakes it and it jumps. True to the market: it rises for nothing. The sneezer came to sell.",
  "board": {
   "ask": 150,
   "calm": 150,
@@ -32,46 +32,60 @@
   {
    "scene": "ask",
    "who": "j",
-   "say": "حجي، بيش الورقة اليوم؟",
-   "after": 0.1,
-   "act": "friendly, quick, everyday question",
-   "vol": 0
+   "say": "أبو فرحان، بيش الدولار اليوم؟",
+   "after": 0.15,
+   "act": "friendly, loud, in a hurry",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     0,
+     0.4
+    ]
+   ]
   },
   {
    "scene": "calm",
    "who": "f",
-   "say": "ساكن. السوگ نايم.",
-   "after": 0.2,
-   "act": "sleepy and bored, almost a yawn",
-   "vol": 0
+   "say": "ششش! نايم. لا تگعّده.",
+   "after": 0.35,
+   "act": "a whisper, as if a baby sleeps next to him",
+   "vol": 3
   },
   {
-   "scene": "up",
+   "scene": "sneeze",
    "who": "j",
-   "say": "حجي، إنت عصبي؟",
-   "after": 0.15,
-   "act": "teasing and innocent, he knows exactly what comes now",
-   "vol": 0
+   "say": "هااااپچي!",
+   "after": 0.1,
+   "act": "one enormous sneeze",
+   "vol": 2
   },
   {
    "scene": "boom",
    "who": "f",
-   "say": "أني مو عصبيييييي!!!",
-   "after": 0.45,
-   "act": "EXPLODES: A HUGE EXPLOSION OF RAGE, he screams as loud as a human can, voice breaks, hoarse, high pitched, every vowel dragged out",
-   "vol": 4
+   "say": "گعّدته!!! صعد!!!",
+   "after": 0.35,
+   "act": "horrified shout, both hands on his head",
+   "vol": 3,
+   "fx": [
+    [
+     "thud",
+     0,
+     0.6
+    ]
+   ]
   },
   {
    "scene": "sell",
    "who": "j",
-   "say": "عاش حلگك حجي! صيّح بعد، أني جاي أبيع!",
-   "after": 1.9,
-   "act": "overjoyed, laughing, like a man who just won",
+   "say": "صعد؟ خوش! أعطس بعد، أني جاي أبيع!",
+   "after": 2.2,
+   "act": "delighted and sly, then he takes a deep breath for the next sneeze",
    "vol": 0
   }
  ],
  "acts": {
-  "f": "He is an old, hot-tempered, funny Baghdad shopkeeper with a rough deep voice. Today he changes dollars.",
+  "f": "He is a man of 42 from Baghdad in his best years, father of a family, with a warm, strong, full chest voice, NOT old, not cracked, not trembling. He believes that he knows everything better than everybody. Quick, sure, charming, very Iraqi. Today he changes dollars and guards the sleeping market like a baby.",
   "j": "He is a cheerful, innocent, slightly silly young man from Baghdad."
  },
  "end": [

@@ -20,14 +20,14 @@
   ]
  },
  "acts": {
-  "f": "He is an old, lovable Baghdad grandfather with a rough deep voice, proud and stubborn.",
+  "f": "He is a man of 42 from Baghdad in his best years, father of a family, with a warm, strong, full chest voice, NOT old, not cracked, not trembling. He believes that he knows everything better than everybody. Quick, sure, charming, very Iraqi. Proud and stubborn; he freezes and does not admit it.",
   "w": "She is his clever wife of 60, an Iraqi housewife with a dry, sharp tongue."
  },
  "lines": [
   {
    "scene": "empty",
    "who": "w",
-   "say": "حجي، النفط خلص!",
+   "say": "أبو فرحان، النفط خلص!",
    "after": 0.1,
    "act": "calls from the door, short, annoyed, a little loud",
    "vol": 0,
