@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 12:40",
+ "made": "2026-12-28 12:51",
  "films": [
   {
    "id": "f03",
@@ -368,19 +368,33 @@
    "name": "المية والخمسين",
    "files": 2,
    "spare": "farhan-f02-3",
+   "checked": {
+    "first": "second 0: 100 = 50 side by side, one pupil complains, the other sleeps with a bubble at his nose",
+    "point": "he says all are equal until he is asked about his own salary; both viewers with sound told it back right",
+    "2d": "all six drawings flat 2D with ink lines",
+    "music": "pauses -32.9 dB and -39.4 dB, voice -14.7 dB; -14.5 LUFS, peak -4.4",
+    "face": "looked at all 30 pictures: cap, nose, moustache, white dress the same in shots 3, 5 and 6; pupil same glasses and jumper",
+    "voice": "recorded again with a shout of 332 Hz (112 before); viewers: natural 7 and 8, dialect 10 and 9, no word wrong",
+    "flag": "no flag, no writing on the walls but the plate of the headmaster",
+    "end": "the broom moves, the question asks for one word: headmaster or cleaner",
+    "money": "new: a school, a pupil who catches him with one question, he ends as the cleaner; none of the last five has this place or this end",
+    "ours": "drawings, voices and jokes made by us, said so in the text; no real person, no swearing",
+    "stranger": "5/10 before: nobody knew he was the headmaster, question covered the broom; plate and new question added in 2g, viewers with sound 8 and 8"
+   },
+   "ok": "2026-12-28",
    "done": [
     true,
     true,
     true,
     true,
-    false,
+    true,
     true
    ],
-   "n": 4,
+   "n": 6,
    "posted": false,
    "at": "14:17",
-   "due": "2026-12-31",
-   "mark": "fine"
+   "due": null,
+   "mark": "ready"
   },
   {
    "id": "d04",
@@ -770,19 +784,19 @@
    "date": "2027-01-09",
    "name": "أنغيلا (.ai)، الفيلم الطويل الثاني",
    "long": 1,
-   "files": 0,
+   "files": 9,
    "done": [
-    false,
+    true,
     false,
     false,
     false,
     false,
     false
    ],
-   "n": 0,
+   "n": 1,
    "posted": false,
    "at": "18:37",
-   "due": "2027-01-06",
+   "due": "2027-01-07",
    "mark": "fine"
   },
   {
@@ -993,6 +1007,13 @@
    "in_time": true
   },
   {
+   "id": "l02",
+   "name": "أنغيلا (.ai)، الفيلم الطويل الثاني",
+   "files": 9,
+   "day": "2026-12-29",
+   "in_time": true
+  },
+  {
    "id": "f09",
    "name": "أبو فرحان مدرب المنتخب (يوم لعبة العراق)",
    "files": 1,
@@ -1017,7 +1038,7 @@
    "want": 7
   },
   "abufarhan": {
-   "have": 2,
+   "have": 3,
    "want": 3
   }
  },
@@ -1080,9 +1101,9 @@
  },
  "result": {
   "found": {
-   "all": 22,
+   "all": 28,
    "owner": 11,
-   "again": 10
+   "again": 11
   },
   "channels": {
    "whowins": {
