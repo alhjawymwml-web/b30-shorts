@@ -74,6 +74,13 @@
 - Made from the people of the films. `brand/look.js` (الطابق الجاي, أبو فرحان) and `brand/who.js` make `next-floor-`, `farhan-`, `who-` + `avatar.png` (1080) and `banner.png` (2560x1440; phones show only the middle 1546x423); `brand/cut/` = people without background; `brand/sheet.js` = all in one picture.
 - الطابق الجاي: lift red #ff2f45 on steel #232a38, Alawi in the lift button. Who Wins?: purple #5a1fd1, yellow #ffd93b, the angry red ball with a crown. أبو فرحان: yellow #ffc414, red #e3201b, comic dots. Font: Alexandria 800.
 
+## 28-12-2026, 07:10: the owner's asks are a data base now
+- **`senses/db/asks.jsonl`**: every ask since the first message (60 out of 194 messages), its day, and what can be opened as proof. `senses/asks.md` is made from it and CLAUDE.md loads it in every session. Rules 20 to 22 in `senses/system.md`.
+- Found lost and given their day back: the game "The hole" with the real Iraqi flag (29-12, made again: `race-2026-12-29`), the lift story (4-1), أبو فرحان as a football coach (f09, 10-1), the EffectCraft trial (28-12).
+- China (d04) moved from 29-12 to 1-1 (`race-2027-01-01`), the automatic game of 1-1 rests.
+- YouTube's earning rules read again on the official pages: rules 16 to 19 in `senses/system.md`.
+- EffectCraft: `.github/workflows/effectcraft.yml` (the job that runs it has no rights and no keys), releases `effectcraft-N`. It writes Arabic joined and from right to left; a line needs `direction: rtl`, otherwise the last mark stands on the wrong side.
+
 ## What we know now (research of 2026-12-26, own numbers + public YouTube data; read `radar/report.md` for the newest)
 - Shorts of the last 14 days in 73 watched channels (middle / share over 100K / share over 1M): ball dramas 505K / 70% / 36%; who has more 84K / 44% / 8%; Arabic stories with one strange rule 43K / 35% / 13%; marble races 31K / 20% / 2%; curiosity 29K / 34% / 3%; Iraqi comedy 27K / 21% / 4%; Iraqi stories 8K / 7% / 0%. Ours at that time: 0.9K to 2K a video.
 - New channels grow with ball dramas too: Madeography (opened 2026-12-05) had 31.45M views after 19 videos, Simply Countryballs 1.94M in 8 days, HanniBall 2.10M with its first drama. The form matters more than the topic: the first words insult somebody, one absurd object, the quiet one turns strong at 40 to 50% of the time, 20 to 36 s, title "They said X … Big mistake 💀".
@@ -123,7 +130,7 @@ This is separate from the b30 system. It does not use `queue.json`, `run.txt`, `
 - **What runs**: `.github/workflows/race.yml` (GitHub timers at 16:07, 17:37 and 19:37 Baghdad; often late) → `race/run.sh` → `race/daily.py daily`. The later timers only help when an earlier one failed.
 - **Days**: `EXTRA` in `race/daily.py` has 2026-12-25 (the owner asked for it). Every day from `START`, 2026-12-26 (the owner said yes to 2026-12-26 too). To stop: `"enabled": false` in `race/posted.json`.
 - **Files**: `race/engine.js` (physics, picture, sound), `race/themes.json` (16 country topics and the new year race), `race/posted.json` (everything posted; the workflow writes it).
-- **New year**: `newyear` (2026 vs 2027) has the date 2027-01-01.
+- **New year**: the game `newyear` rests (date "never", 28-12): on 1-1 goes China (d04), on 31-12 the new year story (d06).
 - **FIXED RULE from the owner (2026-12-25): never use a flag that carries the name of God or a religious text** (Iraq, Saudi Arabia, Iran, Afghanistan, and also Brunei, El Salvador, Dominican Republic). Not on balls, not in the top strip, not on the winner screen, not as an emoji in a title; in 2D and in 3D, in every video. Such a country is a plain coloured ball with its name, like `"text:IRAQ"` in `race/themes.json`. `engine.js` stops on these flags (`NO_FLAG`) and the quality check in `daily.py` refuses such a video. Do not remove these checks.
 - **Flags**: npm `flag-icons` (MIT).
 - **Quality check** (`quality` in `daily.py`): length, size, sound, loudness, black or frozen picture, flags, knockouts, a fight at the finish, title, and that the file, track, day and title are new. A bad race is made again, 3 times at most.
