@@ -1,8 +1,8 @@
 [
  {
-  "id": "hx-salea",
+  "id": "hy-f1203a",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny scene: he sits very relaxed on a white plastic chair in front of an old two-floor Baghdad brick house with a blue iron door and holds a small glass of tea. A gigantic plain red board without any writing hangs from the roof on two ropes and covers half of the house front. Mouth closed. The board is completely empty. No letters, no flags.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but his face is completely different, an extremely unlucky funny photo: the left eye is squeezed shut, the right eye is bulging and huge, the eyebrows are at different heights, the mouth is wide open and pulled to one side with crooked teeth, the tongue hangs out, the white cap has slipped over one ear. Very exaggerated grimace.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -10,13 +10,13 @@
   ],
   "up": 1,
   "refs": [
-   "draw/ref/hamni.jpg"
+   "release:draw-35/vf12-03-7.png"
   ]
  },
  {
-  "id": "hx-saleb",
+  "id": "hy-f1203b",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny scene: he sits very relaxed on a white plastic chair in front of an old two-floor Baghdad brick house with a blue iron door and holds a small glass of tea. A gigantic plain red board without any writing hangs from the roof on two ropes and covers half of the house front. Mouth closed. The board is completely empty. No letters, no flags.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but his face is completely different, an extremely unlucky funny photo: the left eye is squeezed shut, the right eye is bulging and huge, the eyebrows are at different heights, the mouth is wide open and pulled to one side with crooked teeth, the tongue hangs out, the white cap has slipped over one ear. Very exaggerated grimace.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -24,79 +24,27 @@
   ],
   "up": 1,
   "refs": [
-   "draw/ref/hamni.jpg"
+   "release:draw-35/vf12-03-7.png"
   ]
  },
  {
-  "id": "hx-hosta",
+  "id": "hy-f1203c",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A fat warm Iraqi man of about 55 with a round face, a big grey moustache, short grey hair, a light grey long dishdasha robe and a brown cardigan, both arms wide open for a hearty welcome, big friendly smile with closed lips. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but his face is completely different, an extremely unlucky funny photo: the left eye is squeezed shut, the right eye is bulging and huge, the eyebrows are at different heights, the mouth is wide open and pulled to one side with crooked teeth, the tongue hangs out, the white cap has slipped over one ear. Very exaggerated grimace.",
   "w": 432,
   "h": 768,
   "seeds": [
-   7
+   33
   ],
-  "up": 1
+  "up": 1,
+  "refs": [
+   "release:draw-35/vf12-03-7.png"
+  ]
  },
  {
-  "id": "hx-hostb",
+  "id": "hy-f1205a",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A fat warm Iraqi man of about 55 with a round face, a big grey moustache, short grey hair, a light grey long dishdasha robe and a brown cardigan, both arms wide open for a hearty welcome, big friendly smile with closed lips. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1
- },
- {
-  "id": "hx-metera",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Close view of the dashboard of an old Baghdad taxi seen from the back seat, the empty street behind the windscreen. In the middle on the dashboard stands an old taxi meter like a small sleeping creature: closed eyes with lashes, a tiny open snoring mouth, a small blue nightcap, a small blanket over it. Absurd and cute. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1
- },
- {
-  "id": "hx-cara",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The inside of an old Baghdad taxi seen from the front through the windscreen: two empty front seats with worn brown leather and the empty back seat, a small decoration of blue beads hangs from the mirror at the top, a sunny street behind the rear window. No people in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1
- },
- {
-  "id": "hx-drivera",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A thin clever Iraqi taxi driver of about 50 with a long face, grey stubble, a thick black moustache, short grey-black hair, a worn dark green shirt and a grey vest, one hand flat on his heart, a sweet sly smile with closed lips, the other arm hangs down. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1
- },
- {
-  "id": "hx-driverb",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A thin clever Iraqi taxi driver of about 50 with a long face, grey stubble, a thick black moustache, short grey-black hair, a worn dark green shirt and a grey vest, one hand flat on his heart, a sweet sly smile with closed lips, the other arm hangs down. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1
- },
- {
-  "id": "hx-motha",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny close scene in the back seat of an old taxi: he sits upright with closed eyes, mouth closed, and concentrates. On the chest of his orange jacket at the place of the heart a small wooden cupboard door stands open, the little cupboard behind it is completely empty and dark, one single grey moth flies out of it. No writing, no letters, no signs, no flags.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but he poses like a film star: his head is tilted, a broad charming smile with shining white teeth under the moustache, one eyebrow raised high, one eye winks, the chin rests on his hand. Very exaggerated and vain.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -104,13 +52,13 @@
   ],
   "up": 1,
   "refs": [
-   "draw/ref/hamni.jpg"
+   "release:draw-35/vf12-05-7.png"
   ]
  },
  {
-  "id": "hx-mothb",
+  "id": "hy-f1205b",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny close scene in the back seat of an old taxi: he sits upright with closed eyes, mouth closed, and concentrates. On the chest of his orange jacket at the place of the heart a small wooden cupboard door stands open, the little cupboard behind it is completely empty and dark, one single grey moth flies out of it. No writing, no letters, no signs, no flags.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but he poses like a film star: his head is tilted, a broad charming smile with shining white teeth under the moustache, one eyebrow raised high, one eye winks, the chin rests on his hand. Very exaggerated and vain.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -118,13 +66,13 @@
   ],
   "up": 1,
   "refs": [
-   "draw/ref/hamni.jpg"
+   "release:draw-35/vf12-05-7.png"
   ]
  },
  {
-  "id": "hx-gifta",
+  "id": "hy-f0622a",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny scene in a festive Baghdad wedding hall with warm lamps and flowers: he stands upright and is wrapped from the neck down to the feet like a present in shiny red gift paper with a wide golden ribbon, only his head and his white shoes look out, a very big golden bow sits on top of his curly hair. Bored tired face, half-closed eyes, mouth closed. Beside him stand a fridge and a washing machine with small golden bows. No writing, no letters, no signs, no flags.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but no blue circles on the face. He plays a car horn with his mouth: his own tanned cheeks are puffed out very round and fat full of air, the lips are pushed forward into a small round O, the eyes are wide open and round. He holds the metal tray tilted with both hands like a steering wheel.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -132,13 +80,13 @@
   ],
   "up": 1,
   "refs": [
-   "draw/ref/hamni.jpg"
+   "release:draw-35/vf06-22-7.png"
   ]
  },
  {
-  "id": "hx-giftb",
+  "id": "hy-f0622b",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny scene in a festive Baghdad wedding hall with warm lamps and flowers: he stands upright and is wrapped from the neck down to the feet like a present in shiny red gift paper with a wide golden ribbon, only his head and his white shoes look out, a very big golden bow sits on top of his curly hair. Bored tired face, half-closed eyes, mouth closed. Beside him stand a fridge and a washing machine with small golden bows. No writing, no letters, no signs, no flags.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but no blue circles on the face. He plays a car horn with his mouth: his own tanned cheeks are puffed out very round and fat full of air, the lips are pushed forward into a small round O, the eyes are wide open and round. He holds the metal tray tilted with both hands like a steering wheel.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -146,13 +94,13 @@
   ],
   "up": 1,
   "refs": [
-   "draw/ref/hamni.jpg"
+   "release:draw-35/vf06-22-7.png"
   ]
  },
  {
-  "id": "hx-giftheada",
+  "id": "hy-f0724a",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. He is wrapped from the neck down like a present in shiny red gift paper with a wide golden ribbon across his chest, no arms can be seen, a very big golden bow sits on top of his curly hair. Bored tired face, half-closed eyes, looking at the viewer. Seen from the front from the head to the waist, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but he sits wrapped from the neck to the floor in a huge pile of thick colourful blankets like a mountain, no arms can be seen, only his face looks out, his eyes are wide open and stubborn, icicles hang from the moustache, a fat orange cat with a scarf sleeps on top of his cap. The cream heater stands cold beside him.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -160,13 +108,13 @@
   ],
   "up": 1,
   "refs": [
-   "draw/ref/hamni.jpg"
+   "release:draw-35/vf07-24-7.png"
   ]
  },
  {
-  "id": "hx-giftheadb",
+  "id": "hy-f0724b",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. He is wrapped from the neck down like a present in shiny red gift paper with a wide golden ribbon across his chest, no arms can be seen, a very big golden bow sits on top of his curly hair. Bored tired face, half-closed eyes, looking at the viewer. Seen from the front from the head to the waist, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: the same old man, the same place, the same clothes and white cap, but he sits wrapped from the neck to the floor in a huge pile of thick colourful blankets like a mountain, no arms can be seen, only his face looks out, his eyes are wide open and stubborn, icicles hang from the moustache, a fat orange cat with a scarf sleeps on top of his cap. The cream heater stands cold beside him.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -174,40 +122,179 @@
   ],
   "up": 1,
   "refs": [
-   "draw/ref/hamni.jpg"
+   "release:draw-35/vf07-24-7.png"
   ]
  },
  {
-  "id": "hx-grooma",
+  "id": "hy-hostshocka",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A nervous thin young Iraqi groom of about 28 with a narrow face, short neat black hair combed back, a short black beard, a black wedding suit with a white shirt, a black bow tie and a small white flower on the lapel, an embarrassed polite smile with closed lips, sweat drops on the forehead, both hands folded in front of his belly. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same fat man as in the reference picture, the same face, the same grey moustache, the same light grey dishdasha and brown cardigan, shocked: he holds his head with both hands, very wide open round eyes, eyebrows high, mouth open a little. Seen from the front from the head to the waist, exactly two arms, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
    7
   ],
-  "up": 1
+  "up": 1,
+  "refs": [
+   "release:draw-36/hx-hostb-21.png"
+  ]
  },
  {
-  "id": "hx-groomb",
+  "id": "hy-hostshockb",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A nervous thin young Iraqi groom of about 28 with a narrow face, short neat black hair combed back, a short black beard, a black wedding suit with a white shirt, a black bow tie and a small white flower on the lapel, an embarrassed polite smile with closed lips, sweat drops on the forehead, both hands folded in front of his belly. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same fat man as in the reference picture, the same face, the same grey moustache, the same light grey dishdasha and brown cardigan, shocked: he holds his head with both hands, very wide open round eyes, eyebrows high, mouth open a little. Seen from the front from the head to the waist, exactly two arms, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
    21
   ],
-  "up": 1
+  "up": 1,
+  "refs": [
+   "release:draw-36/hx-hostb-21.png"
+  ]
  },
  {
-  "id": "hx-halla",
+  "id": "hy-drivershocka",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. An empty festive wedding hall in Baghdad, soft focus: a big white sofa for the couple on a small stage, white and red flowers, warm golden lamps hang from the ceiling, round tables with white cloths. No people in the picture. No writing, no letters, no signs, no flags.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same man as in the reference picture, the same face, the same black moustache and grey beard, the same green shirt and grey vest, shocked: he holds his head with both hands, very wide open round eyes, eyebrows high, mouth open a little. Seen from the front from the head to the waist, exactly two arms, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
    7
   ],
-  "up": 1
+  "up": 1,
+  "refs": [
+   "release:draw-36/hx-driverb-21.png"
+  ]
+ },
+ {
+  "id": "hy-drivershockb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same man as in the reference picture, the same face, the same black moustache and grey beard, the same green shirt and grey vest, shocked: he holds his head with both hands, very wide open round eyes, eyebrows high, mouth open a little. Seen from the front from the head to the waist, exactly two arms, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "release:draw-36/hx-driverb-21.png"
+  ]
+ },
+ {
+  "id": "hy-groomshocka",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same groom as in the reference picture, the same face, the same black suit, bow tie and white flower, shocked: he holds his head with both hands, very wide open round eyes, eyebrows high, mouth open a little. Seen from the front from the head to the waist, exactly two arms, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "release:draw-36/hx-grooma-7.png"
+  ]
+ },
+ {
+  "id": "hy-groomshockb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same groom as in the reference picture, the same face, the same black suit, bow tie and white flower, shocked: he holds his head with both hands, very wide open round eyes, eyebrows high, mouth open a little. Seen from the front from the head to the waist, exactly two arms, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "release:draw-36/hx-grooma-7.png"
+  ]
+ },
+ {
+  "id": "hy-closeta",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene: a tiny storage room under a staircase, very narrow and low, with brooms and buckets. The same fat man as in the reference picture, the same grey moustache, the same light grey dishdasha and brown cardigan, sits squeezed inside on a very small mattress with an old suitcase on his knees, sad eyes, mouth closed, one bare light bulb above him. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "release:draw-36/hx-hostb-21.png"
+  ]
+ },
+ {
+  "id": "hy-closetb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene: a tiny storage room under a staircase, very narrow and low, with brooms and buckets. The same fat man as in the reference picture, the same grey moustache, the same light grey dishdasha and brown cardigan, sits squeezed inside on a very small mattress with an old suitcase on his knees, sad eyes, mouth closed, one bare light bulb above him. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "release:draw-36/hx-hostb-21.png"
+  ]
+ },
+ {
+  "id": "hy-drivesa",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A sunny Baghdad street, an old orange and white taxi stands at the side. The same man as in the reference picture, the same face, moustache and green shirt, leans far out of the taxi window with one arm stretched out in despair, mouth open. In the foreground a young man with curly black hair, a thick black moustache and an orange tracksuit walks away calmly towards the viewer with both hands in his pockets, half-closed eyes. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "release:draw-36/hx-driverb-21.png",
+   "draw/ref/hamni.jpg"
+  ]
+ },
+ {
+  "id": "hy-drivesb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A sunny Baghdad street, an old orange and white taxi stands at the side. The same man as in the reference picture, the same face, moustache and green shirt, leans far out of the taxi window with one arm stretched out in despair, mouth open. In the foreground a young man with curly black hair, a thick black moustache and an orange tracksuit walks away calmly towards the viewer with both hands in his pockets, half-closed eyes. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "release:draw-36/hx-driverb-21.png",
+   "draw/ref/hamni.jpg"
+  ]
+ },
+ {
+  "id": "hy-shelfa",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene in the living room of a young couple at night: the same young man as in the first reference picture, still wrapped in shiny red gift paper with golden ribbon and the big golden bow on his curly hair, sits on a high wall shelf between a vase and a clock like a decoration, bored tired face, mouth closed. Below him the groom of the second reference picture in his black suit sits on the sofa and looks up at him in despair. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "release:draw-36/hx-giftheadb-21.png",
+   "release:draw-36/hx-grooma-7.png"
+  ]
+ },
+ {
+  "id": "hy-shelfb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene in the living room of a young couple at night: the same young man as in the first reference picture, still wrapped in shiny red gift paper with golden ribbon and the big golden bow on his curly hair, sits on a high wall shelf between a vase and a clock like a decoration, bored tired face, mouth closed. Below him the groom of the second reference picture in his black suit sits on the sofa and looks up at him in despair. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "release:draw-36/hx-giftheadb-21.png",
+   "release:draw-36/hx-grooma-7.png"
+  ]
  }
 ]
