@@ -1,0 +1,384 @@
+{
+ "id": "d07",
+ "fps": 60,
+ "intro": "Six countries, one photo, and only ONE place in the middle. The smallest one had the camera.",
+ "true": "China's own name, Zhongguo, really means \"middle country\". Ecuador is really the Spanish word for equator. India really has over 1.4 billion people. And per person, Luxembourg is richer than all the others in this photo. After the last big summit people argued for days about who stood where in the group photo. Cartoon satire.",
+ "ask": "Who should stand in the middle? One country only, and tell us why.",
+ "hashtags": "#countryballs #groupphoto #g20 #india #china #usa #geography #whowins #shorts",
+ "tags": [
+  "countryballs",
+  "country balls",
+  "countryball animation",
+  "group photo",
+  "g20",
+  "india",
+  "china",
+  "usa",
+  "uk",
+  "ecuador",
+  "luxembourg",
+  "who wins",
+  "shorts"
+ ],
+ "source": "https://blog.oup.com/2018/02/zhongguo-tianxia-chinese-international-relations-terms/ , https://openthemagazine.com/world/explained-who-decides-where-modi-trump-and-xi-stand-in-the-g20-family-photo",
+ "tempo": 1.2,
+ "gold": [
+  "TINY",
+  "PHOTO",
+  "MIDDLE",
+  "EQUATOR",
+  "BILLION",
+  "THREE",
+  "BACK",
+  "RICHEST",
+  "ME",
+  "PERSON",
+  "PLEASE",
+  "SMILE",
+  "CUT",
+  "POSTED"
+ ],
+ "voices": {
+  "us": [
+   "Puck",
+   "Say like a loud, very self-confident American showman who later gets offended:"
+  ],
+  "lu": [
+   "Vindemiatrix",
+   "Say in a small, polite, completely calm voice with a light French accent, dry, never excited:"
+  ],
+  "cn": [
+   "Gacrux",
+   "Say in a calm, wise, ice-cold voice, very proud:"
+  ],
+  "ec": [
+   "Fenrir",
+   "Say like a cheerful, very loud South American football fan with a Spanish accent:"
+  ],
+  "in": [
+   "Sadachbia",
+   "Say like a proud, deeply insulted Indian gentleman with an Indian accent, fast and rising:"
+  ],
+  "uk": [
+   "Algieba",
+   "Say like a posh, deeply offended English gentleman shouting from far behind:"
+  ]
+ },
+ "lines": [
+  {
+   "scene": "tiny",
+   "who": "us",
+   "say": "You! Tiny! Take the photo!",
+   "after": 0.12,
+   "mood": "fun",
+   "fx": [
+    [
+     "hit",
+     0.0,
+     1.0
+    ],
+    [
+     "boing",
+     "w:tiny",
+     0.8
+    ],
+    [
+     "clack",
+     "e-0.1",
+     0.7
+    ]
+   ]
+  },
+  {
+   "scene": "ready",
+   "who": "lu",
+   "say": "Okay. Three... two...",
+   "after": 0.02,
+   "mood": "count",
+   "fx": [
+    [
+     "tick",
+     "w:three",
+     0.8
+    ],
+    [
+     "tick",
+     "w:two",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "wait",
+   "who": "us",
+   "say": "WAIT! I stand in the MIDDLE!",
+   "after": 0.12,
+   "mood": "stop",
+   "fx": [
+    [
+     "scratch",
+     0.0,
+     1.0
+    ],
+    [
+     "whoosh",
+     0.05,
+     0.8
+    ],
+    [
+     "thud",
+     "w:middle",
+     1.0
+    ]
+   ]
+  },
+  {
+   "scene": "name",
+   "who": "cn",
+   "say": "My name MEANS middle.",
+   "after": 0.45,
+   "mood": "duel",
+   "fx": [
+    [
+     "gong",
+     0.0,
+     0.8
+    ],
+    [
+     "clack",
+     "w:means",
+     0.7
+    ],
+    [
+     "boing",
+     "e+0.08",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "equator",
+   "who": "ec",
+   "say": "MY name means EQUATOR!",
+   "after": 0.4,
+   "mood": "fun",
+   "fx": [
+    [
+     "pop",
+     0.0,
+     0.8
+    ],
+    [
+     "whip",
+     "w:equator",
+     0.9
+    ],
+    [
+     "boing",
+     "e+0.08",
+     0.7
+    ]
+   ]
+  },
+  {
+   "scene": "row",
+   "who": "in",
+   "say": "One point four BILLION people! In row THREE?!",
+   "after": 0.35,
+   "mood": "dhol",
+   "fx": [
+    [
+     "boom",
+     "w:billion",
+     0.9
+    ],
+    [
+     "pop",
+     "w:billion+0.1",
+     0.7
+    ],
+    [
+     "stomp",
+     "w:three",
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "back",
+   "who": "uk",
+   "say": "And why am I at the BACK?!",
+   "after": 1.55,
+   "mood": "fun",
+   "fx": [
+    [
+     "boing",
+     "w:back",
+     0.8
+    ],
+    [
+     "hit",
+     "e+0.12",
+     1.0
+    ],
+    [
+     "clank",
+     "e+0.32",
+     1.0
+    ],
+    [
+     "hit",
+     "e+0.55",
+     0.9
+    ],
+    [
+     "boing",
+     "e+0.72",
+     0.8
+    ],
+    [
+     "thud",
+     "e+0.9",
+     1.0
+    ],
+    [
+     "star",
+     "e+1.15",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "rich",
+   "who": "lu",
+   "say": "Who is the richest here?",
+   "before": 0.15,
+   "after": 0.12,
+   "mood": "stop",
+   "fx": [
+    [
+     "cricket",
+     0.0,
+     0.5
+    ],
+    [
+     "tink",
+     "e-0.05",
+     0.7
+    ]
+   ]
+  },
+  {
+   "scene": "me",
+   "who": "us",
+   "say": "ME!",
+   "after": 0.12,
+   "fx": [
+    [
+     "kaching",
+     0.0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "person",
+   "who": "lu",
+   "say": "Per person.",
+   "after": 0.95,
+   "mood": "duel",
+   "fx": [
+    [
+     "gong",
+     "e+0.0",
+     0.8
+    ],
+    [
+     "whoosh",
+     "e+0.05",
+     0.9
+    ],
+    [
+     "boom",
+     "e+0.45",
+     1.0
+    ]
+   ]
+  },
+  {
+   "scene": "please",
+   "who": "lu",
+   "say": "Middle, please.",
+   "after": 0.5,
+   "mood": "dark",
+   "fx": [
+    [
+     "whoosh",
+     "e+0.05",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "smile",
+   "who": "lu",
+   "say": "Smile.",
+   "after": 0.3,
+   "mood": "stop",
+   "fx": [
+    [
+     "star",
+     "e+0.02",
+     1.0
+    ]
+   ]
+  },
+  {
+   "scene": "cut",
+   "who": "us",
+   "say": "You CUT me!",
+   "after": 0.15,
+   "mood": "fiesta",
+   "fx": [
+    [
+     "clack",
+     0.0,
+     1.0
+    ],
+    [
+     "boing",
+     "w:cut",
+     0.7
+    ]
+   ]
+  },
+  {
+   "scene": "posted",
+   "who": "lu",
+   "say": "Posted.",
+   "after": 1.7,
+   "fx": [
+    [
+     "pop",
+     0.05,
+     0.9
+    ],
+    [
+     "heart",
+     "e+0.15",
+     0.8
+    ],
+    [
+     "heart",
+     "e+0.5",
+     0.7
+    ],
+    [
+     "blip",
+     "e+0.8",
+     0.6
+    ]
+   ]
+  }
+ ]
+}
