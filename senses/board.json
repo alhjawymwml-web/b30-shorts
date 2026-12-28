@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 12:39",
+ "made": "2026-12-28 12:40",
  "films": [
   {
    "id": "f03",
@@ -673,7 +673,7 @@
     true,
     true,
     false,
-    false
+    true
    ],
    "n": 4,
    "posted": false,
@@ -746,19 +746,21 @@
    "id": "h06",
    "c": "altabiq",
    "date": "2027-01-09",
-   "name": "حمني 6",
+   "name": "حمني: ثبّت اسمك هنا (يوم تبديل الاسم)",
+   "art": 1,
+   "files": 1,
    "done": [
     true,
-    false,
     true,
     true,
+    true,
     false,
-    false
+    true
    ],
-   "n": 1,
+   "n": 4,
    "posted": false,
    "at": "17:47",
-   "due": "2027-01-07",
+   "due": "2027-01-08",
    "mark": "fine",
    "spare": "المعلومة الجاية بالطابور"
   },
@@ -839,19 +841,21 @@
    "id": "h07",
    "c": "altabiq",
    "date": "2027-01-10",
-   "name": "حمني 7",
+   "name": "حمني: اللعبة بالجيب (يوم لعبة العراق)",
+   "art": 1,
+   "files": 1,
    "done": [
     true,
-    false,
     true,
     true,
+    true,
     false,
-    false
+    true
    ],
-   "n": 1,
+   "n": 4,
    "posted": false,
    "at": "17:47",
-   "due": "2027-01-08",
+   "due": "2027-01-09",
    "mark": "fine",
    "spare": "المعلومة الجاية بالطابور"
   },
@@ -859,19 +863,21 @@
    "id": "h08",
    "c": "altabiq",
    "date": "2027-01-11",
-   "name": "حمني 8",
+   "name": "حمني: خلي عينك على الدكان",
+   "art": 1,
+   "files": 1,
    "done": [
     true,
-    false,
     true,
     true,
+    true,
     false,
-    false
+    true
    ],
-   "n": 1,
+   "n": 4,
    "posted": false,
    "at": "17:47",
-   "due": "2027-01-09",
+   "due": "2027-01-10",
    "mark": "fine",
    "spare": "المعلومة الجاية بالطابور"
   },
@@ -1017,9 +1023,9 @@
  },
  "odd": [
   {
-   "date": "2027-01-07",
-   "plan": "حمني: خليها علينا",
-   "queue": "flash-06-75"
+   "date": "2027-01-12",
+   "plan": "ماكو فيلم",
+   "queue": "flash-07-75"
   }
  ],
  "staff": {
@@ -1068,8 +1074,8 @@
    1
   ],
   "المشاهد الغريب": [
-   10,
-   10
+   11,
+   11
   ]
  },
  "result": {
