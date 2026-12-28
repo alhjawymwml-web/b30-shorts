@@ -33,6 +33,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2026-12-29 floor-facts: floors. Expected: floors beat facts at 48 h
 - 2026-12-30 f03-tomato: tomatoes. Expected: over 5,000 at 48 h
 - 2027-01-02 ww-drama: stories. Expected: middle of the first five over 5,000 at 48 h
+- 2027-01-04 films-not-tools: results of our own audience: finish and publish more films, no new tool until 4-1 except to mend something broken. Expected: by 4-1 at least six new drawn films (Hamni or أبو فرحان) are finished with sound and at least 20 of our films are measured
 - 2027-01-08 hamni-12s: about 12 s. Expected: watched over 70% of its length
 - 2027-01-09 hamni-2d: 2D, at least two weeks. Expected: middle of his first three films at least double the last six films of the channel
 - 2027-01-09 long-first: the long film. Expected: 2,000 views after 7 days, 35% watched
