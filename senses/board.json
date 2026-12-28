@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 11:17",
+ "made": "2026-12-28 11:21",
  "films": [
   {
    "id": "f03",
@@ -169,16 +169,16 @@
    "done": [
     true,
     true,
-    false,
+    true,
     false,
     false,
     false
    ],
-   "n": 2,
+   "n": 3,
    "posted": false,
    "at": "14:17",
-   "due": "2026-12-28",
-   "mark": "today"
+   "due": "2026-12-29",
+   "mark": "fine"
   },
   {
    "id": "d07",
@@ -749,6 +749,17 @@
    "date": "2027-01-10",
    "name": "أبو فرحان مدرب المنتخب (يوم لعبة العراق)",
    "files": 1,
+   "checked": {
+    "first": "he kneels before the match with tomatoes as players and shouts orders at 0.0",
+    "point": "the neighbours have the faster net, they shout goal before him, then the electricity goes and he sees nothing (stranger said it alone)",
+    "2d": "simple drawn 2D, the match on the TV drawn by our code",
+    "flag": "no flag, shirts white and orange, no club",
+    "end": "in the dark the neighbours shout a second goal; one word answers the question: neighbours or net",
+    "money": "the first film about a match; the joke is the slow stream, no earlier film has it",
+    "ours": "own drawing, own voices, no match picture and no sound of a match",
+    "stranger": "would leave at 17 s (same picture): a second goal is heard there now; the TV was empty and the first words were formal: both changed"
+   },
+   "swipe": 17,
    "done": [
     true,
     true,
@@ -886,13 +897,6 @@
   }
  ],
  "voice": [
-  {
-   "id": "f11",
-   "name": "شد عين النوارس: أبو فرحان يرد شعر على الزيدي (طلب المالك)",
-   "files": 3,
-   "day": "2026-12-28",
-   "in_time": true
-  },
   {
    "id": "h01",
    "name": "حمني: خبرة عشر سنين",
@@ -1083,8 +1087,8 @@
    1
   ],
   "المشاهد الغريب": [
-   8,
-   8
+   9,
+   9
   ]
  },
  "result": {

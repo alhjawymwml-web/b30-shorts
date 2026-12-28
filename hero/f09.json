@@ -27,7 +27,7 @@
   {
    "scene": "coach",
    "who": "f",
-   "say": "تقدموا! ارجعوا! تقدموا!",
+   "say": "اصعدوا! ارجعوا! اصعدوا!",
    "after": 0.15,
    "act": "shouts orders at the television like a trainer at the edge of the field, very important, every order against the one before",
    "vol": 2,
@@ -118,7 +118,7 @@
    "scene": "dark",
    "who": "w",
    "say": "راحت الكهرباء. مبروك حجي، دخل الگول.",
-   "after": 2.3,
+   "after": 2.6,
    "act": "in complete darkness, very calm, a small pause after the first sentence, then nearly tender",
    "vol": -1,
    "fx": [
@@ -126,6 +126,11 @@
      "cricket",
      "e+0.1",
      0.7
+    ],
+    [
+     "cheer",
+     "e+1.1",
+     0.55
     ]
    ]
   }
