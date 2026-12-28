@@ -67,7 +67,7 @@ for l in ep["lines"]:
         b = min(b, dur - 0.1)
         if l.get("mark") and l["mark"] in w.replace("ّ", "") and "mark" not in s:
             s["mark"] = round(b, 2)
-        W.append({"w": w.strip("،:.!؟"), "t": round(t + b, 3), "e": round(t + min(dur, b + d), 3), "g": g}); n += 1
+        W.append({"w": w.strip("،:.!؟"), "p": "؟!" if "؟!" in w else "؟" if "؟" in w else "!" if "!" in w else "", "t": round(t + b, 3), "e": round(t + min(dur, b + d), 3), "g": g}); n += 1
         if w[-1] in "،:.!؟" or n == l.get("group", 4):
             g += 1; n = 0
     g += bool(n); S.append(s); V.append((t, a)); t += dur + gap
