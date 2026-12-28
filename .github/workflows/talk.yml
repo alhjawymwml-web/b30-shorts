@@ -1,5 +1,5 @@
 # Records an episode with a feeling for every line, listens to each take and names the best. Takes and report = pre-release talk-ID-N. Posts nothing.
-name: talk  # voices/talk.txt on the work branch: "hero/f04.json 2" = episode and number of takes, one episode per line
+name: talk  # voices/talk.txt on the work branch: "hero/f04.json 2" = episode and number of takes, one per line; "hero/f06.json,hero/f07.json 2" = both in one recording
 on:
   push:
     branches: [claude/wonderful-pascal-u19bq2]
@@ -14,13 +14,22 @@ jobs:
       - uses: actions/checkout@v5
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; python3 -m venv .venv; .venv/bin/pip install -q numpy
-          mkdir -p keep; grep json voices/talk.txt | while read -r F N OLD; do
-            I=$(basename $F .json); rm -rf t; mkdir t; echo "== $I"
+          mkdir -p keep
+          grep "^test " voices/talk.txt | while read -r _ L; do  # is a joined recording cut at the right places? "test ep1.json TAG/FILE ep2.json TAG/FILE"
+            A=(); for x in $L; do case $x in *.json) A+=($x);; *) mkdir -p old/${x%%/*}; gh release download "${x%%/*}" -p "${x##*/}" -O old/$x --clobber < /dev/null; A+=(old/$x);; esac; done
+            .venv/bin/python voices/split.py --test "${A[@]}" < /dev/null
+          done
+          grep -v "^test " voices/talk.txt | grep json | while read -r F N OLD; do  # F = one film, or several with the same two voices: a.json,b.json
+            rm -rf t; mkdir t; echo "== $F"
             if [ -n "$OLD" ]; then gh release download "${OLD%%/*}" -p "${OLD##*/}" -O t/old.wav < /dev/null; fi
             .venv/bin/python voices/talk.py $F t $N < /dev/null || true
-            ls t/*.wav > /dev/null 2>&1 || continue
-            .venv/bin/python senses/listen.py $F t/*.wav < /dev/null && cp listen.json t/ || echo "no listener today"
-            cp t/* keep/; gh release create "talk-$I-${{ github.run_number }}" t/* --prerelease --title "Voices $I" --notes "Voice takes only. Not posted." < /dev/null
+            for E in ${F//,/ }; do
+              I=$(basename $E .json); rm -rf one; mkdir one; case $F in *,*) mv t/$I-take*.wav one/ 2>/dev/null;; *) mv t/*.wav one/ 2>/dev/null;; esac
+              ls one/*.wav > /dev/null 2>&1 || continue
+              rm -f listen.json; .venv/bin/python senses/listen.py $E one/*.wav < /dev/null && cp listen.json one/ || echo "no listener today"
+              cp one/* keep/; gh release create "talk-$I-${{ github.run_number }}" one/* --prerelease --title "Voices $I" --notes "Voice takes only. Not posted." < /dev/null
+            done
+            cp t/*.raw keep/ 2>/dev/null || true
           done
         env:
           GH_TOKEN: ${{ github.token }}
