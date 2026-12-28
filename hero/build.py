@@ -1,6 +1,6 @@
 """Voices, sounds, times and mouth of a comedy episode: python3 hero/build.py hero/h01.json OUTDIR [--fake]   (run it from the root of the repository)
 Each person has one Gemini file, made by voices/gemini.py ("voice N h01"), or the whole talk is one file: "take": "TAG/FILE" (voices/talk.py, a feeling for every line). --fake uses a tone in place of the voices.
-"show" = the caption, word for word as many words as "say" ("say" of a poem carries vowel signs and long vowels for the voice; nobody wants to read them). "tempo" of an episode: 1 = as recorded (a poem), else 1.05.
+"show" = the caption, word for word as many words as "say" ("say" of a poem carries vowel signs and long vowels for the voice; nobody wants to read them). "beat": 3.1 = this line lasts so many seconds (stretched by a fifth at most, the pitch stays): the half lines of a poem need the same length. "hall": 0.2 = the echo of a hall. "tempo" of an episode: 1 = as recorded (a poem), else 1.05.
 "vol" in a line = louder or quieter than the talk in dB, so that a shout is louder than a whisper."""
 import json, re, subprocess, sys, wave
 import numpy as np
@@ -57,6 +57,9 @@ for l in ep["lines"]:
         for b, c in zip(ed[::2], ed[1::2]):
             if (c - b) / SR > l["tight"]: h2 = int(l["tight"] * SR / 2); keep[b + h2:c - h2] = False
         new = np.cumsum(keep) / SR; at = lambda x: float(new[min(len(a) - 1, max(0, int(x * SR)))]); ws = [[w, at(s), at(s + d) - at(s)] for w, s, d in ws]; a = a[keep]
+    if l.get("beat") and "--fake" not in sys.argv:
+        q = min(1.2, max(0.82, len(a) / SR / l["beat"])); b = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"atempo={q:.4f}", "-f", "f32le", "-"], input=a.astype(np.float32).tobytes(), check=True, capture_output=True).stdout
+        k = len(a); a = np.frombuffer(b, dtype=np.float32).astype(float); k = len(a) / k; ws = [[w, s * k, d * k] for w, s, d in ws]; print("BEAT", l["scene"], "was", round(len(a) / SR / k, 2), "now", round(len(a) / SR, 2))
     dur = len(a) / SR; gap = l.get("after", 0.1)
     s = {"name": l["scene"], "who": l["who"], "t": round(t, 3), "len": round(dur + gap, 3), "end": round(dur, 3)}
     n = 0
@@ -71,7 +74,11 @@ for l in ep["lines"]:
 N = int(t * SR) + 1
 voice, fx = np.zeros(N), np.zeros(N)
 for b, a in V:
-    i = int(b * SR); a = a[: N - i]; k = 300; a[:k] *= np.linspace(0, 1, k); a[-k:] *= np.linspace(1, 0, k); voice[i:i + len(a)] += a
+    i = int(b * SR); a = a[: N - i]; k = min(300, len(a) // 3); a[:k] *= np.linspace(0, 1, k); a[-k:] *= np.linspace(1, 0, k); voice[i:i + len(a)] += a
+for l, s in zip([l for l in ep["lines"] if not l.get("cut")], S):  # the echo of a hall goes under the voice and does not move the mouth
+    if l.get("hall"):
+        i, j = int(s["t"] * SR), int((s["t"] + s["end"]) * SR); d = np.arange(int(1.3 * SR)) / SR; q = R.standard_normal(len(d)) * np.exp(-d * 5.2) * np.minimum(1, d * 60); m = 1 << int(np.ceil(np.log2(j - i + len(q)))); w = np.fft.irfft(np.fft.rfft(voice[i:j], m) * np.fft.rfft(q, m), m)[: min(N - i, j - i + len(q))]
+        w *= l["hall"] * np.sqrt(np.mean(voice[i:j] ** 2)) / max(1e-9, np.sqrt(np.mean(w ** 2))); fx[i:i + len(w)] += w
 h = SR / FPS; rms = np.array([np.sqrt(np.mean(voice[int(k * h):int((k + 1) * h)] ** 2)) for k in range(int(N / h))]); m = np.clip((rms - 0.025) / 0.19, 0, 1) ** 0.75
 json.dump({"total": round(t, 3), "scenes": S, "words": W, "mouth": [round(float(v), 2) for v in m]}, open(f"{out}/t.json", "w"), ensure_ascii=False)
 

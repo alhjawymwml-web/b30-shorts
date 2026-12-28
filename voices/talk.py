@@ -1,6 +1,6 @@
 """One recording of a whole comedy episode: every line has its own feeling, the persons answer each other.   python3 voices/talk.py hero/f04.json OUTDIR TAKES
 Several films with the same two voices go into ONE request: hero/f06.json,hero/f07.json (up to about 10 minutes of sound), voices/split.py cuts them apart. Seven films = 3 files in place of 7.
-In the episode: "acts": {"f": "who he is"}, and in each line "act": "how he says it" (English, never spoken). Text is read word for word; the feeling goes into speechMetadata.style
+"poem": 1 in a line = it is verse and is recited, not spoken. In the episode: "acts": {"f": "who he is"}, and in each line "act": "how he says it" (English, never spoken). Text is read word for word; the feeling goes into speechMetadata.style
 (Gemini 3.8 TTS, Google's cookbook Get_started_TTS). One request = one of about 10 free files a day of each speech model; two models have it. The key is the GitHub secret GEMINI_API_KEY."""
 import base64, json, os, sys, time, urllib.error, urllib.request
 from pathlib import Path
@@ -8,6 +8,9 @@ from pathlib import Path
 API = "https://generativelanguage.googleapis.com/v1beta/models/"
 MODELS = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]
 BASE = "Iraqi Arabic, Baghdad street dialect as in an Iraqi TV comedy sketch, real acting with big clear feelings, natural speed. "
+
+POEM = ("Iraqi folk poetry (shi'r sha'bi) in Baghdad dialect, RECITED as verse on a stage in front of listeners: not spoken like a normal sentence, not read out, and not sung. One half line is one breath of about three seconds. Heavy and slow, a deep chest voice, "
+        "an even beat like a slow drum. The first word is struck sharply. The strong noun in the middle is drawn out on its long vowel. The last word is the longest, its vowel is held for almost a second, then silence. A real poet, sure of himself. ")  # measured on real recitals, senses: how-a-verse-sounds
 
 
 def join(eps):  # one talk out of several films: persons with the same voice are one speaker
@@ -21,7 +24,7 @@ def join(eps):  # one talk out of several films: persons with the same voice are
 
 
 def body(e):
-    who = list(e["voices"]); parts = [{"text": l["say"], "speechMetadata": {"speaker": l["who"].upper(), "style": BASE + (l.get("style") or e.get("acts", {}).get(l["who"], "") + " NOW: " + l["act"])}} for l in e["lines"]]
+    who = list(e["voices"]); parts = [{"text": l["say"], "speechMetadata": {"speaker": l["who"].upper(), "style": (POEM if l.get("poem") else BASE) + (l.get("style") or e.get("acts", {}).get(l["who"], "") + " NOW: " + l["act"])}} for l in e["lines"]]
     one = lambda w: {"prebuiltVoiceConfig": {"voiceName": e["voices"][w][0]}}
     cfg = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [{"speaker": w.upper(), "voiceConfig": one(w)} for w in who]}} if len(who) > 1 else {"voiceConfig": one(who[0])}
     return {"contents": [{"role": "user", "parts": parts}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": cfg}}
