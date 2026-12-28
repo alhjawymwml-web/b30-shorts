@@ -104,7 +104,7 @@ function draw(i) {
   x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = "#000"; x.fillRect(0, 0, W, H);
   if (s.view === "w") {
     const jump = 1 - ease(t / 0.18); cam(0.92 + 0.10 * ease(p) + 0.25 * jump, 540, 760, 540 + (v > 0.5 ? 5 * Math.sin(t * 60) * v : 0), 800); studio(t); woman(t, W1, { glass: s.glass, brow: 1, look: s.look ?? 0.4 });
-    desk(); if (g === "book") { const q = ease((T - (s.show || s.from + 0.2)) / 0.22); book(820, 1150 + 1300 * (1 - q), 0.78, 0.09 + 0.02 * Math.sin(t * 9), "750", "صفحة"); if (s.show2) { const q2 = ease((T - s.show2) / 0.2); if (q2 > 0) book(790, 1130 - 900 * (1 - q2), 0.86, -0.06 + 0.02 * Math.sin(t * 9), "750", "", "#ffc928", "#d99a00", "#1b1210", 1); } arm(190, 2260, 300, 1180 - 60 * v, 58); hand(300, 1118 - 60 * v, -0.2 + 0.3 * Math.sin(t * 7), "point", "w", -1.05); } else womanHands(t, v, t, { pairs: s.pairs || 1 });
+    desk(); if (g === "book") { const q = ease((T - (s.show || s.from + 0.2)) / 0.22); book(846, 1216 + 1300 * (1 - q), 0.70, 0.09 + 0.02 * Math.sin(t * 9), "750", "صفحة"); if (s.show2) { const q2 = ease((T - s.show2) / 0.2); if (q2 > 0) book(838, 1212 - 1000 * (1 - q2), 0.74, -0.06 + 0.02 * Math.sin(t * 9), "750", "", "#ffc928", "#d99a00", "#1b1210", 1); } arm(190, 2260, 300, 1180 - 60 * v, 58); hand(300, 1118 - 60 * v, -0.2 + 0.3 * Math.sin(t * 7), "point", "w", -1.05); } else womanHands(t, v, t, { pairs: s.pairs || 1 });
   } else if (s.view === "m") {
     cam(0.94 + 0.08 * ease(p), 540, 760, 540, 800); studio(t + 9, 0); man(t, M1, { sink: s.sink || 0, look: s.look ?? -0.3, brow: s.brow ? ease((t - 0.15) / 0.25) : 0, smile: s.smile, pen: s.pen, shutEyes: s.shut }); desk();
   } else if (s.view === "two") {  // the picture everybody knows from the show: both of them, she above, he below

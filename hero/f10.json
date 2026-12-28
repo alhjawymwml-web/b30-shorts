@@ -6,131 +6,20 @@
  "plate": "",
  "title": "750 صفحة عن الكهرباء 😂 الشابندر ومها الدوري كارتون #العراق #تحشيش #ضحك #كارتون #shorts",
  "idea": "The owner's wish of 28-12: the talk show that Iraqis watch again and again (1.1M on the official video, comments of this month: the best classico of Iraq), with their own words, drawn by us. One story in one sentence: she asks him for 750 pages about electricity instead of Shakira, and at this very word the light goes out.",
- "source": [
-  "https://youtu.be/M1Z-RUgb8Zk (live talk of 27-6-2021; minutes 32 and 33)"
- ],
+ "source": ["https://youtu.be/M1Z-RUgb8Zk (live talk of 27-6-2021; minutes 32 and 33)"],
  "rules": "Only words that they really said, the minute stands on the sign; no picture and no sound of the channel; our own voices, not like theirs. Left out: faith, the party and its leader, the accusations (drugs, certificates). Both are drawn kindly. The guest is Ghalib, not his brother Izzat. The host in the film is Abu Farhan: he never says a word.",
  "words": "Heard six times: the light model three times (28-12 08:00) and gemini-3.6-flash twice for each place (28-12 11:05). They agree on every sentence used here. 'Excellent' four times is HIS answer, not hers; 'well done, so there will be another 750 pages' is hers. Left out because the hearings differ: her words while she laughs (32:34), and 'I am a soldier, not a leader' (99:26, it is about her party).",
- "voices": {
-  "w": [
-   "Kore",
-   ""
-  ],
-  "m": [
-   "Charon",
-   ""
-  ]
- },
- "end": [
-  "شنو أحلى جملة",
-  "بهاللقاء؟"
- ],
+ "voices": {"w": ["Kore", ""], "m": ["Charon", ""]},
+ "end": ["شنو أحلى جملة", "بهاللقاء؟"],
  "lines": [
-  {
-   "scene": "book",
-   "who": "w",
-   "say": "وانت حضرتك كتبت سبعمية وخمسين صفحة عن شاكيرا!",
-   "min": 32,
-   "after": 0.15,
-   "fx": [
-    [
-     "thud",
-     1.45,
-     0.8
-    ]
-   ],
-   "vol": 2,
-   "act": "lively, quick, sure of herself, accusing with a smile, like a teacher who caught a pupil"
-  },
-  {
-   "scene": "body",
-   "who": "m",
-   "say": "مو شاكيرا. عن الجسد! مو عن شاكيرا.",
-   "min": 32,
-   "after": 0.15,
-   "act": "very calm, slow, deep, dry, he corrects a detail as if it were science",
-   "vol": 0
-  },
-  {
-   "scene": "more",
-   "who": "m",
-   "say": "إي إي، عن الجسد. وسوف أكتب أكثر!",
-   "min": 32,
-   "after": 0.12,
-   "act": "calm and proud, the last words a solemn promise",
-   "vol": 0
-  },
-  {
-   "scene": "wow",
-   "who": "w",
-   "say": "أحسنت! إذن راح يكون هناك سبعمية وخمسين صفحة أخرى!",
-   "min": 32,
-   "after": 0.1,
-   "act": "laughs out loud, sarcastic praise, then quick and amused",
-   "vol": 1
-  },
-  {
-   "scene": "fine",
-   "who": "m",
-   "say": "ممتاز، ممتاز، ممتاز، ممتاز!",
-   "min": 32,
-   "after": 1.15,
-   "act": "very bored and polite, eyes half closed, each word quicker and flatter than the one before, he does not listen at all",
-   "vol": 0,
-   "fx": [
-    [
-     "glint",
-     "e+0.45",
-     0.5
-    ]
-   ]
-  },
-  {
-   "scene": "power",
-   "who": "w",
-   "say": "بدال ما تكتبلي سبعمية وخمسين صفحة تصف بيها مفاتن وجسد شاكيرا، اكتبلي سبعمية وخمسين صفحة عن الكهرباء!",
-   "min": 33,
-   "after": 4.3,
-   "fx": [
-    [
-     "thud",
-     1.2,
-     0.7
-    ],
-    [
-     "thud",
-     3.6,
-     1.0
-    ],
-    [
-     "off",
-     "e+0.02",
-     1.0
-    ],
-    [
-     "cricket",
-     "e+0.75",
-     0.5
-    ],
-    [
-     "kettle",
-     "e+1.7",
-     1.1
-    ],
-    [
-     "pop",
-     "e+2.9",
-     0.8
-    ]
-   ],
-   "act": "starts sharp and quick, then EVERY WORD LOUDER AND HIGHER than the one before, like a teacher who loses her patience; the last two words are A HUGE SCREAM OF RAGE, as loud as a human can, high pitched, the voice breaks, the last vowel is dragged out",
-   "vol": 3
-  }
+  {"scene": "book", "who": "w", "say": "وانت حضرتك كتبت سبعمية وخمسين صفحة عن شاكيرا!", "min": 32, "after": 0.15, "fx": [["thud", 1.45, 0.8]], "vol": 2, "act": "lively, quick, sure of herself, accusing with a smile, like a teacher who caught a pupil", "group": 3},
+  {"scene": "body", "who": "m", "say": "مو شاكيرا. عن الجسد! مو عن شاكيرا.", "min": 32, "after": 0.15, "act": "very calm, slow, deep, dry, he corrects a detail as if it were science", "vol": 0, "group": 3},
+  {"scene": "more", "who": "m", "say": "إي إي، عن الجسد. وسوف أكتب أكثر!", "min": 32, "after": 0.12, "act": "calm and proud, the last words a solemn promise", "vol": 0, "group": 3},
+  {"scene": "wow", "who": "w", "say": "أحسنت! إذن راح يكون هناك سبعمية وخمسين صفحة أخرى!", "min": 32, "after": 0.1, "act": "laughs out loud, sarcastic praise, then quick and amused", "vol": 1, "group": 3},
+  {"scene": "fine", "who": "m", "say": "ممتاز، ممتاز، ممتاز، ممتاز!", "min": 32, "after": 1.15, "act": "very bored and polite, eyes half closed, each word quicker and flatter than the one before, he does not listen at all", "vol": 0, "fx": [["glint", "e+0.45", 0.5]]},
+  {"scene": "power", "who": "w", "say": "بدال ما تكتبلي سبعمية وخمسين صفحة تصف بيها مفاتن وجسد شاكيرا، اكتبلي سبعمية وخمسين صفحة عن الكهرباء!", "min": 33, "after": 4.3, "fx": [["thud", 1.2, 0.7], ["thud", 3.6, 1.0], ["off", "e+0.02", 1.0], ["cricket", "e+0.75", 0.5], ["kettle", "e+1.7", 1.1], ["pop", "e+2.9", 0.8]], "act": "starts sharp and quick, then EVERY WORD LOUDER AND HIGHER than the one before, like a teacher who loses her patience; the last two words are A HUGE SCREAM OF RAGE, as loud as a human can, high pitched, the voice breaks, the last vowel is dragged out", "vol": 3, "group": 3}
  ],
- "acts": {
-  "w": "She is a quick, sharp, self-assured Iraqi woman in a live television debate, never out of breath, she enjoys winning.",
-  "m": "He is an old Iraqi thinker, deep slow dry voice, nothing can hurry him, he is secretly amused."
- },
+ "acts": {"w": "She is a quick, sharp, self-assured Iraqi woman in a live television debate, never out of breath, she enjoys winning.", "m": "He is an old Iraqi thinker, deep slow dry voice, nothing can hurry him, he is secretly amused."},
  "credit": "كارتون: نفس كلامهم بلقاء 2021، والرسم والصوت من عدنا",
  "cut": "28-12: the words of minute 99 (don't call me Maha / say Ghalib to me / you will be a deputy) were in the dark at the end. The stranger would leave there, and a woman and a man alone in the dark look indecent, which nobody said or did. They can be a second film, in the light."
 }
