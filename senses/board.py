@@ -134,6 +134,9 @@ def learn():
 
 
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["say"]:  # python3 senses/board.py say f11 '{"checked": {"voice": "..."}, "ok": "2026-12-28"}'  -> into the one line of this film
+        p = HERE / "plan.json"; L = p.read_text(encoding="utf-8").split("\n"); i = next(i for i, x in enumerate(L) if x.startswith(f'  {{"id": "{sys.argv[2]}"')); f, new = json.loads(L[i].rstrip(",")), json.loads(sys.argv[3])
+        ids = {q["id"] for q in ASK}; bad = set(new.get("checked", {})) - ids; assert not bad, f"no such question: {bad}"; f.setdefault("checked", {}).update(new.pop("checked", {})); f.update(new); L[i] = "  " + json.dumps(f, ensure_ascii=False) + ("," if L[i].endswith(",") else ""); p.write_text("\n".join(L), encoding="utf-8"); print("SAID", f["id"], "open:", *[q["id"] for q in ASK if f["c"] in q.get("c", [f["c"]]) and q["id"] not in f["checked"]]); sys.exit()
     if sys.argv[1:2] == ["check"]:  # the questions of one film that nobody has answered yet
         f = next(f for f in json.loads((HERE / "plan.json").read_text(encoding="utf-8"))["films"] if f["id"] == sys.argv[2]); [print(q["id"], "|", q["q"], "|", f.get("checked", {}).get(q["id"], "NOT ANSWERED")) for q in ASK if f["c"] in q.get("c", CH)]; sys.exit()
     B = learn()

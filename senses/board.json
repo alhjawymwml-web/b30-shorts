@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 11:10",
+ "made": "2026-12-28 11:11",
  "films": [
   {
    "id": "f03",
@@ -155,6 +155,17 @@
    "name": "شد عين النوارس: أبو فرحان يرد شعر على الزيدي (طلب المالك)",
    "files": 3,
    "spare": "farhan-f02-3",
+   "checked": {
+    "first": "a gull with a red blindfold flies past his face at 0.0 and lands on his hair at 1.4",
+    "point": "he recites about gulls, a poor old man answers in the same verse with prices, salary, electricity (stranger said it alone)",
+    "2d": "Abu Farhan flat, the guest with more shades (wish of the owner), both drawn",
+    "flag": "no flag",
+    "end": "he has lost his voice, the question asks for a verse of your own",
+    "money": "the first film in verse; nobody explodes, he loses his voice instead",
+    "ours": "the verse is by the poet Dr. Wisam al-Rubaie, recited by al-Zaidi on 25-12, named in the text; answers, drawing and voices ours; no sound of the interview",
+    "stranger": "wanted to leave at 5 to 6 s (same picture for 7 s): birds and a faster recital added; he found a wrong verb and a weak verse: both changed"
+   },
+   "swipe": 33,
    "done": [
     true,
     true,
@@ -175,6 +186,18 @@
    "date": "2026-12-30",
    "name": "الصورة الجماعية",
    "spare": "سباق كرات",
+   "checked": {
+    "first": "the big USA ball shouts at tiny Luxembourg at 0.0, the name is there from the first picture",
+    "point": "the big ones fight for the middle, tiny Luxembourg gets it because it is the richest per person (stranger said it alone)",
+    "2d": "drawn balls, red carpet, a chart; no 3D",
+    "music": "-14.0 LUFS, music under the voices (gate 28-12 11:09)",
+    "flag": "no holy names; India and China without a map",
+    "end": "the photo is posted, hearts fly, WHO BELONGS IN THE MIDDLE? is answered with one country",
+    "money": "new against d01 to d04: nobody gives anything back, nobody comes for food; six want one place and the smallest wins by a number",
+    "ours": "all drawn by our code, voices Google, numbers with sources in the text",
+    "stranger": "stays to the end, danger at 8 to 11 s: 1.2 s cut there; did not understand the question about the row and the cut sign: both changed"
+   },
+   "swipe": 23,
    "files": 0,
    "done": [
     true,
