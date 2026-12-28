@@ -71,13 +71,18 @@ def post():
     else:
         WORK.mkdir(parents=True, exist_ok=True); D.sh("gh", "release", "download", "long-" + i, "--dir", str(WORK), "--clobber"); t, cast = (json.loads((WORK / f).read_text(encoding="utf-8")) for f in ("t.json", "cast.json"))
         if bad := quality(WORK, e, t, cast): D.fail("not posted: " + "; ".join(bad))
-        item = {"type": "video", "url": put(WORK / "film.mp4", "video/mp4"), "thumbnail": put(WORK / "thumb.jpg", "image/jpeg")}
+        item = {"type": "video", "url": put(WORK / "film.mp4", "video/mp4")}; pic = {} if old else {"thumbnail": put(WORK / "thumb.jpg", "image/jpeg")}  # an earlier try failed: this one goes without the outside picture (YouTube takes one only from a channel with a confirmed phone number)
         yt = {"title": e["title"], "visibility": "public", "madeForKids": False, "containsSyntheticMedia": False, "categoryId": "1", "defaultLanguage": "en", "defaultAudioLanguage": "en", **({"firstComment": e["comment"]} if e.get("comment") else {})}
         sub = [{"url": put(WORK / "film.srt", "application/x-subrip"), "language": "en"}]
-        for k, extra in enumerate(({"subtitles": sub}, {})):  # without the subtitles only if they are the reason
+        sub = {"subtitles": sub}
+        for k in range(3):  # without the subtitles or the outside picture only if they are the reason
+            extra = {**pic, **sub}
             c, d = D.call("POST", "/posts", {"content": text(e, t), "tags": e["tags"], "externalId": ext, "publishNow": True, "mediaItems": [{**item, **extra}], "platforms": [{"platform": "youtube", "accountId": acc, "platformSpecificData": yt}]}, {"Idempotency-Key": f"{ext}-{len(old)}-{k}"})
             print("Zernio HTTP", c, str(d.get("warnings") or "")[:300])
-            if c != 400 or "ubtitle" not in json.dumps(d): break
+            why = json.dumps(d).lower()
+            if c == 400 and sub and "subtitle" in why: sub = {}
+            elif c == 400 and pic and "thumbnail" in why: pic = {}
+            else: break
         p = (d.get("post") or {}).get("_id")
         if not p and (c == 0 or c >= 500 or c == 409): time.sleep(30); p = next((q["_id"] for q in D.existing(ext) if q.get("status") not in ("failed", "cancelled")), None)
         if not p: D.fail(f"Zernio refused the film: HTTP {c} {str(d.get('error'))[:300]}")
