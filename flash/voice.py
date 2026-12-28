@@ -37,7 +37,7 @@ def voiceover(e, decode, sr):
     if e["id"] in links:
         raw = f"/tmp/flash/raw-{e['id']}"
         urllib.request.urlretrieve(links[e["id"]], raw)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", "atempo=1.05", "-ar", "44100", "-b:a", "160k", mp3], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", f"atempo={e.get('tempo', 1.05)}", "-ar", "44100", "-b:a", "160k", mp3], check=True)
     a = decode(mp3)
     a = a * (0.9 / max(1e-6, np.abs(a).max()))
     dur = len(a) / sr

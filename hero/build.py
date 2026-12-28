@@ -1,5 +1,6 @@
 """Voices, sounds, times and mouth of a comedy episode: python3 hero/build.py hero/h01.json OUTDIR [--fake]   (run it from the root of the repository)
 Each person has one Gemini file, made by voices/gemini.py ("voice N h01"), or the whole talk is one file: "take": "TAG/FILE" (voices/talk.py, a feeling for every line). --fake uses a tone in place of the voices.
+"show" = the caption, word for word as many words as "say" ("say" of a poem carries vowel signs and long vowels for the voice; nobody wants to read them). "tempo" of an episode: 1 = as recorded (a poem), else 1.05.
 "vol" in a line = louder or quieter than the talk in dB, so that a shout is louder than a whisper."""
 import json, re, subprocess, sys, wave
 import numpy as np
@@ -18,8 +19,8 @@ def fake(lines):
     res = []
     for l in lines:
         t, ws = 0.1, []
-        for w in l["say"].split():
-            d = (len(w) + 1) / 13; ws.append([w, t, d]); t += d
+        for w in (l.get("show") or l["say"]).split():
+            d = (len(w) + 1) / l.get("fake", 13); ws.append([w, t, d]); t += d
         a = np.zeros(int((t + 0.1) * SR))
         for _, s, d in ws:
             n = int(d * 0.8 * SR); a[int(s * SR):int(s * SR) + n] = 0.3 * np.sin(np.arange(n) * 2 * np.pi * 140 / SR) * np.hanning(n)
@@ -32,14 +33,15 @@ if "--fake" not in sys.argv:
     sys.path.insert(0, "flash")
     from voice import voiceover
 if ep.get("take") and "--fake" not in sys.argv:
-    all_ = iter(voiceover({"id": ep["id"], "s": [{"say": l["say"]} for l in ep["lines"]]}, decode, SR)); said = {w: all_ for w in ep["voices"]}
+    all_ = iter(voiceover({"id": ep["id"], "tempo": ep.get("tempo", 1.05), "s": [{"say": l["say"]} for l in ep["lines"]]}, decode, SR)); said = {w: all_ for w in ep["voices"]}
 for who in ep["voices"] if not said else ():
     ls = [l for l in ep["lines"] if l["who"] == who]
-    said[who] = iter(fake(ls) if "--fake" in sys.argv else voiceover({"id": ep["id"] + who, "s": [{"say": l["say"]} for l in ls]}, decode, SR))
+    said[who] = iter(fake(ls) if "--fake" in sys.argv else voiceover({"id": ep["id"] + who, "tempo": ep.get("tempo", 1.05), "s": [{"say": l["say"]} for l in ls]}, decode, SR))
 
 t, S, W, V, g = 0.0, [], [], [], 0
 for l in ep["lines"]:
     ws, a = next(said[l["who"]]); a = a.astype(float)
+    if l.get("show"): v = l["show"].split(); assert len(v) == len(l["say"].split()) == len(ws), ("show and say differ", l["scene"]); ws = [[q, s, d] for q, (_, s, d) in zip(v, ws)]
     if l.get("cut"): continue  # recorded, but left out of the film
     if l.get("phone"):  # through a telephone
         q = np.fft.rfft(a); hz = np.fft.rfftfreq(len(a), 1 / SR); a = np.fft.irfft(q * ((hz > 420) & (hz < 3100)), len(a)); a = np.tanh(a * 4 / max(1e-6, np.abs(a).max())) * 0.3

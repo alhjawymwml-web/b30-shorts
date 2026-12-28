@@ -10,7 +10,7 @@
   "https://youtu.be/8fgugQi4Z2s (public talk of 25-12-2026: he recites the line)",
   "the line is by the poet Dr. Wissam al-Rubaie (named in the description of https://youtu.be/LUZ1yACVxBY); only this one line is quoted, the poet is named in our text"
  ],
- "metre": "mafa'ilun x3, the first foot without its short syllable: shid 'e nin | na wa ris lish | sha wa ti truh // shid 'e nil | ghu ra buy ru | hil mo ta. Rhyme: -uh in the first half, -ota in the second. Ours: shid 'e nil | 'i ra qi lit | ta ma tat ruh // bas sham mis | si 'ir bi hin | gi ta' so ta; shid 'e nil | mu waz zaf lir | ra wa tib truh // yi jir ra tib | yi sal lim win | khi fi so ta; shid 'e nil | gi lo bat liz | za lam it ruh // shid 'e nil | mu wal lid yin | 'i rif so ta.",
+ "metre": "mafa'ilun x3, the first foot without its short syllable: shid 'e nin | na wa ris lish | sha wa ti truh // shid 'e nil | ghu ra buy ru | hil mo ta. Rhyme: -uh in the first half, -ota in the second. Ours: shid 'e nil | 'i ra qi lit | ta ma tat ruh // bas sham mis | si 'ir bi han | gi ta' so ta; shid 'e nil | mu waz zaf lir | ra wa tib truh // yi jir ra tib | yi sal lim win | khi fi so ta; shid 'e nil | gi lo bat liz | za lam it ruh // shid 'e nil | mu wal lid yin | 'i rif so ta.",
  "rules": "Drawn caricature by our own code, kind to him: he recites well and he applauds the answer. Our own voice, not like his. No party, no faith, no accusation; the crow and the dead are only heard, never drawn. Other channels already drew a gull and a crow with a blindfold: we do not.",
  "voices": {
   "f": [
@@ -37,7 +37,9 @@
    "say": "شِدْ عينِ النَّوارِسْ لِلشَّواطي تْروووح",
    "after": 0.45,
    "vol": 0,
-   "act": ""
+   "act": "",
+   "show": "شد عين النوارس للشواطي تروح",
+   "fake": 9
   },
   {
    "scene": "z2",
@@ -45,7 +47,9 @@
    "say": "شِدْ عينِ الغُرابْ ويْروحْ لِلمووتَه",
    "after": 0.35,
    "vol": 0,
-   "act": ""
+   "act": "",
+   "show": "شد عين الغراب ويروح للموتى",
+   "fake": 9
   },
   {
    "scene": "reply",
@@ -62,15 +66,19 @@
    "say": "شِدْ عينِ العِراقي لِلطَّماطَة تْروووح",
    "after": 0.45,
    "vol": 0,
-   "act": ""
+   "act": "",
+   "show": "شد عين العراقي للطماطة تروح",
+   "fake": 9
   },
   {
    "scene": "v1b",
    "who": "f",
-   "say": "بَسْ شَمِّ السِّعِرْ بيها.. وِانْگِطَعْ صووتَه",
+   "say": "بَسْ شَمِّ السِّعِرْ بيها.. اِنْگِطَعْ صووتَه",
    "after": 0.4,
    "vol": 0,
-   "act": ""
+   "act": "",
+   "show": "بس شم السعر بيها.. انگطع صوته",
+   "fake": 9
   },
   {
    "scene": "v2a",
@@ -78,7 +86,9 @@
    "say": "شِدْ عينِ المُوَظَّفْ لِلرَّواتِبْ تْروووح",
    "after": 0.45,
    "vol": 1,
-   "act": ""
+   "act": "",
+   "show": "شد عين الموظف للرواتب تروح",
+   "fake": 9
   },
   {
    "scene": "v2b",
@@ -86,7 +96,9 @@
    "say": "يِجي الرّاتِبْ يِسَلِّمْ.. وِينْخِفي صووتَه",
    "after": 0.4,
    "vol": 1,
-   "act": ""
+   "act": "",
+   "show": "يجي الراتب يسلم.. وينخفي صوته",
+   "fake": 9
   },
   {
    "scene": "v3a",
@@ -94,7 +106,9 @@
    "say": "شِدْ عينِ الگُلوباتْ لِلظَّلامْ تْروووح",
    "after": 0.5,
    "vol": 2,
-   "act": ""
+   "act": "",
+   "show": "شد عين الگلوبات للظلام تروح",
+   "fake": 9
   },
   {
    "scene": "v3b",
@@ -102,7 +116,9 @@
    "say": "شِدْ عيني.. المُوَلِّدْ يِنْعِرِفْ صووتَه!",
    "after": 0.5,
    "vol": 3,
-   "act": ""
+   "act": "",
+   "show": "شد عيني.. المولد ينعرف صوته!",
+   "fake": 9
   },
   {
    "scene": "again",
@@ -120,5 +136,6 @@
    "vol": -3,
    "act": "his voice is GONE: only a hoarse, broken whisper, almost no tone, desperate"
   }
- ]
+ ],
+ "tempo": 1.0
 }
