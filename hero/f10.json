@@ -126,5 +126,9 @@
    "act": "warm, sleepy, comforting a child in the dark",
    "vol": -1
   }
- ]
+ ],
+ "acts": {
+  "w": "She is a quick, sharp, self-assured Iraqi woman in a live television debate, never out of breath, she enjoys winning.",
+  "m": "He is an old Iraqi thinker, deep slow dry voice, nothing can hurry him, he is secretly amused."
+ }
 }
