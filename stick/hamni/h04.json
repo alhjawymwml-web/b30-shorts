@@ -6,7 +6,7 @@
  "title": "ملزمة بالفلافل 😂 #حمني #العراق #تحشيش #امتحانات #shorts",
  "idea": "The sister worries: exam tomorrow and she has not opened her notes. Hamni already gave them away: his falafel is wrapped in them.",
  "end": [
-  "منو أكثر واحد يگلك ما قريت ويطلع الأول؟",
+  "منو يگلك ما قريت ويطلع الأول؟",
   "اكتب اسمه"
  ],
  "voices": {
@@ -59,7 +59,7 @@
    "scene": "open",
    "who": "f",
    "say": "أبو الفلافل فتحها.",
-   "after": 2.5,
+   "after": 2.9,
    "act": "relaxed and happy for her, chewing a little, as if it is good news",
    "vol": -1,
    "fx": [
@@ -159,7 +159,7 @@
    "cap": 1560
   },
   {
-   "at": "open.end+0.9",
+   "at": "open.end+0.85",
    "bg": "home",
    "blur": 2,
    "cam": [
@@ -177,7 +177,8 @@
      "act": "shock"
     }
    ],
-   "shake": 6
+   "shake": 6,
+   "ask": 1
   }
  ]
 }

@@ -66,7 +66,7 @@
    "scene": "show",
    "who": "f",
    "say": "اقرا.",
-   "after": 2.6,
+   "after": 3.3,
    "act": "very calm, one short word, turns the telephone round",
    "vol": -1,
    "fx": [
@@ -165,7 +165,7 @@
    "cap": 1330
   },
   {
-   "at": "show.end+1.5",
+   "at": "show.end+1.45",
    "bg": "street",
    "blur": 2,
    "cam": [
@@ -177,13 +177,14 @@
    "who": [
     {
      "p": "cand-shock",
-     "x": 560,
-     "y": 1990,
-     "z": 1.95,
+     "x": 550,
+     "y": 1970,
+     "z": 1.78,
      "act": "shock"
     }
    ],
-   "shake": 6
+   "shake": 6,
+   "ask": 1
   }
  ]
 }
