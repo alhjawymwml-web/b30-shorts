@@ -9,12 +9,12 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - Judge marks better than a coin (14 pairs; under 30 pairs this is a guess): drawing 0.68 of 14, surprise 0.64 of 14, laughs 0.61 of 14, funny 0.61 of 14, comments 0.57 of 14, tags 0.54 of 14
 - Voices: 47 lines heard, middle 7.9 of 10; feelings that come out best: screams 8.4, rage 8.4, stretched 8.2, slow 8.0; worst: slow 8.0, stretched 8.2, screams 8.4, rage 8.4
 - Followers: Who Wins?: 9 (+0 in 1 days); أبو فرحان: 0 (+0 in 1 days); الطابق الجاي: 14 (+0 in 1 days)
-- Drawings: 53 of 100 are used as they are (47 judged), 6 were corrected, 16 drawn again. One shot needs about 4 tries to be 90% sure.
+- Drawings: 47 of 100 are used as they are (53 judged), 6 were corrected, 22 drawn again. One shot needs about 4 tries to be 90% sure.
 - Faults that come back: wrong moustache 5x, wrong thing 4x, weak face 3x, moustache lost 2x, double part 2x, missing hand 1x, broken body 1x
-- Used at once: strong feeling 20% (5) against 57% (42), talk of hands 50% (22) against 56% (25), close-up 50% (16) against 55% (31), long text 50% (16) against 55% (31), something in the hand 56% (16) against 52% (31)
+- Used at once: strong feeling 20% (5) against 50% (48), close-up 42% (19) against 50% (34), long text 42% (19) against 50% (34), talk of hands 44% (25) against 50% (28), something in the hand 47% (19) against 47% (34)
 - Drawing time of one 576x1024 picture: klein4 with 0 model picture(s) 16 min (15), klein3 with 0 model picture(s) 24 min (2), klein4 with 1 model picture(s) 25 min (23)
 - Moving: the free model gave 9 of 22 clips that were asked for (its minutes run out), our own code moved 23 of 23.
-- Machine time goes to: draw 8.8 h (middle 38 min), render 5.5 h (middle 2 min), farhan 5.2 h (middle 34 min), race 2.5 h (middle 2 min), floor 2.1 h (middle 21 min); fails most: remix 3 of 3, talk 1 of 3, render 13 of 73
+- Machine time goes to: draw 10.8 h (middle 38 min), render 5.5 h (middle 2 min), farhan 5.2 h (middle 34 min), race 2.5 h (middle 2 min), floor 2.1 h (middle 21 min); fails most: remix 3 of 3, talk 1 of 3, render 13 of 73
 - Try story-or-game: Does a story of countries beat a ball game? story 2, game 2 films. TOO EARLY, decide nothing by it
 - Try floor-or-fact: Does a floor story beat a fact? floor story 2, fact 1 films. TOO EARLY, decide nothing by it
 - Try hamni-or-old: Does Hamni beat what the channel posted before? Hamni 0, facts and floors 3 films. TOO EARLY, decide nothing by it
@@ -27,11 +27,11 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - film forecast: 2 forecasts, 0 checked, no result yet
 - growth forecast: 4 forecasts, 0 checked, no result yet
 - trend stays 2 days: 25 forecasts, 0 checked, no result yet
-- picture eye: 13 forecasts, 0 checked, no result yet
+- picture eye: 38 forecasts, 0 checked, no result yet
 
 ## Data bases
 
-- art: 99
+- art: 124
 - decisions: 24
 - films: 2,906
 - followers: 3
@@ -46,7 +46,7 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - profiles: 4
 - speed: 440
 - stay: 5
-- steps: 249
+- steps: 252
 - trends: 35
 - voices: 47
 - watched: 15
@@ -55,4 +55,4 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 
 | day | films known | film forecast right | judge pairs | lines in all data bases |
 |---|---|---|---|---|
-| 2026-12-28 | 2906 | 0.517 | 14 | 4,127 |
+| 2026-12-28 | 2906 | 0.517 | 14 | 4,155 |
