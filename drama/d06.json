@@ -21,7 +21,7 @@
   {"scene": "count", "who": "us", "say": "Three! Two! One!", "after": 0.02, "mood": "count", "fx": [["hit", "w:three", 0.9], ["hit", "w:two", 0.9], ["hit", "w:one", 1.0]]},
   {"scene": "no", "who": "iq", "say": "No.", "before": 0.12, "after": 0.5, "mood": "stop", "fx": [["scratch", 0.0, 1.0], ["cricket", 0.35, 0.5]]},
   {"scene": "who", "who": "us", "say": "WHO stopped midnight?!", "after": 0.25, "mood": "dark", "fx": [["tick", "e+0.05", 0.7]]},
-  {"scene": "sixty", "who": "iq", "say": "Sixty seconds. My idea.", "after": 0.3, "mood": "duel", "fx": [["boom", "w:sixty", 0.8], ["clack", "w:idea", 0.7]]},
+  {"scene": "sixty", "who": "iq", "say": "Sixty seconds. My idea.", "after": 0.75, "mood": "duel", "fx": [["boom", "w:sixty", 0.8], ["clack", "w:idea", 0.7]]},
   {"scene": "british", "who": "uk", "say": "Nonsense! Time is BRITISH!", "after": 0.85, "mood": "fun", "fx": [["gong", "w:british", 0.6], ["boing", "e+0.10", 0.8], ["clank", "e+0.42", 1.0]]},
   {"scene": "watch", "who": "ch", "say": "My watch says... NOTHING!", "after": 0.55, "fx": [["tick", 0.0, 0.8], ["tick", 0.25, 0.8], ["pop", "w:nothing-0.1", 0.9], ["boing", "w:nothing", 0.9], ["tumble", "e+0.05", 0.8]]},
   {"scene": "want", "who": "us", "say": "What do you WANT?!", "after": 0.1, "mood": "dark", "fx": [["boom", "w:want", 0.8]]},
