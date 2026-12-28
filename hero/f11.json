@@ -206,9 +206,9 @@
   {
    "scene": "moral",
    "who": "f",
-   "say": "تگدر تشد عينك، بس جيبك يشوف!",
-   "after": 2.2,
-   "act": "after the noise: quiet, honest, straight from the heart, every word clear, a short pause in the middle",
+   "say": "إحنا نشوف وعيوننا مشدودة... وهمّه مفتّحة وما يشوفون!",
+   "after": 2.8,
+   "act": "his voice is hoarse and used up, almost a whisper, slow, very serious and wise, straight to the listener; a long pause in the middle; the second half a little stronger, bitter smile",
    "vol": 1
   }
  ],

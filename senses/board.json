@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 15:53",
+ "made": "2026-12-28 15:57",
  "films": [
   {
    "id": "f03",
@@ -56,6 +56,40 @@
    "mark": "ready"
   },
   {
+   "id": "f11",
+   "c": "abufarhan",
+   "date": "2026-12-29",
+   "name": "شد عين النوارس: أبو فرحان يرد شعر على الزيدي (طلب المالك)",
+   "files": 3,
+   "checked": {
+    "first": "the prime minister as a cartoon recites the line that 300K people watched, a blindfolded gull lands on his hair",
+    "point": "both viewers and the stranger said it: everybody finds his way blindfolded, the Iraqi knows the generator by its voice",
+    "2d": "drawn by our code and klein pictures, ink lines, flat",
+    "flag": "none",
+    "end": "he has lost his voice, his own rhyme; complete the line yourself",
+    "money": "new: a poetry duel, own verses, own ending",
+    "ours": "line of the poet Dr. Wisam al-Rubaie named in the text, answer ours; obvious drawn cartoon, satire line and voice note in the text",
+    "stranger": "7/10; wallet verse was dead, now a moth and a salary slip of 250; dark picture lighter; spelling mended",
+    "music": "no music; stage echo only; -14.5 LUFS, peak -3.1",
+    "face": "looked at at 2 pictures a second: same cap, moustache, nose, two hands",
+    "voice": "take 2 of 3 of talk-f11-8, chosen by measure (first half rises 188 to 230 Hz, second falls 191 to 144) and by two viewers (8 and 8 against 8 and 4), Iraqi 10, no wrong word"
+   },
+   "swipe": 33,
+   "done": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "n": 3,
+   "posted": false,
+   "at": "14:17",
+   "due": "2026-12-28",
+   "mark": "today"
+  },
+  {
    "id": "hole",
    "c": "whowins",
    "date": "2026-12-29",
@@ -76,33 +110,35 @@
    "mark": "ready"
   },
   {
-   "id": "f04",
+   "id": "f10",
    "c": "abufarhan",
    "date": "2026-12-30",
-   "name": "الزيدي وشلون ما يعصب",
-   "swipe": 25,
+   "name": "الشابندر ومها الدوري: 750 صفحة عن الكهرباء (طلب المالك)",
+   "art": 1,
+   "files": 1,
    "checked": {
-    "first": "the prime minister's face with his hand on his chin, as in the clip everybody saw, his full name below, speaks at 0.0",
-    "point": "the teacher of calm is tested with three bad news and explodes at the tomatoes; the angry-looking one stays calm",
-    "2d": "all drawn, he by our own code; both now sit in the same golden hall",
-    "music": "no music, -14.5 LUFS, pauses -42.8 dB",
-    "face": "redrawn after 9 public pictures: hair brushed up, thick brows, black moustache, short beard, broad face, open white collar, white pocket square",
-    "voice": "Google take 1 of talk-f04-8 chosen by measure: calm at 137 Hz, the first shout 0.84 s at 272 Hz, I am not angry 2.1 s at 244 Hz, last shout 1.75 s at 302 Hz; the shouts 4 to 5 dB louder than the calm lines",
+    "first": "she accuses from second 0 with her finger up, the book of 750 pages falls in",
+    "point": "he writes 750 pages about Shakira, she wants 750 about electricity, the light goes out",
+    "2d": "drawn by our own code, ink lines",
     "flag": "none",
-    "end": "what makes you angry more: electricity, dollar or tomatoes",
-    "money": "new: a test of calm with three news, a sign that counts the calm days, two persons, he fails his own lesson; f03 was a jewel shop with a customer",
-    "ours": "drawings, voices and sounds ours; al-Zaidi an obvious caricature, his only real sentence is public and sourced, voice not his; the satire line stands in the text of the video (label in the picture taken off at the owner's wish 28-12)",
-    "stranger": "stays to the end; asked for a name in the picture (done) and a question about the viewer (done)"
+    "end": "only eyes in the dark, then Abu Farhan with steam; which sentence do you like best",
+    "money": "new: a real talk retold as our own cartoon with our own ending",
+    "ours": "words from the talk on Dijlah TV of 27-6-2021 without faith, party or accusation, source in the text; drawing ours, voices synthetic and said so",
+    "stranger": "5/10 before: four hands, covered mouth, small words, sign; all four mended in f10-3",
+    "music": "no music, one hum in the dark; -14.5 LUFS, peak -3.6",
+    "face": "looked at all pictures: both keep face, glasses, two hands; the book no longer covers her mouth",
+    "voice": "take 1 of talk-f10-12 by measure: last line ends at 274 to 302 Hz, his four times very good at 82 Hz"
    },
+   "swipe": 27,
    "done": [
     true,
     true,
     true,
-    true,
+    false,
     false,
     false
    ],
-   "n": 4,
+   "n": 3,
    "posted": false,
    "at": "14:17",
    "due": "2026-12-29",
@@ -213,23 +249,23 @@
    "mark": "fine"
   },
   {
-   "id": "f08",
+   "id": "f04",
    "c": "abufarhan",
    "date": "2027-01-01",
-   "name": "المية والخمسين",
-   "files": 2,
+   "name": "الزيدي وشلون ما يعصب",
+   "swipe": 25,
    "checked": {
-    "first": "second 0: 100 = 50 side by side, one pupil complains, the other sleeps with a bubble at his nose",
-    "point": "he says all are equal until he is asked about his own salary; both viewers with sound told it back right",
-    "2d": "all six drawings flat 2D with ink lines",
-    "music": "pauses -32.9 dB and -39.4 dB, voice -14.7 dB; -14.5 LUFS, peak -4.4",
-    "face": "looked at all 30 pictures: cap, nose, moustache, white dress the same in shots 3, 5 and 6; pupil same glasses and jumper",
-    "voice": "recorded again with a shout of 332 Hz (112 before); viewers: natural 7 and 8, dialect 10 and 9, no word wrong",
-    "flag": "no flag, no writing on the walls but the plate of the headmaster",
-    "end": "the broom moves, the question asks for one word: headmaster or cleaner",
-    "money": "new: a school, a pupil who catches him with one question, he ends as the cleaner; none of the last five has this place or this end",
-    "ours": "drawings, voices and jokes made by us, said so in the text; no real person, no swearing",
-    "stranger": "5/10 before: nobody knew he was the headmaster, question covered the broom; plate and new question added in 2g, viewers with sound 8 and 8"
+    "first": "the prime minister's face with his hand on his chin, as in the clip everybody saw, his full name below, speaks at 0.0",
+    "point": "the teacher of calm is tested with three bad news and explodes at the tomatoes; the angry-looking one stays calm",
+    "2d": "all drawn, he by our own code; both now sit in the same golden hall",
+    "music": "no music, -14.5 LUFS, pauses -42.8 dB",
+    "face": "redrawn after 9 public pictures: hair brushed up, thick brows, black moustache, short beard, broad face, open white collar, white pocket square",
+    "voice": "Google take 1 of talk-f04-8 chosen by measure: calm at 137 Hz, the first shout 0.84 s at 272 Hz, I am not angry 2.1 s at 244 Hz, last shout 1.75 s at 302 Hz; the shouts 4 to 5 dB louder than the calm lines",
+    "flag": "none",
+    "end": "what makes you angry more: electricity, dollar or tomatoes",
+    "money": "new: a test of calm with three news, a sign that counts the calm days, two persons, he fails his own lesson; f03 was a jewel shop with a customer",
+    "ours": "drawings, voices and sounds ours; al-Zaidi an obvious caricature, his only real sentence is public and sourced, voice not his; the satire line stands in the text of the video (label in the picture taken off at the owner's wish 28-12)",
+    "stranger": "stays to the end; asked for a name in the picture (done) and a question about the viewer (done)"
    },
    "done": [
     true,
@@ -359,34 +395,33 @@
    "mark": "ready"
   },
   {
-   "id": "f11",
+   "id": "f08",
    "c": "abufarhan",
    "date": "2027-01-05",
-   "name": "شد عين النوارس: أبو فرحان يرد شعر على الزيدي (طلب المالك)",
-   "files": 3,
+   "name": "المية والخمسين",
+   "files": 2,
    "checked": {
-    "first": "the prime minister as a cartoon recites the line that 300K people watched, a blindfolded gull lands on his hair",
-    "point": "both viewers and the stranger said it: everybody finds his way blindfolded, the Iraqi knows the generator by its voice",
-    "2d": "drawn by our code and klein pictures, ink lines, flat",
-    "flag": "none",
-    "end": "he has lost his voice, his own rhyme; complete the line yourself",
-    "money": "new: a poetry duel, own verses, own ending",
-    "ours": "line of the poet Dr. Wisam al-Rubaie named in the text, answer ours; obvious drawn cartoon, satire line and voice note in the text",
-    "stranger": "7/10; wallet verse was dead, now a moth and a salary slip of 250; dark picture lighter; spelling mended",
-    "music": "no music; stage echo only; -14.5 LUFS, peak -3.1",
-    "face": "looked at at 2 pictures a second: same cap, moustache, nose, two hands",
-    "voice": "take 2 of 3 of talk-f11-8, chosen by measure (first half rises 188 to 230 Hz, second falls 191 to 144) and by two viewers (8 and 8 against 8 and 4), Iraqi 10, no wrong word"
+    "first": "second 0: 100 = 50 side by side, one pupil complains, the other sleeps with a bubble at his nose",
+    "point": "he says all are equal until he is asked about his own salary; both viewers with sound told it back right",
+    "2d": "all six drawings flat 2D with ink lines",
+    "music": "pauses -32.9 dB and -39.4 dB, voice -14.7 dB; -14.5 LUFS, peak -4.4",
+    "face": "looked at all 30 pictures: cap, nose, moustache, white dress the same in shots 3, 5 and 6; pupil same glasses and jumper",
+    "voice": "recorded again with a shout of 332 Hz (112 before); viewers: natural 7 and 8, dialect 10 and 9, no word wrong",
+    "flag": "no flag, no writing on the walls but the plate of the headmaster",
+    "end": "the broom moves, the question asks for one word: headmaster or cleaner",
+    "money": "new: a school, a pupil who catches him with one question, he ends as the cleaner; none of the last five has this place or this end",
+    "ours": "drawings, voices and jokes made by us, said so in the text; no real person, no swearing",
+    "stranger": "5/10 before: nobody knew he was the headmaster, question covered the broom; plate and new question added in 2g, viewers with sound 8 and 8"
    },
-   "swipe": 33,
    "done": [
     true,
     true,
     true,
-    false,
+    true,
     false,
     false
    ],
-   "n": 3,
+   "n": 4,
    "posted": false,
    "at": "14:17",
    "due": "2027-01-04",
@@ -451,41 +486,6 @@
    "posted": false,
    "at": "17:47",
    "due": "2027-01-05",
-   "mark": "fine"
-  },
-  {
-   "id": "f10",
-   "c": "abufarhan",
-   "date": "2027-01-07",
-   "name": "الشابندر ومها الدوري: 750 صفحة عن الكهرباء (طلب المالك)",
-   "art": 1,
-   "files": 1,
-   "checked": {
-    "first": "she accuses from second 0 with her finger up, the book of 750 pages falls in",
-    "point": "he writes 750 pages about Shakira, she wants 750 about electricity, the light goes out",
-    "2d": "drawn by our own code, ink lines",
-    "flag": "none",
-    "end": "only eyes in the dark, then Abu Farhan with steam; which sentence do you like best",
-    "money": "new: a real talk retold as our own cartoon with our own ending",
-    "ours": "words from the talk on Dijlah TV of 27-6-2021 without faith, party or accusation, source in the text; drawing ours, voices synthetic and said so",
-    "stranger": "5/10 before: four hands, covered mouth, small words, sign; all four mended in f10-3",
-    "music": "no music, one hum in the dark; -14.5 LUFS, peak -3.6",
-    "face": "looked at all pictures: both keep face, glasses, two hands; the book no longer covers her mouth",
-    "voice": "take 1 of talk-f10-12 by measure: last line ends at 274 to 302 Hz, his four times very good at 82 Hz"
-   },
-   "swipe": 27,
-   "done": [
-    true,
-    true,
-    true,
-    false,
-    false,
-    false
-   ],
-   "n": 3,
-   "posted": false,
-   "at": "14:17",
-   "due": "2027-01-06",
    "mark": "fine"
   },
   {
@@ -1345,12 +1345,16 @@
    "day": "2026-12-28",
    "ask": "فيديو للقاء عزت الشابندر ومها الدوري: نفس كلامهم بالضبط بس مرسوم 2D، لأن العراقيين يرجعون يشوفونه ويتونسون عليه",
    "state": "open",
-   "due": "2027-01-07",
+   "due": "2026-12-30",
    "now": "الفيلم كامل بالصوت وانرسل للمالك 28-12 الساعة 12:25. بالطابور ليوم 31-12 الساعة 14:17، وإذا ما عجبه ينشال",
    "moved": [
     [
      "2026-12-30",
      "أفلام أقل وأقوى: آخر صورة بيها أبو فرحان القديم"
+    ],
+    [
+     "2027-01-07",
+     "المالك يريده بأقرب وقت"
     ]
    ]
   },
@@ -1379,7 +1383,7 @@
    "day": "2026-12-28",
    "ask": "فيلم ثاني للزيدي: فيديو يقرا بي شعر «شد عين النوارس»، وأبو فرحان يرد عليه بشعر بنفس الوزن والقافية، والصوت لازم يتضبط حتى يطلع إلقاء شعر مو كلام عادي",
    "state": "open",
-   "due": "2027-01-05",
+   "due": "2026-12-29",
    "now": "الفيلم كامل بالصوت وانرسل للمالك 28-12 الساعة 12:25. الإلقاء انختار من 3 بالقياس وبمشاهدين (8 و8). بالطابور ليوم 30-12 الساعة 14:17",
    "moved": [
     [
@@ -1389,6 +1393,10 @@
     [
      "2026-12-30",
      "أفلام أقل وأقوى: ينرسم من جديد بأبو فرحان الجديد"
+    ],
+    [
+     "2027-01-05",
+     "المالك يريده بأقرب وقت"
     ]
    ]
   },
@@ -1397,12 +1405,16 @@
    "day": "2026-12-28",
    "ask": "قناة أبو فرحان: عوف شغلة «أني مو عصبي»، وخلي أبو فرحان أربعيني مو شايب",
    "state": "open",
-   "due": "2026-12-30",
+   "due": "2026-12-29",
    "now": "written down",
    "moved": [
     [
      "2026-12-29",
      "الشكل الجديد يحتاج رسم وصوت جديد"
+    ],
+    [
+     "2026-12-30",
+     "أول فيلم بالشكل الجديد هو الشعر"
     ]
    ]
   },

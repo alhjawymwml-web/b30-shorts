@@ -150,6 +150,15 @@
    ],
    "pic": "draw/pic/f11-11.png",
    "hd": "draw/pic/f11-11-hd.jpg"
+  },
+  {
+   "n": 12,
+   "at": "moral-0.1",
+   "draw": "{F} lifts his blindfold, behind him the people with blindfolds",
+   "seeds": [
+    7
+   ],
+   "pic": "draw-45/e-f11-12a-7.png"
   }
  ],
  "board": {

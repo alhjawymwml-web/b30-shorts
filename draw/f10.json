@@ -104,11 +104,13 @@
    "cap": 926
   },
   {
-   "n": 9,
-   "at": "power>+1.45",
-   "own": "draw/debate.js",
-   "view": "glow",
-   "delay": 0.35
+   "n": 10,
+   "at": "moral-0.25",
+   "draw": "{F} in the dark with a candle between two stacks of paper",
+   "seeds": [
+    7
+   ],
+   "pic": "draw-45/e-f10-10a-7.png"
   }
  ]
 }

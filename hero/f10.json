@@ -19,11 +19,15 @@
   "m": [
    "Charon",
    ""
+  ],
+  "f": [
+   "Fenrir",
+   ""
   ]
  },
  "end": [
-  "وإذا خلص الكتاب",
-  "بيا ضوة نقراه؟"
+  "الكهرباء يمكم هسه؟",
+  "إي لو لا؟"
  ],
  "lines": [
   {
@@ -94,7 +98,7 @@
    "who": "w",
    "say": "بدال ما تكتبلي سبعمية وخمسين صفحة تصف بيها مفاتن وجسد شاكيرا، اكتبلي سبعمية وخمسين صفحة عن الكهرباء!",
    "min": 33,
-   "after": 4.3,
+   "after": 1.7,
    "fx": [
     [
      "thud",
@@ -130,11 +134,20 @@
    "act": "starts sharp and quick, then EVERY WORD LOUDER AND HIGHER than the one before, like a teacher who loses her patience; the last two words are A HUGE SCREAM OF RAGE, as loud as a human can, high pitched, the voice breaks, the last vowel is dragged out",
    "vol": 3,
    "group": 3
+  },
+  {
+   "scene": "moral",
+   "who": "f",
+   "say": "ألف وخمسمية صفحة... وما بيهن ضوة!",
+   "after": 2.8,
+   "act": "alone in the dark with a candle: dry, tired, very calm; counts slowly the first half, a pause, then the second half quiet and clear as a final verdict",
+   "vol": 1
   }
  ],
  "acts": {
   "w": "She is a quick, sharp, self-assured Iraqi woman in a live television debate, never out of breath, she enjoys winning.",
-  "m": "He is an old Iraqi thinker, deep slow dry voice, nothing can hurry him, he is secretly amused."
+  "m": "He is an old Iraqi thinker, deep slow dry voice, nothing can hurry him, he is secretly amused.",
+  "f": "He is an old Baghdad shopkeeper with a rough, deep, cracked voice who thinks he is the greatest folk poet of Iraq. "
  },
  "credit": "كارتون: نفس كلامهم بلقاء 2021، والرسم والصوت من عدنا",
  "cut": "28-12: the words of minute 99 (don't call me Maha / say Ghalib to me / you will be a deputy) were in the dark at the end. The stranger would leave there, and a woman and a man alone in the dark look indecent, which nobody said or did. They can be a second film, in the light."
