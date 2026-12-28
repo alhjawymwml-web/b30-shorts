@@ -36,6 +36,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2026-12-30 f03-tomato: tomatoes. Expected: over 5,000 at 48 h
 - 2026-12-30 pass-pictures-trend: no. Expected: tomato film of today over 1,500 views in 48 hours without a new trend film
 - 2026-12-31 f04-2d: our own code draws the guest (draw/guest.js), the model only Abu Farhan; two lines are left out. Expected: looks like f03, no fault in the gate, over 5K at 48 h
+- 2026-12-31 farhan-look-40: green striped polo shirt, stubble. Expected: the owner says yes; f04 with him holds as well as the tomato film
 - 2027-01-01 photo-early: 30-12, Peru moves to 3-1. Expected: more than the middle of the last five Who Wins? films at 48 h
 - 2027-01-01 pupils-100-50: pupils, on 30-12 at 14:17; the dollar film moves to 1-1, the electricity film to 5-1. Expected: more comments than f03 and f04, because everybody can answer yes or no; over 5K views at 48 h
 - 2027-01-01 poem-first: 30-12, three couplets in the same metre and rhyme (tomatoes, salary, generator), the last joke is that he really loses his voice; the film of the marks moves to 1-1, the five minutes to 8-1. Expected: more views in 48 h than the middle of the first films of the channel, and people write their own line below
