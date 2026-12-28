@@ -376,6 +376,10 @@ def daily():
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and now.hour < 12:
         return print("A very late timer from yesterday. Today's timer comes later.")
     ext, job = "whowin-" + date, plan(date, state)
+    # YouTube pays nothing to a channel of interchangeable template videos (support.google.com/youtube/answer/1311392), so a game that makes itself goes out once in 7 days at most. The other days wait for a story.
+    week = (now - dt.timedelta(days=6)).strftime("%Y-%m-%d")
+    if "date" not in job["theme"] and any(p["date"] >= week and not p["theme"].startswith("drama-") for p in state["posted"]):
+        return print("NO FILM TODAY on purpose: a game that makes itself went out in the last 7 days, and no story is planned for", date)
     acc, old = account(), existing(ext)
     live = [p for p in old if p.get("status") not in ("failed", "cancelled")]
     if live:  # an earlier run posted it and stopped before saving

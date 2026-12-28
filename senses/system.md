@@ -15,7 +15,7 @@ Then posted, and after 48 h its numbers go to everybody who worked on it.
 
 ## Rules
 1. **Red first.** Nothing new is begun while a film is late.
-2. **No empty day and no bad film.** At 22:00 the evening before, a film that is not checked gives its place to its spare and moves two days or more. The spare is named in the plan from the start.
+2. **No empty day and no bad film** (Who Wins? see 17). At 22:00 the evening before, a film that is not checked gives its place to its spare and moves two days or more. The spare is named in the plan from the start.
 3. **Hot topic = fast lane.** One film a day at most may jump in (trend rule in brain.md). It goes through all six stages in one day; the film it pushes moves back, it is not thrown away.
 4. **Scarce things go to the nearest date.** Free voices (20 files a day from 11:00) are given out by the board in that order; films recorded together count once.
 5. **Reserve:** checked films ahead: Who Wins? 4, channel 1 seven, أبو فرحان 3. Below that, a reserve film comes before an experiment.
@@ -26,12 +26,19 @@ Then posted, and after 48 h its numbers go to everybody who worked on it.
 ## So that the firm wins, not only posts on time (the owner, 28-12: "what must be changed so that the firm succeeds?")
 What our own numbers said that day: 20,253 views, 23 followers, 10 films; one film (Mexico) made 10,758 of the views; nearly no comments; 278 file changes to tools against 396 to films in the last two days.
 9. **Every channel has a goal in views and followers** (`goals` in plan.json), shown next to the dates: middle of the last five films at 48 h (Who Wins? 5,000, the others 3,000) and 100 followers each by 31-1. A goal, never a promise.
-10. **A hit gets a follower.** Three times the middle of the channel = the next film of the same shape with another story within 3 days ("after" in the plan). One hit proves nothing: if two followers stay under the middle, the shape was luck.
+10. **A hit gets a follower.** Three times the middle of the channel = within 3 days a film with the same figures or the same first picture, but ANOTHER situation and ANOTHER ending (YouTube pays nothing for one plot told again, and Ethiopia, the same plot as Mexico, had a tenth of its views) ("after" in the plan). One hit proves nothing: if two followers stay under the middle, the shape was luck.
 11. **The first three seconds are a gate.** The stranger says at which second he would leave ("swipe"). Under 3 the film is not checked: change the opening, show it to a new stranger. After ten films compare this with the real curve of YouTube; if it is no better than a coin, the gate goes.
 12. **A lesson for every film after 48 h** ("lessons" in the plan, one sentence: where people left, what they wrote, what changes in the next film). The board asks for it until it is there.
 15. **A lesson is a question that stops a film** (the owner, 28-12: "you do not learn"). `senses/lessons.json`: `python3 senses/board.py check ID` shows them; the answers with what was seen go into the plan ("checked"), without them the film is not checked from 29-12 on. Every new fault becomes a question the same hour and a line in `senses/db/found.jsonl` with who found it first. Two numbers judge the manager: faults the owner found before us (goal 0) and known lessons broken again (goal 0). At the end of each round: look at every film of the next two days with these questions BEFORE the owner sees it.
 13. **Work goes to films:** 7 parts films with a date, 2 parts reserve, 1 part tools, and a tool only when a film on the board waits for it.
 14. **One long film a week** from 2-1: only long films bring the watch hours for money.
+
+## So that the channels may earn (the owner, 28-12: "do not forget YouTube's rules for earning")
+Read on 28-12: support.google.com/youtube/answer/1311392 (originality), 12504220 (Shorts), 72851 (numbers), 14328491 (AI label), 6162278 (advertisers). A person looks at the whole channel: main theme, most viewed, newest, longest watched, titles, descriptions, About page. Read these pages again on the first Thursday of every month.
+16. **No plot twice within ten films.** The five "you gave us nothing -> I take it back" dramas are one plot: after China (29-12) it rests until Peru (10-1). Abu Farhan may keep his sentence, but never two films in a row that end with the same scream.
+17. **Games that make themselves: once in 7 days at most** on Who Wins? (race/daily.py stops by itself). A day without a story stays empty there: three or four stories of our own a week and one long film are worth more than a filler. Fact films stop when channel 1 becomes Hamni.
+18. **The money is in long films.** From 1-2-2027 a new channel needs 1,000 subscribers and 8,000 hours of long films (or 20M Shorts views in 90 days), and Shorts ads are only shared with channels that have 10M Shorts views in 90 days. Shorts bring people, long films earn.
+19. **Before we apply:** no strike, About page says who writes and draws, films that look like a template are looked at first (never delete while the channel is being reviewed).
 
 ## The day (Baghdad)
 11:06 voices · 12:23 numbers of yesterday, comments, hot topic, board · 14:17 أبو فرحان (check 14:34) · 16:07 Who Wins? (check 16:21) · 17:47 channel 1 (check 17:58) · 20:52 hot topic, answers, board, spare decision until 22:00 · Thursday 20:41 numbers to the owner, six ideas for each channel.

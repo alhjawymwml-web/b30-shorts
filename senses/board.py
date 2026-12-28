@@ -62,7 +62,7 @@ def result(P, R):
     week = (NOW - D.timedelta(days=7)).strftime("%Y-%m-%dT"); made = {m.group(1) for t, z in R.items() for m in [re.match(r"(farhan-f\d+|hamni-h\d+|floor-e\d+|story-s\d+|long-l\d+|race-20\S+)", t)] if m and z[0] >= week}
     found = [json.loads(l) for l in (HERE / "db/found.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]; found = [x for x in found if x["d"] > (NOW - D.timedelta(days=7)).strftime("%Y-%m-%d")]
     out_found = {"all": len(found), "owner": sum(x["by"] == "owner" for x in found), "again": sum(x["again"] for x in found)}
-    return {"found": out_found, "channels": out, "day": G["day"], "hits": hits, "lessons_missing": todo, "made7": len(made)}
+    return {"found": out_found, "channels": out, "day": G["day"], "earn": P["earn"], "hits": hits, "lessons_missing": todo, "made7": len(made)}
 
 
 def people():
@@ -78,10 +78,11 @@ def make():
     films = P["films"]; last = D.date.fromisoformat(max(f["date"] for f in films)); busy = {(f["c"], f["date"]) for f in films}; named = {f["id"] for f in films}; old = [t for t in q["queue"] if not t.startswith("hamni") and t not in named]; day = DAY
     sent = {x["at"][:10] for x in (json.loads(z) for z in (HERE / "db/ours.jsonl").read_text(encoding="utf-8").splitlines() if z.strip()) if x["c"] == "altabiq"}
     if day.isoformat() in sent: day += D.timedelta(days=1)
+    games = [x["date"] for x in r["posted"] if not x["theme"].startswith("drama-")] + [f["date"] for f in films if f.get("auto")]
     while day <= last:  # every other day of channel 1 takes the next one of its queue until it becomes Hamni; Who Wins? makes a ball game by itself
         s = day.isoformat()
         if ("altabiq", s) not in busy: films.append({"id": old.pop(0), "c": "altabiq", "date": s} if old and s < "2027-01-09" else {"id": "?", "c": "altabiq", "date": s, "name": "ماكو فيلم"})
-        if ("whowins", s) not in busy: films.append({"id": "game", "c": "whowins", "date": s, "name": "لعبة كرات (تنصنع وحدها)", "auto": 1})
+        if ("whowins", s) not in busy and all(abs((day - D.date.fromisoformat(g)).days) >= 7 for g in games): games.append(s); films.append({"id": "game", "c": "whowins", "date": s, "name": "لعبة كرات (تنصنع وحدها)", "auto": 1})  # once in 7 days at most: YouTube pays nothing for template videos
         day += D.timedelta(days=1)
     out = []
     for f in films:

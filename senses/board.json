@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 06:43",
+ "made": "2026-12-28 06:51",
  "films": [
   {
    "id": "f03",
@@ -243,21 +243,20 @@
    "spare": "المعلومة الجاية بالطابور"
   },
   {
-   "id": "f02",
+   "id": "f06",
    "c": "abufarhan",
    "date": "2027-01-01",
-   "name": "الدولار",
+   "name": "خمس دقايق وأوصل",
    "files": 1,
-   "spare": "farhan-f02-3",
    "done": [
     true,
-    false,
+    true,
     false,
     false,
     false,
     false
    ],
-   "n": 1,
+   "n": 2,
    "posted": false,
    "at": "14:17",
    "due": "2026-12-30",
@@ -346,27 +345,6 @@
    "mark": "fine"
   },
   {
-   "id": "d05",
-   "c": "whowins",
-   "date": "2027-01-03",
-   "name": "بيرو ترجع البطاطا",
-   "ok": "2026-12-27",
-   "files": 0,
-   "done": [
-    true,
-    true,
-    true,
-    false,
-    false,
-    true
-   ],
-   "n": 3,
-   "posted": false,
-   "at": "16:07",
-   "due": "2027-01-02",
-   "mark": "fine"
-  },
-  {
    "id": "flash-02-75",
    "c": "altabiq",
    "date": "2027-01-03",
@@ -386,24 +364,24 @@
    "mark": "ready"
   },
   {
-   "id": "game",
+   "id": "d09",
    "c": "whowins",
    "date": "2027-01-04",
-   "name": "لعبة كرات (تنصنع وحدها)",
-   "auto": 1,
+   "name": "دراما كرات بقصة وشكل جديد",
+   "files": 0,
    "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
    ],
-   "n": 6,
+   "n": 0,
    "posted": false,
    "at": "16:07",
-   "due": null,
-   "mark": "ready"
+   "due": "2027-01-01",
+   "mark": "fine"
   },
   {
    "id": "flash-06-75",
@@ -425,12 +403,12 @@
    "mark": "ready"
   },
   {
-   "id": "f01",
+   "id": "f02",
    "c": "abufarhan",
    "date": "2027-01-05",
-   "name": "الكهرباء",
+   "name": "الدولار",
    "files": 1,
-   "spare": "farhan-f01-2",
+   "spare": "farhan-f02-3",
    "done": [
     true,
     false,
@@ -444,26 +422,6 @@
    "at": "14:17",
    "due": "2027-01-03",
    "mark": "fine"
-  },
-  {
-   "id": "game",
-   "c": "whowins",
-   "date": "2027-01-05",
-   "name": "لعبة كرات (تنصنع وحدها)",
-   "auto": 1,
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": false,
-   "at": "16:07",
-   "due": null,
-   "mark": "ready"
   },
   {
    "id": "h04",
@@ -550,26 +508,6 @@
    "mark": "fine"
   },
   {
-   "id": "game",
-   "c": "whowins",
-   "date": "2027-01-07",
-   "name": "لعبة كرات (تنصنع وحدها)",
-   "auto": 1,
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": false,
-   "at": "16:07",
-   "due": null,
-   "mark": "ready"
-  },
-  {
    "id": "flash-08-75",
    "c": "altabiq",
    "date": "2027-01-07",
@@ -628,20 +566,21 @@
    "mark": "ready"
   },
   {
-   "id": "f06",
+   "id": "f01",
    "c": "abufarhan",
    "date": "2027-01-09",
-   "name": "خمس دقايق وأوصل",
+   "name": "الكهرباء",
    "files": 1,
+   "spare": "farhan-f01-2",
    "done": [
     true,
-    true,
+    false,
     false,
     false,
     false,
     false
    ],
-   "n": 2,
+   "n": 1,
    "posted": false,
    "at": "14:17",
    "due": "2027-01-07",
@@ -689,24 +628,25 @@
    "mark": "fine"
   },
   {
-   "id": "game",
+   "id": "d05",
    "c": "whowins",
    "date": "2027-01-10",
-   "name": "لعبة كرات (تنصنع وحدها)",
-   "auto": 1,
+   "name": "بيرو ترجع البطاطا",
+   "ok": "2026-12-27",
+   "files": 0,
    "done": [
     true,
     true,
     true,
-    true,
-    true,
+    false,
+    false,
     true
    ],
-   "n": 6,
+   "n": 3,
    "posted": false,
    "at": "16:07",
-   "due": null,
-   "mark": "ready"
+   "due": "2027-01-09",
+   "mark": "fine"
   },
   {
    "id": "h07",
@@ -747,26 +687,6 @@
    "at": "14:17",
    "due": "2027-01-09",
    "mark": "fine"
-  },
-  {
-   "id": "game",
-   "c": "whowins",
-   "date": "2027-01-11",
-   "name": "لعبة كرات (تنصنع وحدها)",
-   "auto": 1,
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": false,
-   "at": "16:07",
-   "due": null,
-   "mark": "ready"
   },
   {
    "id": "h08",
@@ -819,8 +739,8 @@
    "in_time": true
   },
   {
-   "id": "f02",
-   "name": "الدولار",
+   "id": "f06",
+   "name": "خمس دقايق وأوصل",
    "files": 1,
    "day": "2026-12-28",
    "in_time": true
@@ -840,8 +760,8 @@
    "in_time": true
   },
   {
-   "id": "f01",
-   "name": "الكهرباء",
+   "id": "f02",
+   "name": "الدولار",
    "files": 1,
    "day": "2026-12-29",
    "in_time": true
@@ -868,8 +788,8 @@
    "in_time": true
   },
   {
-   "id": "f06",
-   "name": "خمس دقايق وأوصل",
+   "id": "f01",
+   "name": "الكهرباء",
    "files": 1,
    "day": "2026-12-29",
    "in_time": true
@@ -909,7 +829,7 @@
   },
   {
    "date": "2027-01-01",
-   "plan": "الدولار",
+   "plan": "خمس دقايق وأوصل",
    "queue": "farhan-f01-2"
   }
  ],
@@ -965,9 +885,9 @@
  },
  "result": {
   "found": {
-   "all": 12,
-   "owner": 8,
-   "again": 6
+   "all": 14,
+   "owner": 10,
+   "again": 8
   },
   "channels": {
    "whowins": {
@@ -996,6 +916,16 @@
    }
   },
   "day": "2027-01-31",
+  "earn": {
+   "subs": 1000,
+   "hours": 8000,
+   "hours_now": {
+    "whowins": 0,
+    "altabiq": 0,
+    "abufarhan": 0
+   },
+   "first_long": "2027-01-02"
+  },
   "hits": [
    {
     "id": "E2ICU0FCPsY",

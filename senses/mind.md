@@ -49,6 +49,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-11 lessons-ask: lessons as questions that block a film until answered, and a count of who found each fault first. Expected: by 11-1 the owner finds at most 1 fault a week before us and no known lesson is broken again
 - 2027-01-15 tag-dahik: #ضحك in place of #كارتون, and added to Hamni. Expected: a small help at best: the film decides, not the tag
 - 2027-01-25 tries-10: at about 10 of each kind, earlier only when the difference is more than luck. Expected: by 25-1 at least one of the five open tries has a clear answer
+- 2027-01-25 own-stories: three or four stories of our own a week, one game in 7 days, one long film. Expected: views of a week do not fall by more than a fifth, and the middle of the stories is at least twice that of the games
 
 ## All decisions with a result
 
@@ -70,9 +71,10 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (83 conclusions)
+## What we know (86 conclusions)
 
 - **all-2d** (the owner said it, 2026-12-28): The owner wants every drawing on every channel in 2D (28-12). No new 3D film. Abu Farhan: the simple 2D look of f03. Hamni: warm 2D. Who Wins: flat balls, the 3D race of 6-1 is out of the plan. Channel 1: flat icons; a new floor only in 2D. A finished 3D film may go out only when its 2D version is not ready.. Proof: the owner, 28-12: make all drawings in 2D, it is better
+- **pay-ai-label** (official, 2026-12-28): A drawn film that is clearly not real needs no AI label. A realistic scene, or a real person who seems to say something, needs it. The label costs neither viewers nor money. An AI figure that gives advice on health, money, law or politics as an expert earns nothing.. Proof: support.google.com/youtube/answer/14328491 and 1311392, read 28-12-2026
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
 - **floor-watch** (measured, 2026-12-27): Floor 9 with 47 s was watched 24.6 s (52%), floor 8 with 82 s 29.4 s (36%). Proof: Instagram 27-12, first hours
 - **iq-absurd** (measured, 2026-12-28): One absurd picture is the strongest kind of joke: 9 of 22 films that made people laugh, 1 of 10 cold ones. Films that make people laugh have x1.47 views. Proof: 18,309 Iraqi comments
@@ -108,6 +110,8 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **long-form** (seen, not measured, 2026-12-27): Long films that ran (353K to 1.5M): the question stands within 60 s, something is counted on the screen, 3 to 8 questions to the viewer, a new picture every 3.5 to 6.5 s, at most four same jokes in a row, the proud one becomes small, one last gag. 7 to 14 minutes. Proof: five films watched 27-12
 - **long-luck** (measured, 2026-12-27): A two-week-old channel can reach 480K with a long film, but most stay under 20K. Judge after five films, not after one. Proof: YouTube 27-12: four new channels
 - **long-title** (seen, not measured, 2026-12-27): Titles that work: Nobody ... except one; USA laughed at ... then. "Took back" alone does not carry a long film. Outside picture: one huge crying ball, 1 to 3 words. Proof: YouTube 27-12
+- **pay-same-plot** (official, 2026-12-28): YouTube pays nothing for figures in the same situation with the same outcome, templated storylines or films that feel interchangeable. A series with fixed figures is allowed when every film has its own story. A reviewer looks at the whole channel: theme, most viewed, newest, titles, About.. Proof: support.google.com/youtube/answer/1311392, read 28-12-2026
+- **pay-shorts-10m** (official, 2026-12-28): From 1-2-2027 even a channel in the partner program gets a share of Shorts ads only with 10M qualified Shorts views in 90 days. So Shorts bring people and long films earn.. Proof: support.google.com/youtube/answer/12504220, read 28-12-2026
 - **shorts-pay** (official, 2026-12-28): Shorts hours in the feed do not count for the watch hours, and Shorts pay very little. Shorts bring people, long films open the door. Proof: support.google.com 72851; guides name 0.02 to 0.33 dollars for 1,000 views
 - **sponsors** (only a guess, 2026-12-28): Sponsors need none of these numbers: with a steady Iraqi audience they can come before the ads. Proof: thought, not tried
 - **ypp-iraq** (official, 2026-12-28): Iraq is on the list for ads, but not on the list for the small step (500 subscribers, fan funding). Proof: support.google.com 7101720 and 7636690
