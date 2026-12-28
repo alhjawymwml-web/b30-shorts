@@ -30,101 +30,75 @@
    ]
   },
   {
-   "n": 4,
-   "at": "teach",
-   "draw": "{F} (new, 42)",
+   "n": 2,
+   "at": "full",
+   "draw": "fat wallet",
    "seeds": [
     7
    ],
-   "pic": "draw-44/y-f04-04a-7.png"
+   "pic": "draw-46/n-f04-02-7.png"
   },
   {
    "n": 3,
-   "at": "bet",
+   "at": "test1",
    "own": "draw/guest2.js",
    "face": "smile"
   },
   {
-   "n": 2,
-   "at": "stake",
-   "draw": "{F} (new, 42)",
+   "n": 4,
+   "at": "pay1",
+   "draw": "pays the generator in the dark",
    "seeds": [
     7
    ],
-   "pic": "draw-44/y-f04-02a-7.png"
+   "pic": "draw-46/n-f04-04-7.png"
   },
   {
    "n": 5,
-   "at": "test1",
+   "at": "test2",
    "own": "draw/guest2.js",
    "face": "list",
    "count": 1
   },
   {
    "n": 6,
-   "at": "ok1",
-   "draw": "{F} (new, 42)",
+   "at": "pay2",
+   "draw": "counts the last notes",
    "seeds": [
     7
    ],
-   "pic": "draw-44/y-f04-02a-7.png"
+   "pic": "draw-46/n-f04-06-7.png"
   },
   {
    "n": 7,
-   "at": "test2",
+   "at": "test3",
    "own": "draw/guest2.js",
    "face": "list",
    "count": 2
   },
   {
    "n": 8,
-   "at": "ok2",
-   "draw": "{F} (new, 42)",
-   "seeds": [
-    7
-   ],
-   "pic": "draw-44/y-f04-06a-7.png"
-  },
-  {
-   "n": 9,
-   "at": "test3",
-   "own": "draw/guest2.js",
-   "face": "list",
-   "count": 3
-  },
-  {
-   "n": 10,
    "at": "boom",
-   "draw": "{F} (new, 42)",
+   "draw": "shout",
    "seeds": [
     7
    ],
-   "pic": "draw-44/y-f04-08a-7.png"
+   "pic": "draw-46/n-f04-08-7.png"
   },
   {
    "n": 12,
-   "at": "moral-0.45",
-   "draw": "{F} behind a mountain of tomato crates in the street, his empty wallet open",
+   "at": "boom.end+0.1",
+   "draw": "crates, empty wallet, moth",
    "seeds": [
     7
    ],
-   "pic": "draw-44/m-f04-12a-7.png"
+   "pic": "draw-46/n-f04-12-7.png"
   }
  ],
  "board": {
-  "title": "يوم بدون عصبية",
-  "at": {
-   "teach": [
-    120
-   ],
-   "boom": [
-    0
-   ]
-  },
   "low": {
    "ask": "رئيس الوزراء علي الزيدي",
-   "bet": "رئيس الوزراء علي الزيدي",
-   "teach": "أبو فرحان، أستاذ الهدوء"
+   "full": "أبو فرحان، دافع الأخبار"
   }
  }
 }

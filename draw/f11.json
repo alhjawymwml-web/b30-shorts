@@ -107,20 +107,6 @@
    "moth": 1
   },
   {
-   "n": 8,
-   "at": "v3a",
-   "draw": "{F} stands in a simple living room with a plain warm wall, one single round light bulb hangs on a cable above his head and shines bright yellow, he points up at the bulb with one finger and looks up at it with suspicion, mouth open. Medium shot from the front. He is alone in the picture.",
-   "seeds": [
-    7,
-    11,
-    23
-   ],
-   "pic": "draw/pic/f11-08.png",
-   "hd": "draw/pic/f11-08-hd.jpg",
-   "word": "للظلام",
-   "off": 1
-  },
-  {
    "n": 9,
    "at": "v3b",
    "draw": "{F} with a folded white cloth tied over both his eyes as a blindfold, eyes completely covered by the white cloth, one hand cupped behind his ear to listen, the other arm stretched out and pointing with one finger to the side, big triumphant smile, mouth wide open. Behind him in the dark blue night stands a big old green diesel generator with a small cloud of grey smoke. Medium shot from the front. He is alone in the picture.",
@@ -159,6 +145,15 @@
     7
    ],
    "pic": "draw-45/e-f11-12a-7.png"
+  },
+  {
+   "n": 13,
+   "at": "moral:وهمّه-0.1",
+   "draw": "officials in suits with wide open eyes walk towards a hole",
+   "seeds": [
+    7
+   ],
+   "pic": "draw-46/e-f11-13a-7.png"
   }
  ],
  "board": {

@@ -26,8 +26,8 @@
   ]
  },
  "end": [
-  "الكهرباء يمكم هسه؟",
-  "إي لو لا؟"
+  "ضوّتكم هسه:",
+  "وطنية لو مولدة؟"
  ],
  "lines": [
   {
@@ -138,7 +138,7 @@
   {
    "scene": "moral",
    "who": "f",
-   "say": "ألف وخمسمية صفحة... وما بيهن ضوة!",
+   "say": "الحچي يترس كتب... وما يشعل گلوب!",
    "after": 2.8,
    "act": "alone in the dark with a candle: dry, tired, very calm; counts slowly the first half, a pause, then the second half quiet and clear as a final verdict",
    "vol": 1

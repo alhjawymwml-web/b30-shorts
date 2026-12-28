@@ -4,8 +4,8 @@
  "real": 1,
  "music": false,
  "course": 1,
- "title": "تحدّى الزيدي: ثلاث أخبار وما أعصّب 😂🍅 #العراق #تحشيش #الزيدي #ضحك #shorts",
- "idea": "Trend of 27-12: the prime minister asked in a talk of 25-12 whether his face looks like violence (469K on one clip, 520 likes for the comment that repeats it). Abu Farhan teaches him calm and boasts of 120 days without anger. The pupil tests the teacher with three pieces of news, one after the other: electricity, dollar, tomatoes. The teacher explodes, and now the question fits the teacher. 28-12, the owner: films need a lesson and a strong result. New: a bet. Three pieces of news, and if he loses his temper he pays the tomatoes of the whole street. The third news is the price of tomatoes: he loses twice. Last line: he whose hand is in the water is not like him whose hand is in the fire.",
+ "title": "الزيدي يقرا الأخبار.. وأبو فرحان يدفعها 😂🍅 #العراق #تحشيش #الزيدي #ضحك #shorts",
+ "idea": "The man who reads the news and the man who pays it. The viewer waits for three pieces of news and sees the wallet get thinner. Third news: tomatoes, the wallet is empty, a moth flies out. Last line: you read the news, and I pay it. (28-12: the older idea, a bet that he does not lose his temper, was thrown away: the owner does not want the anger joke, and the student saw the end coming.)",
  "source": [
   "https://youtu.be/8Ci9QJKHrZQ (the public words: does the look of my face show violence?)",
   "https://www.collector.com.tr/1035968611 (he answers a question about his tense face: how can I be at ease when the situation in Iraq is not)"
@@ -22,126 +22,81 @@
   ]
  },
  "end": [
-  "إيدك بالمي لو بالنار؟",
-  "اكتبها بالتعليقات"
+  "شنو أغلى خبر دفعته",
+  "هالسنة؟"
  ],
  "lines": [
   {
    "scene": "ask",
    "who": "g",
-   "say": "أبو فرحان، هل إيحاء وجهي يدل على العنف؟",
-   "after": 0.2,
-   "act": "worried and a little hurt, serious, asks an honest question, natural speed, no pause after the first word",
-   "vol": 0,
-   "tight": 0.2
-  },
-  {
-   "scene": "teach",
-   "who": "f",
-   "say": "إي! تعلّم مني: مية وعشرين يوم ما عصّبت.",
+   "say": "أبو فرحان، عندي ثلاث أخبار.",
    "after": 0.12,
-   "act": "proud, slow, very sure, a master who speaks to his pupil",
+   "act": "calm, official and completely flat like a news reader, friendly",
    "vol": 0
   },
   {
-   "scene": "bet",
-   "who": "g",
-   "say": "زين، ثلاث أخبار. وإذا عصّبت؟",
-   "after": 0.12,
-   "act": "calm, sly, he has a plan",
-   "vol": 0
-  },
-  {
-   "scene": "stake",
+   "scene": "full",
    "who": "f",
-   "say": "إذا عصّبت... طماطة الشارع كلها على حسابي!",
-   "after": 0.3,
-   "act": "a big generous promise with open arms, absolutely sure that he wins",
-   "vol": 1,
-   "fx": [
-    [
-     "pop",
-     "e+0.05",
-     0.5
-    ]
-   ]
+   "say": "يلا گول! محفظتي اليوم مليانة!",
+   "after": 0.25,
+   "act": "proud and happy, he pats his fat wallet, big generous voice",
+   "vol": 1
   },
   {
    "scene": "test1",
    "who": "g",
    "say": "الكهرباء طفت.",
    "after": 0.12,
-   "act": "dry, like a doctor who begins a test, quick, no pause after the first word",
-   "vol": -1,
-   "tight": 0.22
+   "act": "calm, official and completely flat like a news reader, very short",
+   "vol": 0
   },
   {
-   "scene": "ok1",
+   "scene": "pay1",
    "who": "f",
-   "say": "عادي عيني.",
-   "after": 0.15,
-   "act": "still friendly, but the smile is a little too long, forced",
-   "vol": -1
+   "say": "عادي، أدفع للمولدة.",
+   "after": 0.2,
+   "act": "relaxed, waves it away, still smiling",
+   "vol": 0
   },
   {
    "scene": "test2",
    "who": "g",
    "say": "الدولار صعد.",
    "after": 0.12,
-   "act": "dry, a little slower, watching him",
-   "vol": -1
+   "act": "calm, official and completely flat like a news reader, very short",
+   "vol": 0
   },
   {
-   "scene": "ok2",
+   "scene": "pay2",
    "who": "f",
-   "say": "عااادي.",
-   "after": 0.2,
-   "act": "through clenched teeth, trembling, the anger is boiling under the word, voice shakes",
-   "vol": 0,
-   "fx": [
-    [
-     "kettle",
-     0.0,
-     0.8
-    ]
-   ]
+   "say": "ماشي... أدفع الفرق.",
+   "after": 0.25,
+   "act": "the smile is getting stiff, he swallows, counts the last notes",
+   "vol": 0
   },
   {
    "scene": "test3",
    "who": "g",
    "say": "والطماطة... غلت.",
-   "after": 0.12,
-   "act": "very calm and slow, a small pause before the last word",
-   "vol": -2
+   "after": 0.3,
+   "act": "calm, official and completely flat like a news reader, a small pause before the last word",
+   "vol": 0
   },
   {
    "scene": "boom",
    "who": "f",
-   "say": "الطماااااطة؟!! لاااااا!!!",
-   "after": 0.7,
-   "act": "A HUGE EXPLOSION OF RAGE. He screams as loud as a human can, the voice breaks and becomes hoarse, high pitched, out of control, every vowel is dragged out and shaking, like a furious father who is heard in the whole street",
-   "vol": 6,
-   "fx": [
-    [
-     "thud",
-     0,
-     1
-    ],
-    [
-     "pop",
-     0.15,
-     0.7
-    ]
-   ],
-   "rage": 1
+   "say": "الطماااااطة؟!! هم أني؟!!",
+   "after": 0.9,
+   "act": "A HUGE EXPLOSION OF DISBELIEF, screams as loud as a human can, voice breaks, high pitched, every vowel dragged out",
+   "vol": 4
   },
   {
    "scene": "moral",
    "who": "f",
-   "say": "عمي... اللي إيده بالمي، مو مثل اللي إيده بالنار.",
-   "after": 2.4,
-   "act": "after the anger: tired, quiet, honest, straight from the heart, a pause after the first word, every word clear",
-   "vol": 2
+   "say": "إنت تقرا الخبر... وأني أدفعه!",
+   "after": 2.6,
+   "act": "after a second of silence: tired, quiet, honest, straight to the other man's face; a clear pause in the middle, the second half slower",
+   "vol": 1
   }
  ],
  "acts": {
