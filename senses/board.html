@@ -25,6 +25,7 @@ ol{list-style:none;padding:0;margin:0 auto}#way li{display:grid;grid-template-co
 @media(max-width:560px){.film{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
 <header><h1 id="head">لوحة الشركة</h1><p id="sum"></p><div class="film top" aria-hidden="true"><span></span><div class="names" id="names"></div></div><div id="near"></div><details><summary>الأيام اللي بعدها</summary><div id="far"></div></details><p class="mute" id="made"></p></header>
+<section><h2>طلباتك</h2><p class="mute" id="askn"></p><div id="asks"></div><details><summary>اللي خلص</summary><div id="askd"></div></details></section>
 <section class="plane"><h2>النتيجة والهدف</h2><p class="mute" id="goal"></p><div class="two" id="res"></div><div id="hits"></div><h3>باب الربح بيوتيوب</h3><p class="mute">لازم 1,000 مشترك و8,000 ساعة مشاهدة للأفلام الطويلة خلال سنة. الشورتس ما تنحسب بهالساعات.</p><div id="earn"></div><h3>هل دا نتعلم؟</h3><div id="learn"></div></section>
 <section><h2>كل فيلم يمر بنفس الطريق</h2><ol id="way">
 <li><b>النص</b><span>كاتب النكات والمدير</span><em>قبل 3 أيام</em><small>رسالة وحدة، نختارها من فكرتين</small></li>
@@ -62,6 +63,9 @@ $('names').innerHTML=S.map(s=>`<span>${s}</span>`).join('');$('near').innerHTML=
 $('made').innerHTML='آخر تحديث '+d(today)+' الساعة '+B.made.slice(11)+'. تتحدث كل يوم بجولة الـ12:23 وجولة الـ20:52.';
 const Z=B.result,N=n=>Number(n).toLocaleString('en');$('goal').innerHTML='لحد <bdi dir="ltr">'+d(Z.day)+'</bdi>. الفيلم العادي يعني وسط آخر 5 أفلام، حتى فيلم واحد ناجح ما يغشنا.';
 $('res').innerHTML=Object.entries(Z.channels).map(([c,x])=>`<div><h3 style="margin-top:0">${C[c]}</h3>`+[['متابعين',x.subs,x.subs_goal],['مشاهدات الفيلم العادي',x.middle||0,x.goal]].map(([n,h,w])=>`<div class="bar"><span>${n}</span><strong>${N(h)} من ${N(w)}</strong><div><i style="width:${Math.min(100,100*h/w)}%"></i></div></div>`).join('')+(x.best?`<p class="mute">أعلى فيلم ${N(x.best)}</p>`:'<p class="mute">أول فيلم ينزل اليوم</p>')+'</div>').join('');
+const A=B.asks,Q=s=>A.filter(a=>a.state==s);$('askn').innerHTML=`كل اللي طلبته من 25-12 لحد هسه: ${A.length}. خلص ${Q('done').length}، وباقي ${Q('open').length}، و${Q('rule').length} قاعدة ماشين عليها كل يوم.`.replace('25-12','<bdi dir="ltr">25-12</bdi>');
+$('asks').innerHTML=Q('open').sort((a,b)=>a.due<b.due?-1:1).map(a=>`<div class="line"><span>${e(a.ask)}<br><small class="mute">${e(a.now)}</small></span><span>${d(a.due)}</span></div>`).join('');
+$('askd').innerHTML=Q('done').map(a=>`<div class="line"><span>${e(a.ask)}</span><span>خلص</span></div>`).join('');
 $('earn').innerHTML=Object.entries(Z.channels).map(([c,x])=>`<div class="line"><span>${C[c]}</span><span>${N(x.subs)} مشترك، ${N(Z.earn.hours_now[c])} ساعة</span></div>`).join('')+`<p class="mute">أول فيلم طويل <bdi dir="ltr">${d(Z.earn.first_long)}</bdi>.</p>`;
 $('learn').innerHTML=[['أخطاء لگيناها بآخر 7 أيام',Z.found.all],['منها لگاها المالك قبلنا',Z.found.owner+' (الهدف 0)'],['چنا نعرف درسها وتكررت',Z.found.again+' (الهدف 0)']].map(([a,b])=>`<div class="line"><span>${a}</span><span>${b}</span></div>`).join('');
 $('hits').innerHTML=Z.hits.map(h=>`<div class="line"><span><bdi>${e(h.t.replace(/#\S+/g,''))}</bdi></span><span>${N(h.views)}، ${h.answered?'وراه فيلم':'يريد فيلم وراه'}</span></div>`).join('')+Z.lessons_missing.map(x=>`<div class="line"><span><bdi>${e(x.t.replace(/#\S+/g,''))}</bdi></span><span style="color:var(--late)">يريد درس</span></div>`).join('');

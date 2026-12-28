@@ -110,7 +110,7 @@ def make():
             k = min(free, need); free -= k; need -= k
         voice.append({"id": f["id"], "name": f["name"], "files": f["files"], "day": slot.isoformat(), "in_time": slot <= D.date.fromisoformat(f["date"]) - D.timedelta(days=1)})
     keep = {c: {"have": sum(f["c"] == c and f["n"] >= 5 and not f["posted"] and not f.get("auto") for f in out) + (len(old) if c == "altabiq" else 0), "want": w} for c, w in P["keep"].items()}
-    return {"made": NOW.strftime("%Y-%m-%d %H:%M"), "films": out, "voice": voice, "keep": keep, "odd": odd, "staff": people(), "result": result(P, R)}
+    return {"made": NOW.strftime("%Y-%m-%d %H:%M"), "films": out, "voice": voice, "keep": keep, "odd": odd, "staff": people(), "result": result(P, R), "asks": [json.loads(l) for l in (HERE / "db/asks.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]}
 
 
 def md(B):
@@ -144,6 +144,9 @@ if __name__ == "__main__":
     for h in B["result"]["hits"]:
         if not h["answered"]: print("HIT", h["id"], h["views"], "views,", h["times"], "times the middle: give it a follower within 3 days (\"after\" in plan.json)")
     for x in B["result"]["lessons_missing"]: print("LESSON missing", x["id"], x["t"])
+    import asks  # what the owner asked for and still waits for
+    for x in sorted((x for x in asks.load() if x["state"] == "open" and x["due"] <= DAY.isoformat()), key=lambda x: x["due"]): print("OWED to the owner", x["due"], x["id"], x["ask"])
+    if asks.said(): print("NOT WRITTEN DOWN: messages of the owner, python3 senses/asks.py new")
     for c, k in B["keep"].items(): print("KEEP", c, k["have"], "of", k["want"])
     if "--page" in sys.argv:
         t = (HERE / "board.html").read_text(encoding="utf-8"); Path(sys.argv[sys.argv.index("--page") + 1]).write_text(t.replace("/*DATA*/null", json.dumps(B, ensure_ascii=False).replace("<", "\\u003c")), encoding="utf-8")

@@ -35,10 +35,15 @@ What our own numbers said that day: 20,253 views, 23 followers, 10 films; one fi
 
 ## So that the channels may earn (the owner, 28-12: "do not forget YouTube's rules for earning")
 Read on 28-12: support.google.com/youtube/answer/1311392 (originality), 12504220 (Shorts), 72851 (numbers), 14328491 (AI label), 6162278 (advertisers). A person looks at the whole channel: main theme, most viewed, newest, longest watched, titles, descriptions, About page. Read these pages again on the first Thursday of every month.
-16. **No plot twice within ten films.** The five "you gave us nothing -> I take it back" dramas are one plot: after China (29-12) it rests until Peru (10-1). Abu Farhan may keep his sentence, but never two films in a row that end with the same scream.
+16. **No plot twice within ten films.** The five "you gave us nothing -> I take it back" dramas are one plot: after China (1-1) it rests until Peru (10-1). Abu Farhan may keep his sentence, but never two films in a row that end with the same scream.
 17. **Games that make themselves: once in 7 days at most** on Who Wins? (race/daily.py stops by itself). A day without a story stays empty there: three or four stories of our own a week and one long film are worth more than a filler. Fact films stop when channel 1 becomes Hamni.
 18. **The money is in long films.** From 1-2-2027 a new channel needs 1,000 subscribers and 8,000 hours of long films (or 20M Shorts views in 90 days), and Shorts ads are only shared with channels that have 10M Shorts views in 90 days. Shorts bring people, long films earn.
 19. **Before we apply:** no strike, About page says who writes and draws, films that look like a template are looked at first (never delete while the channel is being reviewed).
+
+## What the owner asked for (the owner, 28-12: "I am tired of reminding you")
+20. **Every ask gets a line the minute it is said** (`senses/asks.py add`, `senses/db/asks.jsonl`), with a day. CLAUDE.md loads the open ones into every session by itself; the board prints those that are due; his page shows all.
+21. **Done means it can be opened:** a file, a release, a link, a number. Never from memory.
+22. **A film cannot take the day of a promised one.** Whoever moves a film runs `asks.py about NAME` first; a promise that moves is told to the owner in the same hour.
 
 ## The day (Baghdad)
 11:06 voices · 12:23 numbers of yesterday, comments, hot topic, board · 14:17 أبو فرحان (check 14:34) · 16:07 Who Wins? (check 16:21) · 17:47 channel 1 (check 17:58) · 20:52 hot topic, answers, board, spare decision until 22:00 · Thursday 20:41 numbers to the owner, six ideas for each channel.

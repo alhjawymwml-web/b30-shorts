@@ -1,0 +1,63 @@
+# A trial the owner asked for on 25-12-2026: can EffectCraft (only the official release of storytold/effectcraft) write Arabic joined and from right to left, and how fast is it?
+# The job that runs the program has no rights and no keys at all. A second job, which never touches the program, keeps the pictures. Posts nothing.
+name: effectcraft
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [.github/workflows/effectcraft.yml]
+permissions: {}
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions: {}
+    env:
+      V: 0.26.0
+    steps:
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg imagemagick libxkbcommon0 libasound2t64 libvulkan1 mesa-vulkan-drivers fonts-noto-core libpango-1.0-0 python3-pil python3-gi gir1.2-pango-1.0 > /dev/null
+          mkdir -p t out ~/.fonts; curl -sSfL --retry 5 "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o ~/.fonts/Alexandria.ttf; fc-cache -f
+          curl -sSfL --retry 5 "https://github.com/storytold/effectcraft/releases/download/v$V/effectcraft-$V-linux-x86_64.tar.gz" -o e.tgz; sha256sum e.tgz | tee out/log.txt; tar xzf e.tgz -C t
+          C=$(find "$PWD/t" -name effectcraft-cli -type f | head -1); echo "$C" >> out/log.txt; chmod +x "$C"; echo "C=$C" >> "$GITHUB_ENV"; "$C" info --json 2>&1 | head -c 1500 >> out/log.txt
+          "$C" exec --list --schemas --json 2>/dev/null > cmds.json || true; python3 - <<'P' >> out/log.txt
+          import json
+          try:
+              d = json.load(open("cmds.json")); L = d if isinstance(d, list) else d.get("commands", d)
+              for c in L:
+                  if c.get("id", c.get("name")) in ("comp.new", "layer.newText", "layer.setText", "layer.newSolid", "text.fonts"): print(json.dumps(c, ensure_ascii=False)[:2500])
+          except Exception as e: print("no list", e)
+          P
+      - name: one line of every kind
+        run: |
+          python3 - <<'P'
+          import json
+          T = ["شكد سعر الطماطة اليوم؟", "المصعد وگف بالسابع! چانت 6 طوابق", "لا إله... الأب، الآن، ﷼ 1,500", "Who Wins? حمني 2D", "أبو فرحان: «أني مو عصبي!»"]
+          S = [{"command": "comp.new", "params": {"name": "Main", "width": 1080, "height": 1920, "frameRate": 30, "duration": 10}}, {"command": "layer.newSolid", "params": {"color": "#fff4dc"}}]
+          for i, t in enumerate(T):
+              for j, f in enumerate(["Noto Sans Arabic", "Alexandria"]):
+                  S.append({"command": "layer.newText", "params": {"text": t, "size": 58, "fill": "#1a1a1a", "font": f, "position": [540, 170 + i * 340 + j * 130]}})
+          json.dump(S, open("steps.json", "w"), ensure_ascii=False)
+          P
+          "$C" run --commands steps.json --empty --save-as main.ecproj --json 2>&1 | tail -c 3000 >> out/log.txt; "$C" text.fonts 2>&1 | head -c 200 >> out/log.txt
+          "$C" render-frame main.ecproj --time 1 --out out/effectcraft.png --json 2>&1 | tail -c 800 >> out/log.txt
+          s=$(date +%s.%N); "$C" render main.ecproj --comp Main --out out/ten.mp4 2>&1 | tail -c 1200 >> out/log.txt; echo "render of 10 s: $(echo "$(date +%s.%N) - $s" | bc) s on $(nproc) processors" >> out/log.txt
+        continue-on-error: true
+      - name: the same lines written by a program that is known to be right
+        run: |
+          i=0; for t in "شكد سعر الطماطة اليوم؟" "المصعد وگف بالسابع! چانت 6 طوابق" "لا إله... الأب، الآن، ﷼ 1,500" "Who Wins? حمني 2D" "أبو فرحان: «أني مو عصبي!»"; do
+            for f in "Noto Sans Arabic" "Alexandria"; do convert -background "#fff4dc" -fill "#1a1a1a" -font "$(fc-match -f '%{file}' "$f")" pango:"<span font_family='$f' size='44000'>$t</span>" -gravity center -extent 1080x150 r$i.png; i=$((i+1)); done; done
+          convert $(seq -f 'r%g.png' 0 9) -append out/right.png; ls -la out >> out/log.txt; cat out/log.txt | tail -40
+        continue-on-error: true
+      - uses: actions/upload-artifact@v4
+        with: {name: ec, path: out}
+  keep:
+    needs: try
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {name: ec, path: out}
+      - run: gh release create "effectcraft-${{ github.run_number }}" out/* --prerelease --title "EffectCraft trial" --notes "Test. Not posted."
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
