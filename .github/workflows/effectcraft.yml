@@ -4,49 +4,44 @@ name: effectcraft
 on:
   push:
     branches: [claude/wonderful-pascal-u19bq2]
-    paths: [.github/workflows/effectcraft.yml]
+    paths: [.github/workflows/effectcraft.yml, .github/ec.py]
 permissions: {}
 jobs:
-  try:
+  ours:  # our own program: the pictures of the tomato film without words, and the present version of the first ten seconds
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 15
+    permissions: {contents: read}
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null; mkdir -p w out; python3 draw/join.py draw/f03.json w; D=w/in/$(python3 -c "import json;print(json.load(open('draw/f03.json'))['sound'])"); ls w/f | head -4
+          npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1; python3 -m venv v; v/bin/pip install -q fonttools==4.69.1; curl -sSfL --retry 5 "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o var.ttf; v/bin/python -m fontTools.varLib.instancer var.ttf wght=800 -o bold.ttf > /dev/null 2>&1
+          python3 -c "import json;d=json.load(open('$D/t.json'));d['total']=10.0;json.dump(d,open('ten.json','w'),ensure_ascii=False)"
+          s=$(date +%s.%N); node hero/cap.js ten.json w/f $D/audio.wav now.mp4 bold.ttf "" ""; echo "RESULT: our own program $(echo "$(date +%s.%N) - $s" | bc) s for 10 s of film" | tee out/ours.txt
+          python3 -c "import json;d=json.load(open('ten.json'));d['words']=[];json.dump(d,open('none.json','w'))"; node hero/cap.js none.json w/f $D/audio.wav clean.mp4 bold.ttf "" ""
+          cp now.mp4 clean.mp4 $D/t.json .github/ec.py out/
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@v4
+        with: {name: ours, path: out}
+  try:  # EffectCraft: no rights, no keys
+    needs: ours
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions: {}
     env:
       V: 0.26.0
+      SUM: "d176035efd5abb0a8b55e387504aa9cf71d00b4fbd562d20f68fadf6fec73757"
     steps:
+      - uses: actions/download-artifact@v4
+        with: {name: ours, path: in}
       - run: |
-          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg imagemagick libxkbcommon0 libasound2t64 libvulkan1 mesa-vulkan-drivers fonts-noto-core libpango-1.0-0 python3-pil python3-gi gir1.2-pango-1.0 > /dev/null
-          mkdir -p t out ~/.fonts; curl -sSfL --retry 5 "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o ~/.fonts/Alexandria.ttf; fc-cache -f
-          curl -sSfL --retry 5 "https://github.com/storytold/effectcraft/releases/download/v$V/effectcraft-$V-linux-x86_64.tar.gz" -o e.tgz; sha256sum e.tgz | tee out/log.txt; tar xzf e.tgz -C t
-          C=$(find "$PWD/t" -name effectcraft-cli -type f | head -1); echo "$C" >> out/log.txt; chmod +x "$C"; echo "C=$C" >> "$GITHUB_ENV"; "$C" info --json 2>&1 | head -c 1500 >> out/log.txt
-          "$C" exec --list --schemas --json 2>/dev/null > cmds.json || true; python3 - <<'P' >> out/log.txt
-          import json
-          try:
-              d = json.load(open("cmds.json")); L = d if isinstance(d, list) else d.get("commands", d)
-              for c in L:
-                  if c.get("id", c.get("name")) in ("comp.new", "layer.newText", "layer.setText", "layer.newSolid", "text.fonts"): print(json.dumps(c, ensure_ascii=False)[:2500])
-          except Exception as e: print("no list", e)
-          P
-      - name: one line of every kind
-        run: |
-          python3 - <<'P'
-          import json
-          T = ["شكد سعر الطماطة اليوم؟", "المصعد وگف بالسابع! چانت 6 طوابق", "لا إله... الأب، الآن، ﷼ 1,500", "Who Wins? حمني 2D", "أبو فرحان: «أني مو عصبي!»"]
-          S = [{"command": "comp.new", "params": {"name": "Main", "width": 1080, "height": 1920, "frameRate": 30, "duration": 10}}, {"command": "layer.newSolid", "params": {"color": "#fff4dc"}}]
-          for i, t in enumerate(T):
-              for j, f in enumerate(["Noto Sans Arabic", "Alexandria"]):
-                  S.append({"command": "layer.newText", "params": {"text": t, "size": 58, "fill": "#1a1a1a", "font": f, "position": [540, 170 + i * 340 + j * 130]}})
-          json.dump(S, open("steps.json", "w"), ensure_ascii=False)
-          P
-          "$C" run --commands steps.json --empty --save-as main.ecproj --json 2>&1 | tail -c 3000 >> out/log.txt; "$C" text.fonts 2>&1 | head -c 200 >> out/log.txt
-          "$C" render-frame main.ecproj --time 1 --out out/effectcraft.png --json 2>&1 | tail -c 800 >> out/log.txt
-          s=$(date +%s.%N); "$C" render main.ecproj --comp Main --out out/ten.mp4 2>&1 | tail -c 1200 >> out/log.txt; echo "render of 10 s: $(echo "$(date +%s.%N) - $s" | bc) s on $(nproc) processors" >> out/log.txt
-        continue-on-error: true
-      - name: the same lines written by a program that is known to be right
-        run: |
-          i=0; for t in "شكد سعر الطماطة اليوم؟" "المصعد وگف بالسابع! چانت 6 طوابق" "لا إله... الأب، الآن، ﷼ 1,500" "Who Wins? حمني 2D" "أبو فرحان: «أني مو عصبي!»"; do
-            for f in "Noto Sans Arabic" "Alexandria"; do convert -background "#fff4dc" -fill "#1a1a1a" -font "$(fc-match -f '%{file}' "$f")" pango:"<span font_family='$f' size='44000'>$t</span>" -gravity center -extent 1080x150 r$i.png; i=$((i+1)); done; done
-          convert $(seq -f 'r%g.png' 0 9) -append out/right.png; ls -la out >> out/log.txt; cat out/log.txt | tail -40
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg imagemagick libxkbcommon0 libasound2t64 libvulkan1 mesa-vulkan-drivers libpango-1.0-0 > /dev/null; mkdir -p t out ~/.fonts
+          curl -sSfL --retry 5 "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o ~/.fonts/Alexandria.ttf; fc-cache -f
+          curl -sSfL --retry 5 "https://github.com/storytold/effectcraft/releases/download/v$V/effectcraft-$V-linux-x86_64.tar.gz" -o e.tgz; echo "$SUM  e.tgz" | sha256sum -c; tar xzf e.tgz -C t; C=$(find "$PWD/t" -name effectcraft-cli -type f | head -1)
+          "$C" exec --list --json > out/commands.json 2>/dev/null || true; python3 in/ec.py "$C" "$PWD/in/clean.mp4" in/t.json 10 "$PWD/ec.mp4" 2>&1 | tee out/log.txt; cat in/ours.txt >> out/log.txt; cp ec.mp4 out/ || true
+          for n in 1 2; do [ $n = 1 ] && l="EffectCraft" || l="مالنا هسه"; convert -background "#111111" -fill white pango:"<span font_family='Alexandria' size='40000'>$l</span>" -gravity center -extent 1080x110 l$n.png; done
+          ffmpeg -v error -y -i ec.mp4 -i in/now.mp4 -i l1.png -i l2.png -filter_complex "[0:v]scale=1080:1920,fps=24[a];[1:v]fps=24[b];[2:v][a]vstack[x];[3:v][b]vstack[y];[x][y]hstack,scale=1080:-2[v]" -map "[v]" -map 1:a -t 10 -c:v libx264 -crf 19 -pix_fmt yuv420p -c:a aac out/both.mp4
         continue-on-error: true
       - uses: actions/upload-artifact@v4
         with: {name: ec, path: out}
