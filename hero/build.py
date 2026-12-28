@@ -49,7 +49,13 @@ for l in ep["lines"]:
         F = np.fft.rfft(q); hz = np.fft.rfftfreq(n9, 1 / SR); a = np.fft.irfft(F / (1 + (hz / 1500) ** 4), n9)
     e = np.convolve(np.abs(a), np.ones(900) / 900, "same"); k = np.where(e > 0.02 * max(1e-6, e.max()) + 0.004)[0]
     c0, c1 = max(0, k[0] - int(0.05 * SR)), min(len(a), k[-1] + int(0.08 * SR)); a = a[c0:c1]; a *= 0.12 * 10 ** (l.get("vol", 0) / 20) / max(1e-6, np.sqrt(np.mean(a ** 2)))  # no silence at the ends, one loudness for all, plus the feeling
-    ws = [[w, max(0.0, s - c0 / SR), d] for w, s, d in ws]; dur = len(a) / SR; gap = l.get("after", 0.1)
+    ws = [[w, max(0.0, s - c0 / SR), d] for w, s, d in ws]
+    if l.get("tight"):  # no pause inside this line is longer than so many seconds (a dead second at the start loses people)
+        q = np.convolve(np.abs(a), np.ones(700) / 700, "same") < 0.02 * np.abs(a).max(); ed = np.flatnonzero(np.diff(np.r_[0, q.astype(int), 0])); keep = np.ones(len(a), bool)
+        for b, c in zip(ed[::2], ed[1::2]):
+            if (c - b) / SR > l["tight"]: h2 = int(l["tight"] * SR / 2); keep[b + h2:c - h2] = False
+        new = np.cumsum(keep) / SR; at = lambda x: float(new[min(len(a) - 1, max(0, int(x * SR)))]); ws = [[w, at(s), at(s + d) - at(s)] for w, s, d in ws]; a = a[keep]
+    dur = len(a) / SR; gap = l.get("after", 0.1)
     s = {"name": l["scene"], "who": l["who"], "t": round(t, 3), "len": round(dur + gap, 3), "end": round(dur, 3)}
     n = 0
     for w, b, d in ws:

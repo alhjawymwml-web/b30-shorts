@@ -63,7 +63,8 @@ function head(t, m) {
 }
 function draw(i) {
   const t = i / F; let m = 0; for (let k = 0; k <= i; k++) { const v = tm.mouth[a + k] || 0; m += (v - m) * (v > m ? 0.75 : 0.5); } const p = i / n, f = s.face, z = f === "ask" ? 0.9 + 0.05 * ease(p) : f === "smile" ? 1 + 0.04 * ease(p) : f === "list" ? 0.9 + 0.03 * ease(p) : 0.92 + 0.2 * ease((t - 0.2) / 2.2);
-  x.setTransform(1, 0, 0, 1, 0, 0); x.translate(W / 2, 356); x.scale(z, z); x.translate(-W / 2, -222); room();
+  const cl = s.close, k = cl ? ease((t - cl[2]) / 0.22) : 1, mix = (u, v) => u + (v - u) * k, Z = cl ? mix(cl[0] + 0.12 * t, z) : z;  // "close": [zoom, y of the face, second at which the camera jumps back]
+  x.setTransform(1, 0, 0, 1, 0, 0); x.translate(W / 2, cl ? mix(860, 356) : 356); x.scale(Z, Z); x.translate(-W / 2, cl ? -mix(cl[1], 222) : -222); room();
   const br = Math.sin(t * 2.2) * 3, nod = f === "list" ? WD.reduce((q, w) => q + 16 * Math.max(0, 1 - Math.abs(t + s.from - w.t - 0.12) / 0.2), 0) : m * 3; x.save(); x.translate(0, br); body(); x.restore(); x.save(); x.translate(540, 1060); x.rotate(f === "ask" ? -0.02 * ease(t / 1.5) : f === "flip" ? 0.03 * ease((t - 0.3) / 0.6) : 0); x.translate(-540, -1060 + br * 1.4 + nod); head(t, m); x.restore(); if (f === "list") counting(WD.reduce((q, w) => q + ease((t + s.from - w.t + 0.05) / 0.15), 0), s.from > SC.t + 0.1 ? 1 : ease((t + 0.1) / 0.25)); desk(); flat(320, 1); if (f !== "list") flat(760, -1);
 }
 (async () => {

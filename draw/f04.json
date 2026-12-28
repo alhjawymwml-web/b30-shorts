@@ -10,8 +10,7 @@
  "refs": {"F": "draw/ref/F.jpg", "J": "draw/ref/J.jpg"},
  "people": {"F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen"},
  "shots": [
-  {"n": 11, "at": "ask", "quiet": 1, "pic": "draw/pic/f04-11.png", "hd": "draw/pic/f04-11-hd.jpg", "puppet": {"zoom": [1.75, 1.35, 288, 330], "shake": 0.8}, "idea": "The furious face first, while a calm voice asks whether HIS face looks like violence; the sign says 120 days without anger"},
-  {"n": 1, "at": 1.8, "own": "draw/guest.js", "face": "ask"},
+  {"n": 1, "at": "ask", "own": "draw/guest.js", "face": "ask", "close": [1.95, 742, 1.75]},
   {"n": 2, "at": "calm", "draw": "{F} sits behind the desk in {shop}, very sweet soothing smile, head tilted a little, both open palms held low in a calming gesture, mouth open. Medium shot from the front. He is alone in the picture.", "seeds": [7, 11, 23], "pic": "draw/pic/f04-02.png", "hd": "draw/pic/f04-02-hd.jpg"},
   {"n": 3, "at": "smile", "own": "draw/guest.js", "face": "smile"},
   {"n": 4, "at": "teach", "draw": "{F} leans back very relaxed behind the desk in {shop}, one hand flat on his chest, the other finger raised, eyes closed, proud smile, mouth open. Medium shot from the front. He is alone in the picture.", "seeds": [7, 11, 23], "pic": "draw/pic/f04-04.png", "hd": "draw/pic/f04-04-hd.jpg"},

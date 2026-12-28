@@ -31,7 +31,7 @@
   {
    "scene": "ask",
    "who": "g",
-   "say": "حجي، هل إيحاء وجهي يدل على العنف؟",
+   "say": "حجي، هل إيحاء وجهي يدل على العنف؟", "tight": 0.24,
    "after": 0.25,
    "act": "worried and hurt, serious, low voice, slowly, as if he asks a doctor",
    "vol": 0
