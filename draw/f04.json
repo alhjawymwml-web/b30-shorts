@@ -87,7 +87,7 @@
   },
   {
    "n": 12,
-   "at": "boom.end+0.1",
+   "at": "boom>+0.1",
    "draw": "crates, empty wallet, moth",
    "seeds": [
     7
