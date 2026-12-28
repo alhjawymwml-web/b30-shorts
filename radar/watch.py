@@ -53,6 +53,11 @@ talks_about_religion_or_party: list of {t, e} of moments that speak about faith,
 accuses: list of {t, e} of moments in which somebody is accused of a crime, a lie or a false paper."""
 
 
+def cut(note):  # "words 31:26-34:40 ..." = only this part of a long video
+    m = re.search(r"\b([\d:]+)-([\d:]+)\b", " ".join(note)); sec = lambda v: sum(int(q) * 60 ** i for i, q in enumerate(reversed(v.split(":"))))
+    return {"videoMetadata": {"startOffset": f"{sec(m[1])}s", "endOffset": f"{sec(m[2])}s"}} if m and ":" in m[1] else {}
+
+
 def call(path, body=None):
     q = urllib.request.Request(API + path, data=json.dumps(body).encode() if body else None, headers={"x-goog-api-key": KEY, "Content-Type": "application/json"})
     try:
@@ -81,7 +86,7 @@ def main():
     names, out = models(), HERE / "watched.jsonl"
     rows = [l.split(None, 1) for l in (HERE / "watch.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith(("#", "viewer "))]
     for vid, *note in rows:
-        body = {"contents": [{"parts": [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + vid, "mimeType": "video/mp4"}}, {"text": LONG if note and note[0].startswith("long") else WORDS if note and note[0].startswith("words") else ASK}]}],
+        body = {"contents": [{"parts": [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + vid, "mimeType": "video/mp4"}, **cut(note)}, {"text": LONG if note and note[0].startswith("long") else WORDS if note and note[0].startswith("words") else ASK}]}],
                 "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2, **({"mediaResolution": "MEDIA_RESOLUTION_LOW"} if note and note[0].startswith("long") else {})}}
         for k in range(8):
             if not names:

@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 07:26",
+ "made": "2026-12-28 07:49",
  "films": [
   {
    "id": "f03",
@@ -82,17 +82,17 @@
    "spare": "farhan-f04-11",
    "done": [
     true,
-    false,
     true,
-    false,
+    true,
+    true,
     false,
     false
    ],
-   "n": 1,
+   "n": 4,
    "posted": false,
    "at": "14:17",
-   "due": "2026-12-27",
-   "mark": "late"
+   "due": "2026-12-28",
+   "mark": "today"
   },
   {
    "id": "hole",
@@ -197,6 +197,27 @@
    "due": "2026-12-28",
    "mark": "today",
    "spare": "المعلومة الجاية بالطابور"
+  },
+  {
+   "id": "f10",
+   "c": "abufarhan",
+   "date": "2026-12-31",
+   "name": "الشابندر ومها الدوري: 750 صفحة عن الكهرباء (طلب المالك)",
+   "art": 1,
+   "files": 1,
+   "done": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 1,
+   "posted": false,
+   "at": "14:17",
+   "due": "2026-12-29",
+   "mark": "fine"
   },
   {
    "id": "d06",
@@ -411,13 +432,13 @@
    "spare": "farhan-f02-3",
    "done": [
     true,
-    false,
+    true,
     false,
     false,
     false,
     false
    ],
-   "n": 1,
+   "n": 2,
    "posted": false,
    "at": "14:17",
    "due": "2027-01-03",
@@ -574,13 +595,13 @@
    "spare": "farhan-f01-2",
    "done": [
     true,
-    false,
+    true,
     false,
     false,
     false,
     false
    ],
-   "n": 1,
+   "n": 2,
    "posted": false,
    "at": "14:17",
    "due": "2027-01-07",
@@ -634,17 +655,17 @@
    "name": "أبو فرحان مدرب المنتخب (يوم لعبة العراق)",
    "files": 1,
    "done": [
-    false,
+    true,
     false,
     false,
     false,
     false,
     false
    ],
-   "n": 0,
+   "n": 1,
    "posted": false,
    "at": "14:17",
-   "due": "2027-01-07",
+   "due": "2027-01-08",
    "mark": "fine"
   },
   {
@@ -792,6 +813,13 @@
    "in_time": true
   },
   {
+   "id": "f10",
+   "name": "الشابندر ومها الدوري: 750 صفحة عن الكهرباء (طلب المالك)",
+   "files": 1,
+   "day": "2026-12-28",
+   "in_time": true
+  },
+  {
    "id": "h02",
    "name": "حمني: السستم واگع",
    "files": 1,
@@ -857,6 +885,13 @@
   {
    "id": "f01",
    "name": "الكهرباء",
+   "files": 1,
+   "day": "2026-12-29",
+   "in_time": true
+  },
+  {
+   "id": "f09",
+   "name": "أبو فرحان مدرب المنتخب (يوم لعبة العراق)",
    "files": 1,
    "day": "2026-12-29",
    "in_time": true
@@ -1436,6 +1471,14 @@
    "day": "2026-12-28",
    "ask": "لا تخلي المالك يذكّر: كل طلب ينكتب بنفس اللحظة وبموعد",
    "state": "rule"
+  },
+  {
+   "id": "a061",
+   "day": "2026-12-28",
+   "ask": "فيديو للقاء عزت الشابندر ومها الدوري: نفس كلامهم بالضبط بس مرسوم 2D، لأن العراقيين يرجعون يشوفونه ويتونسون عليه",
+   "state": "open",
+   "due": "2026-12-30",
+   "now": "written down"
   }
  ]
 }

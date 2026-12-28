@@ -36,6 +36,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-01 photo-early: 30-12, Peru moves to 3-1. Expected: more than the middle of the last five Who Wins? films at 48 h
 - 2027-01-01 pupils-100-50: pupils, on 30-12 at 14:17; the dollar film moves to 1-1, the electricity film to 5-1. Expected: more comments than f03 and f04, because everybody can answer yes or no; over 5K views at 48 h
 - 2027-01-02 ww-drama: stories. Expected: middle of the first five over 5,000 at 48 h
+- 2027-01-02 talkshow-2d: our own voices, their exact words in the real order with the minute on a sign, faces drawn by our own code, 5 moments of 25 seconds. Expected: over 5,000 views at 48 hours, more comments than f03 and f04
 - 2027-01-03 hamni-early: from 30-12: h01 30-12, h02 31-12, h03 1-1, h04 5-1, h05 6-1 (nothing funny on 2, 3 and 4-1); daily from 9-1. Expected: the middle of the first three is twice the last six films of the channel at 48 h
 - 2027-01-04 films-not-tools: results of our own audience: finish and publish more films, no new tool until 4-1 except to mend something broken. Expected: by 4-1 at least six new drawn films (Hamni or أبو فرحان) are finished with sound and at least 20 of our films are measured
 - 2027-01-08 hamni-12s: about 12 s. Expected: watched over 70% of its length

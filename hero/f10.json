@@ -1,0 +1,68 @@
+{
+ "id": "f10",
+ "fps": 24,
+ "real": 1,
+ "music": false,
+ "plate": "",
+ "title": "750 صفحة عن الكهرباء 😂 الشابندر ومها الدوري كارتون #العراق #تحشيش #ضحك #كارتون #shorts",
+ "idea": "The owner's wish of 28-12: the talk show that Iraqis watch again and again (1.1M on the official video, comments of this month: the best classico of Iraq), with their own words, drawn by us. Point in one sentence: instead of 750 pages about love write 750 pages about the electricity, and then the light goes out.",
+ "source": [
+  "https://youtu.be/M1Z-RUgb8Zk (live talk of 27-6-2021; minutes 31, 32, 33 and 99)"
+ ],
+ "rules": "Only words that they really said, in the order in which they said them, the minute stands on the sign; no picture and no sound of the channel; our own voices, not like theirs. Left out: faith, the party and its leader, the accusations about certificates. Both are drawn kindly. The guest is Ghalib, not his brother Izzat.",
+ "words": "NOT YET CHECKED: written down by a speech program; the exact words are heard again with the strong model before anything is recorded.",
+ "note": "كارتون: نفس كلامهم بلقاء 2021، والرسم والصوت من عدنا",
+ "voices": {
+  "w": [
+   "Kore",
+   ""
+  ],
+  "m": [
+   "Charon",
+   ""
+  ]
+ },
+ "end": [
+  "شنو أحلى جملة",
+  "بهاللقاء؟"
+ ],
+ "lines": [
+  {
+   "scene": "write",
+   "who": "w",
+   "say": "سجّل يمك، بس لا تقاطع! حضرتك انت سبب الكبسلة! مو أني أگول، المثقفين الألمان گالوا.",
+   "min": 31
+  },
+  {
+   "scene": "book",
+   "who": "w",
+   "say": "قد يكون كتاب! قد يكون كتاب هو مصدر أشد فتكاً. وانت حضرتك كتبت سبعمية وخمسين صفحة عن شاكيرا!",
+   "min": 32
+  },
+  {
+   "scene": "body",
+   "who": "m",
+   "say": "مو عن شاكيرا، عن الجسد. وسوف أكتب أكثر.",
+   "min": 32
+  },
+  {
+   "scene": "power",
+   "who": "w",
+   "say": "بدال ما تكتبلي سبعمية وخمسين صفحة عن شاكيرا، اكتبلي سبعمية وخمسين صفحة عن الكهرباء!",
+   "min": 33
+  },
+  {
+   "scene": "seat",
+   "who": "w",
+   "say": "أصير نائبة؟",
+   "min": 99
+  },
+  {
+   "scene": "yes",
+   "who": "m",
+   "say": "لا تخافين، تصيرين نائبة.",
+   "min": 99,
+   "after": 2.2
+  }
+ ]
+}
