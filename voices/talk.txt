@@ -1,1 +1,2 @@
-test hero/f03.json talk-f03-2/f03-take1.wav hero/f04.json talk-f04-1/f04-take1.wav hero/f03.json talk-f03-2/f03-take2.wav hero/f04.json talk-f04-1/f04-take2.wav
+test hero/f03.json talk-f03-2/f03-take1.wav hero/f04.json talk-f04-1/f04-take1.wav
+test hero/f04.json talk-f04-1/f04-take2.wav hero/f03.json talk-f03-2/f03-take3.wav

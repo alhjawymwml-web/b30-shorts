@@ -13,14 +13,25 @@ def save(f, a):
 
 
 def split(raw, eps):
-    sys.path.insert(0, "flash"); from voice import voiceover
-    Path("/tmp/flash").mkdir(exist_ok=True); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "/tmp/flash/voice-batch.wav"], check=True); a = dec(raw)
-    parts = voiceover({"id": "batch", "s": [{"say": l["say"]} for e in eps for l in e["lines"]]}, dec, SR); ends = np.cumsum([len(p[1]) for p in parts]) * 1.05  # voiceover speeds up by 1.05
-    out, i, b = [], 0, 0
-    for e in eps:
-        i += len(e["lines"]); c = len(a) if e is eps[-1] else int(ends[i - 1])
-        if e is not eps[-1]:  # the quietest place near the cut
-            q = np.convolve(np.abs(a[max(0, c - SR // 2):c + SR // 2]), np.ones(4410) / 4410, "same"); c = max(0, c - SR // 2) + int(np.median(np.where(q <= q[2205:-2205].min() * 1.2 + 1e-5)[0]))
+    import difflib, re
+    sys.path.insert(0, "flash"); from voice import letters, listen
+    a = dec(raw); pcm = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(raw), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], check=True, capture_output=True).stdout, dtype=np.float32).copy()
+    T = [letters(" ".join(l["say"] for l in e["lines"])) for e in eps]; heard, times, _ = listen(pcm, None); m = difflib.SequenceMatcher(None, "".join(T), heard, autojunk=False).get_matching_blocks(); xs, ys = [], []
+    for q in m:
+        if q.size >= 3:
+            for k in range(q.size): xs.append(q.a + k); ys.append(times[q.b + k])
+    out, n, b = [], 0, 0
+    for e, t in zip(eps, T):
+        hit = sum(n <= x < n + len(t) for x in xs) / len(t); print("FOUND", e["id"], round(hit, 2), flush=True)
+        if hit < 0.5: raise SystemExit("SPLIT_FAILED: " + e["id"])
+        n += len(t); c = len(a)
+        if e is not eps[-1]:  # the longest silence between the last word we know and the first word of the next film
+            lo, hi = max([y for x, y in zip(xs, ys) if x < n]), min([y for x, y in zip(xs, ys) if x >= n]); lo, hi = int(max(0, lo - .3) * SR), int((max(hi, lo + .2) + .3) * SR)
+            q = np.convolve(np.abs(a[lo:hi]), np.ones(2205) / 2205, "same"); quiet = q < max(q.min() * 3, 0.012 * np.abs(a).max()); best, run = (0, 0), 0
+            for i, z in enumerate(quiet):
+                run = run + 1 if z else 0
+                if run > best[0]: best = (run, i)
+            c = lo + best[1] - best[0] // 2
         out.append(a[b:c]); b = c
     return out
 
