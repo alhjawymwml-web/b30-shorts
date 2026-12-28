@@ -22,5 +22,5 @@
   {"n": 10, "at": "again", "draw": "Close-up of {F} in {shop}: his face is bright red, he pulls the two corners of his own mouth up with his two index fingers into a forced smile, clenched white teeth, wide twitching eyes, steam comes out of both ears. From the front. He is alone in the picture.", "seeds": [7, 11, 23], "was": "f04-09", "pic": "draw/pic/f04-10.png", "hd": "draw/pic/f04-10-hd.jpg"}
  ],
  "note": "كارتون ساخر، الكلام من الخيال",
- "board": {"title": "أيام بدون عصبية", "at": {"ask": [120], "red": [90, 60, 30], "boom": [0]}}
+ "board": {"title": "أيام بدون عصبية", "tags": {"ask": "التلميذ: الزيدي", "calm": "الأستاذ: أبو فرحان"}, "at": {"ask": [120], "red": [90, 60, 30], "boom": [0]}}
 }

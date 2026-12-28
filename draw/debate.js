@@ -1,5 +1,5 @@
 // The two guests of f10 (a famous public talk show, their own words), drawn by our own code: node draw/debate.js draw/f10.json SHOT t.json OUT.mp4      STILLS=0.5,1.2 = only these seconds, as OUT-0.5.jpg
-// Real persons are never given to a picture or moving model. In the shot: "view": w | m | two | host, "gag": hands | book | books | dark | seat, "sink": how deep the man has slid into his chair (0 to 1).
+// Real persons are never given to a picture or moving model. In the shot: "view": w | m | two | host | glow (all is dark, only eyes, and the red face of the host), "gag": hands | book | books | dark | seat, "sink": how deep the man has slid into his chair (0 to 1).
 // Kind to both: her joke is that her hands never rest, his joke is that nothing can hurry him.
 const { createCanvas, loadImage } = require("@napi-rs/canvas"), fs = require("fs"), { spawn } = require("child_process"), [EP, N, TM, OUT] = process.argv.slice(2);
 const e = JSON.parse(fs.readFileSync(EP)), s = e.shots.find((q) => q.n === +N), tm = JSON.parse(fs.readFileSync(TM)), F = 24, W = 1080, H = 1920, INK = "#120d18", a = Math.round(s.from * F), n = Math.round(s.to * F) - a;
@@ -21,8 +21,9 @@ function desk() { x.fillStyle = C.desk; x.fillRect(-900, 1590, W + 1800, 900); x
 
 function hand(X, Y, r, kind, sk, z = 1) {  // a simple hand: open (a chop), point, flat, five
   x.save(); x.translate(X, Y); x.rotate(r); x.scale(z, Math.abs(z)); const f = (p, q, h, rot) => { x.save(); x.translate(p, q); x.rotate(rot); D([[-19, 26], [-19, -h], [-19, -h - 24, 0, -h - 24], [19, -h - 24, 19, -h], [19, 26]], sk, 6); x.restore(); };
-  if (kind === "point") f(-26, -46, 118, -0.04); else [[-46, -34, 84, -0.18], [-14, -48, 104, -0.04], [20, -46, 98, 0.08], [50, -30, 74, 0.22]].forEach((q) => f(...q));
-  D([[-68, 90], [-82, 0, -64, -44], [0, -66, 66, -42], [84, 10, 62, 90], [0, 104, -68, 90]], sk, 6); if (kind === "point") for (const q of [6, 40]) L([[q, -44], [q + 5, -18, q, 6]], 5); D([[-72, 46], [-112, 8, -96, -34], [-78, -52, -62, -26], [-52, 4, -44, 34]], sk, 6);
+  if (kind === "point") f(-52, -30, 112, -0.20);  // next to the thumb, never in the middle
+   else [[-46, -34, 84, -0.18], [-14, -48, 104, -0.04], [20, -46, 98, 0.08], [50, -30, 74, 0.22]].forEach((q) => f(...q));
+  D([[-68, 90], [-82, 0, -64, -44], [0, -66, 66, -42], [84, 10, 62, 90], [0, 104, -68, 90]], sk, 6); if (kind === "point") for (const q of [-18, 14, 44]) D([[q - 17, 8], [q - 19, -52, q, -58], [q + 19, -52, q + 17, 8], [q, 20, q - 17, 8]], sk, 5); D([[-72, 46], [-112, 8, -96, -34], [-78, -52, -62, -26], [-52, 4, -44, 34]], sk, 6);
   x.restore();
 }
 function arm(X0, Y0, X, Y, col, w = 74) { const dx = X - X0, dy = Y - Y0, l = Math.hypot(dx, dy) || 1, p = -dy / l, q = dx / l; D([[X0 - p * w * 1.7, Y0 - q * w * 1.7], [X - p * w, Y - q * w], [X + p * w, Y + q * w], [X0 + p * w * 1.7, Y0 + q * w * 1.7]], col, 7, null, "#0a0810"); }
@@ -84,7 +85,7 @@ function book(X, Y, z, r, title, sub) {  // a book as thick as its joke
   x.fillStyle = "#ffd65a"; x.textAlign = "center"; x.textBaseline = "middle"; x.direction = "rtl"; x.font = "150px S"; x.fillText(title, -4, -70); x.font = "76px S"; x.fillText(sub, -4, 60); x.restore();
 }
 let HOST = {};
-function host(X, Y, h, mood) { const im = HOST[mood]; if (!im) return; const k = h / im.height; x.drawImage(im, X - (im.width * k) / 2, Y, im.width * k, h); }
+function host(X, Y, w, mood) { const im = HOST[mood], h = (w * im.height) / im.width; x.drawImage(im, X - w / 2, Y - h, w, h); }  // Y = the edge of the desk
 function cam(z, X, Y, sx = 540, sy = 820) { x.translate(sx, sy); x.scale(z, z); x.translate(-X, -Y); }
 
 function draw(i) {
@@ -92,14 +93,19 @@ function draw(i) {
   x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = "#000"; x.fillRect(0, 0, W, H);
   if (s.view === "w") {
     const jump = 1 - ease(t / 0.18); cam(0.92 + 0.10 * ease(p) + 0.25 * jump, 540, 760, 540 + (v > 0.5 ? 5 * Math.sin(t * 60) * v : 0), 800); studio(t); woman(t, W1, { glass: s.glass, brow: 1, look: s.look ?? 0.4 });
-    desk(); if (g === "book") { const q = ease((T - (s.show || s.from + 0.2)) / 0.22); book(820, 1330 + 700 * (1 - q), 0.78, 0.09 + 0.02 * Math.sin(t * 9), "750", "صفحة"); arm(210, 1560, 300, 1180 - 60 * v, C.cloth, 58); hand(300, 1118 - 60 * v, -0.2 + 0.3 * Math.sin(t * 7), "point", C.skinW, -1.05); } else womanHands(t, v, t, { pairs: s.pairs || 1 });
+    desk(); if (g === "book") { const q = ease((T - (s.show || s.from + 0.2)) / 0.22); book(820, 1330 + 1100 * (1 - q), 0.78, 0.09 + 0.02 * Math.sin(t * 9), "750", "صفحة"); arm(210, 1560, 300, 1180 - 60 * v, C.cloth, 58); hand(300, 1118 - 60 * v, -0.2 + 0.3 * Math.sin(t * 7), "point", C.skinW, -1.05); } else womanHands(t, v, t, { pairs: s.pairs || 1 });
   } else if (s.view === "m") {
     cam(0.94 + 0.08 * ease(p), 540, 760, 540, 800); studio(t + 9, 0); man(t, M1, { sink: s.sink || 0, look: s.look ?? -0.3, brow: s.brow ? ease((t - 0.15) / 0.25) : 0, smile: s.smile, pen: s.pen, shutEyes: s.shut }); desk();
   } else if (s.view === "two") {  // the picture everybody knows from the show: both of them, she above, he below
     x.save(); x.beginPath(); x.rect(0, 0, W, 930); x.clip(); x.translate(0, -40); x.save(); cam(0.80, 540, 700, 540, 560); studio(t); woman(t, W1, { glass: s.glass, brow: s.shut ? 0 : 1, look: -0.2, live: W1 > 0.03 || !s.shut ? 1 : 0.1, shut: s.shut }); desk(); womanHands(t, s.shut ? 0 : v, t, { pairs: s.pairs || 1, lift: s.shut ? -120 : 230 }); x.restore(); x.restore();
     x.save(); x.beginPath(); x.rect(0, 942, W, H); x.clip(); x.translate(0, 820); cam(0.74, 540, 700, 540, 560); studio(t + 9, 0); man(t, M1, { sink: (s.sink || 0) + (s.slide || 0) * ease(p), look: 0, brow: s.brow || 0, smile: s.smile, pen: s.pen }); desk(); x.restore(); x.fillStyle = INK; x.fillRect(0, 926, W, 18);
+  } else if (s.view === "glow") {  // no light any more: two pairs of eyes, and between them a face so red that it is the lamp
+    const up = ease((t - (s.delay ?? 0.5)) / 0.7), sh = up > 0.9 ? 1 : 0; x.fillStyle = "#05030d"; x.fillRect(0, 0, W, H); x.save(); cam(1 + 0.10 * ease(p), 540, 1150, 540 + sh * 6 * Math.sin(t * 70), 1150 + sh * 4 * Math.cos(t * 83));
+    const g2 = x.createRadialGradient(540, 1150, 60, 540, 1150, 820); g2.addColorStop(0, `rgba(255,70,40,${0.75 * up})`); g2.addColorStop(0.5, `rgba(200,30,40,${0.32 * up})`); g2.addColorStop(1, "rgba(120,10,40,0)"); x.fillStyle = g2; x.fillRect(-200, 0, W + 400, H);
+    x.globalAlpha = up; host(540, 1604, 900, up < 0.75 ? "sweat" : "boom"); x.globalAlpha = 1; x.fillStyle = "#0b0716"; x.fillRect(-300, 1600, W + 600, 700); x.fillStyle = `rgba(255,90,60,${0.7 * up})`; x.fillRect(-300, 1600, W + 600, 8); x.restore();
+    for (const [X, d] of [[190, 1], [890, -1]]) for (const k of [-1, 1]) { const Y = 560, b = (t * 0.9 + X) % 1 < 0.07; if (b) { L([[X + k * 58 - 32, Y], [X + k * 58 + 32, Y]], 8, "#fff"); continue; } E(X + k * 58, Y, 40, 36 + 8 * up, "#fff", 0); E(X + k * 58 + d * 14 * up, Y + 16 * up, 17, 17, "#120d18", 0); }
   } else {  // the host between two storms: our own figure, he never says a word
-    cam(1 + 0.12 * ease(p), 540, 900, 540, 900); studio(t); host(540, 640 + 4 * Math.sin(t * 2), 1000, s.mood || "calm"); desk(); for (let k = 0; k < (s.tea || 0); k++) glass(150 + (k % 6) * 156, 1580 - Math.floor(k / 6) * 118 + (k % 2) * 6);
+    cam(1 + 0.12 * ease(p), 540, 900, 540, 900); studio(t); host(540, 1604, 1040, s.mood || "calm"); desk(); for (let k = 0; k < (s.tea || 0); k++) glass(150 + (k % 6) * 156, 1580 - Math.floor(k / 6) * 118 + (k % 2) * 6);
   }
   if (g === "dark") { const q = T - (s.show || s.from); if (q > 0) { const f = q < 0.12 ? 0.6 : q < 0.2 ? 0.2 : 0.93; x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = `rgba(4,3,12,${f})`; x.fillRect(0, 0, W, H); if (q > 0.2) eyes(t); } }
 }
@@ -109,7 +115,7 @@ function eyes(t) {  // the light is gone: only eyes are left, on both halves of 
 }
 (async () => {
   const { GlobalFonts } = require("@napi-rs/canvas"); if (process.env.FONT) GlobalFonts.registerFromPath(process.env.FONT, "S");
-  for (const q of ["calm", "boom", "tired"]) if (fs.existsSync(`draw/pic/host-${q}.png`)) HOST[q] = await loadImage(`draw/pic/host-${q}.png`);
+  for (const q of ["calm", "sweat", "boom"]) if (fs.existsSync(`draw/pic/host-${q}.png`)) HOST[q] = await loadImage(`draw/pic/host-${q}.png`);
   if (process.env.STILLS) { for (const t of process.env.STILLS.split(",")) { draw(Math.min(n - 1, Math.round(+t * F))); fs.writeFileSync(`${OUT}-${t}.jpg`, c.toBuffer("image/jpeg", 90)); } return; }
   const ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "image2pipe", "-c:v", "mjpeg", "-r", F, "-i", "-", "-c:v", "libx264", "-crf", "14", "-pix_fmt", "yuv420p", OUT], { stdio: ["pipe", "inherit", "inherit"] });
   for (let i = 0; i < n; i++) { draw(i); if (!ff.stdin.write(c.toBuffer("image/jpeg", 95))) await new Promise((r) => ff.stdin.once("drain", r)); }
