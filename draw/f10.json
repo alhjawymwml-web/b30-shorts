@@ -6,7 +6,7 @@
   1024
  ],
  "title": "750 صفحة عن الكهرباء 😂 الشابندر ومها الدوري كارتون #العراق #تحشيش #ضحك #كارتون #shorts",
- "idea": "The owner's wish of 28-12: the talk show that Iraqis watch again and again (1.1M on the official video, comments of this month: the best classico of Iraq), with their own words, drawn by us. One story in one sentence: she asks him for 750 pages about electricity instead of Shakira, the light goes out, and the two go on talking in the dark.",
+ "idea": "The owner's wish of 28-12: the talk show that Iraqis watch again and again (1.1M on the official video, comments of this month: the best classico of Iraq), with their own words, drawn by us. One story in one sentence: she asks him for 750 pages about electricity instead of Shakira, and at this very word the light goes out.",
  "note": "كارتون: نفس كلامهم بلقاء 2021، والرسم والصوت من عدنا",
  "board": {
   "title": "نفس كلامهم، دقيقة",
@@ -16,15 +16,14 @@
    ],
    "power": [
     33
-   ],
-   "dont": [
-    99
    ]
   },
   "low": {
    "book": "مها الدوري",
-   "body": "غالب الشابندر"
-  }
+   "body": "غالب الشابندر",
+   "fine>": "أبو فرحان، مقدم البرنامج"
+  },
+  "ask": 2.2
  },
  "shots": [
   {
@@ -59,7 +58,7 @@
    "own": "draw/debate.js",
    "view": "w",
    "gag": "hands",
-   "pairs": 3
+   "pairs": 2
   },
   {
    "n": 5,
@@ -71,6 +70,14 @@
   },
   {
    "n": 6,
+   "at": "fine>+0.1",
+   "own": "draw/debate.js",
+   "view": "host",
+   "mood": "sweat",
+   "tea": 4
+  },
+  {
+   "n": 7,
    "at": "power",
    "own": "draw/debate.js",
    "view": "w",
@@ -80,27 +87,21 @@
    "word2": "اكتبلي"
   },
   {
-   "n": 7,
+   "n": 8,
    "at": "power:الكهرباء-0.12",
    "own": "draw/debate.js",
    "view": "two",
-   "pairs": 3,
+   "pairs": 1,
    "gag": "dark",
    "word": "الكهرباء>",
    "sink": 0.3
   },
   {
-   "n": 8,
-   "at": "dont",
-   "own": "draw/debate.js",
-   "view": "two",
-   "gag": "dark"
-  },
-  {
    "n": 9,
-   "at": null,
+   "at": "power>+1.45",
    "own": "draw/debate.js",
-   "view": "glow"
+   "view": "glow",
+   "delay": 0.35
   }
  ]
 }

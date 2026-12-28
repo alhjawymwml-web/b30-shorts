@@ -23,7 +23,7 @@ function hand(X, Y, r, kind, who, z = 1) {
   D([[-68, 90], [-82, 0, -64, -44], [0, -66, 66, -42], [84, 10, 62, 90], [0, 104, -68, 90]], G(74), 3, () => { soft(-8, 20, 52, 44, "255,240,230", 0.35); line([[-40, 74], [0, 44, 46, 56]], 12, "120,56,34", 0.35); line([[-46, 20], [-20, 40, -24, 88]], 10, "120,56,34", 0.3); }); if (kind === "point") for (const q of [-18, 14, 44]) D([[q - 17, 8], [q - 19, -52, q, -58], [q + 19, -52, q + 17, 8], [q, 20, q - 17, 8]], lin(q - 17, 0, q + 17, 0, [[0, sk[0]], [0.4, sk[1]], [1, sk[2]]]), 2.5); D([[-72, 46], [-112, 8, -96, -34], [-78, -52, -62, -26], [-52, 4, -44, 34]], lin(-108, 0, -50, 0, [[0, sk[0]], [0.4, sk[1]], [1, sk[2]]]), 3);
   x.restore();
 }
-function arm(X0, Y0, X, Y, w = 74) { const dx = X - X0, dy = Y - Y0, l = Math.hypot(dx, dy) || 1, p = -dy / l, q = dx / l; D([[X0 - p * w * 1.7, Y0 - q * w * 1.7], [X - p * w, Y - q * w], [X + p * w, Y + q * w], [X0 + p * w * 1.7, Y0 + q * w * 1.7]], lin(X - p * w, Y - q * w, X + p * w, Y + q * w, [[0, "#3a3645"], [0.3, "#1b1922"], [1, "#08070b"]]), 3, null, "#050407"); }
+function arm(X0, Y0, X, Y, w = 74, C = ["#3a3645", "#1b1922", "#08070b", "#050407"]) { const dx = X - X0, dy = Y - Y0, l = Math.hypot(dx, dy) || 1, p = -dy / l, q = dx / l; D([[X0 - p * w * 1.7, Y0 - q * w * 1.7], [X - p * w, Y - q * w], [X + p * w, Y + q * w], [X0 + p * w * 1.7, Y0 + q * w * 1.7]], lin(X - p * w, Y - q * w, X + p * w, Y + q * w, [[0, C[0]], [0.3, C[1]], [1, C[2]]]), 3, null, C[3]); }
 
 // ---- she: black cloth low on the forehead, a pale face, glasses far down on the nose
 const clothL = layer(() => {
@@ -52,7 +52,7 @@ function woman(t, m, o = {}) {
   x.restore();
 }
 function womanHands(t, v, T, o = {}) {  // v = how hard she talks (0 to 1): every two seconds one more pair of hands
-  const pairs = o.pairs || 1; for (let i = pairs - 1; i >= 0; i--) for (const k of [-1, 1]) { const w = 7.2 + i * 1.7, ph = i * 1.9 + (k > 0 ? 1.1 : 0), up = 0.5 + 0.5 * Math.sin(t * w + ph), X = 540 + k * (330 + i * 74 + 40 * Math.sin(t * w * 0.6 + ph)), Y = 1330 - (o.lift || 0) - i * 210 - (90 + 190 * up) * v; arm(540 + k * 330, 1760, X, Y + 62, 58); hand(X, Y, k * (0.15 + 0.35 * up) * v, i % 2 ? "point" : "open", "w", k * (1.02 - 0.1 * i)); }
+  const pairs = o.pairs || 1; for (let i = pairs - 1; i >= 0; i--) for (const k of [-1, 1]) { const w = 7.2 + i * 1.7, ph = i * 1.9 + (k > 0 ? 1.1 : 0), up = 0.5 + 0.5 * Math.sin(t * w + ph), X = 540 + k * (330 + i * 74 + 40 * Math.sin(t * w * 0.6 + ph)), Y = 1330 - (o.lift || 0) - i * 210 - (90 + 190 * up) * v; arm(540 + k * 330, 2260, X, Y + 62, 58); hand(X, Y, k * (0.15 + 0.35 * up) * v, i % 2 ? "point" : "open", "w", k * (1.02 - 0.1 * i)); }
 }
 
 // ---- he: a long thin face, silver hair cut short, a short white beard, thin metal glasses with a violet tint, a grey-green jacket
@@ -88,7 +88,7 @@ function man(t, m, o = {}) {
   const h = m > 0.08 ? 10 + 52 * m : 0, my = 918, sm = o.smile || 0; if (h) D([[476, my], [540, my - 12, 604, my], [606, my + h * 0.6, 584, my + h * 0.9], [540, my + h * 1.1, 496, my + h * 0.9], [474, my + h * 0.6, 476, my]], "#32090f", 2.5, () => { soft(540, my + h, 46, h * 0.45, "196,84,92", 0.9); x.fillStyle = "#efe8dc"; x.beginPath(); x.roundRect(492, my - 10, 96, 16, 6); x.fill(); });
   D([[482, my + h * 0.7 - 6 * sm], [510, my + h * 0.96 + 2 + 6 * sm, 540, my + h + 2 + 6 * sm], [570, my + h * 0.96 + 2 + 6 * sm, 598, my + h * 0.7 - 6 * sm], [582, my + h + 20, 540, my + h + 21], [498, my + h + 20, 482, my + h * 0.7 - 6 * sm]], lin(0, my + h, 0, my + h + 20, [[0, "#a2594c"], [0.5, "#c07c6a"], [1, "#96513f"]]), 1.5, null, "#6b3024");
   x.save(); x.translate(540, 876 - 2 * m - 3 * sm); x.drawImage(tashML, -200, -80, tashML.width / K.Q, tashML.height / K.Q); x.restore(); x.restore();
-  if (o.pen) { const q = Math.sin(t * 2) * 6; x.save(); x.translate(300, 1470 + q); x.rotate(-0.5); D([[-9, -150], [9, -150], [9, 60], [0, 86], [-9, 60]], lin(-9, 0, 9, 0, [[0, "#a9c4d8"], [0.4, "#ffffff"], [1, "#7f9db5"]]), 2.5); x.restore(); hand(300, 1500 + q, 0.5, "point", "m", 1.05); }
+  if (o.pen) { const q = Math.sin(t * 2) * 6; x.save(); x.translate(300, 1470 + q); x.rotate(-0.5); D([[-9, -150], [9, -150], [9, 60], [0, 86], [-9, 60]], lin(-9, 0, 9, 0, [[0, "#a9c4d8"], [0.4, "#ffffff"], [1, "#7f9db5"]]), 2.5); x.restore(); arm(150, 2260, 292, 1562 + q, 62, ["#8fa39d", "#71857f", "#4f605c", "#2c3835"]); hand(300, 1500 + q, 0.5, "point", "m", 1.05); }
   x.restore();
 }
 function book(X, Y, z, r, title, sub, col = "#b3243c", col2 = "#7e1428", ink = "#ffd65a", bolt = 0) {  // a book as thick as its joke
@@ -104,7 +104,7 @@ function draw(i) {
   x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = "#000"; x.fillRect(0, 0, W, H);
   if (s.view === "w") {
     const jump = 1 - ease(t / 0.18); cam(0.92 + 0.10 * ease(p) + 0.25 * jump, 540, 760, 540 + (v > 0.5 ? 5 * Math.sin(t * 60) * v : 0), 800); studio(t); woman(t, W1, { glass: s.glass, brow: 1, look: s.look ?? 0.4 });
-    desk(); if (g === "book") { const q = ease((T - (s.show || s.from + 0.2)) / 0.22); book(820, 1330 + 1100 * (1 - q), 0.78, 0.09 + 0.02 * Math.sin(t * 9), "750", "صفحة"); if (s.show2) { const q2 = ease((T - s.show2) / 0.2); if (q2 > 0) book(790, 1290 - 900 * (1 - q2), 0.86, -0.06 + 0.02 * Math.sin(t * 9), "750", "", "#ffc928", "#d99a00", "#1b1210", 1); } arm(210, 1760, 300, 1180 - 60 * v, 58); hand(300, 1118 - 60 * v, -0.2 + 0.3 * Math.sin(t * 7), "point", "w", -1.05); } else womanHands(t, v, t, { pairs: s.pairs || 1 });
+    desk(); if (g === "book") { const q = ease((T - (s.show || s.from + 0.2)) / 0.22); book(820, 1150 + 1300 * (1 - q), 0.78, 0.09 + 0.02 * Math.sin(t * 9), "750", "صفحة"); if (s.show2) { const q2 = ease((T - s.show2) / 0.2); if (q2 > 0) book(790, 1130 - 900 * (1 - q2), 0.86, -0.06 + 0.02 * Math.sin(t * 9), "750", "", "#ffc928", "#d99a00", "#1b1210", 1); } arm(190, 2260, 300, 1180 - 60 * v, 58); hand(300, 1118 - 60 * v, -0.2 + 0.3 * Math.sin(t * 7), "point", "w", -1.05); } else womanHands(t, v, t, { pairs: s.pairs || 1 });
   } else if (s.view === "m") {
     cam(0.94 + 0.08 * ease(p), 540, 760, 540, 800); studio(t + 9, 0); man(t, M1, { sink: s.sink || 0, look: s.look ?? -0.3, brow: s.brow ? ease((t - 0.15) / 0.25) : 0, smile: s.smile, pen: s.pen, shutEyes: s.shut }); desk();
   } else if (s.view === "two") {  // the picture everybody knows from the show: both of them, she above, he below

@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 11:11",
+ "made": "2026-12-28 11:15",
  "films": [
   {
    "id": "f03",
@@ -243,6 +243,17 @@
    "name": "الشابندر ومها الدوري: 750 صفحة عن الكهرباء (طلب المالك)",
    "art": 1,
    "files": 1,
+   "checked": {
+    "first": "she shouts at 0.0, a red book of 750 pages slams on the desk at 1.4",
+    "point": "they argue over 750 pages about Shakira in a country without electricity: at the word the light goes out (stranger said it alone)",
+    "2d": "both drawn by our code, Abu Farhan flat",
+    "flag": "no flag",
+    "end": "the kettle whistles, his red face is the only lamp, one question about the interview",
+    "money": "the first film with two guests and their own words; nobody else drew this talk",
+    "ours": "drawing and voices ours, the words are quoted from the live talk of 27-6-2021 (named in the text), no picture and no sound of the channel",
+    "stranger": "would leave at 27 s in the dark talk, and a woman and a man alone in the dark could look indecent: that part is out (28 s now), the host has his name"
+   },
+   "swipe": 27,
    "done": [
     true,
     true,
@@ -1072,8 +1083,8 @@
    1
   ],
   "المشاهد الغريب": [
-   7,
-   7
+   8,
+   8
   ]
  },
  "result": {
@@ -1571,7 +1582,7 @@
    "ask": "فيديو للقاء عزت الشابندر ومها الدوري: نفس كلامهم بالضبط بس مرسوم 2D، لأن العراقيين يرجعون يشوفونه ويتونسون عليه",
    "state": "open",
    "due": "2026-12-30",
-   "now": "الوجوه انرسمت من جديد بنفس جودة وجه الزيدي، والأسامي جوه. باقي كلامهم الحرفي والأصوات بعد 11:00، ويشوفه المالك قبل ما ينزل 31-12"
+   "now": "الرسم كله خلص: 28 ثانية وتنتهي على نكتة الكهرباء، والضيف اسمه غالب الشابندر (أخو عزت). باقي الأصوات، ويشوفه المالك قبل ما ينزل 31-12"
   },
   {
    "id": "a062",

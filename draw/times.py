@@ -4,6 +4,7 @@ p, e, t = sys.argv[1], json.load(open(sys.argv[1], encoding="utf-8")), json.load
 def said(w, a, b):  # the first word that begins so between two times
     return next(q for q in t["words"] if a - 0.02 <= q["t"] < b and q["w"].startswith(w))
 def moment(x):
+    if ">" in x and ":" not in x: n, _, o = x.partition(">"); return sc[n]["t"] + sc[n]["end"] + float(o or 0)  # "power>+1.4" = this long after the last word of the scene
     n, _, w = x.partition(":"); s = sc[n]
     if not w: return s["t"]
     m = re.match(r"(.+?)([+-][\d.]+)?$", w); return said(m[1], s["t"], s["t"] + s["len"])["t"] + float(m[2] or 0)
