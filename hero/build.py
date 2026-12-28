@@ -1,7 +1,7 @@
 """Voices, sounds, times and mouth of a comedy episode: python3 hero/build.py hero/h01.json OUTDIR [--fake]   (run it from the root of the repository)
 Each person has one Gemini file, made by voices/gemini.py ("voice N h01"), or the whole talk is one file: "take": "TAG/FILE" (voices/talk.py, a feeling for every line). --fake uses a tone in place of the voices.
 "show" = the caption, word for word as many words as "say" ("say" of a poem carries vowel signs and long vowels for the voice; nobody wants to read them). "beat": 3.1 = this line lasts so many seconds (stretched by a fifth at most, the pitch stays): the half lines of a poem need the same length. "hall": 0.2 = the echo of a hall. "tempo" of an episode: 1 = as recorded (a poem), else 1.05.
-"vol" in a line = louder or quieter than the talk in dB, so that a shout is louder than a whisper."""
+"group": 3 = words of one caption (else 4). "vol" in a line = louder or quieter than the talk in dB, so that a shout is louder than a whisper."""
 import json, re, subprocess, sys, wave
 import numpy as np
 
@@ -68,7 +68,7 @@ for l in ep["lines"]:
         if l.get("mark") and l["mark"] in w.replace("ّ", "") and "mark" not in s:
             s["mark"] = round(b, 2)
         W.append({"w": w.strip("،:.!؟"), "t": round(t + b, 3), "e": round(t + min(dur, b + d), 3), "g": g}); n += 1
-        if w[-1] in "،:.!؟" or n == 4:
+        if w[-1] in "،:.!؟" or n == l.get("group", 4):
             g += 1; n = 0
     g += bool(n); S.append(s); V.append((t, a)); t += dur + gap
 N = int(t * SR) + 1
@@ -135,6 +135,7 @@ for l, s in zip(ep["lines"], S):
     if s["name"] == "mom":
         put(s["t"], 0.05 * sum(np.sin(2 * np.pi * f * x) for f in (220, 261.6, 329.6)) * np.minimum(1, x * 3) * np.minimum(1, (s["len"] - x) * 3))
     for k, w, v in l.get("fx", []):
+        if isinstance(w, str) and w[0] == "w": w = [q["t"] for q in W if s["t"] - 0.01 <= q["t"] < s["t"] + s["len"]][int(w[1:])] - s["t"]  # "w3" = together with the fourth word
         put(s["t"] + (s.get("mark", 0) if w == "m" else s["end"] + float(w[1:]) if isinstance(w, str) else w), kinds[k](), v)
 env = low(np.abs(voice), 5000); mixd = voice * 1.6 + fx * (1 - 0.4 * np.clip(env / 0.05, 0, 1)); mixd = np.tanh(mixd * 1.1); mixd *= 0.95 / np.abs(mixd).max()
 with wave.open(f"{out}/raw.wav", "wb") as f:

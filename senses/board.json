@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 09:36",
+ "made": "2026-12-28 10:59",
  "films": [
   {
    "id": "f03",
@@ -157,13 +157,13 @@
    "spare": "farhan-f02-3",
    "done": [
     true,
-    false,
+    true,
     false,
     false,
     false,
     false
    ],
-   "n": 1,
+   "n": 2,
    "posted": false,
    "at": "14:17",
    "due": "2026-12-28",

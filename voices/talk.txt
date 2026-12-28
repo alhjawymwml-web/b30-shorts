@@ -1,1 +1,4 @@
+hero/f11.json 3
 hero/f04.json 3
+stick/hamni/h01.json,stick/hamni/h02.json,stick/hamni/h03.json,stick/hamni/h05.json 2
+hero/f08.json 2

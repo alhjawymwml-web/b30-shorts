@@ -31,7 +31,9 @@
     7,
     11,
     23
-   ]
+   ],
+   "pic": "draw/pic/f11-02.png",
+   "hd": "draw/pic/f11-02-hd.jpg"
   },
   {
    "n": 3,
@@ -41,7 +43,9 @@
     7,
     11,
     23
-   ]
+   ],
+   "pic": "draw/pic/f11-03.png",
+   "hd": "draw/pic/f11-03-hd.jpg"
   },
   {
    "n": 4,
@@ -51,7 +55,18 @@
     7,
     11,
     23
-   ]
+   ],
+   "pic": "draw/pic/f11-04.png",
+   "hd": "draw/pic/f11-04-hd.jpg",
+   "puppet": {
+    "zoom": [
+     1.0,
+     1.22,
+     250,
+     400
+    ]
+   },
+   "quiet": 1
   },
   {
    "n": 5,
@@ -61,7 +76,9 @@
     7,
     11,
     23
-   ]
+   ],
+   "pic": "draw/pic/f11-05.png",
+   "hd": "draw/pic/f11-05-hd.jpg"
   },
   {
    "n": 6,
@@ -71,7 +88,9 @@
     7,
     11,
     23
-   ]
+   ],
+   "pic": "draw/pic/f11-06.png",
+   "hd": "draw/pic/f11-06-hd.jpg"
   },
   {
    "n": 7,
@@ -81,7 +100,9 @@
     7,
     11,
     23
-   ]
+   ],
+   "pic": "draw/pic/f11-07.png",
+   "hd": "draw/pic/f11-07-hd.jpg"
   },
   {
    "n": 8,
@@ -91,7 +112,11 @@
     7,
     11,
     23
-   ]
+   ],
+   "pic": "draw/pic/f11-08.png",
+   "hd": "draw/pic/f11-08-hd.jpg",
+   "word": "للظلام",
+   "off": 1
   },
   {
    "n": 9,
@@ -101,11 +126,13 @@
     7,
     11,
     23
-   ]
+   ],
+   "pic": "draw/pic/f11-09.png",
+   "hd": "draw/pic/f11-09-hd.jpg"
   },
   {
    "n": 10,
-   "at": "again",
+   "at": "bravo",
    "own": "draw/guest2.js",
    "face": "bravo"
   },
@@ -117,7 +144,16 @@
     7,
     11,
     23
-   ]
+   ],
+   "pic": "draw/pic/f11-11.png",
+   "hd": "draw/pic/f11-11-hd.jpg"
   }
- ]
+ ],
+ "board": {
+  "low": {
+   "z1": "رئيس الوزراء علي الزيدي",
+   "z2": "رئيس الوزراء علي الزيدي",
+   "reply": "أبو فرحان، شاعر الطماطة"
+  }
+ }
 }
