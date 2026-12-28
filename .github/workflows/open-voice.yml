@@ -1,0 +1,27 @@
+# Trial of free speech models on GitHub's machines (voices/open.py). No key, no secret, posts nothing. Sound = pre-release open-voice-N
+name: open-voice  # voices/open.txt on the work branch starts it: one engine per line
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [voices/open.txt]
+permissions:
+  contents: read
+jobs:
+  say:
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [voxcpm, zonos]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc; sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null
+          python3 -m venv .venv; .venv/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          if [ ${{ matrix.engine }} = voxcpm ]; then .venv/bin/pip install -q voxcpm; else .venv/bin/pip install -q soundfile librosa zyphra-textnorm safetensors accelerate git+https://github.com/huggingface/transformers; fi
+          df -h / | tail -1; .venv/bin/python voices/open.py ${{ matrix.engine }} voices/open.json out
+          cd out; for f in *.wav; do ffmpeg -v error -y -i "$f" -b:a 160k "${f%.wav}.mp3"; done; ls -la
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "voice-${{ matrix.engine }}", path: out, retention-days: 14, if-no-files-found: ignore}

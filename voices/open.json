@@ -1,0 +1,90 @@
+[
+ {
+  "id": "us",
+  "lang": "en",
+  "zonos": "Jett",
+  "design": "A loud funny American game show host, male, around 35, huge energy, big grin in the voice",
+  "lines": [
+   {
+    "say": "What is up, PLANET EARTH! Twenty million people are watching me LIVE!",
+    "act": "shouting with joy"
+   },
+   {
+    "say": "WHO turned off the INTERNET?!",
+    "act": "furious, very loud"
+   },
+   {
+    "say": "I'm sorry, Tuvalu. I was wrong about you.",
+    "act": "quiet and really sorry"
+   }
+  ]
+ },
+ {
+  "id": "tv",
+  "lang": "en",
+  "zonos": "Sakura",
+  "design": "A tiny gentle cartoon girl from a small island, soft warm high voice, polite and a little shy",
+  "lines": [
+   {
+    "say": "Excuse me. I think... that was me.",
+    "act": "very shy, almost a whisper"
+   },
+   {
+    "say": "I'm Tuvalu. I'm very small. And this is how I broke the internet... by ACCIDENT.",
+    "act": "warm, telling a story"
+   }
+  ]
+ },
+ {
+  "id": "uk",
+  "lang": "en",
+  "zonos": "Rupert",
+  "design": "A stiff elegant old British gentleman, deep dry voice, bored humour",
+  "lines": [
+   {
+    "say": "Order! Order! Welcome to the yearly meeting of all the countries.",
+    "act": "formal and stiff"
+   },
+   {
+    "say": "Tu... Tuva... Tuva LOO?",
+    "act": "confused, reading a strange word"
+   }
+  ]
+ },
+ {
+  "id": "hamni",
+  "lang": "ar",
+  "zonos": "Wyatt",
+  "design": "شاب عراقي من بغداد عمره أربعة وعشرين سنة، صوته هادئ وبطيء وساخر، لهجة عراقية بغدادية",
+  "lines": [
+   {
+    "say": "يعني أبدي شغل، وعمري اثنعش؟",
+    "act": "calm, dry, slow, Iraqi Baghdad dialect"
+   },
+   {
+    "say": "ابن أختي عمره اثنعش، بس ما يقبل بهيچ راتب.",
+    "act": "relaxed and friendly, dry joke, Iraqi Baghdad dialect"
+   },
+   {
+    "say": "القوري واگع، تعال باچر.",
+    "act": "relaxed, slow, Iraqi Baghdad dialect"
+   }
+  ]
+ },
+ {
+  "id": "boss",
+  "lang": "ar",
+  "zonos": "Wyatt",
+  "design": "مدير عراقي من بغداد عمره خمسين سنة، صوته خشن ومغرور، لهجة عراقية بغدادية",
+  "lines": [
+   {
+    "say": "نريد خريج جديد، وخبرة عشر سنين.",
+    "act": "proud and official, Iraqi Baghdad dialect"
+   },
+   {
+    "say": "بالضبط!",
+    "act": "delighted, short, loud"
+   }
+  ]
+ }
+]
