@@ -76,7 +76,7 @@
    "scene": "bread",
    "who": "w",
    "say": "زين، والصمون وينه؟",
-   "after": 2.0,
+   "after": 0.9,
    "act": "dry, one eyebrow up, short",
    "vol": 0,
    "fx": [
@@ -91,6 +91,14 @@
      0.6
     ]
    ]
+  },
+  {
+   "scene": "moral",
+   "who": "w",
+   "say": "حبل الچذب قصير، وهالمرة طوله طول الفراش.",
+   "after": 2.2,
+   "act": "calm and dry, she closes the matter like an old proverb, a tiny smile, every word clear",
+   "vol": 1
   }
  ]
 }

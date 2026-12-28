@@ -114,7 +114,7 @@
    "scene": "nice",
    "who": "f",
    "say": "إي، بس هاي حلوة. كبّرها!",
-   "after": 2.0,
+   "after": 0.9,
    "act": "tender and very happy, he fell in love with his picture",
    "vol": 0,
    "fx": [
@@ -124,6 +124,14 @@
      0.7
     ]
    ]
+  },
+  {
+   "scene": "moral",
+   "who": "m",
+   "say": "لا تعدّل صورتك، عدّل سياقتك.",
+   "after": 2.2,
+   "act": "calm and dry, polite, every word clear, a short pause in the middle",
+   "vol": 1
   }
  ]
 }

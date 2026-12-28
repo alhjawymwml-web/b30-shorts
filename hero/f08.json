@@ -67,7 +67,7 @@
    "scene": "no",
    "who": "f",
    "say": "لاااااااا!!! هاي غير شيييي!!!",
-   "after": 2.9,
+   "after": 0.9,
    "act": "A HUGE EXPLOSION OF RAGE AND PANIC. He screams as loud as a human can, the voice breaks and becomes hoarse, high pitched, out of control, every vowel is dragged out and shaking, as if somebody pulls the wallet out of his hand",
    "vol": 3,
    "fx": [
@@ -82,6 +82,14 @@
      0.6
     ]
    ]
+  },
+  {
+   "scene": "moral",
+   "who": "b",
+   "say": "الكل يريد العدالة، بس لغيره.",
+   "after": 2.2,
+   "act": "a clever child, quiet and serious, straight to the listener, every word clear",
+   "vol": 1
   }
  ]
 }

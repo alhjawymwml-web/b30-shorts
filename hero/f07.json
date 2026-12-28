@@ -94,7 +94,7 @@
    "scene": "allergy",
    "who": "f",
    "say": "لا عيني، هاي حساسية!",
-   "after": 1.9,
+   "after": 0.9,
    "act": "freezing, his teeth chatter and the voice shakes, but he insists proudly",
    "vol": 1,
    "fx": [
@@ -104,6 +104,14 @@
      0.6
     ]
    ]
+  },
+  {
+   "scene": "moral",
+   "who": "w",
+   "say": "النفط اللي ما يوصل للصوبة، ما يدفّي.",
+   "after": 2.2,
+   "act": "calm and dry, she closes the matter like an old proverb, a tiny smile, every word clear",
+   "vol": 1
   }
  ]
 }

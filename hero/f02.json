@@ -79,9 +79,17 @@
    "scene": "sell",
    "who": "j",
    "say": "صعد؟ خوش! أعطس بعد، أني جاي أبيع!",
-   "after": 2.2,
+   "after": 0.9,
    "act": "delighted and sly, then he takes a deep breath for the next sneeze",
    "vol": 0
+  },
+  {
+   "scene": "moral",
+   "who": "f",
+   "say": "سوگ يگعد من عطسة، لا تحط بي كل فلوسك.",
+   "after": 2.2,
+   "act": "after the noise: quiet, honest, straight from the heart, every word clear, a short pause in the middle",
+   "vol": 1
   }
  ],
  "acts": {

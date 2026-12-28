@@ -82,7 +82,7 @@
    "scene": "forgot",
    "who": "f",
    "say": "لا تفرح، ناسية الچارجر.",
-   "after": 2.2,
+   "after": 0.9,
    "act": "dry, calm, very sure of himself",
    "vol": 0,
    "fx": [
@@ -92,6 +92,14 @@
      0.8
     ]
    ]
+  },
+  {
+   "scene": "moral",
+   "who": "f",
+   "say": "لا تفرح باللي تجي، افرح باللي تبقى.",
+   "after": 2.2,
+   "act": "after the noise: quiet, honest, straight from the heart, every word clear, a short pause in the middle",
+   "vol": 1
   }
  ],
  "acts": {
