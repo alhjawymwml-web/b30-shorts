@@ -1,0 +1,112 @@
+{
+ "id": "h10",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "اللي يطلع من خاطرك 😂🚕 #حمني #العراق #تحشيش #تكسي #ضحك #shorts",
+ "idea": "A Baghdad taxi driver never says the price: 'whatever comes out of your heart'. Hamni really looks what comes out. Message: say the price before you drive.",
+ "end": [
+  "شگد أغلى تكسي أخذ منك؟",
+  "اكتب الرقم"
+ ],
+ "voices": {
+  "f": [
+   "Zubenelgenubi",
+   ""
+  ],
+  "g": [
+   "Orus",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is a young man from Baghdad of about 24, a graduate without a job. Dry, slow and relaxed, never loud, he sounds as if nothing surprises him any more.",
+  "g": "He is a clever, sweet-talking taxi driver from Baghdad of about 50 with a hoarse smoker's voice."
+ },
+ "lines": [
+  {
+   "scene": "price",
+   "who": "f",
+   "say": "شگد الأجرة؟",
+   "after": 0.12,
+   "act": "dry and careful, he knows what comes now",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "heart",
+   "who": "g",
+   "say": "عيب! بيناتنا؟ اللي يطلع من خاطرك!",
+   "after": 0.9,
+   "act": "sweet, over-polite, hand on the heart, a small sly smile",
+   "vol": 0,
+   "fx": [
+    [
+     "glint",
+     "e+0.3",
+     0.5
+    ]
+   ]
+  },
+  {
+   "scene": "empty",
+   "who": "f",
+   "say": "ما طلع شي.",
+   "after": 0.15,
+   "act": "after a long think, flat and honest",
+   "vol": 0,
+   "fx": [
+    [
+     "flutter",
+     -0.3,
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "what",
+   "who": "g",
+   "say": "شنو؟!",
+   "after": 0.6,
+   "act": "one short shocked shout",
+   "vol": 2
+  },
+  {
+   "scene": "wait",
+   "who": "f",
+   "say": "لحظة... طلع.",
+   "after": 0.7,
+   "act": "slowly, as if he really feels something coming",
+   "vol": 0,
+   "fx": [
+    [
+     "glint",
+     "e+0.05",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "thanks",
+   "who": "f",
+   "say": "شكراً.",
+   "after": 2.2,
+   "act": "one warm polite word, as if it was a great present",
+   "vol": 0,
+   "fx": [
+    [
+     "cricket",
+     "e+0.15",
+     0.6
+    ]
+   ]
+  }
+ ],
+ "stage": []
+}

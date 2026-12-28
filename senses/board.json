@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 13:20",
+ "made": "2026-12-28 13:23",
  "films": [
   {
    "id": "f03",
@@ -936,42 +936,42 @@
    "mark": "ready"
   },
   {
-   "id": "?",
+   "id": "flash-07-75",
    "c": "altabiq",
    "date": "2027-01-12",
-   "name": "ماكو فيلم",
+   "name": "معلومة من القديم (يوم بين فيلمين لحمني)",
+   "files": 1,
    "done": [
-    false,
-    false,
-    false,
-    false,
-    false,
-    false
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
    ],
-   "n": 0,
+   "n": 6,
    "posted": false,
    "at": "17:47",
-   "due": "2027-01-09",
-   "mark": "fine",
-   "spare": "المعلومة الجاية بالطابور"
+   "due": null,
+   "mark": "ready"
   },
   {
-   "id": "?",
+   "id": "h09",
    "c": "altabiq",
    "date": "2027-01-13",
-   "name": "ماكو فيلم",
+   "name": "حمني: البيت بيتك",
    "done": [
-    false,
+    true,
     false,
     false,
     false,
     false,
     false
    ],
-   "n": 0,
+   "n": 1,
    "posted": false,
    "at": "17:47",
-   "due": "2027-01-10",
+   "due": "2027-01-11",
    "mark": "fine",
    "spare": "المعلومة الجاية بالطابور"
   },
@@ -995,22 +995,42 @@
    "mark": "fine"
   },
   {
-   "id": "?",
+   "id": "h11",
    "c": "altabiq",
    "date": "2027-01-14",
-   "name": "ماكو فيلم",
+   "name": "حمني: حضوركم أجمل هدية (خميس، يوم الأعراس)",
    "done": [
-    false,
+    true,
     false,
     false,
     false,
     false,
     false
    ],
-   "n": 0,
+   "n": 1,
    "posted": false,
    "at": "17:47",
-   "due": "2027-01-11",
+   "due": "2027-01-12",
+   "mark": "fine",
+   "spare": "المعلومة الجاية بالطابور"
+  },
+  {
+   "id": "h10",
+   "c": "altabiq",
+   "date": "2027-01-15",
+   "name": "حمني: اللي يطلع من خاطرك",
+   "done": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 1,
+   "posted": false,
+   "at": "17:47",
+   "due": "2027-01-13",
    "mark": "fine",
    "spare": "المعلومة الجاية بالطابور"
   }
@@ -1103,9 +1123,9 @@
  },
  "odd": [
   {
-   "date": "2027-01-12",
-   "plan": "ماكو فيلم",
-   "queue": "flash-07-75"
+   "date": "2027-01-13",
+   "plan": "حمني: البيت بيتك",
+   "queue": "flash-03-75"
   }
  ],
  "staff": {

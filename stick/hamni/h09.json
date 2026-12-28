@@ -1,0 +1,89 @@
+{
+ "id": "h09",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "البيت بيتك 😂🏠 #حمني #العراق #تحشيش #ضيوف #ضحك #shorts",
+ "idea": "Every host in Baghdad says 'the house is your house'. Hamni sells it. He is fair: he kept one room for the owner, for rent. Message: polite words cost nothing until somebody believes them.",
+ "end": [
+  "منو يگلك «البيت بيتك» وصدگ؟",
+  "اكتب اسمه"
+ ],
+ "voices": {
+  "f": [
+   "Zubenelgenubi",
+   ""
+  ],
+  "g": [
+   "Orus",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is a young man from Baghdad of about 24, a graduate without a job. Dry, slow and relaxed, never loud, he sounds as if nothing surprises him any more.",
+  "g": "He is a fat, warm uncle of about 55, a loud and over-polite host from Baghdad."
+ },
+ "lines": [
+  {
+   "scene": "home",
+   "who": "g",
+   "say": "هلا بحمني! البيت بيتك!",
+   "after": 0.35,
+   "act": "overjoyed, very loud welcome, arms wide open",
+   "vol": 1,
+   "fx": [
+    [
+     "pop",
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "scene": "sold",
+   "who": "g",
+   "say": "شنو هاي؟! «للبيع»؟!",
+   "after": 0.12,
+   "act": "shocked, he reads one word from a sign, his voice jumps up",
+   "vol": 2,
+   "fx": [
+    [
+     "thud",
+     -0.1,
+     0.7
+    ]
+   ]
+  },
+  {
+   "scene": "mine",
+   "who": "f",
+   "say": "مو گلت بيتي؟ بعته.",
+   "after": 0.75,
+   "act": "completely calm and logical, the last word is short and dry",
+   "vol": 0,
+   "fx": [
+    [
+     "cricket",
+     "e+0.1",
+     0.5
+    ]
+   ]
+  },
+  {
+   "scene": "room",
+   "who": "f",
+   "say": "لا تخاف، خليتلك غرفة. بالإيجار.",
+   "after": 2.3,
+   "act": "kind and comforting, then a pause, the last word very dry and small",
+   "vol": 0,
+   "fx": [
+    [
+     "thud",
+     "e+0.15",
+     0.8
+    ]
+   ]
+  }
+ ],
+ "stage": []
+}

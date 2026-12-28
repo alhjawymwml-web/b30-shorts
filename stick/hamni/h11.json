@@ -1,0 +1,82 @@
+{
+ "id": "h11",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "حضوركم أجمل هدية 😂🎁 #حمني #العراق #تحشيش #عرس #ضحك #shorts",
+ "idea": "Every wedding card says 'your presence is the most beautiful present'. Hamni comes wrapped as a present, and he has kept the receipt. Message: the card and the groom do not think the same.",
+ "end": [
+  "چم تنطون بالعرس؟",
+  "اكتب الرقم"
+ ],
+ "voices": {
+  "f": [
+   "Zubenelgenubi",
+   ""
+  ],
+  "g": [
+   "Orus",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is a young man from Baghdad of about 24, a graduate without a job. Dry, slow and relaxed, never loud, he sounds as if nothing surprises him any more.",
+  "g": "He is a nervous young groom of about 28, sweating, speaks fast and friendly."
+ },
+ "lines": [
+  {
+   "scene": "gift",
+   "who": "g",
+   "say": "هلا حمني! وين الهدية؟",
+   "after": 0.15,
+   "act": "cheerful, then a little too interested",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "scene": "card",
+   "who": "f",
+   "say": "ببطاقتك مكتوب: حضوركم أجمل هدية.",
+   "after": 0.15,
+   "act": "calm, he reads the last words slowly like a law",
+   "vol": 0
+  },
+  {
+   "scene": "yes",
+   "who": "g",
+   "say": "إي... يعني...",
+   "after": 0.4,
+   "act": "embarrassed, he does not find words",
+   "vol": -1,
+   "fx": [
+    [
+     "cricket",
+     "e+0.05",
+     0.5
+    ]
+   ]
+  },
+  {
+   "scene": "bill",
+   "who": "f",
+   "say": "إذا ما عجبتك، الوصل وياي.",
+   "after": 2.3,
+   "act": "helpful and serious like a shop assistant, very dry",
+   "vol": 0,
+   "fx": [
+    [
+     "thud",
+     "e+0.15",
+     0.7
+    ]
+   ]
+  }
+ ],
+ "stage": []
+}
