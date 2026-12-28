@@ -21,7 +21,7 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - Try hit-at-start: Does a hard hit in the first half second hold people? with hit 0, without 1 films. TOO EARLY, decide nothing by it
 - Try 2d-or-3d: Does the drawn 2D أبو فرحان beat the 3D one? 2D 0, 3D 0 films. TOO EARLY, decide nothing by it
 - Staff: manager 43 of 60 ⭐, forecaster 52 of 100 ⛔, viewers 5.5 of 14 ⛔, scout 0 of 0 🆕, artist 64 of 80 🟡, picture-check 9 of 18 ⛔, voice 41 of 47 🟡, mover 23 of 23 ⭐, builder 52 of 60 🟡, publisher 6 of 6 🟡, writer 1 of 1 🟡, stranger 3 of 3 ⭐
-- Decisions: opinion right 0 of 10, test right 4 of 4, numbers right 1 of 1; 1 to look at today, 15 running, 78 conclusions kept (senses/mind.md)
+- Decisions: opinion right 0 of 10, test right 4 of 4, numbers right 1 of 1; 1 to look at today, 18 running, 83 conclusions kept (senses/mind.md)
 
 ## School report
 
@@ -33,14 +33,15 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 ## Data bases
 
 - art: 166
-- decisions: 31
+- board: 1
+- decisions: 34
 - films: 2,906
 - followers: 3
 - forecasts: 33
 - guesses: 60
 - ideas: 14
 - judge: 14
-- knowledge: 78
+- knowledge: 83
 - moves: 53
 - other-platforms: 56
 - ours: 10
@@ -58,4 +59,4 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 
 | day | films known | film forecast right | judge pairs | lines in all data bases |
 |---|---|---|---|---|
-| 2026-12-28 | 2906 | 0.517 | 14 | 4,261 |
+| 2026-12-28 | 2906 | 0.517 | 14 | 4,270 |

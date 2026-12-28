@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>لوحة الشركة</title>
+<meta name="claude:search" content="لوحة إنتاج أفلام: كل فيلم مخطط، يوم نزوله، وين وصل من ست مراحل، منو عنده الشغل، وشنو متأخر. بيها طريق الفيلم والقواعد والاحتياطي ودور الأصوات. production board, kanban, editorial calendar.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#141414,#f3f3ee);--soft:light-dark(#d8d8d4,#3a3a37);--plane:light-dark(#ecece8,#262624);--mute:light-dark(#55554f,#b5b5ac);--now:#ffe600;--late:light-dark(#d0261a,#ff6a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+section,header{padding:clamp(24px,4vw,52px) max(5vw,16px)}section>*,header>*{max-width:1100px;margin-inline:auto}
+.plane{background:var(--plane)}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.15;font-weight:700;margin:0 auto 6px}h2{font-size:clamp(23px,4vw,31px);line-height:1.25;margin:0 auto 16px;font-weight:700}h3{font-size:17px;margin:26px 0 4px;font-weight:700}
+p{margin:0 auto 14px;max-width:1100px}.mute{color:var(--mute);font-size:14px}
+.film{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:4px 20px;padding:12px 0;border-top:1px solid var(--soft);align-items:center}
+.film b{font-weight:500;display:block;line-height:1.4}.film small,.say{font-size:14px;color:var(--mute)}
+.steps{display:flex;gap:3px}.steps i{flex:1;height:16px;background:var(--soft)}.steps .d{background:var(--ink)}.steps .n{background:var(--now);outline:1.5px solid var(--ink);outline-offset:-1.5px}.steps .l{background:var(--late)}
+.say .late{color:var(--late);font-weight:700}
+.names{display:flex;gap:3px;font-size:13px;color:var(--mute)}.film.top{border:0;padding:12px 0 0}.names span{flex:1;text-align:center}
+details{margin-top:18px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:500;text-decoration:underline;text-underline-offset:5px}summary:focus-visible{outline:3px solid var(--ink)}
+ol{list-style:none;padding:0;margin:0 auto}#way li{display:grid;grid-template-columns:5.2em minmax(0,1fr) auto;gap:2px 14px;padding:12px 0;border-top:1px solid var(--soft)}#way b{font-size:18px}#way em{font-style:normal;font-weight:500;white-space:nowrap}#way small{grid-column:2/-1;color:var(--mute);font-size:14px}
+#rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 34px}#rules b{display:block;font-size:18px;line-height:1.4}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;margin-bottom:16px}.bar div{grid-column:1/-1;height:14px;background:var(--soft)}.bar div i{display:block;height:100%;background:var(--ink)}.bar strong{font-size:18px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px 56px}
+.line{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px solid var(--soft)}.line span:last-child{white-space:nowrap}
+@media(max-width:560px){.film{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header><h1 id="head">لوحة الشركة</h1><p id="sum"></p><div class="film top" aria-hidden="true"><span></span><div class="names" id="names"></div></div><div id="near"></div><details><summary>الأيام اللي بعدها</summary><div id="far"></div></details><p class="mute" id="made"></p></header>
+<section class="plane"><h2>كل فيلم يمر بنفس الطريق</h2><ol id="way">
+<li><b>النص</b><span>كاتب النكات والمدير</span><em>قبل 3 أيام</em><small>رسالة وحدة، نختارها من فكرتين</small></li>
+<li><b>الرسم</b><span>الرسام</span><em>قبل يومين</em><small>2D بس، وكل صورة تنشاف وحدها</small></li>
+<li><b>الصوت</b><span>المعلّق</span><em>قبل يومين</em><small>انفعال لكل جملة، والأقرب موعداً يتسجل أول</small></li>
+<li><b>المونتاج</b><span>المحرّك والمنتج</span><em>قبل يوم</em><small>حركة وموسيقى وكتابة، بزر واحد</small></li>
+<li><b>الفحص</b><span>المشاهد الغريب، وبعده المدير</span><em>ليلة النزول 21:00</em><small>واحد ما يعرف شي عن الفيلم يگول وين ما افتهم</small></li>
+<li><b>الطابور</b><span>الناشر</span><em>ليلة النزول 22:00</em><small>ينزل وحده بموعده، وبعد يومين ترجع أرقامه للكل</small></li></ol></section>
+<section><h2>القواعد</h2><div id="rules">
+<div><b>المتأخر أول</b>ما نبدي بشي جديد وأكو فيلم متأخر.</div>
+<div><b>لا يوم فارغ ولا فيلم ناقص</b>اللي ما ينفحص لحد الـ22:00 ينزل بمكانه بديل محدد من البداية، وهو يتأجل.</div>
+<div><b>الموضوع الطايش يدخل بخط سريع</b>فيلم واحد باليوم بالكثير، ويمر بنفس الفحص.</div>
+<div><b>الاحتياطي دائماً مليان</b>إذا نقص، نكمله قبل أي تجربة جديدة.</div>
+<div><b>تأخير 3 مرات بنفس المرحلة</b>يعني المشكلة بالمرحلة، نصلحها قبل الفيلم الجاي.</div>
+<div><b>الأرقام تحكم</b>شي جديد واحد بكل فيلم، وبعد حوالي 10 أفلام نزيد اللي ينجح ونوگف اللي يفشل.</div></div></section>
+<section class="plane"><div class="two"><div><h2>الاحتياطي</h2><div id="keep"></div></div><div><h2>دور الأصوات</h2><p class="mute">20 ملف مجاني باليوم، يبدي 11:00</p><div id="voice"></div></div></div></section>
+<section><h2>الموظفين ودرجاتهم</h2><p class="mute">من نتائج شغلهم الحقيقي. اللي درجته واطية ما ينسمع رأيه لحد ما ينجح بامتحان.</p><div class="two" id="staff"></div></section>
+<script>
+{
+const B=/*DATA*/null,$=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),d=s=>'<bdi dir="ltr">'+ +s.slice(8)+'-'+ +s.slice(5,7)+'</bdi>',
+S=['النص','الرسم','الصوت','المونتاج','الفحص','الطابور'],C={whowins:'<bdi dir="ltr">Who Wins?</bdi>',altabiq:'الطابق الجاي (حمني)',abufarhan:'أبو فرحان'},
+W=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],wd=s=>W[new Date(s+'T12:00').getDay()],
+today=B.made.slice(0,10),lim=[...new Set(B.films.map(f=>f.date))].sort()[3]||'9',
+say=f=>f.posted?'نزل':f.mark=='ready'?'جاهز'+(f.auto?'، ينصنع وحده بيومه':''):(f.mark=='late'?'<span class="late">متأخر</span>، ':'')+'باقي '+S[f.n]+', لازم يخلص '+(f.due==today?'اليوم':d(f.due))+((f.mark=='late'||f.mark=='today')&&f.spare?'. البديل جاهز':''),
+row=f=>`<div class="film"><div><b>${e(f.name)}</b><small>${C[f.c]}، ${f.at}</small></div><div><div class="steps" role="img" aria-label="${f.n} من 6 مراحل">${S.map((s,i)=>`<i title="${s}" class="${f.done[i]||f.posted?'d':i==f.n?(f.mark=='late'?'l':'n'):''}"></i>`).join('')}</div><div class="say">${say(f).replace(', ','، ')}</div></div></div>`,
+days=a=>{let o='',p='';for(const f of a){if(f.date!=p){p=f.date;o+=`<h3>${p==today?'اليوم، ':''}${wd(p)} ${d(p)}</h3>`}o+=row(f)}return o},
+near=B.films.filter(f=>f.date<lim),ready=near.filter(f=>f.n==6||f.posted).length,late=B.films.filter(f=>f.mark=='late'&&!f.posted).length;
+$('sum').textContent=`${ready} من ${near.length} أفلام للأيام الثلاثة الجاية جاهزة، و${late?(late==1?'واحد':late)+' متأخر':'ماكو شي متأخر'}.`;
+$('names').innerHTML=S.map(s=>`<span>${s}</span>`).join('');$('near').innerHTML=days(near);$('far').innerHTML=days(B.films.filter(f=>f.date>=lim));
+$('made').innerHTML='آخر تحديث '+d(today)+' الساعة '+B.made.slice(11)+'. تتحدث كل يوم بجولة الـ12:23 وجولة الـ20:52.';
+$('keep').innerHTML=Object.entries(B.keep).map(([c,k])=>`<div class="bar"><span>${C[c]}</span><strong>${k.have} من ${k.want}</strong><div><i style="width:${Math.min(100,100*k.have/k.want)}%"></i></div></div>`).join('');
+$('voice').innerHTML=B.voice.slice(0,9).map(v=>`<div class="line"><span>${e(v.name)}</span><span>${d(v.day)}${v.in_time?'':' <b style="color:var(--late)">ما يلحگ</b>'}</span></div>`).join('')||'<p>كل الأصوات مسجلة.</p>';
+const P=Object.entries(B.staff),h=Math.ceil(P.length/2),L=a=>'<div>'+a.map(([n,[r,t]])=>`<div class="line"><span>${e(n)}</span><span>${t?r+' من '+t:'بعده بدون نتائج'}</span></div>`).join('')+'</div>';
+$('staff').innerHTML=L(P.slice(0,h))+L(P.slice(h));
+}
+</script></body></html>

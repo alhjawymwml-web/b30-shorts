@@ -1,7 +1,7 @@
 #!/bin/bash
 # Save our work next to the bot's: bash .github/save.sh "message file or text". Files that learn.py makes itself never stop a merge: they are made again.
 cd "$(dirname "$0")/.." || exit 1
-MADE="senses/learned.json senses/learned.md senses/mind.md senses/staff.md"
+MADE="senses/learned.json senses/learned.md senses/mind.md senses/staff.md senses/board.md senses/board.json senses/db/board.jsonl"
 git add -A; git diff --cached --quiet || git commit -q -F <([ -f "$1" ] && cat "$1" || printf '%s\n' "$1")
 for i in 1 2 3 4; do
   git fetch -q origin main

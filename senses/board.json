@@ -1,0 +1,951 @@
+{
+ "made": "2026-12-28 06:25",
+ "films": [
+  {
+   "id": "f03",
+   "c": "abufarhan",
+   "date": "2026-12-28",
+   "name": "الطماطة بالمثقال",
+   "ok": "2026-12-28",
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "at": "14:17",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "d03",
+   "c": "whowins",
+   "date": "2026-12-28",
+   "name": "الهند ترجع الصفر",
+   "ok": "2026-12-27",
+   "files": 0,
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "at": "16:07",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "flash-03-32hm",
+   "c": "altabiq",
+   "date": "2026-12-28",
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "name": "أقدم شكوى زبون بالتاريخ طلعت عراقية 😂",
+   "at": "17:47",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "f04",
+   "c": "abufarhan",
+   "date": "2026-12-29",
+   "name": "الزيدي وشلون ما يعصب",
+   "spare": "farhan-f04-11",
+   "done": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "n": 1,
+   "posted": false,
+   "at": "14:17",
+   "due": "2026-12-27",
+   "mark": "late"
+  },
+  {
+   "id": "d04",
+   "c": "whowins",
+   "date": "2026-12-29",
+   "name": "الصين ترجع كلشي",
+   "ok": "2026-12-27",
+   "files": 0,
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "at": "16:07",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "flash-02-36m",
+   "c": "altabiq",
+   "date": "2026-12-29",
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "name": "لو حفرت جوه رجلك، وين توصل؟ 🌍",
+   "at": "17:47",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "f08",
+   "c": "abufarhan",
+   "date": "2026-12-30",
+   "name": "المية والخمسين",
+   "files": 2,
+   "spare": "farhan-f02-3",
+   "done": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 1,
+   "posted": false,
+   "at": "14:17",
+   "due": "2026-12-28",
+   "mark": "today"
+  },
+  {
+   "id": "d07",
+   "c": "whowins",
+   "date": "2026-12-30",
+   "name": "الصورة الجماعية",
+   "spare": "سباق كرات",
+   "files": 6,
+   "done": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "n": 2,
+   "posted": false,
+   "at": "16:07",
+   "due": "2026-12-28",
+   "mark": "today"
+  },
+  {
+   "id": "h01",
+   "c": "altabiq",
+   "date": "2026-12-30",
+   "name": "حمني: خبرة عشر سنين",
+   "art": 1,
+   "files": 1,
+   "done": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 2,
+   "posted": false,
+   "at": "17:47",
+   "due": "2026-12-28",
+   "mark": "today",
+   "spare": "المعلومة الجاية بالطابور"
+  },
+  {
+   "id": "d06",
+   "c": "whowins",
+   "date": "2026-12-31",
+   "name": "راس السنة والچاي",
+   "spare": "سباق كرات",
+   "files": 0,
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "n": 4,
+   "posted": false,
+   "at": "16:07",
+   "due": "2026-12-30",
+   "mark": "fine"
+  },
+  {
+   "id": "h02",
+   "c": "altabiq",
+   "date": "2026-12-31",
+   "name": "حمني: السستم واگع",
+   "art": 1,
+   "files": 1,
+   "done": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 2,
+   "posted": false,
+   "at": "17:47",
+   "due": "2026-12-29",
+   "mark": "fine",
+   "spare": "المعلومة الجاية بالطابور"
+  },
+  {
+   "id": "f02",
+   "c": "abufarhan",
+   "date": "2027-01-01",
+   "name": "الدولار",
+   "files": 1,
+   "spare": "farhan-f02-3",
+   "done": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 1,
+   "posted": false,
+   "at": "14:17",
+   "due": "2026-12-30",
+   "mark": "fine"
+  },
+  {
+   "id": "newyear",
+   "c": "whowins",
+   "date": "2027-01-01",
+   "name": "2026 ضد 2027",
+   "auto": 1,
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "at": "16:07",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "h03",
+   "c": "altabiq",
+   "date": "2027-01-01",
+   "name": "حمني: رقم المرشح",
+   "art": 1,
+   "files": 1,
+   "done": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 2,
+   "posted": false,
+   "at": "17:47",
+   "due": "2026-12-30",
+   "mark": "fine",
+   "spare": "المعلومة الجاية بالطابور"
+  },
+  {
+   "id": "story-s01-74",
+   "c": "altabiq",
+   "date": "2027-01-02",
+   "name": "قصة: لا تفتح الباب",
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "at": "17:47",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "l01",
+   "c": "whowins",
+   "date": "2027-01-02",
+   "name": "توفالو (الفيلم الطويل)",
+   "long": 1,
+   "files": 11,
+   "done": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 2,
+   "posted": false,
+   "at": "18:37",
+   "due": "2026-12-31",
+   "mark": "fine"
+  },
+  {
+   "id": "d05",
+   "c": "whowins",
+   "date": "2027-01-03",
+   "name": "بيرو ترجع البطاطا",
+   "ok": "2026-12-27",
+   "files": 0,
+   "done": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "n": 3,
+   "posted": false,
+   "at": "16:07",
+   "due": "2027-01-02",
+   "mark": "fine"
+  },
+  {
+   "id": "flash-04-33hm",
+   "c": "altabiq",
+   "date": "2027-01-03",
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "name": "أخطر حيوان بالعالم موجود بغرفتك 😱",
+   "at": "17:47",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "game",
+   "c": "whowins",
+   "date": "2027-01-04",
+   "name": "لعبة كرات (تنصنع وحدها)",
+   "auto": 1,
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "at": "16:07",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "flash-05-33m",
+   "c": "altabiq",
+   "date": "2027-01-04",
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "name": "اطوي ورقة 42 مرة وتوصل للقمر 🌙",
+   "at": "17:47",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "f01",
+   "c": "abufarhan",
+   "date": "2027-01-05",
+   "name": "الكهرباء",
+   "files": 1,
+   "spare": "farhan-f01-2",
+   "done": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 1,
+   "posted": false,
+   "at": "14:17",
+   "due": "2027-01-03",
+   "mark": "fine"
+  },
+  {
+   "id": "game",
+   "c": "whowins",
+   "date": "2027-01-05",
+   "name": "لعبة كرات (تنصنع وحدها)",
+   "auto": 1,
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "at": "16:07",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "h04",
+   "c": "altabiq",
+   "date": "2027-01-05",
+   "name": "حمني: ملزمة بالفلافل",
+   "art": 1,
+   "files": 1,
+   "done": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 2,
+   "posted": false,
+   "at": "17:47",
+   "due": "2027-01-03",
+   "mark": "fine",
+   "spare": "المعلومة الجاية بالطابور"
+  },
+  {
+   "id": "d08",
+   "c": "whowins",
+   "date": "2027-01-06",
+   "name": "دراما كرات جديدة",
+   "files": 0,
+   "done": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 0,
+   "posted": false,
+   "at": "16:07",
+   "due": "2027-01-03",
+   "mark": "fine"
+  },
+  {
+   "id": "h05",
+   "c": "altabiq",
+   "date": "2027-01-06",
+   "name": "حمني: خليها علينا",
+   "art": 1,
+   "files": 1,
+   "done": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 2,
+   "posted": false,
+   "at": "17:47",
+   "due": "2027-01-04",
+   "mark": "fine",
+   "spare": "المعلومة الجاية بالطابور"
+  },
+  {
+   "id": "f07",
+   "c": "abufarhan",
+   "date": "2027-01-07",
+   "name": "إحنا بلد النفط",
+   "files": 1,
+   "done": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 2,
+   "posted": false,
+   "at": "14:17",
+   "due": "2027-01-05",
+   "mark": "fine"
+  },
+  {
+   "id": "game",
+   "c": "whowins",
+   "date": "2027-01-07",
+   "name": "لعبة كرات (تنصنع وحدها)",
+   "auto": 1,
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "at": "16:07",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "flash-06-33hm",
+   "c": "altabiq",
+   "date": "2027-01-07",
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "name": "شيصير بيك إذا ما نمت؟ 😵",
+   "at": "17:47",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "game",
+   "c": "whowins",
+   "date": "2027-01-08",
+   "name": "لعبة كرات (تنصنع وحدها)",
+   "auto": 1,
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "at": "16:07",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "flash-08-33m",
+   "c": "altabiq",
+   "date": "2027-01-08",
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "name": "سافرت 940 مليون كيلو بـ2026 وما حسيت 🚀",
+   "at": "17:47",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "f06",
+   "c": "abufarhan",
+   "date": "2027-01-09",
+   "name": "خمس دقايق وأوصل",
+   "files": 1,
+   "done": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 2,
+   "posted": false,
+   "at": "14:17",
+   "due": "2027-01-07",
+   "mark": "fine"
+  },
+  {
+   "id": "game",
+   "c": "whowins",
+   "date": "2027-01-09",
+   "name": "لعبة كرات (تنصنع وحدها)",
+   "auto": 1,
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "at": "16:07",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "h06",
+   "c": "altabiq",
+   "date": "2027-01-09",
+   "name": "حمني 6",
+   "done": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 0,
+   "posted": false,
+   "at": "17:47",
+   "due": "2027-01-06",
+   "mark": "fine",
+   "spare": "المعلومة الجاية بالطابور"
+  },
+  {
+   "id": "game",
+   "c": "whowins",
+   "date": "2027-01-10",
+   "name": "لعبة كرات (تنصنع وحدها)",
+   "auto": 1,
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "at": "16:07",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "h07",
+   "c": "altabiq",
+   "date": "2027-01-10",
+   "name": "حمني 7",
+   "done": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 0,
+   "posted": false,
+   "at": "17:47",
+   "due": "2027-01-07",
+   "mark": "fine",
+   "spare": "المعلومة الجاية بالطابور"
+  },
+  {
+   "id": "f05",
+   "c": "abufarhan",
+   "date": "2027-01-11",
+   "name": "معصب؟ لا",
+   "files": 1,
+   "done": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 2,
+   "posted": false,
+   "at": "14:17",
+   "due": "2027-01-09",
+   "mark": "fine"
+  },
+  {
+   "id": "game",
+   "c": "whowins",
+   "date": "2027-01-11",
+   "name": "لعبة كرات (تنصنع وحدها)",
+   "auto": 1,
+   "done": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "n": 6,
+   "posted": false,
+   "at": "16:07",
+   "due": null,
+   "mark": "ready"
+  },
+  {
+   "id": "h08",
+   "c": "altabiq",
+   "date": "2027-01-11",
+   "name": "حمني 8",
+   "done": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 0,
+   "posted": false,
+   "at": "17:47",
+   "due": "2027-01-08",
+   "mark": "fine",
+   "spare": "المعلومة الجاية بالطابور"
+  }
+ ],
+ "voice": [
+  {
+   "id": "f08",
+   "name": "المية والخمسين",
+   "files": 2,
+   "day": "2026-12-28",
+   "in_time": true
+  },
+  {
+   "id": "d07",
+   "name": "الصورة الجماعية",
+   "files": 6,
+   "day": "2026-12-28",
+   "in_time": true
+  },
+  {
+   "id": "h01",
+   "name": "حمني: خبرة عشر سنين",
+   "files": 1,
+   "day": "2026-12-28",
+   "in_time": true
+  },
+  {
+   "id": "h02",
+   "name": "حمني: السستم واگع",
+   "files": 1,
+   "day": "2026-12-28",
+   "in_time": true
+  },
+  {
+   "id": "f02",
+   "name": "الدولار",
+   "files": 1,
+   "day": "2026-12-28",
+   "in_time": true
+  },
+  {
+   "id": "h03",
+   "name": "حمني: رقم المرشح",
+   "files": 1,
+   "day": "2026-12-28",
+   "in_time": true
+  },
+  {
+   "id": "l01",
+   "name": "توفالو (الفيلم الطويل)",
+   "files": 11,
+   "day": "2026-12-29",
+   "in_time": true
+  },
+  {
+   "id": "f01",
+   "name": "الكهرباء",
+   "files": 1,
+   "day": "2026-12-29",
+   "in_time": true
+  },
+  {
+   "id": "h04",
+   "name": "حمني: ملزمة بالفلافل",
+   "files": 1,
+   "day": "2026-12-29",
+   "in_time": true
+  },
+  {
+   "id": "h05",
+   "name": "حمني: خليها علينا",
+   "files": 1,
+   "day": "2026-12-29",
+   "in_time": true
+  },
+  {
+   "id": "f07",
+   "name": "إحنا بلد النفط",
+   "files": 1,
+   "day": "2026-12-29",
+   "in_time": true
+  },
+  {
+   "id": "f06",
+   "name": "خمس دقايق وأوصل",
+   "files": 1,
+   "day": "2026-12-29",
+   "in_time": true
+  },
+  {
+   "id": "f05",
+   "name": "معصب؟ لا",
+   "files": 1,
+   "day": "2026-12-29",
+   "in_time": true
+  }
+ ],
+ "keep": {
+  "whowins": {
+   "have": 2,
+   "want": 4
+  },
+  "altabiq": {
+   "have": 18,
+   "want": 7
+  },
+  "abufarhan": {
+   "have": 1,
+   "want": 3
+  }
+ },
+ "odd": [
+  {
+   "date": "2026-12-30",
+   "plan": "حمني: خبرة عشر سنين",
+   "queue": "flash-04-33hm"
+  },
+  {
+   "date": "2026-12-30",
+   "plan": "المية والخمسين",
+   "queue": "farhan-f02-3"
+  },
+  {
+   "date": "2027-01-01",
+   "plan": "الدولار",
+   "queue": "farhan-f01-2"
+  }
+ ],
+ "staff": {
+  "المدير": [
+   43,
+   60
+  ],
+  "المتنبئ": [
+   52,
+   100
+  ],
+  "لجنة المشاهدين": [
+   5.5,
+   14
+  ],
+  "الكشّاف": [
+   0,
+   0
+  ],
+  "الرسام": [
+   64,
+   80
+  ],
+  "فاحص الرسم": [
+   9,
+   18
+  ],
+  "المعلّق": [
+   41,
+   47
+  ],
+  "المحرّك": [
+   23,
+   23
+  ],
+  "المنتج": [
+   52,
+   60
+  ],
+  "الناشر": [
+   6,
+   6
+  ],
+  "كاتب النكات": [
+   1,
+   1
+  ],
+  "المشاهد الغريب": [
+   3,
+   3
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+"""The board of the firm: where every film stands, who has it in hand, by when, and what is late. Reads the real files and releases, nobody types a state.
+
+python3 senses/board.py            -> senses/board.md (Arabic) + senses/board.json, prints what is late
+python3 senses/board.py --page F   also writes the page for the owner (senses/board.html + the data) to F
+Plan: senses/plan.json. Rules: senses/system.md."""
+import collections, datetime as D, json, re, subprocess, sys
+from pathlib import Path
+HERE = Path(__file__).resolve().parent; ROOT = HERE.parent; NOW = D.datetime.now(D.timezone.utc) + D.timedelta(hours=3); DAY = NOW.date()
+J = lambda p, d=None: json.loads((ROOT / p).read_text(encoding="utf-8")) if (ROOT / p).exists() else d
+# stage, days before the posting day, who
+STAGES = [("النص", 3, "المدير وكاتب النكات"), ("الرسم", 2, "الرسام"), ("الصوت", 2, "المعلّق"), ("المونتاج", 1, "المحرّك والمنتج"), ("الفحص", 1, "المشاهد الغريب والمدير"), ("الطابور", 1, "الناشر")]
+CH = {"whowins": ("Who Wins?", "16:07"), "altabiq": ("الطابق الجاي ← حمني", "17:47"), "abufarhan": ("أبو فرحان", "14:17")}
+
+
+def releases():
+    out = {}
+    for p in range(1, 9):
+        r = subprocess.run(["gh", "api", f"repos/alhjawymwml-web/b30-shorts/releases?per_page=100&page={p}", "--jq", '.[]|[.tag_name,([.published_at,(.assets[].updated_at)]|max),.name]|@tsv'], capture_output=True, text=True)
+        if r.returncode: raise SystemExit("board: GitHub did not answer: " + r.stderr[:120])
+        rows = [l.split("\t") for l in r.stdout.splitlines()]; out.update({x[0]: (x[1], x[2] if len(x) > 2 else "") for x in rows})
+        if len(rows) < 100: break
+    return out
+
+
+def look(f, R, S):
+    """What is really done for one film: a list of six yes or no, and whether it is posted."""
+    i, d = f["id"], f["date"]; new = lambda pre: max((v[0] for k, v in R.items() if k.startswith(pre)), default="")
+    if f.get("auto"): return [True] * 6, d in S["race"]
+    if i[0] == "f" and i[1:].isdigit():
+        dr = J(f"draw/{i}.json", {}).get("shots", []); v = new(f"talk-{i}-"); m = new(f"farhan-{i}-2d")
+        return [bool(J(f"hero/{i}.json")), bool(dr) and all(s.get("pic") or s.get("own") for s in dr), bool(v), bool(m) and m > v, bool(f.get("ok")), any(t.startswith(f"farhan-{i}-2d") for t in S["fq"] + S["fp"])], any(t.startswith(f"farhan-{i}-") for t in S["fp"])
+    if i[0] == "h" and i[1:].isdigit():
+        v = new(f"talk-{i}-"); m = new(f"hamni-{i}"); return [bool(J(f"stick/hamni/{i}.json")), bool(f.get("art")), bool(v), bool(m) and m > v, bool(f.get("ok")), any(t.startswith(f"hamni-{i}") for t in S["bq"] + S["bp"])], any(t.startswith(f"hamni-{i}") for t in S["bp"])
+    if i[0] in "dl" and i[1:].isdigit():
+        e = J(f"drama/{i}.json", {}); w = [new(f"voice-{i}{k}-") for k in e.get("voices", {})]; f["files"] = sum(not x for x in w); full = bool(w) and all(w)
+        m = R.get("long-" + i if f.get("long") else "race-" + d, ("",))[0]; q = any(x["id"] == i and x.get("ok") for x in S["long"]) if f.get("long") else S["themes"].get(d, {}).get("drama") == i
+        return [bool(e.get("lines")), (ROOT / f"drama/{i}.js").exists(), full, full and m > max(w), bool(f.get("ok")), q], (i in S["longp"]) if f.get("long") else d in S["race"]
+    return [i in R] * 6, i in S["bp"]  # an older film that is one finished release
+
+
+def people():
+    try:
+        sys.path.insert(0, str(HERE)); import staff; s = J("senses/staff.json"); s = s["staff"] if isinstance(s, dict) else s; return {w["name"]: [round(x, 1) for x in staff.score(w)] for w in s}
+    except Exception as e: print("staff:", type(e).__name__); return {}
+
+
+def make():
+    P = J("senses/plan.json"); R = releases(); b, q, r, l = J("b30/state.json", {}), J("queue.json"), J("race/posted.json"), J("race/long.json"); fq = J("farhan/queue.json"); T = {t["date"]: t for t in J("race/themes.json")["themes"] if t.get("date")}
+    T.update({t["date"]: t for t in J("race/themes.json")["themes"] if t.get("date") and t.get("engine") == "drama"})
+    S = {"race": {x["date"] for x in r["posted"]}, "bq": q["queue"], "bp": q["posted"], "fq": fq["queue"], "fp": fq["posted"], "themes": T, "long": l["plan"], "longp": [x["id"] if isinstance(x, dict) else x for x in l["posted"]]}
+    films = P["films"]; last = D.date.fromisoformat(max(f["date"] for f in films)); busy = {(f["c"], f["date"]) for f in films}; named = {f["id"] for f in films}; old = [t for t in q["queue"] if not t.startswith("hamni") and t not in named]; day = DAY
+    sent = {x["at"][:10] for x in (json.loads(z) for z in (HERE / "db/ours.jsonl").read_text(encoding="utf-8").splitlines() if z.strip()) if x["c"] == "altabiq"}
+    if day.isoformat() in sent: day += D.timedelta(days=1)
+    while day <= last:  # every other day of channel 1 takes the next one of its queue until it becomes Hamni; Who Wins? makes a ball game by itself
+        s = day.isoformat()
+        if ("altabiq", s) not in busy: films.append({"id": old.pop(0), "c": "altabiq", "date": s} if old and s < "2027-01-09" else {"id": "?", "c": "altabiq", "date": s, "name": "ماكو فيلم"})
+        if ("whowins", s) not in busy: films.append({"id": "game", "c": "whowins", "date": s, "name": "لعبة كرات (تنصنع وحدها)", "auto": 1})
+        day += D.timedelta(days=1)
+    out = []
+    for f in films:
+        d = D.date.fromisoformat(f["date"]); done, posted = look(f, R, S)
+        if d < DAY and posted: continue
+        n = next((k for k, x in enumerate(done) if not x), 6); due = d - D.timedelta(days=STAGES[n][1]) if n < 6 else None
+        f.update(done=done, n=n, posted=posted, name=f.get("name") or re.sub(r"#\S+|\s+$", "", R.get(f["id"], ("", f["id"]))[1]).strip(), at=CH[f["c"]][1] if not f.get("long") else "18:37", due=due and due.isoformat(), mark="posted" if posted else "ready" if n == 6 else "late" if due < DAY else "today" if due == DAY else "fine"); out.append(f)
+    out.sort(key=lambda f: (f["date"], f["at"]))
+    odd = []; days = [f for f in out if f["c"] == "altabiq" and not f["posted"]]  # does the queue really post what the plan says on that day?
+    for k, t in enumerate(q["queue"][:len(days)]):
+        want = days[k]["id"]
+        if not (t == want or re.match(rf"hamni-{want}\b", t)): odd.append({"date": days[k]["date"], "plan": days[k]["name"], "queue": t}); break
+    fact = next((t for t in old), None)
+    for f in out:
+        if f["c"] == "altabiq" and f["n"] < 6 and fact: f.setdefault("spare", "المعلومة الجاية بالطابور")
+        if f["c"] == "abufarhan" and not f["posted"]:
+            tags = [t for t, d in fq["dates"].items() if d == f["date"] and t in fq["queue"]]
+            if tags and not tags[0].startswith(f"farhan-{f['id']}-"): odd.append({"date": f["date"], "plan": f["name"], "queue": tags[0]})
+    free, slot = P["voice_files_a_day"], DAY; voice = []
+    for f in out:  # the scarce thing goes to the nearest date first
+        if f["done"][2] or not f["done"][0] or not f.get("files"): continue
+        need = f["files"]
+        while need > 0:
+            if not free: slot += D.timedelta(days=1); free = P["voice_files_a_day"]
+            k = min(free, need); free -= k; need -= k
+        voice.append({"id": f["id"], "name": f["name"], "files": f["files"], "day": slot.isoformat(), "in_time": slot <= D.date.fromisoformat(f["date"]) - D.timedelta(days=1)})
+    keep = {c: {"have": sum(f["c"] == c and f["n"] >= 5 and not f["posted"] and not f.get("auto") for f in out) + (len(old) if c == "altabiq" else 0), "want": w} for c, w in P["keep"].items()}
+    return {"made": NOW.strftime("%Y-%m-%d %H:%M"), "films": out, "voice": voice, "keep": keep, "odd": odd, "staff": people()}
+
+
+def md(B):
+    M = {"posted": "✅ نزل", "ready": "🟢 جاهز", "fine": "⚪ بوقته", "today": "🟡 آخر يوم اليوم", "late": "🔴 متأخر"}; s = lambda d: f"{int(d[8:])}-{int(d[5:7])}"
+    L = [f"# لوحة الشركة، {B['made']}", "", "تنكتب وحدها من `senses/board.py`. القواعد بـ `senses/system.md`، والخطة بـ `senses/plan.json`.", "", "| اليوم | القناة | الفيلم | وين وصل | باقي عند منو | لازم يخلص |", "|---|---|---|---|---|---|"]
+    for f in B["films"]:
+        n = f["n"]; L.append(f"| {s(f['date'])} {f['at']} | {CH[f['c']][0]} | {f['name']} | {M[f['mark']]} | {'' if n == 6 or f['posted'] else STAGES[n][0] + ': ' + STAGES[n][2]} | {s(f['due']) if f['due'] and not f['posted'] else ''} |")
+    L += ["", "## دور الأصوات (الأقرب موعداً أول، 20 ملف مجاني باليوم من الـ11)", ""] + [f"- {s(v['day'])}: {v['name']}, {v['files']} {'' if v['in_time'] else '🔴 ما يلحگ'}" for v in B["voice"]]
+    L += ["", "## الاحتياطي (أفلام مفحوصة وجاهزة)", ""] + [f"- {CH[c][0]}: {k['have']} من {k['want']} {'✅' if k['have'] >= k['want'] else '🔴'}" for c, k in B["keep"].items()]
+    return "\n".join(L) + "\n"
+
+
+def learn():
+    B = make(); (HERE / "board.json").write_text(json.dumps(B, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"); (HERE / "board.md").write_text(md(B), encoding="utf-8")
+    F = HERE / "db/board.jsonl"; rows = [json.loads(l) for l in F.read_text(encoding="utf-8").splitlines() if l.strip()] if F.exists() else []; day = DAY.isoformat()  # one line a day: what was late, so that the weekly review sees which stage is the slow one
+    rows = [r for r in rows if r["day"] != day] + [{"day": day, "late": [[f["id"], STAGES[f["n"]][0]] for f in B["films"] if f["mark"] == "late" and not f["posted"]], "keep": {c: k["have"] for c, k in B["keep"].items()}}]
+    F.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8"); return B
+
+
+if __name__ == "__main__":
+    B = learn()
+    for f in B["films"]:
+        if f["mark"] in ("late", "today") and not f["posted"]: print(f["mark"].upper(), f["date"], f["id"], "waits for", STAGES[f["n"]][0], "due", f["due"], "| spare:", f.get("spare", "NONE"))
+    for o in B["odd"]: print("ORDER", o["date"], "the plan says", o["plan"], "but the queue would post", o["queue"])
+    for c, k in B["keep"].items(): print("KEEP", c, k["have"], "of", k["want"])
+    if "--page" in sys.argv:
+        t = (HERE / "board.html").read_text(encoding="utf-8"); Path(sys.argv[sys.argv.index("--page") + 1]).write_text(t.replace("/*DATA*/null", json.dumps(B, ensure_ascii=False).replace("<", "\\u003c")), encoding="utf-8")

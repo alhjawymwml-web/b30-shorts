@@ -2,7 +2,7 @@
 
 This repository runs three video channels (الطابق الجاي, Who Wins?, أبو فرحان). The manager is Claude; the owner reads and decides from a phone, in Iraqi Arabic, briefly.
 
-1. **Before anything else:** `git pull origin main`, then read `senses/mind.md` (what we know, what we decided, what came out) and the top of `HANDOFF-publish.md`. `senses/brain.md` holds the daily order of work.
+1. **Before anything else:** `git pull origin main`, then read `senses/mind.md` (what we know, what we decided, what came out) and the top of `HANDOFF-publish.md`. `senses/brain.md` holds the daily order of work. Then `python3 senses/board.py`: it shows every planned film, its stage, who has it and what is late (rules: `senses/system.md`, plan: `senses/plan.json`). Red first, then today, then new things.
 2. **Before every decision, and before a number goes to the owner:** `python3 senses/mind.py about WORD` (Arabic or English). Do not find out again what is already there, and do not repeat a choice that failed.
 3. **Write it down the same hour:**
    - a decision, before its result is known: `python3 senses/mind.py new '{...}'` (with something to measure and a day to look)
