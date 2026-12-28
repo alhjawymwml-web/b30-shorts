@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 10:59",
+ "made": "2026-12-28 11:05",
  "films": [
   {
    "id": "f03",
@@ -175,20 +175,20 @@
    "date": "2026-12-30",
    "name": "الصورة الجماعية",
    "spare": "سباق كرات",
-   "files": 6,
+   "files": 0,
    "done": [
     true,
     true,
-    false,
-    false,
+    true,
+    true,
     false,
     true
    ],
-   "n": 2,
+   "n": 4,
    "posted": false,
    "at": "16:07",
-   "due": "2026-12-28",
-   "mark": "today"
+   "due": "2026-12-29",
+   "mark": "fine"
   },
   {
    "id": "h01",
@@ -717,13 +717,13 @@
    "files": 1,
    "done": [
     true,
-    false,
+    true,
     false,
     false,
     false,
     false
    ],
-   "n": 1,
+   "n": 2,
    "posted": false,
    "at": "14:17",
    "due": "2027-01-08",
@@ -860,13 +860,6 @@
    "in_time": true
   },
   {
-   "id": "d07",
-   "name": "الصورة الجماعية",
-   "files": 6,
-   "day": "2026-12-28",
-   "in_time": true
-  },
-  {
    "id": "h01",
    "name": "حمني: خبرة عشر سنين",
    "files": 1,
@@ -905,7 +898,7 @@
    "id": "l01",
    "name": "توفالو (الفيلم الطويل)",
    "files": 11,
-   "day": "2026-12-29",
+   "day": "2026-12-28",
    "in_time": true
   },
   {
@@ -961,21 +954,21 @@
    "id": "f01",
    "name": "الكهرباء",
    "files": 1,
-   "day": "2026-12-30",
+   "day": "2026-12-29",
    "in_time": true
   },
   {
    "id": "f09",
    "name": "أبو فرحان مدرب المنتخب (يوم لعبة العراق)",
    "files": 1,
-   "day": "2026-12-30",
+   "day": "2026-12-29",
    "in_time": true
   },
   {
    "id": "f05",
    "name": "معصب؟ لا",
    "files": 1,
-   "day": "2026-12-30",
+   "day": "2026-12-29",
    "in_time": true
   }
  ],
@@ -1028,7 +1021,7 @@
    0
   ],
   "الرسام": [
-   64,
+   62,
    80
   ],
   "فاحص الرسم": [
@@ -1036,15 +1029,15 @@
    18
   ],
   "المعلّق": [
-   41,
-   47
+   49,
+   59
   ],
   "المحرّك": [
-   23,
-   23
+   64,
+   64
   ],
   "المنتج": [
-   52,
+   54,
    60
   ],
   "الناشر": [
@@ -1072,13 +1065,13 @@
     "subs_goal": 100,
     "middle": 1190,
     "goal": 5000,
-    "best": 10758,
+    "best": 10827,
     "films": 4
    },
    "altabiq": {
     "subs": 14,
     "subs_goal": 100,
-    "middle": 1498,
+    "middle": 1499,
     "goal": 3000,
     "best": 1991,
     "films": 6
@@ -1108,8 +1101,8 @@
     "id": "E2ICU0FCPsY",
     "c": "whowins",
     "t": "They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts",
-    "views": 10758,
-    "times": 9.0,
+    "views": 10827,
+    "times": 9.1,
     "answered": true
    }
   ],

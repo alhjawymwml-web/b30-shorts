@@ -1,8 +1,94 @@
 {"id":"draw/pic/f03-07.mp4","how":"code","ok":true,"used":true}
 {"id":"draw/pic/f03-09.mp4","how":"code","ok":true,"used":true}
 {"id":"draw/pic/f03-10.mp4","how":"code","ok":true,"used":true}
+{"id":"draw/pic/f03-11.mp4","how":"code","ok":true,"used":true}
+{"id":"farhan-f04-2d/1","how":"own","ok":true}
+{"id":"farhan-f04-2d/10","how":"code","ok":true}
+{"id":"farhan-f04-2d/11","how":"code","ok":true}
+{"id":"farhan-f04-2d/2","how":"code","ok":true}
+{"id":"farhan-f04-2d/3","how":"own","ok":true}
+{"id":"farhan-f04-2d/4","how":"code","ok":true}
+{"id":"farhan-f04-2d/5","how":"own","ok":true}
+{"id":"farhan-f04-2d/6","how":"code","ok":true}
+{"id":"farhan-f04-2d/7","how":"own","ok":true}
+{"id":"farhan-f04-2d/8","how":"code","ok":true}
+{"id":"farhan-f04-2d/9","how":"own","ok":true}
+{"id":"farhan-f04-2e/1","how":"own","ok":true}
+{"id":"farhan-f04-2e/10","how":"code","ok":true}
+{"id":"farhan-f04-2e/11","how":"code","ok":true}
+{"id":"farhan-f04-2e/2","how":"code","ok":true}
+{"id":"farhan-f04-2e/3","how":"own","ok":true}
+{"id":"farhan-f04-2e/4","how":"code","ok":true}
+{"id":"farhan-f04-2e/5","how":"own","ok":true}
+{"id":"farhan-f04-2e/6","how":"code","ok":true}
+{"id":"farhan-f04-2e/7","how":"own","ok":true}
+{"id":"farhan-f04-2e/8","how":"code","ok":true}
+{"id":"farhan-f04-2e/9","how":"own","ok":true}
+{"id":"farhan-f04-2f/1","how":"own","ok":true}
+{"id":"farhan-f04-2f/10","how":"code","ok":true}
+{"id":"farhan-f04-2f/2","how":"code","ok":true}
+{"id":"farhan-f04-2f/3","how":"own","ok":true}
+{"id":"farhan-f04-2f/4","how":"code","ok":true}
+{"id":"farhan-f04-2f/5","how":"own","ok":true}
+{"id":"farhan-f04-2f/6","how":"code","ok":true}
+{"id":"farhan-f04-2f/7","how":"own","ok":true}
+{"id":"farhan-f04-2f/8","how":"code","ok":true}
+{"id":"farhan-f04-2f/9","how":"own","ok":true}
+{"id":"farhan-f04-2g/1","how":"own","ok":true}
+{"id":"farhan-f04-2g/10","how":"code","ok":true}
+{"id":"farhan-f04-2g/2","how":"code","ok":true}
+{"id":"farhan-f04-2g/3","how":"own","ok":true}
+{"id":"farhan-f04-2g/4","how":"code","ok":true}
+{"id":"farhan-f04-2g/5","how":"own","ok":true}
+{"id":"farhan-f04-2g/6","how":"code","ok":true}
+{"id":"farhan-f04-2g/7","how":"own","ok":true}
+{"id":"farhan-f04-2g/8","how":"code","ok":true}
+{"id":"farhan-f04-2g/9","how":"own","ok":true}
+{"id":"farhan-f04-2h/1","how":"own","ok":true}
+{"id":"farhan-f04-2h/10","how":"code","ok":true}
+{"id":"farhan-f04-2h/11","how":"own","ok":true}
+{"id":"farhan-f04-2h/12","how":"code","ok":true}
+{"id":"farhan-f04-2h/2","how":"code","ok":true}
+{"id":"farhan-f04-2h/3","how":"own","ok":true}
+{"id":"farhan-f04-2h/4","how":"code","ok":true}
+{"id":"farhan-f04-2h/5","how":"own","ok":true}
+{"id":"farhan-f04-2h/6","how":"code","ok":true}
+{"id":"farhan-f04-2h/7","how":"own","ok":true}
+{"id":"farhan-f04-2h/8","how":"code","ok":true}
+{"id":"farhan-f04-2h/9","how":"own","ok":true}
+{"id":"farhan-f04-2i/1","how":"own","ok":true}
+{"id":"farhan-f04-2i/10","how":"code","ok":true}
+{"id":"farhan-f04-2i/11","how":"own","ok":true}
+{"id":"farhan-f04-2i/12","how":"code","ok":true}
+{"id":"farhan-f04-2i/2","how":"code","ok":true}
+{"id":"farhan-f04-2i/3","how":"own","ok":true}
+{"id":"farhan-f04-2i/4","how":"code","ok":true}
+{"id":"farhan-f04-2i/5","how":"own","ok":true}
+{"id":"farhan-f04-2i/6","how":"code","ok":true}
+{"id":"farhan-f04-2i/7","how":"own","ok":true}
+{"id":"farhan-f04-2i/8","how":"code","ok":true}
+{"id":"farhan-f04-2i/9","how":"own","ok":true}
+{"id":"farhan-f04-2j/1","how":"own","ok":true}
+{"id":"farhan-f04-2j/10","how":"code","ok":true}
+{"id":"farhan-f04-2j/11","how":"own","ok":true}
+{"id":"farhan-f04-2j/12","how":"code","ok":true}
+{"id":"farhan-f04-2j/2","how":"code","ok":true}
+{"id":"farhan-f04-2j/3","how":"own","ok":true}
+{"id":"farhan-f04-2j/4","how":"code","ok":true}
+{"id":"farhan-f04-2j/5","how":"own","ok":true}
+{"id":"farhan-f04-2j/6","how":"code","ok":true}
+{"id":"farhan-f04-2j/7","how":"own","ok":true}
+{"id":"farhan-f04-2j/8","how":"code","ok":true}
+{"id":"farhan-f04-2j/9","how":"own","ok":true}
 {"id":"make 1","d":"2026-12-27","film":"test-f03-code","gate":true,"secs":{"sound":82.8,"times":0.0,"faces":133.3,"moving":38.4,"join":10.3,"captions":32.1,"gate and sheet":3.9}}
 {"id":"make 2","d":"2026-12-27","film":"test-f03-code2","gate":true,"secs":{"sound":76.9,"times":0.0,"faces":14.3,"moving":39.6,"join":10.0,"captions":30.5,"gate and sheet":3.8}}
+{"id":"make 3","d":"2026-12-28","film":"farhan-f04-2d","gate":true,"secs":{"sound":82.9,"times":0.0,"faces":17.9,"moving":28.5,"join":8.0,"captions":23.1,"gate and sheet":3.0}}
+{"id":"make 4","d":"2026-12-28","film":"farhan-f04-2e","gate":true,"secs":{"sound":61.9,"times":0.0,"faces":14.6,"moving":25.6,"join":6.9,"captions":22.2,"gate and sheet":2.7}}
+{"id":"make 5","d":"2026-12-28","film":"farhan-f04-2f","gate":true,"secs":{"sound":91.1,"times":0.0,"faces":266.6,"moving":35.0,"join":10.7,"captions":29.5,"gate and sheet":4.3}}
+{"id":"make 6","d":"2026-12-28","film":"farhan-f04-2g","gate":true,"secs":{"sound":77.5,"times":0.0,"faces":10.6,"moving":34.5,"join":9.2,"captions":28.0,"gate and sheet":3.5}}
+{"id":"make 7","d":"2026-12-28","film":"farhan-f04-2h","gate":true,"secs":{"sound":60.3,"times":0.0,"faces":0.0,"moving":21.9,"join":6.4,"captions":18.8,"gate and sheet":2.8}}
+{"id":"make 8","d":"2026-12-28","film":"farhan-f04-2i","gate":true,"secs":{"sound":61.1,"times":0.0,"faces":0.0,"moving":22.2,"join":6.5,"captions":19.2,"gate and sheet":2.9}}
+{"id":"make 9","d":"2026-12-28","film":"farhan-f04-2j","gate":true,"secs":{"sound":81.2,"times":0.0,"faces":0.0,"moving":49.4,"join":9.9,"captions":34.6,"gate and sheet":4.2}}
 {"id":"move-1/t1.mp4","run":1,"how":"model","len":3.45,"ok":true}
 {"id":"move-3/f03-01.mp4","run":3,"how":"model","len":2.15,"ok":true,"used":true}
 {"id":"move-3/f03-02.mp4","run":3,"how":"model","len":3.4,"ok":true,"used":true}
