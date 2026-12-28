@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 12:51",
+ "made": "2026-12-28 13:00",
  "films": [
   {
    "id": "f03",
@@ -787,13 +787,13 @@
    "files": 9,
    "done": [
     true,
-    false,
+    true,
     false,
     false,
     false,
     false
    ],
-   "n": 1,
+   "n": 2,
    "posted": false,
    "at": "18:37",
    "due": "2027-01-07",
