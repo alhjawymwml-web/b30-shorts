@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 08:39",
+ "made": "2026-12-28 08:42",
  "films": [
   {
    "id": "f03",
@@ -316,7 +316,17 @@
    "c": "whowins",
    "date": "2027-01-01",
    "name": "الصين ترجع كلشي",
-   "ok": "2026-12-27",
+   "swipe": 25,
+   "checked": {
+    "first": "USA shouts into the face of China at 0.0: you only make cheap junk",
+    "point": "the world mocks Chinese goods until China takes them all back (stranger said it alone)",
+    "2d": "flat balls and props",
+    "flag": "no holy names, no outline of China on the map",
+    "end": "China throws its sticker on the viewer's phone and asks YOUR PHONE TOO?",
+    "money": "no other country comes for its food any more, as in d01 to d03; the end is the viewer's own phone",
+    "ours": "balls, sticker, tower ours, small things from the free Fluent set, voices Google",
+    "stranger": "stays to 0:25, would leave when Italy comes: Italy is out now"
+   },
    "files": 0,
    "done": [
     true,
@@ -1010,8 +1020,8 @@
    1
   ],
   "المشاهد الغريب": [
-   4,
-   4
+   6,
+   6
   ]
  },
  "result": {

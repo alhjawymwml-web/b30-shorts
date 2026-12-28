@@ -1,7 +1,7 @@
 """Voices, music, sounds and times of a ball drama: python3 drama/build.py drama/d01.json OUTDIR [--fake]   (pip install numpy pocketsphinx, ffmpeg; --fake = tones in place of the voices)
 Each ball has one Gemini file (voices/gemini.py, "voice N d01"), kept in a pre-release of this repository. pocketsphinx finds the words.
 "voices": who -> [voice, directions]. Some files read the directions aloud too: that is found and cut.
-Of a line: "after" = seconds of action behind the words, "with" = spoken together with that scene, "use" = only the words [first, last + 1] of it, "mood" = music from here on, "at", "cam", "f" = picture only (long films, drama/wide.js), "tape" = [speed at its start, at its end] (slow = deep, like a tape that runs down), "fx" = [sound, when, volume];
+Of a line: "after" = seconds of action behind the words, "with" = spoken together with that scene, "cut": 1 = recorded, but left out of the film, "use" = only the words [first, last + 1] of it, "mood" = music from here on, "at", "cam", "f" = picture only (long films, drama/wide.js), "tape" = [speed at its start, at its end] (slow = deep, like a tape that runs down), "fx" = [sound, when, volume];
 when: seconds from the start of the scene, "e+0.2" from the end of the words, "w:tomato-0.1" from a word."""
 import hashlib, json, math, re, subprocess, sys, urllib.request, wave
 from pathlib import Path
@@ -56,6 +56,7 @@ def lines(who):  # every line of one ball: its words with their times, and its s
 said = {w: lines(w) for w in ep["voices"] if any(l["who"] == w for l in ep["lines"])}; t, S, W, V, g, base = 0.0, [], [], [], 0, {}
 for l in ep["lines"]:
     ws, a = next(said[l["who"]])
+    if l.get("cut"): continue  # recorded, but left out of the film
     if "use" in l:  # only these words of the line: [first, last + 1]
         i, j = l["use"]; c0 = max(0, int((ws[i][1] - 0.04) * SR)) if i else 0; c1 = int(min((ws[j - 1][1] + ws[j - 1][2] + 0.10), ws[j][1] - 0.01) * SR) if j < len(ws) else len(a); ws = [[w, b - c0 / SR, d] for w, b, d in ws[i:j]]; a = a[c0:c1].copy(); a[:300] *= np.linspace(0, 1, 300); a[-900:] *= np.linspace(1, 0, 900)
     if "tape" in l:  # it runs down (or up): the speed goes from v0 to v1, the voice sinks with it
@@ -76,6 +77,7 @@ for l in ep["lines"]:
             g += m; k = j
         t += s["len"]
     S.append(s); V.append((t0, a, l["who"], 0.62 if w8 else 1.0))
+ep["lines"] = [l for l in ep["lines"] if not l.get("cut")]
 for a, b in zip([s for s in S if not s.get("with")], [s for s in S if not s.get("with")][1:]): a["len"] = round(b["t"] - a["t"], 3)
 N = int(t * SR) + 1; voice, fx, mus, each = np.zeros(N), np.zeros(N), np.zeros(N), {}
 for b, a, who, v in V: i = int(b * SR); a = a[: N - i] * v; voice[i:i + len(a)] += a; each.setdefault(who, np.zeros(N, np.float32))[i:i + len(a)] += a / v

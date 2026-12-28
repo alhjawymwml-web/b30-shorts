@@ -2,11 +2,11 @@
  "id": "d04",
  "fps": 60,
  "intro": "America said China only makes cheap junk. So China took back everything with its sticker on it. There was not much left.",
- "true": "China makes close to 30% of everything the factories of the world produce. And a bowl of noodles about 4,000 years old was found at Lajia in China, the oldest noodles we know. Pasta has a long story of its own in Italy, so... good luck in the comments. Just a joke between friends.",
- "ask": "Look around you: what near you is made in China?",
+ "true": "China makes close to 30% of everything the factories of the world produce, and about six of every ten smartphones (2025). Just a joke between friends.",
+ "ask": "Is YOUR phone made in China too? YES or NO, and write your country.",
  "hashtags": "#countryballs #china #madeinchina #usa #geography #whowins #shorts",
  "tags": ["countryballs", "country balls", "countryball animation", "china", "made in china", "usa", "germany", "france", "italy", "who wins", "shorts"],
- "source": "https://www.mfat.govt.nz/en/trade/mfat-market-reports/made-in-china-2025-from-assembly-line-to-advanced-manufacturing-june-2026 , https://www.nature.com/articles/437967a.pdf",
+ "source": "https://ianslive.in/india-emerges-as-primary-alternative-to-china-in-global-smartphone-supply-chain-report--20260831162116 , https://www.mfat.govt.nz/en/trade/mfat-market-reports/made-in-china-2025-from-assembly-line-to-advanced-manufacturing-june-2026 , https://www.nature.com/articles/437967a.pdf",
  "tempo": 1.2,
  "gold": ["JUNK", "BACK", "FLAG", "GERMAN", "TOWER", "ROCK", "EVERYTHING", "PRICE", "CHEAP", "PASTA"],
  "voices": {
@@ -18,21 +18,21 @@
  },
  "lines": [
   {"scene": "hook", "who": "us", "say": "China! You only make cheap JUNK!", "after": 0.25, "mood": "fun", "fx": [["hit", 0.0, 1.0], ["boom", "w:junk", 0.9]]},
-  {"scene": "junk", "who": "cn", "say": "Junk? Fine.", "after": 0.10, "mood": "zheng", "fx": [["scratch", -0.12, 0.6]]},
+  {"scene": "junk", "who": "cn", "say": "Junk? Fine.", "after": 0.1, "mood": "zheng", "fx": [["scratch", -0.12, 0.6]]},
   {"scene": "back", "who": "cn", "say": "I take it back.", "after": 1.15, "mood": "zheng", "fx": [["gong", "e+0.0", 0.9], ["magnet", "e+0.05", 1.0]]},
   {"scene": "mine", "who": "us", "say": "My phone! My shoes! My... FLAG?!", "after": 0.55, "mood": "stop", "fx": [["suck1", "w:phone+0.1", 1.0], ["suck1", "w:shoes+0.1", 1.0], ["suck1", "w:flag-0.1", 0.7], ["down", "e+0.05", 0.8]]},
-  {"scene": "car", "who": "de", "say": "Ha! My car is GERMAN!", "after": 1.10, "mood": "fun", "fx": [["clank", "e+0.05", 1.0], ["pull", "e+0.12", 0.9], ["thud", "e+0.55", 0.9], ["suck1", "e+0.70", 0.8]]},
+  {"scene": "car", "who": "de", "say": "Ha! My car is GERMAN!", "after": 1.1, "mood": "fun", "fx": [["clank", "e+0.05", 1.0], ["pull", "e+0.12", 0.9], ["thud", "e+0.55", 0.9], ["suck1", "e+0.70", 0.8]]},
   {"scene": "tower", "who": "fr", "say": "At least I have my tower!", "after": 1.15, "mood": "fun", "fx": [["tink", "e+0.0", 0.8], ["magnet", "e+0.15", 0.9], ["launch", "e+0.30", 0.7]]},
   {"scene": "rock", "who": "us", "say": "Ha! A rock! I still have a ROCK!", "after": 1.45, "mood": "stop", "fx": [["cricket", 0.0, 0.8], ["tick", "e+0.35", 0.9], ["scratch", "e+0.40", 0.5], ["suck1", "e+0.95", 1.0]]},
   {"scene": "please", "who": "us", "say": "China... please...", "after": 0.08, "mood": "sad"},
-  {"scene": "what", "who": "cn", "say": "What do I make?", "after": 0.10, "mood": "zheng", "fx": [["boom", 0.0, 0.8]]},
-  {"scene": "all", "who": "us", "say": "EVERYTHING!", "after": 0.10, "mood": "stop", "fx": [["hit", 0.0, 1.0]]},
+  {"scene": "what", "who": "cn", "say": "What do I make?", "after": 0.1, "mood": "zheng", "fx": [["boom", 0.0, 0.8]]},
+  {"scene": "all", "who": "us", "say": "EVERYTHING!", "after": 0.1, "mood": "stop", "fx": [["hit", 0.0, 1.0]]},
   {"scene": "all2", "who": "de", "say": "Everything!", "with": "all"},
   {"scene": "all3", "who": "fr", "say": "Everything!", "with": "all"},
   {"scene": "take", "who": "cn", "say": "Good. Take it.", "after": 2.1, "mood": "lion", "fx": [["clack", "e-0.05", 1.0], ["spit", "e+0.08", 1.0], ["cheer", "e+0.5", 1.0], ["star", "e+0.3", 0.8]]},
   {"scene": "much", "who": "us", "say": "Wait. HOW much?!", "after": 0.15, "mood": "stop", "fx": [["kaching", 0.0, 1.0]]},
-  {"scene": "cheap", "who": "cn", "say": "Not cheap.", "after": 0.45, "mood": "zheng", "fx": [["whoosh", 0.0, 0.7], ["tink", "e+0.0", 0.9]]},
-  {"scene": "pasta", "who": "it", "say": "Ooh! My PASTA!", "after": 0.20, "mood": "stop", "fx": [["boing", 0.0, 0.9], ["slurp", "e-0.1", 1.0]]},
-  {"scene": "excuse", "who": "cn", "say": "Excuse me?!", "after": 1.2, "mood": "dark", "fx": [["gong", 0.0, 1.0], ["boom", "e+0.4", 1.0]]}
+  {"scene": "cheap", "who": "cn", "say": "Not cheap.", "after": 2.35, "mood": "zheng", "fx": [["whoosh", 0.0, 0.7], ["tink", "e+0.0", 0.9], ["whoosh", "e+0.30", 0.9], ["thud", "e+0.55", 1.0], ["boom", "e+0.55", 0.7], ["pop", "e+0.85", 0.8], ["star", "e+1.0", 0.5]]},
+  {"scene": "pasta", "who": "it", "say": "Ooh! My PASTA!", "after": 0.2, "mood": "stop", "fx": [["boing", 0.0, 0.9], ["slurp", "e-0.1", 1.0]], "cut": 1},
+  {"scene": "excuse", "who": "cn", "say": "Excuse me?!", "after": 1.2, "mood": "dark", "fx": [["gong", 0.0, 1.0], ["boom", "e+0.4", 1.0]], "cut": 1}
  ]
 }
