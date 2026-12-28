@@ -9,15 +9,22 @@ permissions:
 jobs:
   list:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     outputs:
       ids: ${{ steps.l.outputs.ids }}
     steps:
       - uses: actions/checkout@v5
+      - run: gh release create draw-${{ github.run_number }} -R ${{ github.repository }} --prerelease --title "draw ${{ github.run_number }}" --notes "Test pictures"  # every picture goes there as soon as it is ready: one slow drawing held back 23 others for an hour (28-12)
+        env:
+          GH_TOKEN: ${{ github.token }}
       - id: l
         run: python3 -c "import json;print('ids='+json.dumps([x['id'] for x in json.load(open('draw/jobs.json'))]))" >> $GITHUB_OUTPUT
   draw:
     needs: list
     runs-on: ubuntu-24.04
+    permissions:
+      contents: write
     timeout-minutes: 120
     strategy:
       fail-fast: false
@@ -31,6 +38,10 @@ jobs:
           LD_LIBRARY_PATH=$PWD/sd timeout 6600 python3 draw/draw.py "$ID" out 2>&1 | tr '\r' '\n' | grep -vE "^\s*$"
         env:
           ID: ${{ matrix.id }}
+          GH_TOKEN: ${{ github.token }}
+      - if: always()
+        run: gh release upload draw-${{ github.run_number }} out/* -R ${{ github.repository }} --clobber || true
+        env:
           GH_TOKEN: ${{ github.token }}
       - uses: actions/upload-artifact@v4
         if: always()
@@ -49,6 +60,6 @@ jobs:
       - run: sudo apt-get install -y -qq ffmpeg > /dev/null; cd r && python3 studio/studio.py look x ../d || true  # the eye marks the pictures before I look (studio/studio.py)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      - run: ls -la d; gh release create draw-${{ github.run_number }} d/* -R ${{ github.repository }} --prerelease --title "draw ${{ github.run_number }}" --notes "Test pictures"
+      - run: ls -la d; gh release upload draw-${{ github.run_number }} d/* -R ${{ github.repository }} --clobber
         env:
           GH_TOKEN: ${{ github.token }}
