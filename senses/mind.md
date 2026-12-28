@@ -35,6 +35,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2026-12-31 f04-2d: our own code draws the guest (draw/guest.js), the model only Abu Farhan; two lines are left out. Expected: looks like f03, no fault in the gate, over 5K at 48 h
 - 2027-01-01 photo-early: 30-12, Peru moves to 3-1. Expected: more than the middle of the last five Who Wins? films at 48 h
 - 2027-01-01 pupils-100-50: pupils, on 30-12 at 14:17; the dollar film moves to 1-1, the electricity film to 5-1. Expected: more comments than f03 and f04, because everybody can answer yes or no; over 5K views at 48 h
+- 2027-01-01 poem-first: 30-12, three couplets in the same metre and rhyme (tomatoes, salary, generator), the last joke is that he really loses his voice; the film of the marks moves to 1-1, the five minutes to 8-1. Expected: more views in 48 h than the middle of the first films of the channel, and people write their own line below
 - 2027-01-02 ww-drama: stories. Expected: middle of the first five over 5,000 at 48 h
 - 2027-01-02 talkshow-2d: our own voices, their exact words in the real order with the minute on a sign, faces drawn by our own code, 5 moments of 25 seconds. Expected: over 5,000 views at 48 hours, more comments than f03 and f04
 - 2027-01-03 hamni-early: from 30-12: h01 30-12, h02 31-12, h03 1-1, h04 5-1, h05 6-1 (nothing funny on 2, 3 and 4-1); daily from 9-1. Expected: the middle of the first three is twice the last six films of the channel at 48 h
