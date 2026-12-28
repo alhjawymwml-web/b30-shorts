@@ -1,0 +1,60 @@
+{
+ "id": "h08",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "خلي عينك على الدكان 😂 #حمني #العراق #تحشيش #ضحك #shorts",
+ "idea": "The seller says 'leave your eye on the shop'. Hamni does exactly that: he looks. The whole shop is carried away in front of him and he saw all of it.",
+ "end": [
+  "منو خليته يحرس وندمت؟",
+  "اكتبها بالتعليقات"
+ ],
+ "voices": {
+  "f": [
+   "Zubenelgenubi",
+   ""
+  ],
+  "g": [
+   "Orus",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is a young man from Baghdad of about 24, a graduate without a job. Dry, slow and relaxed, never loud, he sounds as if nothing surprises him any more.",
+  "g": "He is a warm, loud Iraqi shopkeeper of about 45 with a big moustache, over-polite like all Baghdad sellers, he does not mean what he offers."
+ },
+ "lines": [
+  {
+   "scene": "eye",
+   "who": "g",
+   "say": "خلي عينك على الدكان، دقيقة وأرجع!",
+   "after": 0.5,
+   "act": "friendly, in a hurry, already walking away",
+   "vol": 1
+  },
+  {
+   "scene": "ok",
+   "who": "f",
+   "say": "صار.",
+   "after": 1.2,
+   "act": "calm",
+   "vol": 0
+  },
+  {
+   "scene": "where",
+   "who": "g",
+   "say": "وين الغراض؟!",
+   "after": 0.15,
+   "act": "shocked, he shouts",
+   "vol": 3
+  },
+  {
+   "scene": "saw",
+   "who": "f",
+   "say": "باگوها. شفتهم بعيني.",
+   "after": 1.0,
+   "act": "calm, exact, like a good witness, a little proud",
+   "vol": 0
+  }
+ ]
+}

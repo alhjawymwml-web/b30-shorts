@@ -1,0 +1,60 @@
+{
+ "id": "h07",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "اللعبة اليوم بالجيب 😂 #حمني #العراق #المنتخب #تحشيش #ضحك #shorts",
+ "idea": "The day Iraq plays (10-1). The friend says the match is 'in the pocket' (won for sure). Hamni takes it word for word, looks into the pocket and finds a hole. Posted before the match; no team is laughed at.",
+ "end": [
+  "شكد النتيجة اليوم؟",
+  "اكتبها قبل اللعبة"
+ ],
+ "voices": {
+  "f": [
+   "Zubenelgenubi",
+   ""
+  ],
+  "g": [
+   "Orus",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is a young man from Baghdad of about 24, a graduate without a job. Dry, slow and relaxed, never loud, he sounds as if nothing surprises him any more.",
+  "g": "He is a loud, over-confident football fan from Baghdad of about 30, talks with his chest, sure of everything."
+ },
+ "lines": [
+  {
+   "scene": "sure",
+   "who": "g",
+   "say": "لا تخاف، اللعبة اليوم بالجيب!",
+   "after": 0.15,
+   "act": "loud, laughs, completely sure",
+   "vol": 2
+  },
+  {
+   "scene": "which",
+   "who": "f",
+   "say": "بيا جيب؟",
+   "after": 0.15,
+   "act": "calm, really wants to know",
+   "vol": 0
+  },
+  {
+   "scene": "this",
+   "who": "g",
+   "say": "بهذا الجيب!",
+   "after": 0.5,
+   "act": "proud, slaps his chest pocket",
+   "vol": 2
+  },
+  {
+   "scene": "hole",
+   "who": "f",
+   "say": "هذا مزروف.",
+   "after": 1.0,
+   "act": "dry, after a short look, like a doctor who gives bad news",
+   "vol": 0
+  }
+ ]
+}

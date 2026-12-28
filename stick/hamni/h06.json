@@ -1,0 +1,85 @@
+{
+ "id": "h06",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "بدّلت اسم القناة رسمياً 😂 #حمني #العراق #تحشيش #معاملة #ضحك #shorts",
+ "idea": "The day the channel gets its name (9-1). The clerk says 'thabbit your name here' (enter it, but also: fix it firmly). Hamni takes it word for word and nails a huge sign with his name to the clerk's desk. The last line answers film 2 (the system has fallen).",
+ "end": [
+  "شنو أغرب اسم سمعته بحياتك؟",
+  "اكتبه بالتعليقات"
+ ],
+ "voices": {
+  "f": [
+   "Zubenelgenubi",
+   ""
+  ],
+  "g": [
+   "Orus",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is a young man from Baghdad of about 24, a graduate without a job. Dry, slow and relaxed, never loud, he sounds as if nothing surprises him any more.",
+  "g": "He is a tired old office clerk from Baghdad of about 58, a thin dry worn-out voice, much older and weaker than a manager; he has said this sentence a hundred times today."
+ },
+ "lines": [
+  {
+   "scene": "fix",
+   "who": "g",
+   "say": "ثبّت اسمك هنا.",
+   "after": 0.15,
+   "act": "bored, tired, does not look up",
+   "vol": 0
+  },
+  {
+   "scene": "here",
+   "who": "f",
+   "say": "هنا بالضبط؟",
+   "after": 0.15,
+   "act": "calm, polite, wants to do it exactly right",
+   "vol": 0
+  },
+  {
+   "scene": "yes",
+   "who": "g",
+   "say": "إي، يلا بسرعة!",
+   "after": 1.25,
+   "act": "impatient, waves him on",
+   "vol": 1,
+   "fx": [
+    [
+     "thud",
+     "e+0.15",
+     1.0
+    ],
+    [
+     "thud",
+     "e+0.5",
+     1.0
+    ],
+    [
+     "thud",
+     "e+0.85",
+     1.1
+    ]
+   ]
+  },
+  {
+   "scene": "what",
+   "who": "g",
+   "say": "شدتسوي؟!",
+   "after": 0.15,
+   "act": "shocked, his voice breaks",
+   "vol": 3
+  },
+  {
+   "scene": "firm",
+   "who": "f",
+   "say": "ثبّتته. السستم يوگع، هو لا.",
+   "after": 0.9,
+   "act": "dry, proud of clean work, no smile",
+   "vol": 0
+  }
+ ]
+}

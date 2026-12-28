@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 11:21",
+ "made": "2026-12-28 11:22",
  "films": [
   {
    "id": "f03",
@@ -99,15 +99,15 @@
     true,
     true,
     true,
-    true,
+    false,
     true,
     true
    ],
-   "n": 6,
+   "n": 3,
    "posted": false,
    "at": "14:17",
-   "due": null,
-   "mark": "ready"
+   "due": "2026-12-28",
+   "mark": "today"
   },
   {
    "id": "hole",
@@ -708,17 +708,17 @@
    "date": "2027-01-09",
    "name": "حمني 6",
    "done": [
-    false,
+    true,
     false,
     false,
     false,
     false,
     false
    ],
-   "n": 0,
+   "n": 1,
    "posted": false,
    "at": "17:47",
-   "due": "2027-01-06",
+   "due": "2027-01-07",
    "mark": "fine",
    "spare": "المعلومة الجاية بالطابور"
   },
@@ -801,17 +801,17 @@
    "date": "2027-01-10",
    "name": "حمني 7",
    "done": [
-    false,
+    true,
     false,
     false,
     false,
     false,
     false
    ],
-   "n": 0,
+   "n": 1,
    "posted": false,
    "at": "17:47",
-   "due": "2027-01-07",
+   "due": "2027-01-08",
    "mark": "fine",
    "spare": "المعلومة الجاية بالطابور"
   },
@@ -821,17 +821,17 @@
    "date": "2027-01-11",
    "name": "حمني 8",
    "done": [
-    false,
+    true,
     false,
     false,
     false,
     false,
     false
    ],
-   "n": 0,
+   "n": 1,
    "posted": false,
    "at": "17:47",
-   "due": "2027-01-08",
+   "due": "2027-01-09",
    "mark": "fine",
    "spare": "المعلومة الجاية بالطابور"
   },
@@ -1020,7 +1020,7 @@
    "want": 7
   },
   "abufarhan": {
-   "have": 2,
+   "have": 1,
    "want": 3
   }
  },
