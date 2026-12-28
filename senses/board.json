@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 08:43",
+ "made": "2026-12-28 08:51",
  "films": [
   {
    "id": "f03",
@@ -325,22 +325,25 @@
     "end": "China throws its sticker on the viewer's phone and asks YOUR PHONE TOO?",
     "money": "no other country comes for its food any more, as in d01 to d03; the end is the viewer's own phone",
     "ours": "balls, sticker, tower ours, small things from the free Fluent set, voices Google",
-    "stranger": "stays to 0:25, would leave when Italy comes: Italy is out now"
+    "stranger": "stays to 0:25, would leave when Italy comes: Italy is out, the film ends 3 s after NOT CHEAP",
+    "music": "-14.2 LUFS, music under the voices (gate)",
+    "voice": "built-in Google voices, one per ball, heard clean"
    },
+   "ok": "2026-12-28",
    "files": 0,
    "done": [
     true,
     true,
     true,
     true,
-    false,
+    true,
     true
    ],
-   "n": 4,
+   "n": 6,
    "posted": false,
    "at": "16:07",
-   "due": "2026-12-31",
-   "mark": "fine"
+   "due": null,
+   "mark": "ready"
   },
   {
    "id": "h03",
@@ -529,20 +532,20 @@
    "id": "d08",
    "c": "whowins",
    "date": "2027-01-06",
-   "name": "دراما كرات جديدة",
-   "files": 0,
+   "name": "كندا والدنمارك: أكثر حرب مؤدبة",
+   "files": 3,
    "done": [
+    true,
+    true,
     false,
     false,
     false,
-    false,
-    false,
-    false
+    true
    ],
-   "n": 0,
+   "n": 2,
    "posted": false,
    "at": "16:07",
-   "due": "2027-01-03",
+   "due": "2027-01-04",
    "mark": "fine"
   },
   {
@@ -908,6 +911,13 @@
    "in_time": true
   },
   {
+   "id": "d08",
+   "name": "كندا والدنمارك: أكثر حرب مؤدبة",
+   "files": 3,
+   "day": "2026-12-29",
+   "in_time": true
+  },
+  {
    "id": "h05",
    "name": "حمني: خليها علينا",
    "files": 1,
@@ -945,7 +955,7 @@
  ],
  "keep": {
   "whowins": {
-   "have": 2,
+   "have": 3,
    "want": 4
   },
   "altabiq": {
@@ -1525,11 +1535,9 @@
    "id": "a062",
    "day": "2026-12-28",
    "ask": "فيلم الزيدي: ينفهم من أول نظرة، الرسم يشبه علي الزيدي بالضبط، الصوت يتضبط وخصوصا عصبية أبو فرحان، تنشال الكتابة اللي فوگ (كارتون ساخر من الخيال)، وينكتب جوه: رئيس الوزراء علي الزيدي",
-   "state": "done",
+   "state": "open",
    "due": "2026-12-29",
-   "now": "written down",
-   "proof": "farhan-f04-2i: face redrawn after 9 real pictures, name below from second 0, label off, new voice; in the queue for 29-12 14:17; stronger takes after 11:00",
-   "closed": "2026-12-28"
+   "now": "الوجه والاسم وشيل الكتابة خلصن وانرسل إله. باقي صوت أبو فرحان: محاولات أقوى بعد 11:00"
   }
  ]
 }
