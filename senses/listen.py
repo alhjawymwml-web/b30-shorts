@@ -62,7 +62,7 @@ if __name__ == "__main__":
     names = []
     if os.environ.get("GEMINI_API_KEY"):
         sys.path.insert(0, "radar"); from watch import models
-        names = models()
+        names = models(); names.sort(key=lambda n: n != "gemini-3.6-flash")  # the one that answered on 28-12 when the newer two were busy
     res = []
     for k, f in enumerate(sys.argv[2:]):
         i = f"listen{k}"; subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f, "-ac", "1", f"/tmp/flash/voice-{i}.wav"], check=True)

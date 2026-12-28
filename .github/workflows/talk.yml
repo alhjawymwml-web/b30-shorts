@@ -26,14 +26,17 @@ jobs:
             for E in ${F//,/ }; do
               I=$(basename $E .json); rm -rf one; mkdir one; case $F in *,*) mv t/$I-take*.wav one/ 2>/dev/null;; *) mv t/*.wav one/ 2>/dev/null;; esac
               ls one/*.wav > /dev/null 2>&1 || continue
-              rm -f listen.json; .venv/bin/python senses/listen.py $E one/*.wav < /dev/null && cp listen.json one/ || echo "no listener today"
-              cp one/* keep/; gh release create "talk-$I-${{ github.run_number }}" one/* --prerelease --title "Voices $I" --notes "Voice takes only. Not posted." < /dev/null
+              mkdir -p keep/$I; cp one/* keep/$I/; gh release create "talk-$I-${{ github.run_number }}" one/* --prerelease --title "Voices $I" --notes "Voice takes only. Not posted." < /dev/null; echo "$E $I" >> heard.txt
             done
             cp t/*.raw keep/ 2>/dev/null || true
           done
+          touch heard.txt; while read -r E I; do  # the takes are safe first; only then somebody listens, each film for at most 5 minutes (28-12: a slow server held all recordings back)
+            rm -f listen.json; timeout 300 .venv/bin/python senses/listen.py $E keep/$I/*.wav < /dev/null || echo "no listener today for $I"; [ -f listen.json ] && gh release upload "talk-$I-${{ github.run_number }}" listen.json --clobber < /dev/null
+          done < heard.txt; true
         env:
           GH_TOKEN: ${{ github.token }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CALL_S: "80"  # one answer of a listener may take so long
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: takes, path: keep, retention-days: 5, if-no-files-found: ignore}

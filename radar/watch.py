@@ -73,7 +73,7 @@ def cut(note):  # "words 31:26-34:40 ..." = only this part of a long video
 def call(path, body=None):
     q = urllib.request.Request(API + path, data=json.dumps(body).encode() if body else None, headers={"x-goog-api-key": KEY, "Content-Type": "application/json"})
     try:
-        with urllib.request.urlopen(q, timeout=300) as r:
+        with urllib.request.urlopen(q, timeout=int(os.environ.get("CALL_S", 300))) as r:
             return r.status, json.loads(r.read())
     except urllib.error.HTTPError as e:
         return e.code, {"error": e.read().decode("utf-8", "replace").replace(KEY, "***")[:3000]}
