@@ -22,7 +22,7 @@ jobs:
       - run: |
           python3 senses/learn.py --collect
           git config user.name b30-bot; git config user.email b30-bot@users.noreply.github.com
-          git add senses/db senses/learned.json senses/learned.md; git diff --cached --quiet && exit 0
+          git add senses/db senses/learned.json senses/learned.md senses/mind.md; git diff --cached --quiet && exit 0
           git commit -q -m "senses: learned"
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 4; done; exit 1
         env:

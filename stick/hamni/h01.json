@@ -3,15 +3,84 @@
  "fps": 24,
  "music": false,
  "plate": "",
- "title": "خريج جديد وخبرة عشر سنين؟ 😂 #العراق #تحشيش #كارتون #خريجين #shorts",
+ "title": "خريج جديد وخبرة عشر سنين؟ 😂 #حمني #العراق #تحشيش #خريجين #shorts",
  "idea": "Every job wants a new graduate with ten years of experience. Hamni only does the sum: then I start at twelve. Then he says his nephew is twelve and would not take that pay, sips his tea and walks off.",
- "end": ["شگد طلبوا منك خبرة؟", "اكتبها بالتعليقات"],
- "voices": {"f": ["Zubenelgenubi", ""], "g": ["Orus", ""]},
- "acts": {"f": "He is a young man from Baghdad of about 24, a graduate without a job. Dry, slow and relaxed, never loud, he sounds as if nothing surprises him any more.", "g": "He is a self-important office manager from Baghdad of about 50 who loves his own voice."},
+ "end": [
+  "شگد طلبوا منك خبرة؟",
+  "اكتبها بالتعليقات"
+ ],
+ "voices": {
+  "f": [
+   "Zubenelgenubi",
+   ""
+  ],
+  "g": [
+   "Orus",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is a young man from Baghdad of about 24, a graduate without a job. Dry, slow and relaxed, never loud, he sounds as if nothing surprises him any more.",
+  "g": "He is a self-important office manager from Baghdad of about 50 who loves his own voice."
+ },
  "lines": [
-  {"scene": "ask", "who": "g", "say": "نريد خريج جديد، وخبرة عشر سنين.", "after": 0.12, "act": "proud and official, as if it was the most normal wish in the world", "vol": 0, "fx": [["pop", 0.05, 0.4]]},
-  {"scene": "sum", "who": "f", "say": "يعني أبدي شغل، وعمري اثنعش؟", "after": 0.1, "act": "calm, dry, really doing the sum in his head, a small lift at the end", "vol": -1},
-  {"scene": "yes", "who": "g", "say": "بالضبط!", "after": 1.15, "act": "delighted that he finally understands, short and bright", "vol": 1, "fx": [["thud", 0.05, 0.5], ["cricket", "e+0.05", 0.5]]},
-  {"scene": "pay", "who": "f", "say": "ابن أختي عمره اثنعش، بس ما يقبل بهيچ راتب.", "after": 2.5, "act": "very relaxed and friendly, the last word falls like a stone, no laughing", "vol": -1, "fx": [["pop", "e+0.35", 0.5]]}
+  {
+   "scene": "ask",
+   "who": "g",
+   "say": "نريد خريج جديد، وخبرة عشر سنين.",
+   "after": 0.12,
+   "act": "proud and official, as if it was the most normal wish in the world",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     0.05,
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "sum",
+   "who": "f",
+   "say": "يعني أبدي شغل، وعمري اثنعش؟",
+   "after": 0.1,
+   "act": "calm, dry, really doing the sum in his head, a small lift at the end",
+   "vol": -1
+  },
+  {
+   "scene": "yes",
+   "who": "g",
+   "say": "بالضبط!",
+   "after": 1.15,
+   "act": "delighted that he finally understands, short and bright",
+   "vol": 1,
+   "fx": [
+    [
+     "thud",
+     0.05,
+     0.5
+    ],
+    [
+     "cricket",
+     "e+0.05",
+     0.5
+    ]
+   ]
+  },
+  {
+   "scene": "pay",
+   "who": "f",
+   "say": "ابن أختي عمره اثنعش، بس ما يقبل بهيچ راتب.",
+   "after": 2.5,
+   "act": "very relaxed and friendly, the last word falls like a stone, no laughing",
+   "vol": -1,
+   "fx": [
+    [
+     "pop",
+     "e+0.35",
+     0.5
+    ]
+   ]
+  }
  ]
 }
