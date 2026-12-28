@@ -10,6 +10,8 @@ on:
         default: test
   schedule:
     # 14:17 Baghdad. The first ones are early on purpose, .github/wait.sh waits for the real time.
+    - cron: "33 3 * * *"
+    - cron: "33 4 * * *"
     - cron: "3 6 * * *"
     - cron: "3 8 * * *"
     - cron: "17 11 * * *"

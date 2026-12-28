@@ -15,6 +15,7 @@ on:
   schedule:
     # 17:47 Baghdad. The later ones finish a day when GitHub is late or a platform refuses.
     # The first three are early on purpose: GitHub can be 6 hours late, .github/wait.sh waits for the real time.
+    - cron: "33 6 * * *"
     - cron: "33 7 * * *"
     - cron: "33 9 * * *"
     - cron: "33 11 * * *"

@@ -60,7 +60,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (71 conclusions)
+## What we know (72 conclusions)
 
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
 - **floor-watch** (measured, 2026-12-27): Floor 9 with 47 s was watched 24.6 s (52%), floor 8 with 82 s 29.4 s (36%). Proof: Instagram 27-12, first hours
@@ -118,6 +118,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **no-copy** (seen, not measured, 2026-12-26): Learn how others build films, never copy person, words or pictures; no match pictures, no club signs. Proof: from the start
 - **first-second** (measured, 2026-12-25): About two of three viewers swipe in the first second. The first sentence is the subject, no lift, no logo before it. Proof: engaged views 34% and 43% of the first two films
 - **leave-4-6** (measured, 2026-12-28): People leave our films most between second 4 and 6 (food race: 93% at 5 s, 66% at 8 s, 50% at 12 s). The first turn must stand there. Proof: 5 films, two kinds: early
+- **timers-late** (measured, 2026-12-28): The timers of GitHub start our work 4 to 7 hours late. So every post has a timer 7 hours early that waits, and a trend look planned for 04:11 comes about 08:00 to 11:00.. Proof: six timers of race.yml on 27-12: 4:20 to 7:00 hours late; farhan-post 6:52
 - **tool-button** (measured, 2026-12-28): One button: a line in studio/make.txt makes a film from script, voice and pictures, with check and contact sheet. Proof: f03 made with it as a test, 28-12
 - **tool-check** (measured, 2026-12-28): Checking: gate.py (technical), listen.py (feelings in a voice), laugh.py --check (words and joke of a script), radar/viewer.py (is it understood), hold.py and stay.py (where people leave). Proof: running since 26 to 28-12
 - **tool-draw** (measured, 2026-12-28): Making pictures: draw/ (free picture model on GitHub machines), stick/hamni/cut.py, felt.py, film.py (cut out, move, stage), hero/farhan.py (3D caricature), drama/ (country balls), floor/ (3D building), flash/ (facts). Proof: all used in finished films, film.py only in tests
