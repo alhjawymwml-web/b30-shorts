@@ -27,8 +27,8 @@ class Puppet:
         if blink > 0.02 and s.m.get("ink"):  # drawn people: the lid is a flat piece of skin with an ink line at its edge
             o = o.astype(np.float32)
             for a in s.m.get("eyes", []):
-                ex0, ey0, ex1, ey1, eb = [v * u for v in a]; ex0 -= 2 * u; ex1 += 2 * u; t = (X - ex0) / (ex1 - ex0); r = np.sqrt(np.clip(1 - np.abs(2 * t - 1) ** 3, 0, 1)); line = ey0 + (ey1 - ey0) * t; new = line + blink * (eb + 1.5 * u - (ey0 + ey1) / 2) * r; ins = ss(t * (ex1 - ex0) / (1.5 * u)) * ss((1 - t) * (ex1 - ex0) / (1.5 * u))
-                sx, sy = int((ex0 + ex1) / 2), int((ey0 + ey1) / 2 - 7 * u); skin = np.median(s.im[sy - int(2 * u):sy + int(2 * u) + 1, sx - int(14 * u):sx + int(14 * u), :3].reshape(-1, 3), 0); up = line - 4.5 * u * r - 1 * u
+                ex0, ey0, ex1, ey1, eb = [v * u for v in a[:5]]; arch = (a[5] if len(a) > 5 else 4.5) * u; ex0 -= 2 * u; ex1 += 2 * u; t = (X - ex0) / (ex1 - ex0); r = np.sqrt(np.clip(1 - np.abs(2 * t - 1) ** 3, 0, 1)); line = ey0 + (ey1 - ey0) * t; new = line + blink * (eb + 1.5 * u - (ey0 + ey1) / 2) * r; ins = ss(t * (ex1 - ex0) / (1.5 * u)) * ss((1 - t) * (ex1 - ex0) / (1.5 * u))
+                sx, sy = [int(v * u) for v in s.m["lid"]] if "lid" in s.m else (int((ex0 + ex1) / 2), int((ey0 + ey1) / 2 - 7 * u)); skin = np.median(s.im[sy - int(2 * u):sy + int(2 * u) + 1, sx - int(14 * u):sx + int(14 * u), :3].reshape(-1, 3), 0); up = line - arch * r - 1 * u
                 m = (ss((Y - up) / (1.2 * u)) * ss((new - Y) / (1.2 * u)) * ins)[..., None]; w = (1.0 + 1.5 * r) * u; k = (ss((w - np.abs(Y - new)) / (1.0 * u) + 0.3) * ins)[..., None]
                 o[..., :3] = (o[..., :3] * (1 - m) + skin * m) * (1 - k) + np.array([20, 16, 18], np.float32) * k
             o = o.astype(np.uint8)

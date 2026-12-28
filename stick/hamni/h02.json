@@ -1,0 +1,201 @@
+{
+ "id": "h02",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "السستم واگع، تعال باچر 😂 #حمني #العراق #تحشيش #معاملة #shorts",
+ "idea": "The clerk says the system is down (in Iraqi: has fallen). Hamni takes it word for word: when will it get well? The old computer lies in a hospital bed. The clerk wants tea; Hamni stands there with the full tray and says the teapot is down, come tomorrow.",
+ "end": [
+  "شكد مرة گالولك تعال باچر؟",
+  "اكتب الرقم بالتعليقات"
+ ],
+ "voices": {
+  "f": [
+   "Zubenelgenubi",
+   ""
+  ],
+  "g": [
+   "Algenib",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is a young man from Baghdad of about 24, a graduate without a job. Dry, slow and relaxed, never loud, he sounds as if nothing surprises him any more.",
+  "g": "He is a tired office clerk from Baghdad of about 55, a dry thin voice, he has said this sentence a hundred times today."
+ },
+ "lines": [
+  {
+   "scene": "down",
+   "who": "g",
+   "say": "السستم واگع، تعال باچر.",
+   "after": 0.12,
+   "act": "bored, automatic, does not even look up",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     0.05,
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "well",
+   "who": "f",
+   "say": "وشوكت يگوم بالسلامة؟",
+   "after": 0.75,
+   "act": "calm and honestly worried, as if he asks about a sick uncle",
+   "vol": -1,
+   "fx": [
+    [
+     "cricket",
+     "e+0.05",
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "tea",
+   "who": "g",
+   "say": "ما أدري. جيبلي چاي!",
+   "after": 0.12,
+   "act": "annoyed, then a short order",
+   "vol": 0
+  },
+  {
+   "scene": "pot",
+   "who": "f",
+   "say": "القوري واگع، تعال باچر.",
+   "after": 2.4,
+   "act": "very relaxed and friendly, exactly the melody of the clerk before, no laughing",
+   "vol": -1,
+   "fx": [
+    [
+     "thud",
+     "e+0.12",
+     0.5
+    ]
+   ]
+  }
+ ],
+ "stage": [
+  {
+   "at": "down",
+   "bg": "files",
+   "blur": 2,
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.06
+   ],
+   "who": [
+    {
+     "p": "clerk",
+     "x": 440,
+     "y": 2010,
+     "z": 1.72,
+     "act": "calm",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "well",
+   "bg": "office2",
+   "blur": 3,
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.05
+   ],
+   "who": [
+    {
+     "p": "tray",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "think",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "well.end+0.02",
+   "bg": "sick",
+   "blur": 0,
+   "cam": [
+    540,
+    1000,
+    1.0,
+    1.12
+   ],
+   "who": []
+  },
+  {
+   "at": "tea",
+   "bg": "files",
+   "blur": 2,
+   "cam": [
+    540,
+    840,
+    1.08,
+    1.14
+   ],
+   "who": [
+    {
+     "p": "clerk",
+     "x": 500,
+     "y": 2030,
+     "z": 1.78,
+     "act": "proud",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "pot",
+   "cap": 1130,
+   "bg": "office2",
+   "blur": 3,
+   "cam": [
+    540,
+    880,
+    1.0,
+    1.14
+   ],
+   "who": [
+    {
+     "p": "tray",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "sly",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "pot.end+0.12",
+   "bg": "files",
+   "blur": 2,
+   "cam": [
+    540,
+    840,
+    1.0,
+    1.2
+   ],
+   "shake": 6,
+   "who": [
+    {
+     "p": "clerk-shock",
+     "x": 520,
+     "y": 2030,
+     "z": 1.78,
+     "act": "shock"
+    }
+   ]
+  }
+ ]
+}
