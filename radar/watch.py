@@ -98,7 +98,7 @@ def main():
     names, out = models(), HERE / "watched.jsonl"
     rows = [l.split(None, 1) for l in (HERE / "watch.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith(("#", "viewer "))]
     for vid, *note in rows:
-        body = {"contents": [{"parts": [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + vid, "mimeType": "video/mp4"}, **cut(note)}, {"text": LONG if note and note[0].startswith("long") else WORDS if note and note[0].startswith("words") else POEM if note and note[0] == "poem" else ASK}]}],
+        body = {"contents": [{"parts": [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + vid, "mimeType": "video/mp4"}, **cut(note)}, {"text": LONG if note and note[0].startswith("long") else WORDS if note and note[0].startswith("words") else POEM if note and note[0].startswith("poem") else ASK}]}],
                 "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2, **({"mediaResolution": "MEDIA_RESOLUTION_LOW"} if note and note[0].startswith("long") else {})}}
         for k in range(8):
             if not names:
