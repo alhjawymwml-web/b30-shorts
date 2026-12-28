@@ -1,31 +1,7 @@
 {
  "queue": [
-  "flash-04-75",
-  "flash-05-75",
-  "hamni-h02-3",
-  "hamni-h03-2",
-  "flash-08-75",
   "story-s01-74",
-  "flash-02-75",
-  "story-s02-2m",
-  "hamni-h01-5",
-  "hamni-h04-3",
-  "hamni-h05-4",
-  "flash-06-75",
-  "hamni-h06-4",
-  "hamni-h07-4",
-  "hamni-h08-3",
-  "flash-07-75",
-  "flash-03-75",
-  "flash-10-76",
-  "flash-09-76",
-  "flash-26-76",
-  "flash-12-76",
-  "flash-11-76",
-  "flash-13-76",
-  "flash-14-76",
-  "flash-15-76",
-  "flash-16-76"
+  "story-s02-2m"
  ],
  "posted": [
   "cosmos-test8",
@@ -76,5 +52,35 @@
    "body": "گاله «خلي عينك على الدكان»... وحمني خلّا عينه، بس عينه 👁️😂\n\nمنو خليته يحرس وندمت؟ 👇\n\nكتابة ورسم وتحريك من عدنا، والأصوات مولّدة بالذكاء الاصطناعي.\n\n#حمني #العراق #تحشيش #كوميديا",
    "category": "23"
   }
+ },
+ "reserve": [
+  "flash-04-75",
+  "flash-05-75",
+  "hamni-h02-3",
+  "hamni-h03-2",
+  "flash-08-75",
+  "flash-02-75",
+  "hamni-h01-5",
+  "hamni-h04-3",
+  "hamni-h05-4",
+  "flash-06-75",
+  "hamni-h06-4",
+  "hamni-h07-4",
+  "hamni-h08-3",
+  "flash-07-75",
+  "flash-03-75",
+  "flash-10-76",
+  "flash-09-76",
+  "flash-26-76",
+  "flash-12-76",
+  "flash-11-76",
+  "flash-13-76",
+  "flash-14-76",
+  "flash-15-76",
+  "flash-16-76"
+ ],
+ "dates": {
+  "story-s01-74": "2027-01-02",
+  "story-s02-2m": "2027-01-04"
  }
 }

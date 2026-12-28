@@ -81,7 +81,7 @@ def make():
     games = [x["date"] for x in r["posted"] if not x["theme"].startswith("drama-")] + [f["date"] for f in films if f.get("auto")]
     while day <= last:  # every other day of channel 1 takes the next one of its queue until it becomes Hamni; Who Wins? makes a ball game by itself
         s = day.isoformat()
-        if ("altabiq", s) not in busy: films.append({"id": old.pop(0), "c": "altabiq", "date": s} if old and s < "2027-01-09" else {"id": "?", "c": "altabiq", "date": s, "name": "ماكو فيلم"})
+        if ("altabiq", s) not in busy and "reserve" not in q: films.append({"id": old.pop(0), "c": "altabiq", "date": s} if old and s < "2027-01-09" else {"id": "?", "c": "altabiq", "date": s, "name": "ماكو فيلم"})
         if ("whowins", s) not in busy and all(abs((day - D.date.fromisoformat(g)).days) >= 7 for g in games): games.append(s); films.append({"id": "game", "c": "whowins", "date": s, "name": "لعبة كرات (تنصنع وحدها)", "auto": 1})  # once in 7 days at most: YouTube pays nothing for template videos
         day += D.timedelta(days=1)
     out = []
@@ -93,6 +93,10 @@ def make():
     out.sort(key=lambda f: (f["date"], f["at"]))
     odd = []; days = [f for f in out if f["c"] == "altabiq" and not f["posted"]]  # does the queue really post what the plan says on that day?
     for k, t in enumerate(q["queue"][:len(days)]):
+        if "reserve" in q:  # few and strong (28-12): every film of the queue has its own day
+            w = next((f for f in days if f["date"] == q["dates"].get(t)), None)
+            if not w or not (t == w["id"] or re.match(rf"hamni-{w['id']}\b", t)): odd.append({"date": q["dates"].get(t, "?"), "plan": w["name"] if w else "-", "queue": t})
+            continue
         want = days[k]["id"]
         if not (t == want or re.match(rf"hamni-{want}\b", t)): odd.append({"date": days[k]["date"], "plan": days[k]["name"], "queue": t}); break
     fact = next((t for t in old), None)

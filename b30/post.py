@@ -206,6 +206,9 @@ def daily(now=time.time):
             return
         if not q["queue"]:
             commit()
+            if "reserve" in q:  # few and strong (28-12): an empty queue is a quiet day, no fault
+                print("QUIET_DAY: no finished film is planned")
+                return
             raise Stop("QUEUE_EMPTY: no video is ready")
         cur = {"tag": q["queue"][0], "since": int(now()), "done": {}}
     st["current"] = cur

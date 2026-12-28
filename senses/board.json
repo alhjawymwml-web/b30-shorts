@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 15:33",
+ "made": "2026-12-28 15:53",
  "films": [
   {
    "id": "f03",
@@ -56,60 +56,6 @@
    "mark": "ready"
   },
   {
-   "id": "flash-04-75",
-   "c": "altabiq",
-   "date": "2026-12-28",
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": false,
-   "name": "أخطر حيوان بالعالم موجود بغرفتك 😱",
-   "at": "17:47",
-   "due": null,
-   "mark": "ready"
-  },
-  {
-   "id": "f04",
-   "c": "abufarhan",
-   "date": "2026-12-29",
-   "name": "الزيدي وشلون ما يعصب",
-   "spare": "farhan-f04-2g",
-   "ok": "2026-12-28",
-   "swipe": 25,
-   "checked": {
-    "first": "the prime minister's face with his hand on his chin, as in the clip everybody saw, his full name below, speaks at 0.0",
-    "point": "the teacher of calm is tested with three bad news and explodes at the tomatoes; the angry-looking one stays calm",
-    "2d": "all drawn, he by our own code; both now sit in the same golden hall",
-    "music": "no music, -14.5 LUFS, pauses -42.8 dB",
-    "face": "redrawn after 9 public pictures: hair brushed up, thick brows, black moustache, short beard, broad face, open white collar, white pocket square",
-    "voice": "Google take 1 of talk-f04-8 chosen by measure: calm at 137 Hz, the first shout 0.84 s at 272 Hz, I am not angry 2.1 s at 244 Hz, last shout 1.75 s at 302 Hz; the shouts 4 to 5 dB louder than the calm lines",
-    "flag": "none",
-    "end": "what makes you angry more: electricity, dollar or tomatoes",
-    "money": "new: a test of calm with three news, a sign that counts the calm days, two persons, he fails his own lesson; f03 was a jewel shop with a customer",
-    "ours": "drawings, voices and sounds ours; al-Zaidi an obvious caricature, his only real sentence is public and sourced, voice not his; the satire line stands in the text of the video (label in the picture taken off at the owner's wish 28-12)",
-    "stranger": "stays to the end; asked for a name in the picture (done) and a question about the viewer (done)"
-   },
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "n": 4,
-   "posted": false,
-   "at": "14:17",
-   "due": "2026-12-28",
-   "mark": "today"
-  },
-  {
    "id": "hole",
    "c": "whowins",
    "date": "2026-12-29",
@@ -130,55 +76,33 @@
    "mark": "ready"
   },
   {
-   "id": "flash-05-75",
-   "c": "altabiq",
-   "date": "2026-12-29",
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": false,
-   "name": "اطوي ورقة 42 مرة وتوصل للقمر 🌙",
-   "at": "17:47",
-   "due": null,
-   "mark": "ready"
-  },
-  {
-   "id": "f11",
+   "id": "f04",
    "c": "abufarhan",
    "date": "2026-12-30",
-   "name": "شد عين النوارس: أبو فرحان يرد شعر على الزيدي (طلب المالك)",
-   "files": 3,
-   "spare": "farhan-f02-3",
+   "name": "الزيدي وشلون ما يعصب",
+   "swipe": 25,
    "checked": {
-    "first": "the prime minister as a cartoon recites the line that 300K people watched, a blindfolded gull lands on his hair",
-    "point": "both viewers and the stranger said it: everybody finds his way blindfolded, the Iraqi knows the generator by its voice",
-    "2d": "drawn by our code and klein pictures, ink lines, flat",
+    "first": "the prime minister's face with his hand on his chin, as in the clip everybody saw, his full name below, speaks at 0.0",
+    "point": "the teacher of calm is tested with three bad news and explodes at the tomatoes; the angry-looking one stays calm",
+    "2d": "all drawn, he by our own code; both now sit in the same golden hall",
+    "music": "no music, -14.5 LUFS, pauses -42.8 dB",
+    "face": "redrawn after 9 public pictures: hair brushed up, thick brows, black moustache, short beard, broad face, open white collar, white pocket square",
+    "voice": "Google take 1 of talk-f04-8 chosen by measure: calm at 137 Hz, the first shout 0.84 s at 272 Hz, I am not angry 2.1 s at 244 Hz, last shout 1.75 s at 302 Hz; the shouts 4 to 5 dB louder than the calm lines",
     "flag": "none",
-    "end": "he has lost his voice, his own rhyme; complete the line yourself",
-    "money": "new: a poetry duel, own verses, own ending",
-    "ours": "line of the poet Dr. Wisam al-Rubaie named in the text, answer ours; obvious drawn cartoon, satire line and voice note in the text",
-    "stranger": "7/10; wallet verse was dead, now a moth and a salary slip of 250; dark picture lighter; spelling mended",
-    "music": "no music; stage echo only; -14.5 LUFS, peak -3.1",
-    "face": "looked at at 2 pictures a second: same cap, moustache, nose, two hands",
-    "voice": "take 2 of 3 of talk-f11-8, chosen by measure (first half rises 188 to 230 Hz, second falls 191 to 144) and by two viewers (8 and 8 against 8 and 4), Iraqi 10, no wrong word"
+    "end": "what makes you angry more: electricity, dollar or tomatoes",
+    "money": "new: a test of calm with three news, a sign that counts the calm days, two persons, he fails his own lesson; f03 was a jewel shop with a customer",
+    "ours": "drawings, voices and sounds ours; al-Zaidi an obvious caricature, his only real sentence is public and sourced, voice not his; the satire line stands in the text of the video (label in the picture taken off at the owner's wish 28-12)",
+    "stranger": "stays to the end; asked for a name in the picture (done) and a question about the viewer (done)"
    },
-   "swipe": 33,
-   "ok": "2026-12-28",
    "done": [
     true,
     true,
     true,
-    false,
+    true,
     false,
     false
    ],
-   "n": 3,
+   "n": 4,
    "posted": false,
    "at": "14:17",
    "due": "2026-12-29",
@@ -220,78 +144,6 @@
    "mark": "fine"
   },
   {
-   "id": "h02",
-   "c": "altabiq",
-   "date": "2026-12-30",
-   "name": "حمني: السستم واگع",
-   "art": 1,
-   "files": 1,
-   "checked": {
-    "first": "an old office computer lies in a hospital bed with a drip, his words from 0.0",
-    "point": "the clerk says the system has fallen, come tomorrow; Hamni drops the tea pot and says the same back (stranger said it alone)",
-    "2d": "all drawn, flat, ink lines",
-    "music": "no music, -14.1 LUFS",
-    "face": "film hamni-h02-3 looked at at 4 pictures a second: same curls, moustache, orange jacket; closed eyes in skin colour",
-    "voice": "Google take 2 of talk-h02-8, chosen by the listener (11.7 against 11.1), Iraqi 10, no wrong word",
-    "flag": "none",
-    "end": "the shocked clerk with open mouth; how many times were you told to come tomorrow: one number",
-    "money": "new: a sick computer in an office; own person, own ending",
-    "ours": "picture, words and sounds ours, Google voice, no real person or office",
-    "stranger": "7.5/10, the strongest of four; caption on a silent picture and the brown eyelid fixed after him"
-   },
-   "ok": "2026-12-28",
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "n": 4,
-   "posted": false,
-   "at": "17:47",
-   "due": "2026-12-29",
-   "mark": "fine",
-   "spare": "المعلومة الجاية بالطابور"
-  },
-  {
-   "id": "f10",
-   "c": "abufarhan",
-   "date": "2026-12-31",
-   "name": "الشابندر ومها الدوري: 750 صفحة عن الكهرباء (طلب المالك)",
-   "art": 1,
-   "files": 1,
-   "checked": {
-    "first": "she accuses from second 0 with her finger up, the book of 750 pages falls in",
-    "point": "he writes 750 pages about Shakira, she wants 750 about electricity, the light goes out",
-    "2d": "drawn by our own code, ink lines",
-    "flag": "none",
-    "end": "only eyes in the dark, then Abu Farhan with steam; which sentence do you like best",
-    "money": "new: a real talk retold as our own cartoon with our own ending",
-    "ours": "words from the talk on Dijlah TV of 27-6-2021 without faith, party or accusation, source in the text; drawing ours, voices synthetic and said so",
-    "stranger": "5/10 before: four hands, covered mouth, small words, sign; all four mended in f10-3",
-    "music": "no music, one hum in the dark; -14.5 LUFS, peak -3.6",
-    "face": "looked at all pictures: both keep face, glasses, two hands; the book no longer covers her mouth",
-    "voice": "take 1 of talk-f10-12 by measure: last line ends at 274 to 302 Hz, his four times very good at 82 Hz"
-   },
-   "swipe": 27,
-   "ok": "2026-12-28",
-   "done": [
-    true,
-    true,
-    true,
-    false,
-    false,
-    false
-   ],
-   "n": 3,
-   "posted": false,
-   "at": "14:17",
-   "due": "2026-12-30",
-   "mark": "fine"
-  },
-  {
    "id": "d06",
    "c": "whowins",
    "date": "2026-12-31",
@@ -327,40 +179,38 @@
    "mark": "fine"
   },
   {
-   "id": "h03",
+   "id": "h02",
    "c": "altabiq",
    "date": "2026-12-31",
-   "name": "حمني: رقم المرشح",
+   "name": "حمني: السستم واگع",
    "art": 1,
    "files": 1,
    "checked": {
-    "first": "a man in a suit kneels in the street and polishes the shoe of Hamni, with sound at 0.0",
-    "point": "phones of candidates are closed after the election (stranger said it alone)",
+    "first": "an old office computer lies in a hospital bed with a drip, his words from 0.0",
+    "point": "the clerk says the system has fallen, come tomorrow; Hamni drops the tea pot and says the same back (stranger said it alone)",
     "2d": "all drawn, flat, ink lines",
-    "music": "no music; pauses -40 dB, -13.3 LUFS",
-    "face": "looked at picture by picture: same curls, moustache, orange jacket, five fingers",
-    "voice": "Google take 1 of talk-h03-8 by measure: first line 235 to 127 Hz, his answers dry at 101 to 107 Hz; the words of all lines cut right",
+    "music": "no music, -14.1 LUFS",
+    "face": "film hamni-h02-3 looked at at 4 pictures a second: same curls, moustache, orange jacket; closed eyes in skin colour",
+    "voice": "Google take 2 of talk-h02-8, chosen by the listener (11.7 against 11.1), Iraqi 10, no wrong word",
     "flag": "none",
-    "end": "the shocked candidate; what promise did you hear that never came",
-    "money": "new: a candidate, a telephone number and a name in the phone; own person, own ending",
-    "ours": "picture, words and sounds ours, Google voice, no real person or party",
-    "stranger": "stays to the end, 7/10; caption over the card and first picture fixed after him"
+    "end": "the shocked clerk with open mouth; how many times were you told to come tomorrow: one number",
+    "money": "new: a sick computer in an office; own person, own ending",
+    "ours": "picture, words and sounds ours, Google voice, no real person or office",
+    "stranger": "7.5/10, the strongest of four; caption on a silent picture and the brown eyelid fixed after him"
    },
-   "ok": "2026-12-28",
    "done": [
     true,
     true,
     true,
+    true,
     false,
-    false,
-    true
+    false
    ],
-   "n": 3,
+   "n": 4,
    "posted": false,
    "at": "17:47",
    "due": "2026-12-30",
-   "mark": "fine",
-   "spare": "المعلومة الجاية بالطابور"
+   "mark": "fine"
   },
   {
    "id": "f08",
@@ -368,7 +218,6 @@
    "date": "2027-01-01",
    "name": "المية والخمسين",
    "files": 2,
-   "spare": "farhan-f02-3",
    "checked": {
     "first": "second 0: 100 = 50 side by side, one pupil complains, the other sleeps with a bubble at his nose",
     "point": "he says all are equal until he is asked about his own salary; both viewers with sound told it back right",
@@ -382,14 +231,13 @@
     "ours": "drawings, voices and jokes made by us, said so in the text; no real person, no swearing",
     "stranger": "5/10 before: nobody knew he was the headmaster, question covered the broom; plate and new question added in 2g, viewers with sound 8 and 8"
    },
-   "ok": "2026-12-28",
    "done": [
     true,
     true,
     true,
     true,
     false,
-    true
+    false
    ],
    "n": 4,
    "posted": false,
@@ -432,26 +280,6 @@
    "mark": "fine"
   },
   {
-   "id": "flash-08-75",
-   "c": "altabiq",
-   "date": "2027-01-01",
-   "name": "معلومة: سافرت 940 مليون كيلو (راس السنة)",
-   "files": 1,
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": false,
-   "at": "17:47",
-   "due": null,
-   "mark": "ready"
-  },
-  {
    "id": "story-s01-74",
    "c": "altabiq",
    "date": "2027-01-02",
@@ -490,25 +318,6 @@
    "at": "18:37",
    "due": "2026-12-31",
    "mark": "fine"
-  },
-  {
-   "id": "flash-02-75",
-   "c": "altabiq",
-   "date": "2027-01-03",
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": false,
-   "name": "لو حفرت جوه رجلك، وين توصل؟ 🌍",
-   "at": "17:47",
-   "due": null,
-   "mark": "ready"
   },
   {
    "id": "d09",
@@ -550,24 +359,37 @@
    "mark": "ready"
   },
   {
-   "id": "f02",
+   "id": "f11",
    "c": "abufarhan",
    "date": "2027-01-05",
-   "name": "الدولار",
-   "files": 1,
-   "spare": "farhan-f02-3",
+   "name": "شد عين النوارس: أبو فرحان يرد شعر على الزيدي (طلب المالك)",
+   "files": 3,
+   "checked": {
+    "first": "the prime minister as a cartoon recites the line that 300K people watched, a blindfolded gull lands on his hair",
+    "point": "both viewers and the stranger said it: everybody finds his way blindfolded, the Iraqi knows the generator by its voice",
+    "2d": "drawn by our code and klein pictures, ink lines, flat",
+    "flag": "none",
+    "end": "he has lost his voice, his own rhyme; complete the line yourself",
+    "money": "new: a poetry duel, own verses, own ending",
+    "ours": "line of the poet Dr. Wisam al-Rubaie named in the text, answer ours; obvious drawn cartoon, satire line and voice note in the text",
+    "stranger": "7/10; wallet verse was dead, now a moth and a salary slip of 250; dark picture lighter; spelling mended",
+    "music": "no music; stage echo only; -14.5 LUFS, peak -3.1",
+    "face": "looked at at 2 pictures a second: same cap, moustache, nose, two hands",
+    "voice": "take 2 of 3 of talk-f11-8, chosen by measure (first half rises 188 to 230 Hz, second falls 191 to 144) and by two viewers (8 and 8 against 8 and 4), Iraqi 10, no wrong word"
+   },
+   "swipe": 33,
    "done": [
     true,
     true,
-    false,
+    true,
     false,
     false,
     false
    ],
-   "n": 2,
+   "n": 3,
    "posted": false,
    "at": "14:17",
-   "due": "2027-01-03",
+   "due": "2027-01-04",
    "mark": "fine"
   },
   {
@@ -589,29 +411,6 @@
    "at": "16:07",
    "due": null,
    "mark": "ready"
-  },
-  {
-   "id": "h01",
-   "c": "altabiq",
-   "date": "2027-01-05",
-   "name": "حمني: خبرة عشر سنين",
-   "art": 1,
-   "files": 1,
-   "swipe": 2,
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "n": 4,
-   "posted": false,
-   "at": "17:47",
-   "due": "2027-01-04",
-   "mark": "fine",
-   "spare": "المعلومة الجاية بالطابور"
   },
   {
    "id": "d08",
@@ -646,138 +445,70 @@
     true,
     true,
     false,
-    true
+    false
    ],
    "n": 4,
    "posted": false,
    "at": "17:47",
-   "due": "2027-01-05",
-   "mark": "fine",
-   "spare": "المعلومة الجاية بالطابور"
-  },
-  {
-   "id": "f07",
-   "c": "abufarhan",
-   "date": "2027-01-07",
-   "name": "إحنا بلد النفط",
-   "files": 1,
-   "done": [
-    true,
-    true,
-    false,
-    false,
-    false,
-    false
-   ],
-   "n": 2,
-   "posted": false,
-   "at": "14:17",
    "due": "2027-01-05",
    "mark": "fine"
   },
   {
-   "id": "h05",
-   "c": "altabiq",
+   "id": "f10",
+   "c": "abufarhan",
    "date": "2027-01-07",
-   "name": "حمني: خليها علينا",
+   "name": "الشابندر ومها الدوري: 750 صفحة عن الكهرباء (طلب المالك)",
    "art": 1,
    "files": 1,
+   "checked": {
+    "first": "she accuses from second 0 with her finger up, the book of 750 pages falls in",
+    "point": "he writes 750 pages about Shakira, she wants 750 about electricity, the light goes out",
+    "2d": "drawn by our own code, ink lines",
+    "flag": "none",
+    "end": "only eyes in the dark, then Abu Farhan with steam; which sentence do you like best",
+    "money": "new: a real talk retold as our own cartoon with our own ending",
+    "ours": "words from the talk on Dijlah TV of 27-6-2021 without faith, party or accusation, source in the text; drawing ours, voices synthetic and said so",
+    "stranger": "5/10 before: four hands, covered mouth, small words, sign; all four mended in f10-3",
+    "music": "no music, one hum in the dark; -14.5 LUFS, peak -3.6",
+    "face": "looked at all pictures: both keep face, glasses, two hands; the book no longer covers her mouth",
+    "voice": "take 1 of talk-f10-12 by measure: last line ends at 274 to 302 Hz, his four times very good at 82 Hz"
+   },
+   "swipe": 27,
    "done": [
     true,
     true,
     true,
-    true,
-    false,
-    true
-   ],
-   "n": 4,
-   "posted": false,
-   "at": "17:47",
-   "due": "2027-01-06",
-   "mark": "fine",
-   "spare": "المعلومة الجاية بالطابور"
-  },
-  {
-   "id": "f06",
-   "c": "abufarhan",
-   "date": "2027-01-08",
-   "name": "خمس دقايق وأوصل",
-   "files": 1,
-   "done": [
-    true,
-    false,
-    false,
     false,
     false,
     false
    ],
-   "n": 1,
+   "n": 3,
    "posted": false,
    "at": "14:17",
    "due": "2027-01-06",
    "mark": "fine"
   },
   {
-   "id": "flash-06-75",
-   "c": "altabiq",
-   "date": "2027-01-08",
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": false,
-   "name": "شيصير بيك إذا ما نمت؟ 😵",
-   "at": "17:47",
-   "due": null,
-   "mark": "ready"
-  },
-  {
-   "id": "f01",
-   "c": "abufarhan",
-   "date": "2027-01-09",
-   "name": "الكهرباء",
-   "files": 1,
-   "spare": "farhan-f01-2",
-   "done": [
-    true,
-    true,
-    false,
-    false,
-    false,
-    false
-   ],
-   "n": 2,
-   "posted": false,
-   "at": "14:17",
-   "due": "2027-01-07",
-   "mark": "fine"
-  },
-  {
-   "id": "h06",
+   "id": "h01",
    "c": "altabiq",
    "date": "2027-01-09",
-   "name": "حمني: ثبّت اسمك هنا (يوم تبديل الاسم)",
+   "name": "حمني: خبرة عشر سنين",
    "art": 1,
    "files": 1,
+   "swipe": 2,
    "done": [
     true,
     true,
     true,
     true,
     false,
-    true
+    false
    ],
    "n": 4,
    "posted": false,
    "at": "17:47",
    "due": "2027-01-08",
-   "mark": "fine",
-   "spare": "المعلومة الجاية بالطابور"
+   "mark": "fine"
   },
   {
    "id": "l02",
@@ -865,54 +596,12 @@
     true,
     true,
     false,
-    true
+    false
    ],
    "n": 4,
    "posted": false,
    "at": "17:47",
    "due": "2027-01-09",
-   "mark": "fine",
-   "spare": "المعلومة الجاية بالطابور"
-  },
-  {
-   "id": "h08",
-   "c": "altabiq",
-   "date": "2027-01-11",
-   "name": "حمني: خلي عينك على الدكان",
-   "art": 1,
-   "files": 1,
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "n": 4,
-   "posted": false,
-   "at": "17:47",
-   "due": "2027-01-10",
-   "mark": "fine",
-   "spare": "المعلومة الجاية بالطابور"
-  },
-  {
-   "id": "f12",
-   "c": "abufarhan",
-   "date": "2027-01-12",
-   "name": "هاي مو صورتي (كاميرا الغرامات)",
-   "done": [
-    true,
-    true,
-    false,
-    false,
-    false,
-    false
-   ],
-   "n": 2,
-   "posted": false,
-   "at": "14:17",
-   "due": "2027-01-10",
    "mark": "fine"
   },
   {
@@ -936,29 +625,49 @@
    "mark": "ready"
   },
   {
-   "id": "flash-07-75",
+   "id": "h05",
    "c": "altabiq",
    "date": "2027-01-12",
-   "name": "معلومة من القديم (يوم بين فيلمين لحمني)",
+   "name": "حمني: خليها علينا",
+   "art": 1,
    "files": 1,
    "done": [
     true,
     true,
     true,
     true,
-    true,
-    true
+    false,
+    false
    ],
-   "n": 6,
+   "n": 4,
    "posted": false,
    "at": "17:47",
-   "due": null,
-   "mark": "ready"
+   "due": "2027-01-11",
+   "mark": "fine"
+  },
+  {
+   "id": "f12",
+   "c": "abufarhan",
+   "date": "2027-01-13",
+   "name": "هاي مو صورتي (كاميرا الغرامات)",
+   "done": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 2,
+   "posted": false,
+   "at": "14:17",
+   "due": "2027-01-11",
+   "mark": "fine"
   },
   {
    "id": "h09",
    "c": "altabiq",
-   "date": "2027-01-13",
+   "date": "2027-01-14",
    "name": "حمني: البيت بيتك",
    "done": [
     true,
@@ -971,49 +680,62 @@
    "n": 1,
    "posted": false,
    "at": "17:47",
-   "due": "2027-01-11",
-   "mark": "fine",
-   "spare": "المعلومة الجاية بالطابور"
-  },
-  {
-   "id": "h11",
-   "c": "altabiq",
-   "date": "2027-01-14",
-   "name": "حمني: حضوركم أجمل هدية (خميس، يوم الأعراس)",
-   "done": [
-    true,
-    false,
-    false,
-    false,
-    false,
-    false
-   ],
-   "n": 1,
-   "posted": false,
-   "at": "17:47",
    "due": "2027-01-12",
-   "mark": "fine",
-   "spare": "المعلومة الجاية بالطابور"
+   "mark": "fine"
   },
   {
-   "id": "h10",
+   "id": "h03",
    "c": "altabiq",
-   "date": "2027-01-15",
-   "name": "حمني: اللي يطلع من خاطرك",
+   "date": "2027-01-16",
+   "name": "حمني: رقم المرشح",
+   "art": 1,
+   "files": 1,
+   "checked": {
+    "first": "a man in a suit kneels in the street and polishes the shoe of Hamni, with sound at 0.0",
+    "point": "phones of candidates are closed after the election (stranger said it alone)",
+    "2d": "all drawn, flat, ink lines",
+    "music": "no music; pauses -40 dB, -13.3 LUFS",
+    "face": "looked at picture by picture: same curls, moustache, orange jacket, five fingers",
+    "voice": "Google take 1 of talk-h03-8 by measure: first line 235 to 127 Hz, his answers dry at 101 to 107 Hz; the words of all lines cut right",
+    "flag": "none",
+    "end": "the shocked candidate; what promise did you hear that never came",
+    "money": "new: a candidate, a telephone number and a name in the phone; own person, own ending",
+    "ours": "picture, words and sounds ours, Google voice, no real person or party",
+    "stranger": "stays to the end, 7/10; caption over the card and first picture fixed after him"
+   },
    "done": [
     true,
+    true,
+    true,
     false,
+    false,
+    false
+   ],
+   "n": 3,
+   "posted": false,
+   "at": "17:47",
+   "due": "2027-01-15",
+   "mark": "fine"
+  },
+  {
+   "id": "f07",
+   "c": "abufarhan",
+   "date": "2027-01-17",
+   "name": "إحنا بلد النفط",
+   "files": 1,
+   "done": [
+    true,
+    true,
     false,
     false,
     false,
     false
    ],
-   "n": 1,
+   "n": 2,
    "posted": false,
-   "at": "17:47",
-   "due": "2027-01-13",
-   "mark": "fine",
-   "spare": "المعلومة الجاية بالطابور"
+   "at": "14:17",
+   "due": "2027-01-15",
+   "mark": "fine"
   }
  ],
  "voice": [
@@ -1032,38 +754,10 @@
    "in_time": true
   },
   {
-   "id": "f02",
-   "name": "الدولار",
-   "files": 1,
-   "day": "2026-12-28",
-   "in_time": true
-  },
-  {
    "id": "d08",
    "name": "كندا والدنمارك: أكثر حرب مؤدبة",
    "files": 3,
-   "day": "2026-12-29",
-   "in_time": true
-  },
-  {
-   "id": "f07",
-   "name": "إحنا بلد النفط",
-   "files": 1,
-   "day": "2026-12-29",
-   "in_time": true
-  },
-  {
-   "id": "f06",
-   "name": "خمس دقايق وأوصل",
-   "files": 1,
-   "day": "2026-12-29",
-   "in_time": true
-  },
-  {
-   "id": "f01",
-   "name": "الكهرباء",
-   "files": 1,
-   "day": "2026-12-29",
+   "day": "2026-12-28",
    "in_time": true
   },
   {
@@ -1079,6 +773,13 @@
    "files": 1,
    "day": "2026-12-29",
    "in_time": true
+  },
+  {
+   "id": "f07",
+   "name": "إحنا بلد النفط",
+   "files": 1,
+   "day": "2026-12-29",
+   "in_time": true
   }
  ],
  "keep": {
@@ -1087,7 +788,7 @@
    "want": 4
   },
   "altabiq": {
-   "have": 18,
+   "have": 2,
    "want": 7
   },
   "abufarhan": {
@@ -1095,13 +796,7 @@
    "want": 3
   }
  },
- "odd": [
-  {
-   "date": "2027-01-13",
-   "plan": "حمني: البيت بيتك",
-   "queue": "flash-03-75"
-  }
- ],
+ "odd": [],
  "staff": {
   "المدير": [
    43,
@@ -1650,8 +1345,14 @@
    "day": "2026-12-28",
    "ask": "فيديو للقاء عزت الشابندر ومها الدوري: نفس كلامهم بالضبط بس مرسوم 2D، لأن العراقيين يرجعون يشوفونه ويتونسون عليه",
    "state": "open",
-   "due": "2026-12-30",
-   "now": "الفيلم كامل بالصوت وانرسل للمالك 28-12 الساعة 12:25. بالطابور ليوم 31-12 الساعة 14:17، وإذا ما عجبه ينشال"
+   "due": "2027-01-07",
+   "now": "الفيلم كامل بالصوت وانرسل للمالك 28-12 الساعة 12:25. بالطابور ليوم 31-12 الساعة 14:17، وإذا ما عجبه ينشال",
+   "moved": [
+    [
+     "2026-12-30",
+     "أفلام أقل وأقوى: آخر صورة بيها أبو فرحان القديم"
+    ]
+   ]
   },
   {
    "id": "a062",
@@ -1678,12 +1379,16 @@
    "day": "2026-12-28",
    "ask": "فيلم ثاني للزيدي: فيديو يقرا بي شعر «شد عين النوارس»، وأبو فرحان يرد عليه بشعر بنفس الوزن والقافية، والصوت لازم يتضبط حتى يطلع إلقاء شعر مو كلام عادي",
    "state": "open",
-   "due": "2026-12-30",
+   "due": "2027-01-05",
    "now": "الفيلم كامل بالصوت وانرسل للمالك 28-12 الساعة 12:25. الإلقاء انختار من 3 بالقياس وبمشاهدين (8 و8). بالطابور ليوم 30-12 الساعة 14:17",
    "moved": [
     [
      "2026-12-31",
      "الترند يبرد، فقدمته يوم: 30-12 بدل 31-12"
+    ],
+    [
+     "2026-12-30",
+     "أفلام أقل وأقوى: ينرسم من جديد بأبو فرحان الجديد"
     ]
    ]
   },
@@ -1692,13 +1397,35 @@
    "day": "2026-12-28",
    "ask": "قناة أبو فرحان: عوف شغلة «أني مو عصبي»، وخلي أبو فرحان أربعيني مو شايب",
    "state": "open",
-   "due": "2026-12-29",
-   "now": "written down"
+   "due": "2026-12-30",
+   "now": "written down",
+   "moved": [
+    [
+     "2026-12-29",
+     "الشكل الجديد يحتاج رسم وصوت جديد"
+    ]
+   ]
   },
   {
    "id": "a066",
    "day": "2026-12-28",
    "ask": "الأفلام ما بيهن عبرة ولا نتيجة قوية: كل فيلم لازم يخلي المشاهد يريد يكمله للأخير، وينتهي بنتيجة قوية وعبرة",
+   "state": "rule",
+   "due": "2026-12-28",
+   "now": "written down"
+  },
+  {
+   "id": "a067",
+   "day": "2026-12-28",
+   "ask": "سوي شخصية أبو فرحان قريبة على أبو نعال",
+   "state": "open",
+   "due": "2026-12-29",
+   "now": "written down"
+  },
+  {
+   "id": "a068",
+   "day": "2026-12-28",
+   "ask": "المهم أفلام قوية وتصعد مو هواي: رسم وشخصيات وصوت وسيناريو مضبوطين، وعبرة ونتيجة تخلي المشاهد يتفاعل",
    "state": "rule",
    "due": "2026-12-28",
    "now": "written down"
