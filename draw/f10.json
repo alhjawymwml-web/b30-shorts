@@ -102,7 +102,7 @@
   },
   {
    "n": 10,
-   "at": "moral-0.25",
+   "at": "moral",
    "draw": "{F} in the dark with a candle between two stacks of paper",
    "seeds": [
     7
