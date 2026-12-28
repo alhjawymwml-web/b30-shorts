@@ -9,7 +9,7 @@
  "title": "«إحنا بلد النفط» 😂🥶 #العراق #تحشيش #كارتون #shorts",
  "idea": "We are the country of oil, and the stove at home is empty. Um Farhan says it, he makes a proud speech, she answers with one dry line. Then he sits under a mountain of blankets with ice on the moustache and says he is not cold. Message: a rich country, a cold room. Why: senses/laugh.md of 27-12 (absurd pictures are the funniest kind, 9 of 22; people themselves repeated the words 'country of oil' under a film; politics +4 laughing comments), senses/facts.md (winter at home 8.4 million views, husband and wife x1.5, 4 to 12 seconds x1.7). Test of senses/stay.py: the surprise comes at second 4 to 5, where people leave our films.",
  "look": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags.",
- "shop": "a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside, a small round white kerosene stove that is switched off",
+ "shop": "a simple cosy living room in winter: plain warm orange wall, one small window with grey rain outside",
  "refs": {
   "F": "draw/ref/F.jpg",
   "W": "draw/ref/W.jpg"
@@ -20,26 +20,20 @@
  },
  "shots": [
   {
-   "n": 1,
+   "n": 21,
    "at": "empty",
-   "draw": "{W} stands in {shop}, she holds a plain blue metal fuel can upside down with one hand, one single last drop falls out of it, her other hand on her hip, annoyed face, mouth open, looking at the viewer. Medium shot from the front, she is alone in the picture.",
+   "draw": "{W} stands in {shop} beside one classic old kerosene heater (a short round cream-coloured tin cylinder on a round base with a small dark round window in the front and a thin wire handle on top, switched off, cold), she holds one big old blue metal jerrycan with a handle upside down with both hands, one single last yellow drop falls out of it, annoyed face, mouth open, looking at the viewer. Medium shot from the front, she is alone in the picture.",
    "seeds": [
-    7,
-    11,
-    23
-   ],
-   "pic": "draw-11/f07-01-11.png"
+    7
+   ]
   },
   {
-   "n": 2,
+   "n": 22,
    "at": "proud",
-   "draw": "{F} stands very straight in {shop}, chest out, one finger raised high like a man who gives a big speech, chin up, eyes closed with pride, mouth open. Medium shot from the front, he is alone in the picture.",
+   "draw": "{F} stands very straight in {shop}, chest out, one finger raised high like a man who gives a big speech on television, chin up, eyes closed with pride, mouth open. Medium shot from the front, he is alone in the picture, nothing stands on the floor.",
    "seeds": [
-    7,
-    11,
-    23
-   ],
-   "pic": "draw-11/f07-02-11.png"
+    7
+   ]
   },
   {
    "n": 3,
@@ -53,26 +47,39 @@
    "pic": "draw-11/f07-03-11.png"
   },
   {
-   "n": 4,
-   "at": "ice",
-   "draw": "{F} sits on the floor in {shop} under a gigantic mountain of many thick colourful blankets piled up to the ceiling, only his face with the white skullcap looks out of it, small icicles hang from his big grey moustache, blue nose, wide open stubborn eyes, a fat orange cat wrapped in a scarf sits on top of the mountain. Wide shot from the front, he is the only person in the picture.",
+   "n": 24,
+   "at": "dry>+0.1",
+   "draw": "{F} sits on the floor in {shop} rolled up like a big sausage inside many thick colourful blankets, only his face with the white skullcap looks out, small icicles hang from his big grey moustache, blue cheeks, wide open stubborn eyes, mouth closed, a fat orange cat with a scarf sits on top of his head, in front of him stands one classic old kerosene heater (a short round cream-coloured tin cylinder on a round base with a small dark round window in the front and a thin wire handle on top, switched off, cold). Wide shot from the front, he is the only person in the picture.",
    "seeds": [
-    7,
-    11,
-    23
-   ],
-   "pic": "draw-11/f07-04-11.png"
+    7
+   ]
   },
   {
-   "n": 5,
+   "n": 25,
    "at": "sneeze",
-   "draw": "{F} in the middle of an enormous sneeze in {shop}, blankets fly through the air in all directions, mouth wide open, eyes pressed shut, skullcap jumps up from his head, small icicles fly away from his moustache. Medium shot from the front, he is the only person in the picture.",
+   "draw": "{F} in the middle of an enormous sneeze in {shop}, rolled up in thick colourful blankets, mouth wide open, eyes pressed shut, head thrown forward, small icicles fly away from his moustache, an orange cat jumps up in panic. Medium shot from the front, he is the only person in the picture.",
+   "seeds": [
+    7
+   ]
+  },
+  {
+   "n": 33,
+   "at": "cold",
+   "draw": "{W} in {shop}, close-up of her face, completely flat bored expression, half-closed eyes, one eyebrow raised, small straight mouth, looking straight at the viewer. She is alone in the picture.",
    "seeds": [
     7,
     11,
     23
    ],
-   "pic": "draw-11/f07-05-23.png"
+   "pic": "draw-11/f07-03-11.png"
+  },
+  {
+   "n": 26,
+   "at": "allergy",
+   "draw": "Close-up of {F} in {shop}, wrapped in a thick colourful blanket up to his chin, one long icicle hangs from his big grey moustache and one from his nose, blue cheeks, chin raised proudly, one eyebrow up, mouth open, talking. He is alone in the picture.",
+   "seeds": [
+    7
+   ]
   }
  ]
 }

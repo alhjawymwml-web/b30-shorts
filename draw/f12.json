@@ -1,0 +1,107 @@
+{
+ "id": "f12",
+ "sound": "",
+ "model": "klein4",
+ "size": [
+  576,
+  1024
+ ],
+ "title": "«هاي مو صورتي!» 😂📸 #العراق #تحشيش #كارتون #ضحك #shorts",
+ "idea": "A fine with a picture. He only wants a nicer picture.",
+ "look": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags.",
+ "shop": "a very simple old office: plain light green wall, one brown wooden counter",
+ "refs": {
+  "F": "draw/ref/F.jpg",
+  "W": "draw/ref/W.jpg"
+ },
+ "people": {
+  "F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen",
+  "W": "Um Farhan, his sharp and clever Iraqi wife of about 60, drawn very simply: round face with smooth tanned skin, two thick dark eyebrows, small nose, plain black headscarf that covers all the hair, plain long purple house dress with small white dots",
+  "M": "a tired polite Iraqi clerk of about 40, drawn very simply: short black hair, clean-shaved oval face, heavy bags under the eyes, thin black glasses, plain white shirt and a loose dark green tie"
+ },
+ "shots": [
+  {
+   "n": 1,
+   "at": "fine",
+   "draw": "{M} stands behind the counter in {shop} and holds one large white sheet of paper with both hands in front of his chest towards the viewer, the sheet is completely blank, bored tired face, mouth a little open. Medium shot from the front, he is alone in the picture.",
+   "seeds": [
+    7
+   ]
+  },
+  {
+   "n": 3,
+   "at": "ugly",
+   "draw": "{F} sits behind the steering wheel of an old plain white car, seen exactly from the front through the big windscreen, both hands on the wheel, an extremely unlucky photo of him: one eye half closed, the other one wide open, mouth crooked and open, skullcap slipped to one side, very angry ugly funny face. Close shot, he is alone in the car.",
+   "seeds": [
+    7
+   ],
+   "quiet": 1
+  },
+  {
+   "n": 2,
+   "at": "ugly+0.75",
+   "draw": "{F} stands in {shop}, he holds one white sheet of paper very close in front of his face with both hands and stares at it, shocked and deeply offended, eyebrows high, mouth open. Medium close-up from the front, he is alone in the picture.",
+   "seeds": [
+    7
+   ]
+  },
+  {
+   "n": 11,
+   "at": "pay",
+   "seeds": [
+    7
+   ]
+  },
+  {
+   "n": 4,
+   "at": "again",
+   "draw": "{F} stands in {shop}, he turns his head proudly away like an offended film star, chin up, eyes closed, one finger raised high, mouth open. Medium shot from the front, he is alone in the picture.",
+   "seeds": [
+    7
+   ]
+  },
+  {
+   "n": 5,
+   "at": "again>+0.95",
+   "draw": "{F} sits behind the steering wheel of an old plain white car, seen exactly from the front through the big windscreen, he poses for a photo like a film star: sweet charming smile, one eyebrow up, his chin rests on one hand, moustache combed, very relaxed. Close shot, he is alone in the car.",
+   "seeds": [
+    7
+   ],
+   "quiet": 1
+  },
+  {
+   "n": 6,
+   "at": "again>+2.25",
+   "draw": "{F} sits behind the steering wheel of an old plain white car, seen exactly from the front through the big windscreen, he wears very big dark sunglasses and a flower behind his ear, he shows thumbs up with a cool wide grin. Close shot, he is alone in the car.",
+   "seeds": [
+    7
+   ],
+   "quiet": 1
+  },
+  {
+   "n": 7,
+   "at": "again>+3.55",
+   "draw": "{F} behind the steering wheel and {W} beside him in an old plain white car, seen exactly from the front through the big windscreen, both smile broadly and wave at the viewer like in a family photo, a fat orange cat sits on the roof of the car. Only these two people in the picture.",
+   "seeds": [
+    7
+   ],
+   "quiet": 1
+  },
+  {
+   "n": 8,
+   "at": "many",
+   "draw": "The counter in {shop} is covered with gigantic high piles of white paper up to the ceiling, only the upper half of the head of {M} looks out between the piles, hair standing up, glasses crooked, exhausted eyes. Medium shot from the front, he is alone in the picture.",
+   "seeds": [
+    7
+   ]
+  },
+  {
+   "n": 9,
+   "at": "nice",
+   "draw": "{F} stands in {shop} and hugs one big golden empty picture frame tenderly against his cheek like a baby, eyes closed, the happiest softest smile, blushing. Medium close-up from the front, he is alone in the picture.",
+   "seeds": [
+    7
+   ]
+  }
+ ]
+}

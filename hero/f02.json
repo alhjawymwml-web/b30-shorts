@@ -32,68 +32,42 @@
   {
    "scene": "ask",
    "who": "j",
-   "say": "حجي، بيش المية دولار؟",
-   "after": 0.12,
+   "say": "حجي، بيش الورقة اليوم؟",
+   "after": 0.1,
    "act": "friendly, quick, everyday question",
-   "vol": 0,
-   "fx": [
-    [
-     "pop",
-     0,
-     0.4
-    ]
-   ]
+   "vol": 0
   },
   {
    "scene": "calm",
    "who": "f",
-   "say": "مية وخمسين، والسوگ نايم.",
-   "after": 0.25,
+   "say": "ساكن. السوگ نايم.",
+   "after": 0.2,
    "act": "sleepy and bored, almost a yawn",
-   "vol": -1
+   "vol": 0
   },
   {
    "scene": "up",
    "who": "j",
-   "say": "هسه صارت مية وستين! معصب؟",
-   "after": 0.2,
-   "act": "surprised, looks up, then teasing and innocent on the last word",
+   "say": "حجي، إنت عصبي؟",
+   "after": 0.15,
+   "act": "teasing and innocent, he knows exactly what comes now",
    "vol": 0
   },
   {
    "scene": "boom",
    "who": "f",
-   "say": "أني مو عصبيييي!!",
+   "say": "أني مو عصبيييييي!!!",
    "after": 0.45,
-   "act": "EXPLODES: screams in rage at the top of his lungs, voice cracks, long stretched last word",
-   "vol": 5,
-   "fx": [
-    [
-     "thud",
-     0,
-     1
-    ],
-    [
-     "pop",
-     0.15,
-     0.7
-    ]
-   ]
+   "act": "EXPLODES: A HUGE EXPLOSION OF RAGE, he screams as loud as a human can, voice breaks, hoarse, high pitched, every vowel dragged out",
+   "vol": 4
   },
   {
    "scene": "sell",
    "who": "j",
-   "say": "عاشت ايدك! أني جاي أبيع.",
-   "after": 2.4,
-   "act": "warm, happy, very pleased with himself, like a man who just won",
-   "vol": 0,
-   "fx": [
-    [
-     "pop",
-     "e+0.1",
-     0.6
-    ]
-   ]
+   "say": "عاش حلگك حجي! صيّح بعد، أني جاي أبيع!",
+   "after": 1.9,
+   "act": "overjoyed, laughing, like a man who just won",
+   "vol": 0
   }
  ],
  "acts": {
@@ -101,7 +75,7 @@
   "j": "He is a cheerful, innocent, slightly silly young man from Baghdad."
  },
  "end": [
-  "بيش المية دولار يمكم؟",
-  "اكتب المحافظة"
+  "الدولار: تبيعه لو تضمه؟",
+  "اكتبها بالتعليقات"
  ]
 }

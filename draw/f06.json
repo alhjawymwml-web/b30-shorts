@@ -2,16 +2,70 @@
  "id": "f06",
  "sound": "",
  "model": "klein4",
- "size": [576, 1024],
+ "size": [
+  576,
+  1024
+ ],
  "title": "«خمس دقايق وأوصل» 😂 #العراق #تحشيش #كارتون #shorts",
  "idea": "One lie everybody has told: five minutes and I am there, and he is still in bed. He makes the traffic with his own mouth. She stands in the door. Then he is just parking the car. Message: five minutes never means five minutes. Why: senses/facts.md of 27-12 (2,900 films of 46 Iraqi channels: husband and wife x1.5, 4 to 12 seconds x1.7, laughing titles x1.4) and the 14 real pairs (a small lie that is exposed wins).",
  "look": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags.",
  "shop": "a simple cosy bedroom: plain warm orange wall, one small window with bright midday sun, one lamp, a bed with a big plain blue blanket",
- "refs": {"F": "draw/ref/F.jpg"},
- "people": {"F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen", "W": "Um Farhan, his sharp and clever Iraqi wife of about 60, drawn very simply: round face with smooth tanned skin, two thick dark eyebrows, small nose, plain black headscarf that covers all the hair, plain long purple house dress with small white dots"},
+ "refs": {
+  "F": "draw/ref/F.jpg"
+ },
+ "people": {
+  "F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen",
+  "W": "Um Farhan, his sharp and clever Iraqi wife of about 60, drawn very simply: round face with smooth tanned skin, two thick dark eyebrows, small nose, plain black headscarf that covers all the hair, plain long purple house dress with small white dots"
+ },
  "shots": [
-  {"n": 1, "at": "ask", "hush": "five", "draw": "{F} lies cosy in {shop}, the blanket up to his chest, head on a big white pillow, white skullcap on, holding a mobile phone to his ear, very sleepy half-closed eyes and a small sly smile. Medium shot from the front, he is alone in the picture.", "move": "First he only listens to the phone with a small sly smile, mouth shut. Then he speaks into the phone, his lips and moustache in precise sync with the voice, and stretches lazily. Camera still.", "pic": "draw-7/f06-01-7.png"},
-  {"n": 2, "at": "jam", "draw": "{F} sits up in the bed in {shop}, the blanket around him, holds the phone to one ear and with the other hand turns an invisible steering wheel in the air, cheeks blown up like a trumpet, eyes wide, playing a man in traffic. Medium close-up, alone in the picture.", "move": "He speaks into the phone and turns an invisible steering wheel with one hand, then makes a loud car horn with his own mouth, cheeks blown up, lips in precise sync with the voice. Camera still.", "pic": "draw-7/f06-02-7.png"},
-  {"n": 3, "at": "door", "draw": "{W} stands in the open bedroom door, a mobile phone in one lowered hand, the other hand on her hip, one eyebrow raised very high, a calm dangerous look straight at the viewer. Plain warm orange wall. Medium shot from the front, alone in the picture.", "move": "She speaks calmly, lips in precise sync with the voice, one eyebrow goes up, then she shuts the mouth and only looks. Camera very slowly closer.", "pic": "draw-7/f06-03-7.png"},
-  {"n": 4, "at": "park", "draw": "{F} in the bed in {shop}, frozen, the phone still at his ear, one hand still on the invisible steering wheel, eyes looking to the side, very guilty, the blue blanket pulled up to his chin. Close-up, alone in the picture.", "move": "He whispers one short sentence, lips in precise sync with the voice, then slowly pulls the blue blanket up over his whole head until only the white skullcap shows. Camera still.", "pic": "draw-7/f06-04-7.png"}
- ]}
+  {
+   "n": 1,
+   "at": "ask",
+   "hush": "five",
+   "draw": "{F} lies cosy in {shop}, the blanket up to his chest, head on a big white pillow, white skullcap on, holding a mobile phone to his ear, very sleepy half-closed eyes and a small sly smile. Medium shot from the front, he is alone in the picture.",
+   "move": "First he only listens to the phone with a small sly smile, mouth shut. Then he speaks into the phone, his lips and moustache in precise sync with the voice, and stretches lazily. Camera still.",
+   "pic": "draw-7/f06-01-7.png"
+  },
+  {
+   "n": 22,
+   "at": "jam",
+   "draw": "{F} sits up in the bed in {shop}, the blanket around his legs, a mobile phone clamped between his ear and his shoulder, with both hands he holds one big round shiny metal tea tray in front of him like the steering wheel of a car, both cheeks blown up like two balloons, lips pushed forward, eyes wide open, he plays a man in a traffic jam. Medium shot from the front, he is alone in the picture.",
+   "seeds": [
+    7
+   ]
+  },
+  {
+   "n": 3,
+   "at": "door",
+   "draw": "{W} stands in the open bedroom door, a mobile phone in one lowered hand, the other hand on her hip, one eyebrow raised very high, a calm dangerous look straight at the viewer. Plain warm orange wall. Medium shot from the front, alone in the picture.",
+   "move": "She speaks calmly, lips in precise sync with the voice, one eyebrow goes up, then she shuts the mouth and only looks. Camera very slowly closer.",
+   "pic": "draw-7/f06-03-7.png"
+  },
+  {
+   "n": 24,
+   "at": "park",
+   "draw": "{F} sits in the bed in {shop}, caught and terrified: eyes huge and round looking to the side, mouth pulled into a crooked guilty smile with teeth, sweat drops on the forehead, a mobile phone at his ear, one hand still holds one big round shiny metal tea tray like a steering wheel. Medium close-up from the front, he is alone in the picture.",
+   "seeds": [
+    7
+   ]
+  },
+  {
+   "n": 33,
+   "at": "bread",
+   "draw": "{W} stands in the open bedroom door, a mobile phone in one lowered hand, the other hand on her hip, one eyebrow raised very high, a calm dangerous look straight at the viewer. Plain warm orange wall. Medium shot from the front, alone in the picture.",
+   "move": "She speaks calmly, lips in precise sync with the voice, one eyebrow goes up, then she shuts the mouth and only looks. Camera very slowly closer.",
+   "pic": "draw-7/f06-03-7.png"
+  },
+  {
+   "n": 26,
+   "at": "bread>+0.15",
+   "draw": "The bed in {shop} from the front: a big plain blue blanket is pulled up completely over a hiding person, only the top of a white skullcap and two big guilty round eyes look out above the edge of the blanket, one old tanned hand comes out from under the blanket and holds one single small half-eaten boat-shaped bread towards the viewer. Nobody else is in the picture.",
+   "seeds": [
+    7
+   ],
+   "ref": [
+    "draw/ref/F.jpg"
+   ]
+  }
+ ]
+}

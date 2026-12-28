@@ -2,24 +2,113 @@
  "id": "f05",
  "sound": "",
  "model": "klein4",
- "size": [576, 1024],
+ "size": [
+  576,
+  1024
+ ],
  "title": "أبو فرحان: معصب؟ لا 😂 #shorts",
  "idea": "One small question at home, one word, and the whole world feels his anger while his face stays calm. Then the quiet room again. Message: the angriest man is the one who says he is not angry. Shape learned from a 22M reel (senses/brain.md); story, people and pictures are our own. No explosions, no war, no flag, no real person.",
  "look": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags.",
  "shop": "a simple cosy Iraqi living room: plain warm wall, two floor cushions, one patterned rug, one lamp",
- "refs": {"F": "draw/ref/F.jpg"},
- "people": {"F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen", "S": "his grandson, a slim Iraqi man of about 22, drawn very simply, with short curly black hair as one shape, a thin moustache and a plain green T-shirt"},
+ "refs": {
+  "F": "draw/ref/F.jpg",
+  "S": "draw/ref/S.jpg"
+ },
+ "people": {
+  "F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen",
+  "S": "his grandson, a slim Iraqi man of about 22, drawn very simply, with short curly black hair as one shape, a thin moustache and a plain green T-shirt"
+ },
  "shots": [
-  {"n": 1, "at": "ask", "draw": "{S} leans in from the left side with a careful worried smile toward {F}, who sits cross-legged on the red cushions in the middle of {shop}, one hand around a very small plain glass of dark red tea on a white saucer, no flowers, staring straight ahead with sleepy eyes.", "move": "The young man leans in and asks a short question, only his lips move with the voice. The old man does not move at all, he only blinks once. Camera still.", "seeds": [11], "pic": "draw-9/f05-01-11.png"},
-  {"n": 2, "at": "no", "draw": "Close-up of {F} in {shop}, perfectly calm sleepy face, mouth closed under the moustache, looking straight at the viewer.", "move": "He says one short word, then one eyebrow twitches once. The rest of the face stays still. Camera still.", "pic": "draw-6/f05-02-7.png"},
-  {"n": 3, "at": 1.1, "draw": "Close-up of the tanned hand of an old man in a cream-white sleeve holding a small Iraqi tea glass (istikan: narrow waist, no handle, dark red tea) on a small white saucer, plain warm orange background, thin cracks run up the glass, the tea makes rings.", "move": "The glass trembles more and more, cracks grow, tea rings jump.", "quiet": 1, "seeds": [11], "pic": "draw-9/f05-03-11.png"},
-  {"n": 4, "at": 1.1, "draw": "An old blue kettle on a small gas stove in a plain kitchen, the lid jumping, two strong jets of steam shooting out like two horns.", "move": "The kettle shakes hard, the lid jumps, steam bursts out.", "quiet": 1, "pic": "draw-6/f05-04-7.png"},
-  {"n": 5, "at": 1.3, "draw": "A simple narrow old Baghdad street in the evening with two wooden balconies, washing on a line blown flat by a sudden wind, a scared orange cat with all its hair standing up jumps into the air, a small street generator hops on its wheels.", "move": "Strong wind rushes past, the cat jumps straight up, the generator hops, the washing flies away.", "quiet": 1, "pic": "draw-6/f05-05-7.png"},
-  {"n": 6, "at": 1.3, "draw": "A wide calm river in the evening with three date palms bent completely sideways by the wind and one small wooden boat with a surprised fisherman holding his hat.", "move": "The palms bend sideways, the boat slides away fast, the fisherman holds his hat.", "quiet": 1, "pic": "draw-6/f05-06-7.png"},
-  {"n": 7, "at": 1.3, "draw": "A flock of storks and pigeons fly away in panic across an orange evening sky, each carrying a tiny suitcase, big scared eyes.", "move": "The birds fly past the viewer in panic, wings beating fast.", "quiet": 1, "pic": "draw-6/f05-07-7.png"},
-  {"n": 8, "at": 1.5, "draw": "The planet Earth seen from space, simple blue and green, wearing the same sleepy annoyed look only through two thick grey eyebrows and a big grey moustache drawn on it, a small jet of steam rising from it; beside it a small round Moon with a worried face slowly backing away. Black sky with a few stars.", "move": "The Earth trembles, steam puffs out, the worried Moon backs away slowly.", "quiet": 1, "pic": "draw-6/f05-08-7.png"},
-  {"n": 9, "at": 1.4, "draw": "Inside a simple space station, an astronaut in a plain white suit looks out of a round window with a dropped jaw, a sandwich floating away from the open hand.", "move": "The astronaut slowly drops the jaw, the sandwich floats away, the room trembles.", "quiet": 1, "pic": "draw-6/f05-09-7.png"},
-  {"n": 10, "at": "again", "draw": "The same living room, now completely messed up by wind: the rug hangs from the lamp, cushions torn, feathers in the air. {F} sits in exactly the same calm pose in the middle, holding only the bottom piece of the broken tea glass. Beside him {S} with hair blown straight back and a dusty face, eyes wide.", "move": "The old man speaks calmly, only his lips move with the voice, feathers fall slowly. The young man does not speak, his eyes blink. Camera still.", "pic": "draw-6/f05-10-7.png"},
-  {"n": 11, "at": "who", "draw": "Medium close-up of {S}, dusty face, hair blown straight back, raising one finger with a small embarrassed smile, messy living room behind, a feather on his head. He is alone in the picture.", "move": "He whispers a careful question with a small smile, lips in precise sync with the voice. Camera still.", "pic": "draw-6/f05-11-7.png"},
-  {"n": 12, "at": null, "draw": "The same old man as in the reference picture, same drawing style, but the camera is extremely close: only his forehead with the lower edge of the white cap, his two eyes, the thick grey eyebrows and the top of the red nose fill the whole picture. One eyebrow is raised very high, the other is pulled down hard, and both eyes are now wide open and stare at the viewer.", "move": "Mouth not visible. One eyebrow twitches, the eyes open wide, the picture starts to shake.", "quiet": 1, "ref": ["draw/ref/F.jpg"], "seeds": [11], "pic": "draw-9/f05-12-11.png"}
- ]}
+  {
+   "n": 1,
+   "at": "ask",
+   "draw": "{S} leans in from the left side with a careful worried smile toward {F}, who sits cross-legged on the red cushions in the middle of {shop}, one hand around a very small plain glass of dark red tea on a white saucer, no flowers, staring straight ahead with sleepy eyes.",
+   "move": "The young man leans in and asks a short question, only his lips move with the voice. The old man does not move at all, he only blinks once. Camera still.",
+   "seeds": [
+    11
+   ],
+   "pic": "draw-9/f05-01-11.png"
+  },
+  {
+   "n": 22,
+   "at": "no",
+   "draw": "{F} sits cross-legged on a red cushion in {shop}, seen from the front, one hand holds a small tea glass on a white saucer, perfectly calm sleepy face, mouth closed under the moustache, looking straight at the viewer. Medium close-up, he is alone in the picture.",
+   "seeds": [
+    7
+   ]
+  },
+  {
+   "n": 3,
+   "at": 1.1,
+   "draw": "Close-up of the tanned hand of an old man in a cream-white sleeve holding a small Iraqi tea glass (istikan: narrow waist, no handle, dark red tea) on a small white saucer, plain warm orange background, thin cracks run up the glass, the tea makes rings.",
+   "move": "The glass trembles more and more, cracks grow, tea rings jump.",
+   "quiet": 1,
+   "seeds": [
+    11
+   ],
+   "pic": "draw-9/f05-03-11.png"
+  },
+  {
+   "n": 4,
+   "at": 1.1,
+   "draw": "An old blue kettle on a small gas stove in a plain kitchen, the lid jumping, two strong jets of steam shooting out like two horns.",
+   "move": "The kettle shakes hard, the lid jumps, steam bursts out.",
+   "quiet": 1,
+   "pic": "draw-6/f05-04-7.png"
+  },
+  {
+   "n": 5,
+   "at": 1.3,
+   "draw": "A simple narrow old Baghdad street in the evening with two wooden balconies, washing on a line blown flat by a sudden wind, a scared orange cat with all its hair standing up jumps into the air, a small street generator hops on its wheels.",
+   "move": "Strong wind rushes past, the cat jumps straight up, the generator hops, the washing flies away.",
+   "quiet": 1,
+   "pic": "draw-6/f05-05-7.png"
+  },
+  {
+   "n": 7,
+   "at": 1.3,
+   "draw": "A flock of storks and pigeons fly away in panic across an orange evening sky, each carrying a tiny suitcase, big scared eyes.",
+   "move": "The birds fly past the viewer in panic, wings beating fast.",
+   "quiet": 1,
+   "pic": "draw-6/f05-07-7.png"
+  },
+  {
+   "n": 8,
+   "at": 1.5,
+   "draw": "The planet Earth seen from space, simple blue and green, wearing the same sleepy annoyed look only through two thick grey eyebrows and a big grey moustache drawn on it, a small jet of steam rising from it; beside it a small round Moon with a worried face slowly backing away. Black sky with a few stars.",
+   "move": "The Earth trembles, steam puffs out, the worried Moon backs away slowly.",
+   "quiet": 1,
+   "pic": "draw-6/f05-08-7.png"
+  },
+  {
+   "n": 20,
+   "at": "again",
+   "draw": "The same living room, now completely messed up by a storm: the rug hangs from the lamp, torn cushions, feathers in the air. {F} sits in exactly the same calm pose cross-legged on the red cushion in the middle, in his hand only a white saucer with small pieces of a broken glass, perfectly calm sleepy face, mouth a little open. Medium shot from the front, he is alone in the picture.",
+   "seeds": [
+    7
+   ]
+  },
+  {
+   "n": 21,
+   "at": "who",
+   "draw": "{S} kneels in a living room that a storm has messed up, torn cushions and feathers behind him, his curly hair blown straight back, dusty face, both hands pressed together in front of his chest, a very guilty frightened smile, mouth open, eyes looking up. Medium close-up from the front, he is alone in the picture.",
+   "seeds": [
+    7
+   ]
+  },
+  {
+   "n": 12,
+   "at": null,
+   "draw": "The same old man as in the reference picture, same drawing style, but the camera is extremely close: only his forehead with the lower edge of the white cap, his two eyes, the thick grey eyebrows and the top of the red nose fill the whole picture. One eyebrow is raised very high, the other is pulled down hard, and both eyes are now wide open and stare at the viewer.",
+   "move": "Mouth not visible. One eyebrow twitches, the eyes open wide, the picture starts to shake.",
+   "quiet": 1,
+   "ref": [
+    "draw/ref/F.jpg"
+   ],
+   "seeds": [
+    11
+   ],
+   "pic": "draw-9/f05-12-11.png"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "id": "f12",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "«هاي مو صورتي!» 😂📸 #العراق #تحشيش #كارتون #ضحك #shorts",
+ "idea": "Traffic cameras photograph every driver in Baghdad, and the fine comes with the picture. Abu Farhan does not care about the money, only that he looks bad in the picture; he drives past the camera again and again until he likes it. Message: we get used to paying. Evergreen; no person, no police, no price. Fact behind it: 161.9 billion dinars of traffic fines in Iraq in 2025 (Shafaq News). No shout in it: another shape than f01 and f02.",
+ "end": [
+  "چم غرامة عليك هالسنة؟",
+  "اكتبوا العدد"
+ ],
+ "voices": {
+  "f": [
+   "Fenrir",
+   ""
+  ],
+  "m": [
+   "Orus",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is an old, lovable Baghdad grandfather with a rough deep voice, vain, proud and stubborn.",
+  "m": "He is a tired, polite clerk of about 40 behind a counter window, he has heard everything."
+ },
+ "lines": [
+  {
+   "scene": "fine",
+   "who": "m",
+   "say": "حجي، الكاميرا صورتك مسرع.",
+   "after": 0.12,
+   "act": "tired and official, he pushes a paper over the counter",
+   "vol": 0,
+   "fx": [
+    [
+     "flash",
+     0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "ugly",
+   "who": "f",
+   "say": "هاي شنو؟! طالع معصب!",
+   "after": 0.15,
+   "act": "shocked and offended about his own picture",
+   "vol": 1
+  },
+  {
+   "scene": "pay",
+   "who": "m",
+   "say": "حجي، ادفع الغرامة.",
+   "after": 0.1,
+   "act": "tired, slowly, one more time",
+   "vol": 0
+  },
+  {
+   "scene": "again",
+   "who": "f",
+   "say": "لا! أعيد الصورة!",
+   "after": 4.6,
+   "act": "final and proud, like a film star",
+   "vol": 2,
+   "fx": [
+    [
+     "rev",
+     "e+0.2",
+     0.8
+    ],
+    [
+     "flash",
+     "e+1.15",
+     0.9
+    ],
+    [
+     "rev",
+     "e+1.6",
+     0.6
+    ],
+    [
+     "flash",
+     "e+2.45",
+     0.9
+    ],
+    [
+     "rev",
+     "e+2.9",
+     0.6
+    ],
+    [
+     "flash",
+     "e+3.75",
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "many",
+   "who": "m",
+   "say": "حجي... صارن عشر غرامات.",
+   "after": 0.2,
+   "act": "his voice comes from behind a mountain of paper, exhausted",
+   "vol": 0,
+   "fx": [
+    [
+     "thud",
+     -0.1,
+     0.7
+    ]
+   ]
+  },
+  {
+   "scene": "nice",
+   "who": "f",
+   "say": "إي، بس هاي حلوة. كبّرها!",
+   "after": 2.0,
+   "act": "tender and very happy, he fell in love with his picture",
+   "vol": 0,
+   "fx": [
+    [
+     "glint",
+     "e+0.2",
+     0.7
+    ]
+   ]
+  }
+ ]
+}

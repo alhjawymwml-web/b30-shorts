@@ -7,7 +7,7 @@
  "idea": "We are the country of oil, and the stove at home is empty. Um Farhan says it, he makes a proud speech, she answers with one dry line. Then he sits under a mountain of blankets with ice on the moustache and says he is not cold. Message: a rich country, a cold room. Why: senses/laugh.md of 27-12 (absurd pictures are the funniest kind, 9 of 22; people themselves repeated the words 'country of oil' under a film; politics +4 laughing comments), senses/facts.md (winter at home 8.4 million views, husband and wife x1.5, 4 to 12 seconds x1.7). Test of senses/stay.py: the surprise comes at second 4 to 5, where people leave our films.",
  "end": [
   "وصلكم النفط لو بعده؟",
-  "اكتب المحافظة"
+  "اكتبوا إي لو لا"
  ],
  "voices": {
   "f": [
@@ -50,8 +50,8 @@
   {
    "scene": "dry",
    "who": "w",
-   "say": "إي، بس النفط ما يدري!",
-   "after": 0.35,
+   "say": "إي، بس الصوبة ما تدري!",
+   "after": 0.7,
    "act": "completely calm and dry, she does not laugh, the joke is in how flat she says it",
    "vol": 0,
    "fx": [
@@ -63,32 +63,45 @@
    ]
   },
   {
-   "scene": "ice",
-   "who": "f",
-   "say": "أني مو بررردان!",
-   "after": 0.5,
-   "act": "freezing, his teeth chatter, the voice shakes on every sound, but he insists",
-   "vol": 1,
-   "fx": [
-    [
-     "flutter",
-     0,
-     0.5
-    ]
-   ]
-  },
-  {
    "scene": "sneeze",
    "who": "f",
    "say": "هااااپچي!",
-   "after": 1.6,
+   "after": 0.35,
    "act": "one enormous comic sneeze, long breath in and then an explosion",
    "vol": 4,
    "fx": [
     [
+     "wind",
+     0,
+     0.5
+    ],
+    [
      "pop",
      "e+0.1",
      0.8
+    ]
+   ]
+  },
+  {
+   "scene": "cold",
+   "who": "w",
+   "say": "ها، بردان؟",
+   "after": 0.15,
+   "act": "teasing, she already knows the answer",
+   "vol": 0
+  },
+  {
+   "scene": "allergy",
+   "who": "f",
+   "say": "لا عيني، هاي حساسية!",
+   "after": 1.9,
+   "act": "freezing, his teeth chatter and the voice shakes, but he insists proudly",
+   "vol": 1,
+   "fx": [
+    [
+     "glint",
+     "e+0.3",
+     0.6
     ]
    ]
   }

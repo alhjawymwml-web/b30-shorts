@@ -19,38 +19,31 @@
   {
    "scene": "ask",
    "who": "j",
-   "say": "معالي الوزير، وين الكهرباء؟",
-   "after": 0.12,
+   "say": "معالي الوزير، وين الوطنية؟",
+   "after": 0.1,
    "act": "a reporter, clear and quick, a little fed up",
-   "vol": 0,
-   "fx": [
-    [
-     "pop",
-     0,
-     0.4
-    ]
-   ]
+   "vol": 0
   },
   {
    "scene": "calm",
    "who": "f",
-   "say": "موجودة عيني، وما بيها أي شي!",
-   "after": 0.35,
+   "say": "موجودة عيني، ما بيها شي!",
+   "after": 0.25,
    "act": "smooth, sweet, very sure of himself, like a politician on television",
    "vol": 0,
    "fx": [
     [
      "off",
      "e+0.1",
-     0.8
+     0.9
     ]
    ]
   },
   {
    "scene": "dark",
    "who": "j",
-   "say": "هسه انطفت!",
-   "after": 0.15,
+   "say": "هسه طفت!",
+   "after": 0.12,
    "act": "dry, short",
    "vol": 0
   },
@@ -58,49 +51,44 @@
    "scene": "rest",
    "who": "f",
    "say": "لا يابه، هاي دتستراح!",
-   "after": 0.3,
+   "after": 0.2,
    "act": "quiet and soothing in the dark, as if somebody sleeps next to him",
-   "vol": -2
+   "vol": -1
   },
   {
    "scene": "angry",
    "who": "j",
-   "say": "معصب؟",
-   "after": 0.2,
-   "act": "teasing, one word, innocent",
+   "say": "إنت عصبي؟",
+   "after": 0.15,
+   "act": "teasing, innocent",
    "vol": 0
   },
   {
    "scene": "boom",
    "who": "f",
-   "say": "أني مو عصبيييي!!",
+   "say": "أني مو عصبيييييي!!!",
    "after": 0.35,
-   "act": "EXPLODES: screams in rage at the top of his lungs, voice cracks, long stretched last word",
-   "vol": 5,
+   "act": "EXPLODES: A HUGE EXPLOSION OF RAGE, he screams as loud as a human can, voice breaks, hoarse, high pitched, every vowel dragged out",
+   "vol": 4,
    "fx": [
     [
-     "thud",
-     0,
-     1
-    ],
-    [
-     "pop",
-     0.15,
-     0.7
+     "on",
+     0.2,
+     0.9
     ]
    ]
   },
   {
    "scene": "back",
    "who": "j",
-   "say": "رجعت! عصّب بعد!",
-   "after": 2.4,
-   "act": "overjoyed, cheering",
+   "say": "إجت! إجت! محد يراضيه!",
+   "after": 1.9,
+   "act": "overjoyed, cheering, he shouts it to everybody",
    "vol": 1,
    "fx": [
     [
-     "pop",
-     "e+0.1",
+     "cheer",
+     "w1",
      0.6
     ]
    ]
@@ -111,7 +99,7 @@
   "j": "He is a polite, innocent, slightly cheeky young reporter from Baghdad."
  },
  "end": [
-  "چم ساعة تجيكم الكهرباء؟",
-  "اكتب المحافظة"
+  "چم ساعة تجيكم الوطنية؟",
+  "اكتبوا العدد"
  ]
 }

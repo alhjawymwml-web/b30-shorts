@@ -5,14 +5,92 @@
  "plate": "",
  "title": "«خمس دقايق وأوصل» 😂 #العراق #تحشيش #كارتون #shorts",
  "idea": "One lie everybody has told: five minutes and I am there, and he is still in bed. He makes the traffic with his own mouth. She stands in the door. Then he is just parking the car. Message: five minutes never means five minutes. Why: senses/facts.md of 27-12 (2,900 films of 46 Iraqi channels: husband and wife x1.5, 4 to 12 seconds x1.7, laughing titles x1.4) and the 14 real pairs (a small lie that is exposed wins).",
- "end": ["منشن أبو", "«خمس دقايق وأوصل»"],
- "voices": {"f": ["Fenrir", ""], "w": ["Gacrux", ""]},
- "acts": {"f": "He is an old, lovable Baghdad grandfather with a rough deep voice, a bad liar who enjoys his lie.", "w": "She is his clever wife of 60, an Iraqi housewife with a dry, sharp tongue."},
+ "end": [
+  "منشن أبو",
+  "«خمس دقايق وأوصل»"
+ ],
+ "voices": {
+  "f": [
+   "Fenrir",
+   ""
+  ],
+  "w": [
+   "Gacrux",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is an old, lovable Baghdad grandfather with a rough deep voice, a bad liar who enjoys his lie.",
+  "w": "She is his clever wife of 60, an Iraqi housewife with a dry, sharp tongue."
+ },
  "lines": [
-  {"scene": "ask", "who": "w", "say": "وين وصلت؟", "phone": 1, "after": 0.12, "act": "impatient on the telephone, short, waiting for a long time", "vol": -1, "fx": [["ring", 0, 0.0]]},
-  {"scene": "five", "who": "f", "say": "خمس دقايق وأوصل!", "after": 0.25, "act": "sleepy and cosy but plays a busy man in a hurry, cheerful lie", "vol": 0},
-  {"scene": "jam", "who": "f", "say": "بس ازدحام عيني! طييط! طييط!", "after": 0.3, "act": "plays a man in heavy traffic; the last two words are a car horn that he makes with his own mouth, loud, nasal and silly", "vol": 2},
-  {"scene": "door", "who": "w", "say": "ازدحام؟ بالفراش؟!", "after": 0.9, "act": "very calm and very dangerous, slow, every word cuts, voice goes up at the end", "vol": 0, "fx": [["cricket", "e+0.05", 0.8]]},
-  {"scene": "park", "who": "f", "say": "لحظة، دا أصفّ السيارة.", "after": 1.7, "act": "caught, tiny guilty whisper, very fast, tries to be serious", "vol": -3, "fx": [["flutter", "e+0.05", 0.5], ["pop", "e+0.9", 0.6]]}
+  {
+   "scene": "ask",
+   "who": "w",
+   "say": "وينك؟ صارلك ساعة رايح تجيب صمون!",
+   "after": 0.12,
+   "act": "on the phone, fed up, quick, she has asked this many times",
+   "vol": 0,
+   "phone": 1
+  },
+  {
+   "scene": "five",
+   "who": "f",
+   "say": "خمس دقايق وأوصل!",
+   "after": 0.12,
+   "act": "cosy and sleepy but he pretends to be in a hurry, sweet liar",
+   "vol": 0
+  },
+  {
+   "scene": "jam",
+   "who": "f",
+   "say": "بس ازدحام عيني! طييط! طييط!",
+   "after": 0.2,
+   "act": "complains about the traffic, then makes a loud car horn with his own mouth twice, very silly",
+   "vol": 1
+  },
+  {
+   "scene": "door",
+   "who": "w",
+   "say": "ازدحام؟ بالفراش؟!",
+   "after": 0.55,
+   "act": "she stands in the door, slow, calm and dangerous",
+   "vol": 0,
+   "fx": [
+    [
+     "thud",
+     -0.05,
+     0.6
+    ]
+   ]
+  },
+  {
+   "scene": "park",
+   "who": "f",
+   "say": "لحظة، دا أصفّ السيارة.",
+   "after": 0.3,
+   "act": "caught, small guilty whisper, still keeps the lie",
+   "vol": -1
+  },
+  {
+   "scene": "bread",
+   "who": "w",
+   "say": "زين، والصمون وينه؟",
+   "after": 2.0,
+   "act": "dry, one eyebrow up, short",
+   "vol": 0,
+   "fx": [
+    [
+     "cricket",
+     "e+0.15",
+     0.5
+    ],
+    [
+     "pop",
+     "e+0.7",
+     0.6
+    ]
+   ]
+  }
  ]
 }
