@@ -20,7 +20,7 @@
   ]
  },
  "acts": {
-  "f": "He is an old, lovable Baghdad grandfather with a rough deep voice, today a school headmaster, proud and stubborn.",
+  "f": "He is an old, lovable Baghdad grandfather with a rough deep voice, today a school headmaster, proud and stubborn, the most hot-tempered man in Iraq. His anger is real street anger, not theatre.",
   "b": "He is a very clever, polite Iraqi schoolboy of about 13 from Baghdad with a light young voice, he talks a little too grown-up."
  },
  "lines": [
@@ -66,9 +66,9 @@
   {
    "scene": "no",
    "who": "f",
-   "say": "لااا! هاي غير شي!",
+   "say": "لاااااااا!!! هاي غير شيييي!!!",
    "after": 2.9,
-   "act": "explodes at once, loud, panic for his money",
+   "act": "A HUGE EXPLOSION OF RAGE AND PANIC. He screams as loud as a human can, the voice breaks and becomes hoarse, high pitched, out of control, every vowel is dragged out and shaking, as if somebody pulls the wallet out of his hand",
    "vol": 3,
    "fx": [
     [
