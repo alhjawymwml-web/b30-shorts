@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 12:28",
+ "made": "2026-12-28 12:29",
  "films": [
   {
    "id": "f03",
@@ -156,22 +156,26 @@
    "files": 3,
    "spare": "farhan-f02-3",
    "checked": {
-    "first": "a gull with a red blindfold flies past his face at 0.0 and lands on his hair at 1.4",
-    "point": "he recites about gulls, a poor old man answers in the same verse with prices, salary, electricity (stranger said it alone)",
-    "2d": "Abu Farhan flat, the guest with more shades (wish of the owner), both drawn",
-    "flag": "no flag",
-    "end": "he has lost his voice, the question asks for a verse of your own",
-    "money": "the first film in verse; nobody explodes, he loses his voice instead",
-    "ours": "the verse is by the poet Dr. Wisam al-Rubaie, recited by al-Zaidi on 25-12, named in the text; answers, drawing and voices ours; no sound of the interview",
-    "stranger": "wanted to leave at 5 to 6 s (same picture for 7 s): birds and a faster recital added; he found a wrong verb and a weak verse: both changed"
+    "first": "the prime minister as a cartoon recites the line that 300K people watched, a blindfolded gull lands on his hair",
+    "point": "both viewers and the stranger said it: everybody finds his way blindfolded, the Iraqi knows the generator by its voice",
+    "2d": "drawn by our code and klein pictures, ink lines, flat",
+    "flag": "none",
+    "end": "he has lost his voice, his own rhyme; complete the line yourself",
+    "money": "new: a poetry duel, own verses, own ending",
+    "ours": "line of the poet Dr. Wisam al-Rubaie named in the text, answer ours; obvious drawn cartoon, satire line and voice note in the text",
+    "stranger": "7/10; wallet verse was dead, now a moth and a salary slip of 250; dark picture lighter; spelling mended",
+    "music": "no music; stage echo only; -14.5 LUFS, peak -3.1",
+    "face": "looked at at 2 pictures a second: same cap, moustache, nose, two hands",
+    "voice": "take 2 of 3 of talk-f11-8, chosen by measure (first half rises 188 to 230 Hz, second falls 191 to 144) and by two viewers (8 and 8 against 8 and 4), Iraqi 10, no wrong word"
    },
    "swipe": 33,
+   "ok": "2026-12-28",
    "done": [
     true,
     true,
     true,
     false,
-    false,
+    true,
     false
    ],
    "n": 3,
@@ -258,22 +262,26 @@
    "art": 1,
    "files": 1,
    "checked": {
-    "first": "she shouts at 0.0, a red book of 750 pages slams on the desk at 1.4",
-    "point": "they argue over 750 pages about Shakira in a country without electricity: at the word the light goes out (stranger said it alone)",
-    "2d": "both drawn by our code, Abu Farhan flat",
-    "flag": "no flag",
-    "end": "the kettle whistles, his red face is the only lamp, one question about the interview",
-    "money": "the first film with two guests and their own words; nobody else drew this talk",
-    "ours": "drawing and voices ours, the words are quoted from the live talk of 27-6-2021 (named in the text), no picture and no sound of the channel",
-    "stranger": "would leave at 27 s in the dark talk, and a woman and a man alone in the dark could look indecent: that part is out (28 s now), the host has his name"
+    "first": "she accuses from second 0 with her finger up, the book of 750 pages falls in",
+    "point": "he writes 750 pages about Shakira, she wants 750 about electricity, the light goes out",
+    "2d": "drawn by our own code, ink lines",
+    "flag": "none",
+    "end": "only eyes in the dark, then Abu Farhan with steam; which sentence do you like best",
+    "money": "new: a real talk retold as our own cartoon with our own ending",
+    "ours": "words from the talk on Dijlah TV of 27-6-2021 without faith, party or accusation, source in the text; drawing ours, voices synthetic and said so",
+    "stranger": "5/10 before: four hands, covered mouth, small words, sign; all four mended in f10-3",
+    "music": "no music, one hum in the dark; -14.5 LUFS, peak -3.6",
+    "face": "looked at all pictures: both keep face, glasses, two hands; the book no longer covers her mouth",
+    "voice": "take 1 of talk-f10-12 by measure: last line ends at 274 to 302 Hz, his four times very good at 82 Hz"
    },
    "swipe": 27,
+   "ok": "2026-12-28",
    "done": [
     true,
     true,
     true,
     false,
-    false,
+    true,
     false
    ],
    "n": 3,
