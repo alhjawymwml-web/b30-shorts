@@ -41,6 +41,7 @@ News of the day: only football, food, weather, space, films, school, prices, hol
 
 ## The trend rule (the owner, 27-12: "think and change with what is trending")
 - A trend = the same everyday thing with 5 or more Iraqi channels and one film over 200K in 4 days (`senses/hot.md`), and not faith, war, crime or death. Politics: see the next point.
+- `senses/hot.md` begins with **Growing right now** (views an hour against the last look) and has the hashtags: take the topic that grows, not the one that is only big. The owner, 28-12: follow the hashtags and the hottest topic and build a film on it.
 - Then it goes **before** the planned film and is out within a day, the planned one moves back. أبو فرحان is the channel for it: he can have any shop and any job. If the thing is falling already (price down, match over), leave it.
 - Never the joke that all others tell. First count what they do, then look for the twist that only our figure can do.
 - Ask the viewers for something short that everybody has: a number and a place.

@@ -1,145 +1,89 @@
 [
  {
-  "id": "ha-pota",
+  "id": "f08-01",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A young Iraqi man of about 24: messy black curly hair, thick black eyebrows, tired half-closed eyes, short black moustache, no beard, orange tracksuit jacket with zip and two white stripes on the sleeves. Seen from the front from the head to the waist, calm innocent face, mouth closed, he holds a round metal tray with both hands in front of his chest. On the tray a small metal teapot has fallen over and lies on its side with its lid off, and two small glasses are empty and upside down, a small puddle of brown tea, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a clever thin Iraqi schoolboy of about 13, drawn very simply: short neat black hair, big round glasses, smooth face, white shirt under a plain navy blue sweater, dark blue school backpack stands in a simple headmaster's office in a school: plain light green wall, one big brown wooden desk, one window with sun, a small brass hand bell and holds one large empty white sheet of paper with both hands in front of his chest towards the viewer, the sheet is completely blank, hurt proud face, mouth open. Medium shot from the front, he is alone in the picture.",
+  "w": 576,
+  "h": 1024,
   "seeds": [
-   7
-  ],
-  "up": 1
+   7,
+   11,
+   23
+  ]
  },
  {
-  "id": "ha-potb",
+  "id": "f08-02",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A young Iraqi man of about 24: messy black curly hair, thick black eyebrows, tired half-closed eyes, short black moustache, no beard, orange tracksuit jacket with zip and two white stripes on the sleeves. Seen from the front from the head to the waist, calm innocent face, mouth closed, he holds a round metal tray with both hands in front of his chest. On the tray a small metal teapot has fallen over and lies on its side with its lid off, and two small glasses are empty and upside down, a small puddle of brown tea, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a chubby sleepy Iraqi schoolboy of about 13, drawn very simply: messy black hair, round smooth face, white shirt that hangs out, plain grey sweater sits on a school bench and sleeps with his head on the desk, mouth open, a little drool, one large empty white sheet of paper lies on his back, the sheet is completely blank and faces the viewer, a half-eaten sandwich in his hand. Medium shot from the front, he is alone in the picture.",
+  "w": 576,
+  "h": 1024,
   "seeds": [
-   11
-  ],
-  "up": 1
+   7,
+   11,
+   23
+  ]
  },
  {
-  "id": "ha-potc",
+  "id": "f08-03",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A young Iraqi man of about 24: messy black curly hair, thick black eyebrows, tired half-closed eyes, short black moustache, no beard, orange tracksuit jacket with zip and two white stripes on the sleeves. Seen from the front from the head to the waist, calm innocent face, mouth closed, he holds a round metal tray with both hands in front of his chest. On the tray a small metal teapot has fallen over and lies on its side with its lid off, and two small glasses are empty and upside down, a small puddle of brown tea, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) sits behind the brown wooden desk in a simple headmaster's office in a school: plain light green wall, one big brown wooden desk, one window with sun, a small brass hand bell, both arms spread wide like a wise kind king, eyes closed, warm proud smile, mouth open. Medium shot from the front, he is alone in the picture.",
+  "w": 576,
+  "h": 1024,
   "seeds": [
+   7,
+   11,
    23
   ],
-  "up": 1
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
  },
  {
-  "id": "ha-samoona",
+  "id": "f08-04",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A young Iraqi man of about 24: messy black curly hair, thick black eyebrows, tired half-closed eyes, short black moustache, no beard, orange tracksuit jacket with zip and two white stripes on the sleeves. Seen from the front from the head to the waist, calm innocent face, mouth closed, he holds an Iraqi sandwich in both hands in front of his chest: a long pointed diamond shaped bread roll filled with round brown falafel balls, tomato and green salad on top. The sandwich is wrapped in white book pages with printed grey lines and one big transparent oil stain, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. a clever thin Iraqi schoolboy of about 13, drawn very simply: short neat black hair, big round glasses, smooth face, white shirt under a plain navy blue sweater, dark blue school backpack in a simple headmaster's office in a school: plain light green wall, one big brown wooden desk, one window with sun, a small brass hand bell, close-up of his face, sweet innocent smile, one eyebrow raised, he pushes his round glasses up with one finger, looking straight at the viewer. He is alone in the picture.",
+  "w": 576,
+  "h": 1024,
   "seeds": [
-   7
-  ],
-  "up": 1
+   7,
+   11,
+   23
+  ]
  },
  {
-  "id": "ha-samoonb",
+  "id": "f08-05",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A young Iraqi man of about 24: messy black curly hair, thick black eyebrows, tired half-closed eyes, short black moustache, no beard, orange tracksuit jacket with zip and two white stripes on the sleeves. Seen from the front from the head to the waist, calm innocent face, mouth closed, he holds an Iraqi sandwich in both hands in front of his chest: a long pointed diamond shaped bread roll filled with round brown falafel balls, tomato and green salad on top. The sandwich is wrapped in white book pages with printed grey lines and one big transparent oil stain, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) jumps up behind the brown wooden desk in a simple headmaster's office in a school: plain light green wall, one big brown wooden desk, one window with sun, a small brass hand bell, face bright red like a tomato, steam comes out of both ears, eyes wide open, mouth wide open and shouting, he presses a small brown wallet to his chest with both hands. Medium shot from the front, he is alone in the picture. The feeling is extreme and clear at first sight, much stronger than in real life.",
+  "w": 576,
+  "h": 1024,
   "seeds": [
-   11
-  ],
-  "up": 1
- },
- {
-  "id": "ha-samoonc",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A young Iraqi man of about 24: messy black curly hair, thick black eyebrows, tired half-closed eyes, short black moustache, no beard, orange tracksuit jacket with zip and two white stripes on the sleeves. Seen from the front from the head to the waist, calm innocent face, mouth closed, he holds an Iraqi sandwich in both hands in front of his chest: a long pointed diamond shaped bread roll filled with round brown falafel balls, tomato and green salad on top. The sandwich is wrapped in white book pages with printed grey lines and one big transparent oil stain, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
+   7,
+   11,
    23
   ],
-  "up": 1
- },
- {
-  "id": "hz-carrya",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene, whole body, seen from the side: A slim Iraqi shopkeeper of about 40: long face, short black hair, big thick curled black moustache, light blue shirt with rolled up sleeves, brown apron. He is bent forward very low like a porter, a huge white fridge lies on his bent back and is tied to him with a thick rope around his chest, his knees tremble, big eyes, open mouth, sweat drops. Behind him a small shop with washing machines. He is alone. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
+  "cure": [
+   "weak face"
   ],
-  "up": 1
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
  },
  {
-  "id": "hz-carryb",
+  "id": "f08-06",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene, whole body, seen from the side: A slim Iraqi shopkeeper of about 40: long face, short black hair, big thick curled black moustache, light blue shirt with rolled up sleeves, brown apron. He is bent forward very low like a porter, a huge white fridge lies on his bent back and is tied to him with a thick rope around his chest, his knees tremble, big eyes, open mouth, sweat drops. Behind him a small shop with washing machines. He is alone. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. In a simple headmaster's office in a school: plain light green wall, one big brown wooden desk, one window with sun, a small brass hand bell: the school cleaner, a thin cheerful Iraqi man of about 55, drawn very simply: short grey hair, no hat, smooth shaved face, plain light blue work coat sits like a king in the big chair behind the brown wooden desk, both feet on the desk, a small glass of red tea in his hand, relaxed happy smile. In front of the desk stands Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen (exactly the same person as in reference picture 1: same face, nose, eyebrows, moustache, cap and clothes, same drawing style) and sweeps the floor with a broom, very angry red face. Wide shot from the front, exactly two people in the picture. The feeling is extreme and clear at first sight, much stronger than in real life.",
+  "w": 576,
+  "h": 1024,
   "seeds": [
-   11
-  ],
-  "up": 1
- },
- {
-  "id": "hz-carryc",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene, whole body, seen from the side: A slim Iraqi shopkeeper of about 40: long face, short black hair, big thick curled black moustache, light blue shirt with rolled up sleeves, brown apron. He is bent forward very low like a porter, a huge white fridge lies on his bent back and is tied to him with a thick rope around his chest, his knees tremble, big eyes, open mouth, sweat drops. Behind him a small shop with washing machines. He is alone. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
+   7,
+   11,
    23
   ],
-  "up": 1
- },
- {
-  "id": "hm-booka",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Close-up: one thick brand new closed textbook with a plain shiny blue cover lies on a small wooden table, perfect and untouched, a pencil that was never sharpened and a glass of tea beside it. A modest living room in Baghdad in the evening behind it. Nobody is there. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
+  "cure": [
+   "weak face"
   ],
-  "up": 1
- },
- {
-  "id": "hm-bookb",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Close-up: one thick brand new closed textbook with a plain shiny blue cover lies on a small wooden table, perfect and untouched, a pencil that was never sharpened and a glass of tea beside it. A modest living room in Baghdad in the evening behind it. Nobody is there. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   11
-  ],
-  "up": 1
- },
- {
-  "id": "hp-carda",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A pompous smiling Iraqi man of about 45: shiny slicked-back black hair, thick black eyebrows, short trimmed black beard, very white teeth, shiny dark blue suit, light blue shirt, red tie. Seen from the front from the head to the waist, he smiles broadly with closed lips and holds out a small white blank business card between two fingers of one hand in front of his chest, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1
- },
- {
-  "id": "hp-cardb",
-  "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. A pompous smiling Iraqi man of about 45: shiny slicked-back black hair, thick black eyebrows, short trimmed black beard, very white teeth, shiny dark blue suit, light blue shirt, red tie. Seen from the front from the head to the waist, he smiles broadly with closed lips and holds out a small white blank business card between two fingers of one hand in front of his chest, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   11
-  ],
-  "up": 1
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
  }
 ]

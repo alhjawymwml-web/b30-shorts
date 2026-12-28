@@ -1,0 +1,87 @@
+{
+ "id": "f08",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "المية والخمسين سوة؟ 😂 #العراق #تحشيش #ضحك #طلاب #shorts",
+ "idea": "Hot now (28-12): the ministry takes the words 'schools of the excellent' out of the names (20 to 22-12-2026), pupils protest, one clip 'is the one with 100 equal to the one with 50?' 394K, the word pupils 13 to 1.1 million views in 4 days. Ours is not about the ministry: Abu Farhan is a headmaster and says all are equal. The boy asks: and your salary and the salary of the school cleaner? Then it is something else. Last picture: the cleaner sits in his chair with tea, he sweeps. Message: everybody likes equality until it reaches his own pocket. Both sides of the debate can laugh and answer yes or no. No minister, no ministry, not the boy of the clip.",
+ "end": [
+  "المية والخمسين بصف واحد؟",
+  "اكتب: إي لو لا"
+ ],
+ "voices": {
+  "f": [
+   "Fenrir",
+   ""
+  ],
+  "b": [
+   "Leda",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is an old, lovable Baghdad grandfather with a rough deep voice, today a school headmaster, proud and stubborn.",
+  "b": "He is a very clever, polite Iraqi schoolboy of about 13 from Baghdad with a light young voice, he talks a little too grown-up."
+ },
+ "lines": [
+  {
+   "scene": "ask",
+   "who": "b",
+   "say": "أستاذ، آني مية وهذا خمسين. شلون سوة؟",
+   "mark": "وهذا",
+   "after": 0.12,
+   "act": "polite but hurt, quick, proud on the word for hundred",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "equal",
+   "who": "f",
+   "say": "بابا، كلكم سواسية!",
+   "after": 0.2,
+   "act": "very kind and wise, slow, like a big speech, pleased with himself",
+   "vol": 1
+  },
+  {
+   "scene": "pay",
+   "who": "b",
+   "say": "زين أستاذ، وراتبك ويا راتب الفرّاش؟",
+   "after": 0.6,
+   "act": "innocent and sweet, small pause after the first two words, he knows exactly what he does",
+   "vol": 0,
+   "fx": [
+    [
+     "cricket",
+     "e+0.05",
+     0.5
+    ]
+   ]
+  },
+  {
+   "scene": "no",
+   "who": "f",
+   "say": "لااا! هاي غير شي!",
+   "after": 2.9,
+   "act": "explodes at once, loud, panic for his money",
+   "vol": 3,
+   "fx": [
+    [
+     "thud",
+     0,
+     0.6
+    ],
+    [
+     "pop",
+     "e+0.15",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

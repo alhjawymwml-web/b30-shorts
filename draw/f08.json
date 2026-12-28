@@ -1,0 +1,85 @@
+{
+ "id": "f08",
+ "sound": "",
+ "model": "klein4",
+ "size": [
+  576,
+  1024
+ ],
+ "title": "المية والخمسين سوة؟ 😂 #العراق #تحشيش #ضحك #طلاب #shorts",
+ "idea": "Hot now (28-12): the ministry takes the words 'schools of the excellent' out of the names (20 to 22-12-2026), pupils protest, one clip 'is the one with 100 equal to the one with 50?' 394K, the word pupils 13 to 1.1 million views in 4 days. Ours is not about the ministry: Abu Farhan is a headmaster and says all are equal. The boy asks: and your salary and the salary of the school cleaner? Then it is something else. Last picture: the cleaner sits in his chair with tea, he sweeps. Message: everybody likes equality until it reaches his own pocket. Both sides of the debate can laugh and answer yes or no. No minister, no ministry, not the boy of the clip.",
+ "look": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags.",
+ "shop": "a simple headmaster's office in a school: plain light green wall, one big brown wooden desk, one window with sun, a small brass hand bell",
+ "refs": {
+  "F": "draw/ref/F.jpg"
+ },
+ "people": {
+  "F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen",
+  "B": "a clever thin Iraqi schoolboy of about 13, drawn very simply: short neat black hair, big round glasses, smooth face, white shirt under a plain navy blue sweater, dark blue school backpack",
+  "C": "a chubby sleepy Iraqi schoolboy of about 13, drawn very simply: messy black hair, round smooth face, white shirt that hangs out, plain grey sweater",
+  "J": "the school cleaner, a thin cheerful Iraqi man of about 55, drawn very simply: short grey hair, no hat, smooth shaved face, plain light blue work coat"
+ },
+ "shots": [
+  {
+   "n": 1,
+   "at": "ask",
+   "draw": "{B} stands in {shop} and holds one large empty white sheet of paper with both hands in front of his chest towards the viewer, the sheet is completely blank, hurt proud face, mouth open. Medium shot from the front, he is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 2,
+   "at": 1.6,
+   "draw": "{C} sits on a school bench and sleeps with his head on the desk, mouth open, a little drool, one large empty white sheet of paper lies on his back, the sheet is completely blank and faces the viewer, a half-eaten sandwich in his hand. Medium shot from the front, he is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ],
+   "hush": "equal"
+  },
+  {
+   "n": 3,
+   "at": "equal",
+   "draw": "{F} sits behind the brown wooden desk in {shop}, both arms spread wide like a wise kind king, eyes closed, warm proud smile, mouth open. Medium shot from the front, he is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 4,
+   "at": "pay",
+   "draw": "{B} in {shop}, close-up of his face, sweet innocent smile, one eyebrow raised, he pushes his round glasses up with one finger, looking straight at the viewer. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 5,
+   "at": "no",
+   "draw": "{F} jumps up behind the brown wooden desk in {shop}, face bright red like a tomato, steam comes out of both ears, eyes wide open, mouth wide open and shouting, he presses a small brown wallet to his chest with both hands. Medium shot from the front, he is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  },
+  {
+   "n": 6,
+   "at": null,
+   "draw": "In {shop}: {J} sits like a king in the big chair behind the brown wooden desk, both feet on the desk, a small glass of red tea in his hand, relaxed happy smile. In front of the desk stands {F} and sweeps the floor with a broom, very angry red face. Wide shot from the front, exactly two people in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ]
+  }
+ ]
+}
