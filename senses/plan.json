@@ -1,14 +1,18 @@
 {
- "note": "The one plan of the firm. A film stands here from the first idea. c = whowins | altabiq | abufarhan. spare = goes out if the film is not checked the evening before. files = free voice files it still needs. ok = day the manager AND the stranger looked at the finished film. senses/board.py finds everything else by itself.",
- "keep": {"whowins": 4, "altabiq": 7, "abufarhan": 3},
+ "note": "The one plan of the firm. A film stands here from the first idea. c = whowins | altabiq | abufarhan. spare = goes out if the film is not checked the evening before. files = free voice files it still needs. ok = day the manager AND the stranger looked at the finished film. senses/board.py finds everything else by itself. after = the hit this film follows. swipe = second at which the stranger would leave (under 3 = not checked, whatever else is good). lessons = one sentence for every film 48 h after posting, by the id of the video.",
+ "keep": {
+  "whowins": 4,
+  "altabiq": 7,
+  "abufarhan": 3
+ },
  "voice_files_a_day": 20,
  "films": [
   {"id": "f03", "c": "abufarhan", "date": "2026-12-28", "name": "الطماطة بالمثقال", "ok": "2026-12-28"},
-  {"id": "d03", "c": "whowins", "date": "2026-12-28", "name": "الهند ترجع الصفر", "ok": "2026-12-27"},
+  {"id": "d03", "c": "whowins", "date": "2026-12-28", "name": "الهند ترجع الصفر", "ok": "2026-12-27", "after": "E2ICU0FCPsY"},
   {"id": "f04", "c": "abufarhan", "date": "2026-12-29", "name": "الزيدي وشلون ما يعصب", "spare": "farhan-f04-11"},
   {"id": "d04", "c": "whowins", "date": "2026-12-29", "name": "الصين ترجع كلشي", "ok": "2026-12-27"},
   {"id": "f08", "c": "abufarhan", "date": "2026-12-30", "name": "المية والخمسين", "files": 2, "spare": "farhan-f02-3"},
-  {"id": "h01", "c": "altabiq", "date": "2026-12-30", "name": "حمني: خبرة عشر سنين", "art": 1, "files": 1},
+  {"id": "h01", "c": "altabiq", "date": "2026-12-30", "name": "حمني: خبرة عشر سنين", "art": 1, "files": 1, "swipe": 2},
   {"id": "d07", "c": "whowins", "date": "2026-12-30", "name": "الصورة الجماعية", "spare": "سباق كرات"},
   {"id": "h02", "c": "altabiq", "date": "2026-12-31", "name": "حمني: السستم واگع", "art": 1, "files": 1},
   {"id": "d06", "c": "whowins", "date": "2026-12-31", "name": "راس السنة والچاي", "spare": "سباق كرات"},
@@ -27,6 +31,14 @@
   {"id": "h06", "c": "altabiq", "date": "2027-01-09", "name": "حمني 6"},
   {"id": "h07", "c": "altabiq", "date": "2027-01-10", "name": "حمني 7"},
   {"id": "f05", "c": "abufarhan", "date": "2027-01-11", "name": "معصب؟ لا", "files": 1},
-  {"id": "h08", "c": "altabiq", "date": "2027-01-11", "name": "حمني 8"}
- ]
+  {"id": "h08", "c": "altabiq", "date": "2027-01-11", "name": "حمني 8"},
+  {"id": "l02", "c": "whowins", "date": "2027-01-09", "name": "أنغيلا (.ai)، الفيلم الطويل الثاني", "long": 1}
+ ],
+ "goals": {
+  "day": "2027-01-31",
+  "followers": 100,
+  "middle": {"whowins": 5000, "altabiq": 3000, "abufarhan": 3000}
+ },
+ "lessons": {},
+ "lessons_from": "2026-12-26"
 }

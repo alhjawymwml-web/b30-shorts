@@ -22,20 +22,43 @@ def releases():
     return out
 
 
+good = lambda f: bool(f.get("ok")) and f.get("swipe", 9) >= 3  # a film that a stranger leaves before second 3 is not checked, however nice the rest is
+
+
 def look(f, R, S):
     """What is really done for one film: a list of six yes or no, and whether it is posted."""
     i, d = f["id"], f["date"]; new = lambda pre: max((v[0] for k, v in R.items() if k.startswith(pre)), default="")
     if f.get("auto"): return [True] * 6, d in S["race"]
     if i[0] == "f" and i[1:].isdigit():
         dr = J(f"draw/{i}.json", {}).get("shots", []); v = new(f"talk-{i}-"); m = new(f"farhan-{i}-2d")
-        return [bool(J(f"hero/{i}.json")), bool(dr) and all(s.get("pic") or s.get("own") for s in dr), bool(v), bool(m) and m > v, bool(f.get("ok")), any(t.startswith(f"farhan-{i}-2d") for t in S["fq"] + S["fp"])], any(t.startswith(f"farhan-{i}-") for t in S["fp"])
+        return [bool(J(f"hero/{i}.json")), bool(dr) and all(s.get("pic") or s.get("own") for s in dr), bool(v), bool(m) and m > v, good(f), any(t.startswith(f"farhan-{i}-2d") for t in S["fq"] + S["fp"])], any(t.startswith(f"farhan-{i}-") for t in S["fp"])
     if i[0] == "h" and i[1:].isdigit():
-        v = new(f"talk-{i}-"); m = new(f"hamni-{i}"); return [bool(J(f"stick/hamni/{i}.json")), bool(f.get("art")), bool(v), bool(m) and m > v, bool(f.get("ok")), any(t.startswith(f"hamni-{i}") for t in S["bq"] + S["bp"])], any(t.startswith(f"hamni-{i}") for t in S["bp"])
+        v = new(f"talk-{i}-"); m = new(f"hamni-{i}"); return [bool(J(f"stick/hamni/{i}.json")), bool(f.get("art")), bool(v), bool(m) and m > v, good(f), any(t.startswith(f"hamni-{i}") for t in S["bq"] + S["bp"])], any(t.startswith(f"hamni-{i}") for t in S["bp"])
     if i[0] in "dl" and i[1:].isdigit():
         e = J(f"drama/{i}.json", {}); w = [new(f"voice-{i}{k}-") for k in e.get("voices", {})]; f["files"] = sum(not x for x in w); full = bool(w) and all(w)
         m = R.get("long-" + i if f.get("long") else "race-" + d, ("",))[0]; q = any(x["id"] == i and x.get("ok") for x in S["long"]) if f.get("long") else S["themes"].get(d, {}).get("drama") == i
-        return [bool(e.get("lines")), (ROOT / f"drama/{i}.js").exists(), full, full and m > max(w), bool(f.get("ok")), q], (i in S["longp"]) if f.get("long") else d in S["race"]
+        return [bool(e.get("lines")), (ROOT / f"drama/{i}.js").exists(), full, full and m > max(w), good(f), q], (i in S["longp"]) if f.get("long") else d in S["race"]
     return [i in R] * 6, i in S["bp"]  # an older film that is one finished release
+
+
+def result(P, R):
+    """Not whether a film was on time, but whether it won: views, followers, the hit that wants a follower, the lesson that is missing."""
+    ours = collections.defaultdict(list)
+    for l in (HERE / "db/ours.jsonl").read_text(encoding="utf-8").splitlines():
+        if l.strip(): x = json.loads(l); ours[x["c"]].append(x)
+    subs = {}
+    for l in (HERE / "db/followers.jsonl").read_text(encoding="utf-8").splitlines():
+        if l.strip(): x = json.loads(l); subs[{"Who Wins?": "whowins", "الطابق الجاي": "altabiq", "حمني": "altabiq"}.get(x["c"], "abufarhan")] = x["subs"]
+    mid = lambda a: sorted(a)[len(a) // 2] if len(a) % 2 else sum(sorted(a)[len(a) // 2 - 1:len(a) // 2 + 1]) / 2
+    G = P["goals"]; out = {}; hits = []; todo = []; answered = {f.get("after") for f in P["films"]}
+    for c in CH:
+        a = sorted(ours[c], key=lambda x: x["at"]); v = [x["v"][-1][1] for x in a]; out[c] = {"subs": subs.get(c, 0), "subs_goal": G["followers"], "middle": round(mid(v[-5:])) if v else None, "goal": G["middle"][c], "best": max(v, default=None), "films": len(a)}
+        for k, x in enumerate(a):
+            old = v[max(0, k - 10):k]
+            if len(old) >= 2 and v[k] >= 3 * mid(old): hits.append({"id": x["id"], "c": c, "t": x["t"], "views": v[k], "times": round(v[k] / mid(old), 1), "answered": x["id"] in answered})
+            if x["at"][:10] >= P["lessons_from"] and (NOW - D.timedelta(hours=3)).replace(tzinfo=None) - D.datetime.fromisoformat(x["at"][:19]) >= D.timedelta(hours=48) and x["id"] not in P["lessons"]: todo.append({"id": x["id"], "t": x["t"]})
+    week = (NOW - D.timedelta(days=7)).strftime("%Y-%m-%dT"); made = {m.group(1) for t, z in R.items() for m in [re.match(r"(farhan-f\d+|hamni-h\d+|floor-e\d+|story-s\d+|long-l\d+|race-20\S+)", t)] if m and z[0] >= week}
+    return {"channels": out, "day": G["day"], "hits": hits, "lessons_missing": todo, "made7": len(made)}
 
 
 def people():
@@ -82,7 +105,7 @@ def make():
             k = min(free, need); free -= k; need -= k
         voice.append({"id": f["id"], "name": f["name"], "files": f["files"], "day": slot.isoformat(), "in_time": slot <= D.date.fromisoformat(f["date"]) - D.timedelta(days=1)})
     keep = {c: {"have": sum(f["c"] == c and f["n"] >= 5 and not f["posted"] and not f.get("auto") for f in out) + (len(old) if c == "altabiq" else 0), "want": w} for c, w in P["keep"].items()}
-    return {"made": NOW.strftime("%Y-%m-%d %H:%M"), "films": out, "voice": voice, "keep": keep, "odd": odd, "staff": people()}
+    return {"made": NOW.strftime("%Y-%m-%d %H:%M"), "films": out, "voice": voice, "keep": keep, "odd": odd, "staff": people(), "result": result(P, R)}
 
 
 def md(B):
@@ -92,6 +115,8 @@ def md(B):
         n = f["n"]; L.append(f"| {s(f['date'])} {f['at']} | {CH[f['c']][0]} | {f['name']} | {M[f['mark']]} | {'' if n == 6 or f['posted'] else STAGES[n][0] + ': ' + STAGES[n][2]} | {s(f['due']) if f['due'] and not f['posted'] else ''} |")
     L += ["", "## دور الأصوات (الأقرب موعداً أول، 20 ملف مجاني باليوم من الـ11)", ""] + [f"- {s(v['day'])}: {v['name']}, {v['files']} {'' if v['in_time'] else '🔴 ما يلحگ'}" for v in B["voice"]]
     L += ["", "## الاحتياطي (أفلام مفحوصة وجاهزة)", ""] + [f"- {CH[c][0]}: {k['have']} من {k['want']} {'✅' if k['have'] >= k['want'] else '🔴'}" for c, k in B["keep"].items()]
+    r = B["result"]; L += ["", f"## النتيجة (الهدف لحد {s(r['day'])})", "", "| القناة | المتابعين | الوسط لآخر 5 أفلام | أعلى فيلم |", "|---|---|---|---|"] + [f"| {CH[c][0]} | {x['subs']} من {x['subs_goal']} | {x['middle'] or 'بعده ماكو'} من {x['goal']} | {x['best'] or ''} |" for c, x in r["channels"].items()]
+    L += ["", f"أفلام خلصت بآخر 7 أيام: {r['made7']}"] + [f"- 🔥 {h['t']}: {h['views']} مشاهدة، {h['times']} أضعاف الوسط. {'وراه فيلم' if h['answered'] else '🔴 يريد فيلم وراه خلال 3 أيام'}" for h in r["hits"]] + [f"- 🔴 يريد درس بعد 48 ساعة: {x['t']}" for x in r["lessons_missing"]]
     return "\n".join(L) + "\n"
 
 
@@ -107,6 +132,9 @@ if __name__ == "__main__":
     for f in B["films"]:
         if f["mark"] in ("late", "today") and not f["posted"]: print(f["mark"].upper(), f["date"], f["id"], "waits for", STAGES[f["n"]][0], "due", f["due"], "| spare:", f.get("spare", "NONE"))
     for o in B["odd"]: print("ORDER", o["date"], "the plan says", o["plan"], "but the queue would post", o["queue"])
+    for h in B["result"]["hits"]:
+        if not h["answered"]: print("HIT", h["id"], h["views"], "views,", h["times"], "times the middle: give it a follower within 3 days (\"after\" in plan.json)")
+    for x in B["result"]["lessons_missing"]: print("LESSON missing", x["id"], x["t"])
     for c, k in B["keep"].items(): print("KEEP", c, k["have"], "of", k["want"])
     if "--page" in sys.argv:
         t = (HERE / "board.html").read_text(encoding="utf-8"); Path(sys.argv[sys.argv.index("--page") + 1]).write_text(t.replace("/*DATA*/null", json.dumps(B, ensure_ascii=False).replace("<", "\\u003c")), encoding="utf-8")

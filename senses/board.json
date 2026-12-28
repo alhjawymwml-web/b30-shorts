@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 06:26",
+ "made": "2026-12-28 06:34",
  "films": [
   {
    "id": "f03",
@@ -27,6 +27,7 @@
    "date": "2026-12-28",
    "name": "الهند ترجع الصفر",
    "ok": "2026-12-27",
+   "after": "E2ICU0FCPsY",
    "files": 0,
    "done": [
     true,
@@ -170,6 +171,7 @@
    "name": "حمني: خبرة عشر سنين",
    "art": 1,
    "files": 1,
+   "swipe": 2,
    "done": [
     true,
     true,
@@ -634,26 +636,6 @@
    "mark": "fine"
   },
   {
-   "id": "game",
-   "c": "whowins",
-   "date": "2027-01-09",
-   "name": "لعبة كرات (تنصنع وحدها)",
-   "auto": 1,
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": false,
-   "at": "16:07",
-   "due": null,
-   "mark": "ready"
-  },
-  {
    "id": "h06",
    "c": "altabiq",
    "date": "2027-01-09",
@@ -672,6 +654,27 @@
    "due": "2027-01-06",
    "mark": "fine",
    "spare": "المعلومة الجاية بالطابور"
+  },
+  {
+   "id": "l02",
+   "c": "whowins",
+   "date": "2027-01-09",
+   "name": "أنغيلا (.ai)، الفيلم الطويل الثاني",
+   "long": 1,
+   "files": 0,
+   "done": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 0,
+   "posted": false,
+   "at": "18:37",
+   "due": "2027-01-06",
+   "mark": "fine"
   },
   {
    "id": "game",
@@ -947,5 +950,46 @@
    3,
    3
   ]
+ },
+ "result": {
+  "channels": {
+   "whowins": {
+    "subs": 9,
+    "subs_goal": 100,
+    "middle": 1190,
+    "goal": 5000,
+    "best": 10758,
+    "films": 4
+   },
+   "altabiq": {
+    "subs": 14,
+    "subs_goal": 100,
+    "middle": 1498,
+    "goal": 3000,
+    "best": 1991,
+    "films": 6
+   },
+   "abufarhan": {
+    "subs": 0,
+    "subs_goal": 100,
+    "middle": null,
+    "goal": 3000,
+    "best": null,
+    "films": 0
+   }
+  },
+  "day": "2027-01-31",
+  "hits": [
+   {
+    "id": "E2ICU0FCPsY",
+    "c": "whowins",
+    "t": "They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts",
+    "views": 10758,
+    "times": 9.0,
+    "answered": true
+   }
+  ],
+  "lessons_missing": [],
+  "made7": 15
  }
 }

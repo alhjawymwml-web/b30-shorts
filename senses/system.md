@@ -23,6 +23,15 @@ Then posted, and after 48 h its numbers go to everybody who worked on it.
 7. **Three delays in one stage in a week** (senses/db/board.jsonl): mend that stage before the next film.
 8. **Who decides:** posts with a star alone, the others are checked (staff.md). The owner sees the first film of a new figure, and decides names, pictures of pages and anything that costs money. Everything else is the manager's.
 
+## So that the firm wins, not only posts on time (the owner, 28-12: "what must be changed so that the firm succeeds?")
+What our own numbers said that day: 20,253 views, 23 followers, 10 films; one film (Mexico) made 10,758 of the views; nearly no comments; 278 file changes to tools against 396 to films in the last two days.
+9. **Every channel has a goal in views and followers** (`goals` in plan.json), shown next to the dates: middle of the last five films at 48 h (Who Wins? 5,000, the others 3,000) and 100 followers each by 31-1. A goal, never a promise.
+10. **A hit gets a follower.** Three times the middle of the channel = the next film of the same shape with another story within 3 days ("after" in the plan). One hit proves nothing: if two followers stay under the middle, the shape was luck.
+11. **The first three seconds are a gate.** The stranger says at which second he would leave ("swipe"). Under 3 the film is not checked: change the opening, show it to a new stranger. After ten films compare this with the real curve of YouTube; if it is no better than a coin, the gate goes.
+12. **A lesson for every film after 48 h** ("lessons" in the plan, one sentence: where people left, what they wrote, what changes in the next film). The board asks for it until it is there.
+13. **Work goes to films:** 7 parts films with a date, 2 parts reserve, 1 part tools, and a tool only when a film on the board waits for it.
+14. **One long film a week** from 2-1: only long films bring the watch hours for money.
+
 ## The day (Baghdad)
 11:06 voices · 12:23 numbers of yesterday, comments, hot topic, board · 14:17 أبو فرحان (check 14:34) · 16:07 Who Wins? (check 16:21) · 17:47 channel 1 (check 17:58) · 20:52 hot topic, answers, board, spare decision until 22:00 · Thursday 20:41 numbers to the owner, six ideas for each channel.
 

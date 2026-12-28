@@ -21,26 +21,31 @@ ol{list-style:none;padding:0;margin:0 auto}#way li{display:grid;grid-template-co
 #rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 34px}#rules b{display:block;font-size:18px;line-height:1.4}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;margin-bottom:16px}.bar div{grid-column:1/-1;height:14px;background:var(--soft)}.bar div i{display:block;height:100%;background:var(--ink)}.bar strong{font-size:18px}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px 56px}
-.line{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px solid var(--soft)}.line span:last-child{white-space:nowrap}
+.line{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px solid var(--soft)}.line span:first-child{flex:1 1 0}.line span:last-child{white-space:nowrap}
 @media(max-width:560px){.film{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
 <header><h1 id="head">لوحة الشركة</h1><p id="sum"></p><div class="film top" aria-hidden="true"><span></span><div class="names" id="names"></div></div><div id="near"></div><details><summary>الأيام اللي بعدها</summary><div id="far"></div></details><p class="mute" id="made"></p></header>
-<section class="plane"><h2>كل فيلم يمر بنفس الطريق</h2><ol id="way">
+<section class="plane"><h2>النتيجة والهدف</h2><p class="mute" id="goal"></p><div class="two" id="res"></div><div id="hits"></div></section>
+<section><h2>كل فيلم يمر بنفس الطريق</h2><ol id="way">
 <li><b>النص</b><span>كاتب النكات والمدير</span><em>قبل 3 أيام</em><small>رسالة وحدة، نختارها من فكرتين</small></li>
 <li><b>الرسم</b><span>الرسام</span><em>قبل يومين</em><small>2D بس، وكل صورة تنشاف وحدها</small></li>
 <li><b>الصوت</b><span>المعلّق</span><em>قبل يومين</em><small>انفعال لكل جملة، والأقرب موعداً يتسجل أول</small></li>
 <li><b>المونتاج</b><span>المحرّك والمنتج</span><em>قبل يوم</em><small>حركة وموسيقى وكتابة، بزر واحد</small></li>
 <li><b>الفحص</b><span>المشاهد الغريب، وبعده المدير</span><em>ليلة النزول 21:00</em><small>واحد ما يعرف شي عن الفيلم يگول وين ما افتهم</small></li>
 <li><b>الطابور</b><span>الناشر</span><em>ليلة النزول 22:00</em><small>ينزل وحده بموعده، وبعد يومين ترجع أرقامه للكل</small></li></ol></section>
-<section><h2>القواعد</h2><div id="rules">
+<section class="plane"><h2>القواعد</h2><div id="rules">
 <div><b>المتأخر أول</b>ما نبدي بشي جديد وأكو فيلم متأخر.</div>
 <div><b>لا يوم فارغ ولا فيلم ناقص</b>اللي ما ينفحص لحد الـ22:00 ينزل بمكانه بديل محدد من البداية، وهو يتأجل.</div>
 <div><b>الموضوع الطايش يدخل بخط سريع</b>فيلم واحد باليوم بالكثير، ويمر بنفس الفحص.</div>
 <div><b>الاحتياطي دائماً مليان</b>إذا نقص، نكمله قبل أي تجربة جديدة.</div>
 <div><b>تأخير 3 مرات بنفس المرحلة</b>يعني المشكلة بالمرحلة، نصلحها قبل الفيلم الجاي.</div>
+<div><b>الناجح وراه فيلم</b>إذا فيلم جاب 3 أضعاف الوسط، ينزل فيلم بنفس الشكل وقصة ثانية خلال 3 أيام.</div>
+<div><b>أول 3 ثواني باب</b>إذا المشاهد الغريب يطلع قبلها، الفيلم ما ينزل إلا نغيّر بدايته.</div>
+<div><b>درس من كل فيلم</b>بعد 48 ساعة: وين طلعت الناس، شنو كتبوا، وشنو نغيّر بالجاي.</div>
+<div><b>7 أفلام، 2 احتياطي، 1 أدوات</b>هيج ينقسم الشغل، والأداة بس إذا فيلم ينتظرها.</div>
 <div><b>الأرقام تحكم</b>شي جديد واحد بكل فيلم، وبعد حوالي 10 أفلام نزيد اللي ينجح ونوگف اللي يفشل.</div></div></section>
-<section class="plane"><div class="two"><div><h2>الاحتياطي</h2><div id="keep"></div></div><div><h2>دور الأصوات</h2><p class="mute">20 ملف مجاني باليوم، يبدي 11:00</p><div id="voice"></div></div></div></section>
-<section><h2>الموظفين ودرجاتهم</h2><p class="mute">من نتائج شغلهم الحقيقي. اللي درجته واطية ما ينسمع رأيه لحد ما ينجح بامتحان.</p><div class="two" id="staff"></div></section>
+<section><div class="two"><div><h2>الاحتياطي</h2><div id="keep"></div></div><div><h2>دور الأصوات</h2><p class="mute">20 ملف مجاني باليوم، يبدي 11:00</p><div id="voice"></div></div></div></section>
+<section class="plane"><h2>الموظفين ودرجاتهم</h2><p class="mute">من نتائج شغلهم الحقيقي. اللي درجته واطية ما ينسمع رأيه لحد ما ينجح بامتحان.</p><div class="two" id="staff"></div></section>
 <script>
 {
 const B=/*DATA*/null,$=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),d=s=>'<bdi dir="ltr">'+ +s.slice(8)+'-'+ +s.slice(5,7)+'</bdi>',
@@ -54,6 +59,9 @@ near=B.films.filter(f=>f.date<lim),ready=near.filter(f=>f.n==6||f.posted).length
 $('sum').textContent=`${ready} من ${near.length} أفلام للأيام الثلاثة الجاية جاهزة، و${late?(late==1?'واحد':late)+' متأخر':'ماكو شي متأخر'}.`;
 $('names').innerHTML=S.map(s=>`<span>${s}</span>`).join('');$('near').innerHTML=days(near);$('far').innerHTML=days(B.films.filter(f=>f.date>=lim));
 $('made').innerHTML='آخر تحديث '+d(today)+' الساعة '+B.made.slice(11)+'. تتحدث كل يوم بجولة الـ12:23 وجولة الـ20:52.';
+const Z=B.result,N=n=>Number(n).toLocaleString('en');$('goal').innerHTML='لحد '+d(Z.day)+'. الفيلم العادي يعني وسط آخر 5 أفلام، حتى فيلم واحد ناجح ما يغشنا.';
+$('res').innerHTML=Object.entries(Z.channels).map(([c,x])=>`<div><h3 style="margin-top:0">${C[c]}</h3>`+[['متابعين',x.subs,x.subs_goal],['مشاهدات الفيلم العادي',x.middle||0,x.goal]].map(([n,h,w])=>`<div class="bar"><span>${n}</span><strong>${N(h)} من ${N(w)}</strong><div><i style="width:${Math.min(100,100*h/w)}%"></i></div></div>`).join('')+(x.best?`<p class="mute">أعلى فيلم ${N(x.best)}</p>`:'<p class="mute">أول فيلم ينزل اليوم</p>')+'</div>').join('');
+$('hits').innerHTML=Z.hits.map(h=>`<div class="line"><span><bdi>${e(h.t.replace(/#\S+/g,''))}</bdi></span><span>${N(h.views)}، ${h.answered?'وراه فيلم':'يريد فيلم وراه'}</span></div>`).join('')+Z.lessons_missing.map(x=>`<div class="line"><span><bdi>${e(x.t.replace(/#\S+/g,''))}</bdi></span><span style="color:var(--late)">يريد درس</span></div>`).join('');
 $('keep').innerHTML=Object.entries(B.keep).map(([c,k])=>`<div class="bar"><span>${C[c]}</span><strong>${k.have} من ${k.want}</strong><div><i style="width:${Math.min(100,100*k.have/k.want)}%"></i></div></div>`).join('');
 $('voice').innerHTML=B.voice.slice(0,9).map(v=>`<div class="line"><span>${e(v.name)}</span><span>${d(v.day)}${v.in_time?'':' <b style="color:var(--late)">ما يلحگ</b>'}</span></div>`).join('')||'<p>كل الأصوات مسجلة.</p>';
 const P=Object.entries(B.staff),h=Math.ceil(P.length/2),L=a=>'<div>'+a.map(([n,[r,t]])=>`<div class="line"><span>${e(n)}</span><span>${t?r+' من '+t:'بعده بدون نتائج'}</span></div>`).join('')+'</div>';
