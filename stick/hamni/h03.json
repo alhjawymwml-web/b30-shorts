@@ -65,9 +65,9 @@
   {
    "scene": "show",
    "who": "f",
-   "say": "اقرا.",
-   "after": 3.3,
-   "act": "very calm, one short word, turns the telephone round",
+   "say": "مغلق.",
+   "after": 3.9,
+   "act": "dead calm, one short word, turns the telephone round",
    "vol": -1,
    "fx": [
     [

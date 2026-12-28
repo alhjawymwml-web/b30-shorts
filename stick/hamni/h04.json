@@ -42,7 +42,7 @@
   {
    "scene": "poor",
    "who": "f",
-   "say": "أدري، خطية. ظلت جديدة.",
+   "say": "أدري، خطية. بعدها جديدة.",
    "after": 0.45,
    "act": "calm and full of pity for the book, dry",
    "vol": -1

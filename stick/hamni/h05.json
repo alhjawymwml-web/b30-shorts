@@ -6,7 +6,7 @@
  "title": "خليها علينا 😂 #حمني #العراق #تحشيش #shorts",
  "idea": "The seller says the polite Iraqi sentence 'leave it on us' (you need not pay). Hamni takes it word for word: the fridge is on the seller's back.",
  "end": [
-  "منو گالك خليها علينا وصدگ؟",
+  "منو گالك خليها علينا وطلع صدگ؟",
   "اكتبها بالتعليقات"
  ],
  "voices": {
@@ -25,12 +25,12 @@
  },
  "lines": [
   {
-   "scene": "free",
-   "who": "g",
-   "say": "الثلاجة؟ عيب، خليها علينا!",
-   "after": 0.12,
-   "act": "very warm and over-polite, hand on the heart",
-   "vol": 0,
+   "scene": "ask",
+   "who": "f",
+   "say": "بيش الثلاجة؟",
+   "after": 0.08,
+   "act": "calm, short, ordinary question",
+   "vol": -1,
    "fx": [
     [
      "pop",
@@ -38,6 +38,14 @@
      0.4
     ]
    ]
+  },
+  {
+   "scene": "free",
+   "who": "g",
+   "say": "عيب، خليها علينا!",
+   "after": 0.12,
+   "act": "very warm and over-polite, hand on the heart",
+   "vol": 0
   },
   {
    "scene": "ok",
@@ -79,6 +87,27 @@
   }
  ],
  "stage": [
+  {
+   "at": "ask",
+   "bg": "shop",
+   "blur": 3,
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.04
+   ],
+   "who": [
+    {
+     "p": "type",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "calm",
+     "talk": 1
+    }
+   ]
+  },
   {
    "at": "free",
    "bg": "shop",
