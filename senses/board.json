@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 11:25",
+ "made": "2026-12-28 11:26",
  "films": [
   {
    "id": "f03",
@@ -314,11 +314,11 @@
     true,
     true,
     true,
-    false,
+    true,
     false,
     false
    ],
-   "n": 3,
+   "n": 4,
    "posted": false,
    "at": "17:47",
    "due": "2026-12-30",
@@ -389,11 +389,11 @@
     true,
     true,
     true,
-    false,
+    true,
     false,
     false
    ],
-   "n": 3,
+   "n": 4,
    "posted": false,
    "at": "17:47",
    "due": "2026-12-31",
@@ -592,11 +592,11 @@
     true,
     true,
     true,
-    false,
+    true,
     false,
     false
    ],
-   "n": 3,
+   "n": 4,
    "posted": false,
    "at": "17:47",
    "due": "2027-01-05",
@@ -1117,7 +1117,7 @@
    }
   ],
   "lessons_missing": [],
-  "made7": 16
+  "made7": 19
  },
  "asks": [
   {

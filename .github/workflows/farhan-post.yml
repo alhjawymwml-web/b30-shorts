@@ -6,7 +6,7 @@ on:
       mode:
         description: "test = check the key and the channels, posts nothing. daily = post today's video if one is planned"
         type: choice
-        options: [test, daily]
+        options: [test, daily, wait]
         default: test
   schedule:
     # 14:17 Baghdad. The first ones are early on purpose, .github/wait.sh waits for the real time.
@@ -21,7 +21,7 @@ permissions:
   contents: write
 jobs:
   wait:
-    if: github.event_name == 'schedule'
+    if: github.event_name == 'schedule' || inputs.mode == 'wait'  # wait = started by hand hours early, posts at the right time (GitHub's own timers come late)
     runs-on: ubuntu-latest
     timeout-minutes: 350
     outputs:
@@ -48,4 +48,4 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY_FARHAN }}
           STATE: farhan/state.json
           QUEUE: farhan/queue.json
-          MODE: ${{ inputs.mode || (github.event_name == 'schedule' && 'daily' || 'test') }}
+          MODE: ${{ (github.event_name == 'schedule' || inputs.mode == 'wait') && 'daily' || inputs.mode || 'test' }}

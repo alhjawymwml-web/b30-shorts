@@ -9,7 +9,7 @@ on:
       mode:
         description: "test = only make a video. daily = post today's video if it is not posted yet"
         type: choice
-        options: [test, daily]
+        options: [test, daily, wait]
         default: test
       day:
         description: "Day for test, like 2026-12-27 (empty = today)"
@@ -27,7 +27,7 @@ permissions:
   contents: write
 jobs:
   wait:
-    if: github.event_name == 'schedule'
+    if: github.event_name == 'schedule' || inputs.mode == 'wait'  # wait = started by hand hours early, posts at the right time (GitHub's own timers come late)
     runs-on: ubuntu-latest
     timeout-minutes: 350
     outputs:
@@ -53,5 +53,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
-          MODE: ${{ inputs.mode }}
+          MODE: ${{ inputs.mode == 'wait' && 'daily' || inputs.mode }}
           DAY: ${{ inputs.day }}

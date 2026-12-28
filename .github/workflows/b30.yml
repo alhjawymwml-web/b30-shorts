@@ -10,7 +10,7 @@ on:
       mode:
         description: "test = check the key and the channels, posts nothing. daily = post today's video if it is not posted yet"
         type: choice
-        options: [test, daily]
+        options: [test, daily, wait]
         default: test
   schedule:
     # 17:47 Baghdad. The later ones finish a day when GitHub is late or a platform refuses.
@@ -26,7 +26,7 @@ permissions:
   contents: write
 jobs:
   wait:
-    if: github.event_name == 'schedule'
+    if: github.event_name == 'schedule' || inputs.mode == 'wait'  # wait = started by hand hours early, posts at the right time (GitHub's own timers come late)
     runs-on: ubuntu-latest
     timeout-minutes: 350
     outputs:
@@ -51,7 +51,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-          MODE: ${{ inputs.mode || (github.event_name == 'schedule' && 'daily' || 'test') }}
+          MODE: ${{ (github.event_name == 'schedule' || inputs.mode == 'wait') && 'daily' || inputs.mode || 'test' }}
       - name: Numbers of the last posts
         if: always()
         continue-on-error: true
