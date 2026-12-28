@@ -49,9 +49,6 @@ jobs:
           python3 senses/stay.py || true  # how long people stay in the films of Who Wins?
           python3 senses/learn.py --collect || true  # every tool into its own data base, then forecasts are checked and the weights change
           sudo apt-get install -y -qq python3-pil python3-numpy > /dev/null && /usr/bin/python3 senses/face.py || true
-          git config user.name b30-bot; git config user.email b30-bot@users.noreply.github.com
-          git add senses/*.md senses/*.json senses/db; git diff --cached --quiet && exit 0
-          git commit -q -m "senses: today"
-          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 4; done; exit 1
+          bash .github/bot.sh "senses: today" senses/*.md senses/*.json senses/db
       - if: steps.ear.outcome == 'failure' || steps.hot.outcome == 'failure' || steps.people.outcome == 'failure'
         run: echo 'The ear, the trend hunter or the people eye failed, see its step'; exit 1
