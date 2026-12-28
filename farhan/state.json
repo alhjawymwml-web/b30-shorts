@@ -1,10 +1,1 @@
-{
- "enabled": true,
- "youtube": "UCRTXszgSpxwFbynIBkyuRCA",
- "services": [
-  "youtube",
-  "instagram"
- ],
- "current": null,
- "log": []
-}
+{"enabled": true, "youtube": "UCRTXszgSpxwFbynIBkyuRCA", "services": ["youtube", "instagram"], "current": null, "log": [{"tag": "farhan-f03-2e", "done": {"youtube": {"id": "6b32453ec2d107f903615f3e", "status": "sent", "link": "https://www.youtube.com/watch?v=AUVngQKWbnw"}, "instagram": {"id": "6b324543566862e1b5c5b4cc", "status": "sent", "link": "https://www.instagram.com/reel/DhfYEL-yJlw/"}}}]}
