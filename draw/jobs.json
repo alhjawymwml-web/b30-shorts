@@ -1,30 +1,114 @@
 [
  {
-  "id": "vk0622a",
+  "id": "fm-a7",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: everything stays the same, only the black telephone and its cable at the side of the head are gone, there is a normal ear and plain orange wall instead. No telephone anywhere. He holds the big plain round metal tray with both hands like a steering wheel, nothing is on the tray.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, plain light orange wall. No writing, no signs, no flags. Edit of the reference picture: the same funny Iraqi man, but twenty-five years younger, he is 42 years old now, in his best years, strong and stocky with a little belly: smooth tanned skin without old wrinkles, thick black eyebrows, a big thick jet-black moustache as one simple shape, a big nose in normal skin colour, lively awake brown eyes, no grey hair anywhere. Seen from the front from the head to the waist, exactly two arms hanging down. No cap: short black hair that is getting thin at the front, black stubble on the cheeks. He wears the same plain cream-white collarless dishdasha with one chest pocket and a pen.",
   "w": 432,
   "h": 768,
   "seeds": [
    7
   ],
-  "up": 1,
+  "up": 0,
   "refs": [
-   "release:draw-37/hy-f0622a-7.png"
+   "draw/ref/F.jpg"
   ]
  },
  {
-  "id": "vk0622b",
+  "id": "fm-a21",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes. No writing, no signs, no flags. Edit of the reference picture: everything stays the same, only the black telephone and its cable at the side of the head are gone, there is a normal ear and plain orange wall instead. No telephone anywhere. He holds the big plain round metal tray with both hands like a steering wheel, nothing is on the tray.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, plain light orange wall. No writing, no signs, no flags. Edit of the reference picture: the same funny Iraqi man, but twenty-five years younger, he is 42 years old now, in his best years, strong and stocky with a little belly: smooth tanned skin without old wrinkles, thick black eyebrows, a big thick jet-black moustache as one simple shape, a big nose in normal skin colour, lively awake brown eyes, no grey hair anywhere. Seen from the front from the head to the waist, exactly two arms hanging down. No cap: short black hair that is getting thin at the front, black stubble on the cheeks. He wears the same plain cream-white collarless dishdasha with one chest pocket and a pen.",
   "w": 432,
   "h": 768,
   "seeds": [
    21
   ],
-  "up": 1,
+  "up": 0,
   "refs": [
-   "release:draw-37/hy-f0622a-7.png"
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "fm-b7",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, plain light orange wall. No writing, no signs, no flags. Edit of the reference picture: the same funny Iraqi man, but twenty-five years younger, he is 42 years old now, in his best years, strong and stocky with a little belly: smooth tanned skin without old wrinkles, thick black eyebrows, a big thick jet-black moustache as one simple shape, a big nose in normal skin colour, lively awake brown eyes, no grey hair anywhere. Seen from the front from the head to the waist, exactly two arms hanging down. No cap: thick short black hair combed neatly to the back. He wears a plain dark brown leather jacket over a cream-white collarless dishdasha.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 0,
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "fm-b21",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, plain light orange wall. No writing, no signs, no flags. Edit of the reference picture: the same funny Iraqi man, but twenty-five years younger, he is 42 years old now, in his best years, strong and stocky with a little belly: smooth tanned skin without old wrinkles, thick black eyebrows, a big thick jet-black moustache as one simple shape, a big nose in normal skin colour, lively awake brown eyes, no grey hair anywhere. Seen from the front from the head to the waist, exactly two arms hanging down. No cap: thick short black hair combed neatly to the back. He wears a plain dark brown leather jacket over a cream-white collarless dishdasha.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 0,
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "fm-c7",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, plain light orange wall. No writing, no signs, no flags. Edit of the reference picture: the same funny Iraqi man, but twenty-five years younger, he is 42 years old now, in his best years, strong and stocky with a little belly: smooth tanned skin without old wrinkles, thick black eyebrows, a big thick jet-black moustache as one simple shape, a big nose in normal skin colour, lively awake brown eyes, no grey hair anywhere. Seen from the front from the head to the waist, exactly two arms hanging down. No cap: short black hair with a high forehead, black stubble. He wears a plain dark green striped polo shirt that is a little tight over the belly, and grey trousers.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 0,
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "fm-c21",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, plain light orange wall. No writing, no signs, no flags. Edit of the reference picture: the same funny Iraqi man, but twenty-five years younger, he is 42 years old now, in his best years, strong and stocky with a little belly: smooth tanned skin without old wrinkles, thick black eyebrows, a big thick jet-black moustache as one simple shape, a big nose in normal skin colour, lively awake brown eyes, no grey hair anywhere. Seen from the front from the head to the waist, exactly two arms hanging down. No cap: short black hair with a high forehead, black stubble. He wears a plain dark green striped polo shirt that is a little tight over the belly, and grey trousers.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 0,
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "fm-d7",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, plain light orange wall. No writing, no signs, no flags. Edit of the reference picture: the same funny Iraqi man, but twenty-five years younger, he is 42 years old now, in his best years, strong and stocky with a little belly: smooth tanned skin without old wrinkles, thick black eyebrows, a big thick jet-black moustache as one simple shape, a big nose in normal skin colour, lively awake brown eyes, no grey hair anywhere. Seen from the front from the head to the waist, exactly two arms hanging down. The same plain white skullcap with short black hair at the sides. He wears the same cream-white collarless dishdasha with rolled-up sleeves and one chest pocket with a pen.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 0,
+  "refs": [
+   "draw/ref/F.jpg"
+  ]
+ },
+ {
+  "id": "fm-d21",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, plain light orange wall. No writing, no signs, no flags. Edit of the reference picture: the same funny Iraqi man, but twenty-five years younger, he is 42 years old now, in his best years, strong and stocky with a little belly: smooth tanned skin without old wrinkles, thick black eyebrows, a big thick jet-black moustache as one simple shape, a big nose in normal skin colour, lively awake brown eyes, no grey hair anywhere. Seen from the front from the head to the waist, exactly two arms hanging down. The same plain white skullcap with short black hair at the sides. He wears the same cream-white collarless dishdasha with rolled-up sleeves and one chest pocket with a pen.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 0,
+  "refs": [
+   "draw/ref/F.jpg"
   ]
  }
 ]
