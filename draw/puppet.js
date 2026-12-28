@@ -22,6 +22,7 @@ const ease = (t) => { t = Math.max(0, Math.min(1, t)); return t * t * (3 - 2 * t
     }
     const bl = hash(Math.floor(T * 1.3) + s.n * 7) > 0.35 && (T * 1.3) % 1 < 0.14; if (p.eyes && bl) for (const [X, Y, r, c2] of p.eyes) { x.fillStyle = c2 ? col(c2) : skin; x.beginPath(); x.ellipse(X, Y, r, r, 0, 0, 7); x.fill(); x.strokeStyle = INK; x.lineWidth = r > 25 ? 4 : 2.6; x.beginPath(); x.moveTo(X - r * 0.8, Y + 2); x.quadraticCurveTo(X, Y + r * 0.5, X + r * 0.8, Y + 2); x.stroke(); }
     if (over) x.drawImage(over, 0, -m * (p.big ? 4 : 1.5), im.width, im.height); else if (p.stache) stache(p.stache, m * (p.big ? 9 : 3));
+    for (const [X, Y, at, r] of p.glint || []) { const g = (T - at) / .45; if (g > 0 && g < 1) { const R = r * Math.sin(g * Math.PI); x.save(); x.translate(X, Y); x.rotate(g * .8); x.fillStyle = "#fffbe8"; x.strokeStyle = "#ffb52e"; x.lineWidth = 2; x.beginPath(); for (let j = 0; j < 8; j++) { const q = j * Math.PI / 4, u = j % 2 ? R * .16 : R; x.lineTo(Math.cos(q) * u, Math.sin(q) * u); } x.closePath(); x.stroke(); x.fill(); x.restore(); } }  // "glint": [[x, y, second, size], ..]
     if (!ff.stdin.write(c.toBuffer("image/jpeg", 95))) await new Promise((r) => ff.stdin.once("drain", r));
   }
   ff.stdin.end(); ff.on("close", (q) => console.log("PUPPET", s.n, n, "pictures", q));
