@@ -1,58 +1,58 @@
-# Eye, 2026-12-28 12:22 Baghdad
+# Eye, 2026-12-28 21:56 Baghdad
 
 Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.
 
 ## Searched today in Iraq (Google)
 
-- ⚠ cuba (100+): Live updates: US attacks Cuba with ‘precision strikes’
-- كوبا (1000+): ترمب: الجيش الأمريكي وجّه ضربة دقيقة إلى كوبا
-- سعر الدولار اليوم في مصر (100+): استقرار سعر الدولار مقابل الجنيه فى بداية تعاملات اليوم الإثنين
-- شيرين عبدالوهاب (500+): طبيب شيرين يكشف مفاجأة حول خسارة وزنها.. في 25 يوما فقط
-- أرقام (1000+): صناع السوق السعودي.. 5 مؤسسات تغطي 189 ورقة مالية
-- الحشد الشعبي (200+): الحشد الشعبي: انتشار أمني في سهل نينوى تزامناً مع أعياد الميلاد ورأس السنة » وكالة الانباء العراقية (واع) اخبار العراق
-- مجلس الخدمة العامة الاتحادي (200+): مجلس الخدمة يكشف عن توجه لتدوير موظفي الدولة.. إليكم التفاصيل
-- آبوهوا (500+)
-- weather (5000+): WEATHER ALERT: Powerful nor'easter slams DMV Monday with heavy rain, winds and snow
-- hava durumu (500+): İstanbul için kritik uyarı. Balkanlardan geliyor donduracak
+- الأهلي ضد الاتحاد السكندري (200+): جدول مباريات اليوم الإثنين 28 ديسمبر 2026 .. القنوات الناقلة والمعلقين
+- حمزة عبد الكريم (100+): قبل شروط اللاعب وبرشلونة.. حمزة عبد الكريم على أعتاب ناد جديد كووورة
+- ⚠ e (100+): Five arrested after fight at Little Rock Chuck E. Cheese, police say
+- وزارة المالية (1000+)
+- لامين يامال (1000+): أنظار العالم تتجه إلى دبي لمتابعة جوائز "غلوب سوكر 2026"
+- موعد اذان المغرب (200+): موعد أذان العشاء اليوم الإثنين في القاهرة والمحافظات
+- هيفاء وهبي (200+): هيفاء وهبي تفاجئ جمهورها بإطلالة جريئة وأنثوية في أبوظبي
+- خبر (500+): فنلندا تكشف تفاصيل اتصال بوتين بشأن الصاروخ الروسي
+- كلوب سوكر (100+): حكيمي ويامال ومبابي.. أبرز المتوجين بجوائز جلوب سوكر 2026
+- جنات (500+): تزامنا مع التحقيق.. جنات تتبرأ: منير ليس المقصود
 
 ## Searched today in Saudi Arabia
 
-- مشروع (200+): منشور لترامب يثير تساؤلات.. حول "تايوان والصين"
-- david bedingham (1000+): Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test
-- australia national cricket team vs new zealand national cricket team (5000+): Blundell century gives New Zealand chance of famous series victory
-- उत्तर प्रदेश (100+): UP seaman stranded on UAE vessel for 17 months, family seeks help as ship develops hole
-- سعر الدولار اليوم (500+): سعر الدولار في مصر يعود للارتفاع.. تجاوز 54 جنيهاً مجدداً
-- حساب المواطن (2000+): 'حساب المواطن'.. خطوات الاستعلام عن نتائج اعتراضات الأهلية
-- sam altman (100+): Exclusive Sam Altman’s Napa compound gets major upgrades as Silicon Valley elites buzz over doomsday bunkers
-- كوبا (2000+): ترمب: وجّهنا ضربة «دقيقة» لكوبا ودمّرنا جميع الأسلحة الهجومية
-- ⚠ أحمد منيب (500+): بعد وفاة الكينغ.. موقف حاسم من ورثة الملحن أحمد منيب
-- দৈনিক প্রথম আলো (100+): মুক্তিযুদ্ধের ইতিহাস হোক দলীয় প্রভাবমুক্ত
+- ترتيبات نادى الجونه – غزل المحلة (1000+): علاء عبد العال يعلن تشكيل الجونة لمواجهة غزل المحلة في الدوري
+- مستثمر (100+): السعودية تعوّض 16 ألف مستثمر تضرروا من التلاعب بسهم "دار الأركان"
+- al ahly vs al ittihad (1000+): Official XIs confirmed for tonight's Egyptian League clash: 2nd placed Al Ahly SC vs 4th placed Al Ittihad Alexandria at Al Salam Stadium
+- هطول (1000+): من يناير إلى مارس.. هطول أمطار أعلى من المعدل الطبيعي على أجزاء واسعة من السعودية
+- الأهلي ضد الاتحاد السكندري (10000+): بث مباشر لمباراة الأهلي ضد الاتحاد السكندري في الدوري المصري
+- جلوب سوكر (100+): يامال بعد التتويج: تمثيل برشلونة متعة.. وهذه رسالتي للأطفال
+- جنات (2000+): «الشاهدة الوحيدة».. «المهن الموسيقية»: جنات ليست متهمة بالإساءة لمنير
+- মাশরাফি মর্তুজা (200+): মাশরাফি বিন মুর্তজা ও তার বাবা গ্রেপ্তার
+- ⚠ أسعد حسن الشيباني (200+): وزير خارجية مصر في أول زيارة إلى سوريا منذ سقوط الأسد.. ماذا بحث مع الشيباني؟
+- همام الهمامي (200+): صفقة همام.. فصل جديد في صراع الهلال والنصر
 
 ## Searched today in Egypt
 
-- شهادات البنك الأهلي المصري (200+): البنك الأهلي يرفع العائد على الشهادات المتدرجة ليصل إلى 23%
-- الابراج (500+): برج الحمل.. حظك اليوم الإثنين 28 ديسمبر: طاقة متجددة
-- sam altman (100+): Exclusive Sam Altman’s Napa compound gets major upgrades as Silicon Valley elites buzz over doomsday bunkers
-- المرور (1000+): خدمة "بريدى" لإرسال شهادات براءة الذمة من المخالفات المرورية بالبريد
-- توبا بويوكستون (100+): أحمد عز يعود إلى المنافسة في موسم رمضان عبر «الأمير»
-- كوبا (1000+): ترامب: الجيش الأمريكى والقيادة الجنوبية وجها ضربة دقيقة إلى كوبا
-- ⚠ محكمة (200+): محاكمة 9 متهمين فى قضية "فساد التموين".. اليوم
-- ⚠ أحمد منيب (2000+): بعد وفاة الكينغ.. موقف حاسم من ورثة الملحن أحمد منيب
-- شيرين عبدالوهاب (500+): إطلالة شيرين بالأحمر تشغل التواصل.. وزينة تكشف السر
-- wetter (200+): So wird das Wetter am Mittwoch
+- مباريات الأهلي (200+): مواعيد مباريات الأهلي والزمالك وبيراميدز فى كأس مصر.. مواجهات قوية بدور الـ16
+- تردد اون سبورت (5000+): مصطفى زيكو يقود هجوم بيراميدز أمام الزمالك فى قمة الجولة بالدوري المصري
+- جوائز جلوب سوكر (500+): الأهلي يحتفل بجائزة النادي التاريخي من جلوب سوكر: اسمنا مالي الكون
+- اون سبورت بث مباشر (10000+): بالكربون.. تسلل الزمالك المثير أمام بيراميدز احتسب من قبل على الأهلي (فيديو)
+- محمد هنيدي (100+): محمد رمضان يحذف فيديو ترويجى لأغنيته.. اعرف السبب
+- امير عيد (100+): طليقة أمير عيد تكشف سراً: هو طلب الانفصال وارتبط من ساعتها
+- al ahly vs al ittihad (20000+): Al Ahly wrap up training ahead of Ittihad Alexandria game
+- مركز بيانات (200+): مشروع بريطاني ألماني لمراكز بيانات في مصر باستثمارات 14 مليار دولار
+- رضا البحراوي بطل ع الابطال (100+): رضا البحراوى يطرح أحدث أغانيه بعنوان "بطل ع الأبطال"
+- تسعير (2000+): رسميًا بعد قرار لجنة التسعير.. سعر أنبوبة البوتاجاز للمنازل اليوم الاثنين
 
 ## Searched today in the USA
 
-- brad pitt movies cliff booth (200+): Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher 
-- sydney fc (100+): Sydney FC vs Macarthur FC prediction and betting tips 28 December 2026
-- venezuela (100+): Nearly a Year After Maduro, Gustavo Baquero on Investing in Venezuelan Energy
-- lol (100+): Tencent to shut down League of Legends Esports Manager
-- ⚠ war (200+): Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report
-- 微博 (100+): 知名自媒体“兽爷”微博被禁言
-- ⚠ politico (100+): Why Russia’s war against Ukraine won’t end in 2027
-- ⚠ the guardian (200+): Trump Jr says campaigning for the Republican party has become ‘harder’
-- ozempic (100+): The curious collision of cannabis and weight-loss drugs
-- ⚠ ataque a cuba (500+): En vivo: Trump anuncia que EE. UU. lanzó un ataque militar contra Cuba
+- cholangiocarcinoma (200+): Genetic Drivers of Cholangiocarcinoma Revealed
+- michael hawkins jr (500+): Michael Hawkins to return for 2027 season at WVU
+- st. brown availability lions giants (2000+): Amon-Ra St. Brown Doing All He Can To Play Monday Night vs. The Giants, Per Jay Glazer
+- golden knights vs wild (5000+): NHL Tonight: Golden Knights-Wild, Lightning-Hurricanes highlight seven-game Monday
+- al ahly vs al ittihad (200+): Today's Football Matches (28 Dec 2026): Al Ahly, FC Porto, Simba SC and Braga – Kick-Off Times (GMT) and TV Channels
+- robinhood (1000+): Robinhood Customer Assets Could Hit $1 Trillion By 2030 As HOOD Evolves Beyond Trading, Predicts Northwise Projects
+- jauan jennings (1000+): Jauan Jennings agrees to sign with Commanders practice squad
+- shedeur sanders stays in bounds (500+): Shedeur Sanders shares mind-numbing answer when asked about staying in bounds on crucial play in Browns' loss
+- the irishman (500+): Robert De Niro's 3.5-Hour Gangster Comeback Officially Sets New Release
+- marítimo vs braga (500+): Franclim quer «mudar rapidamente» o «registo penoso» do SC Braga fora de casa
 
 ## Most read, English Wikipedia
 
@@ -79,29 +79,29 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 
 ## Sport, Iraq
 
-- 7 معلومات عن مباراة الأهلي والاتحاد السكندري اليوم الإثنين فى الدوري المصري - اليوم السابع
-- أحمد فتحي: شجعت الزمالك أمام بيراميدز.. الشناوي حارس مصر الأول.. وشوبير مكانه أوروبا - يلاكورة
-- فيتوريا يكشف سر إسقاط النصر ويوجه رسالة مؤثرة لجماهيره! - Kooora
+- ⚠ تشكيل الأهلى ضد الاتحاد السكندرى فى الدورى.. إمام وصلاح أساسيان - اليوم السابع
+- السعيد ليس الأفضل.. تقييم لاعبي بيراميدز والزمالك (صور) - يلاكورة
+- الأهلي يحتفل بجائزة النادي التاريخي من جلوب سوكر: اسمنا مالي الكون - اليوم السابع
+- قبل شروط اللاعب وبرشلونة.. حمزة عبد الكريم على أعتاب ناد جديد كووورة - Kooora
+- دوناروما يحسم موقفه من الانتقال إلى إنتر ميلان - يلاكورة
+- إبراهيم فايق: بطولة السوبر المصري دخلت مرحلة صعبة - صدى البلد
+- بوستيكوجلو: لم أشعر بأن النصر ناد كبير أمام الوصل.. ونحتاج إلى دعم القائمة للمنافسة - FilGoal
+- عباس يدعم الزمالك بـ41 مليونا.. ويطلق تصريحات قوية بعد لقاء بيراميدز - Kooora
+- 5 تساؤلات مهمة عن مواجهة الزمالك وبيراميدز فى الدوري المصري الليلة - اليوم السابع
 - مانشستر يونايتد يحقق فوزاً ثميناً أمام نوتينغهام فورست - beIN SPORTS
-- اعتذار الأهلي عن السوبر المصري يشعل الجدل.. عقوبة وغرامة - سكاي نيوز عربية
-- إنجاز كاب فيردي وهبوط مانشستر يونايتد.. 5 مفاجآت في كرة القدم العالمية عام 2026 (صور) - يلاكورة
-- أرتيتا: أشعر بالإحباط بعد التعادل مع كريستال بالاس - FilGoal
-- ماريسكا يرسل دوناروما إلى دكة الاحتياط - العربية
-- مصطفى زيكو يقود هجوم بيراميدز أمام الزمالك فى قمة الجولة بالدوري المصري - اليوم السابع
-- زوجة إنزاجي تكشف موعد عودته لقيادة الهلال - FilGoal
 
 ## Science, world
 
-- Astronauts remove and replace failed coolant pump module on ISS spacewalk - Space
-- APOD: 2026 December 28 - Moon Corona, Halo, and Arcs over Manitoba - NASA Science (.gov)
+- NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live - Space
+- Video Astronauts perform emergency spacewalk - ABC News - Breaking News, Latest News and Videos
+- The moon and sun team up for another banner year of space spectaculars in 2027 - AP News
+- Our 6 favorite astrophotos of 2026, captured by you - Space
 - How to watch the last supermoon of the year - AP News
-- We made some big predictions for 2026 in spaceflight. How did we do? - Ars Technica
-- Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight - Space
-- 22 Incredible Scientific Discoveries Made In 2026 - PinkNews
-- Watching The Geminids By Radio - Hackaday
-- Astronomer Says the Scientific Establishment Is Completely Wrong About Dark Matter - Futurism
-- NASA Says Its Moon Base Will Need Military Protection - Futurism
-- NASA's Roman telescope captures 10 million stars sparkling in the biggest galaxy bound to the Milky Way — Space photo of the week - Live Science
+- For 100 Years, Scientists Have Been Glued to This Offbeat Experiment - The New York Times
+- Why zombie-ant corpses linger longer - Ars Technica
+- Rare 140,000-year-old bone reveals new secrets of a mysterious human relative - Science Daily
+- Physicist Says the Universe May Have Created Natural Time Machines - Futurism
+- A New Study Suggests Gravity Could Somehow Be Flipped in The Quantum Realm - ScienceAlert
 
 ## Public holidays of the next 7 days
 

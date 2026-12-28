@@ -1,4 +1,4 @@
-# Profiles, 2026-12-28 12:25 Baghdad
+# Profiles, 2026-12-28 21:59 Baghdad
 
 Made by `senses/face.py`: what a stranger sees, against `senses/accounts.json`.
 
@@ -6,7 +6,7 @@ Made by `senses/face.py`: what a stranger sees, against `senses/accounts.json`.
 - picture at 48 pixels: contrast 0.25, colour 0.35, stands out 0.41, detail 0.186
 - can change it: me: description, words, country, lists. Owner: name, picture, banner
 
-## youtube @whowin121: 9 followers, 1 to change
+## youtube @whowin121: 14 followers, 1 to change
 - no search words
 - picture at 48 pixels: contrast 0.16, colour 0.63, stands out 1.04, detail 0.118
 - can change it: owner (this account is not connected)

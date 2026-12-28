@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 16:02",
+ "made": "2026-12-28 21:59",
  "films": [
   {
    "id": "f03",
@@ -50,10 +50,10 @@
     true
    ],
    "n": 6,
-   "posted": false,
+   "posted": true,
    "at": "16:07",
    "due": null,
-   "mark": "ready"
+   "mark": "posted"
   },
   {
    "id": "f11",
@@ -784,7 +784,7 @@
  ],
  "keep": {
   "whowins": {
-   "have": 1,
+   "have": 0,
    "want": 4
   },
   "altabiq": {
@@ -827,8 +827,8 @@
    60
   ],
   "المحرّك": [
-   84,
-   84
+   103,
+   103
   ],
   "المنتج": [
    53,
@@ -855,17 +855,17 @@
   },
   "channels": {
    "whowins": {
-    "subs": 9,
+    "subs": 14,
     "subs_goal": 100,
-    "middle": 1190,
+    "middle": 1202,
     "goal": 5000,
-    "best": 10915,
-    "films": 4
+    "best": 10958,
+    "films": 5
    },
    "altabiq": {
     "subs": 14,
     "subs_goal": 100,
-    "middle": 1499,
+    "middle": 1500,
     "goal": 3000,
     "best": 1991,
     "films": 6
@@ -873,10 +873,10 @@
    "abufarhan": {
     "subs": 0,
     "subs_goal": 100,
-    "middle": null,
+    "middle": 3,
     "goal": 3000,
-    "best": null,
-    "films": 0
+    "best": 3,
+    "films": 1
    }
   },
   "day": "2027-01-31",
@@ -895,12 +895,21 @@
     "id": "E2ICU0FCPsY",
     "c": "whowins",
     "t": "They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts",
-    "views": 10915,
+    "views": 10958,
     "times": 9.2,
     "answered": true
    }
   ],
-  "lessons_missing": [],
+  "lessons_missing": [
+   {
+    "id": "E2ICU0FCPsY",
+    "t": "They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts"
+   },
+   {
+    "id": "qRE8I9VSLI8",
+    "t": "بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts"
+   }
+  ],
   "made7": 27
  },
  "asks": [
