@@ -1,8 +1,22 @@
 [
  {
-  "id": "hz-carrya",
+  "id": "hv-sisa",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, slightly blurred painted background. Absurd funny scene, whole body, seen from the front: a cheerful round Iraqi shopkeeper of about 45: short black hair, thick black moustache, big smile with closed lips, light blue shirt with rolled up sleeves, brown apron, long dark grey trousers and black shoes. Now he sweats with wide open eyes, his knees are bent, he carries a tall white two-door fridge on his back, tied with a rope over his shoulders; the fridge has two closed doors with two long silver handles and is clearly a fridge. Behind him a small shop full of fans and washing machines. He is alone. No writing, no letters, no signs, no flags.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young woman as in the reference picture, the same face, the same round glasses, the same black hair in a high bun, the same purple sweater. Seen from the front from the head to the waist, she is shocked, holds her head with both hands, wide open round eyes, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/sister.jpg"
+  ]
+ },
+ {
+  "id": "hv-weba",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Close view of a low wooden table in a living room in bright daylight. On the table lies a thick stack of photocopied white paper pages held together by a black plastic spiral on its long side, the cover page is plain light yellow paper. Thick dusty cobwebs hang all over the stack and a small brown spider with a red nightcap sleeps on top of it. Cozy sofa behind, slightly blurred. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -11,9 +25,176 @@
   "up": 1
  },
  {
-  "id": "hz-carryb",
+  "id": "hv-notesa",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, slightly blurred painted background. Absurd funny scene, whole body, seen from the front: a cheerful round Iraqi shopkeeper of about 45: short black hair, thick black moustache, big smile with closed lips, light blue shirt with rolled up sleeves, brown apron, long dark grey trousers and black shoes. Now he sweats with wide open eyes, his knees are bent, he carries a tall white two-door fridge on his back, tied with a rope over his shoulders; the fridge has two closed doors with two long silver handles and is clearly a fridge. Behind him a small shop full of fans and washing machines. He is alone. No writing, no letters, no signs, no flags.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Close view of a low wooden table in a living room in bright daylight. On the table lies a thick stack of photocopied white paper pages held together by a black plastic spiral on its long side, the cover page is plain light yellow paper, clean and completely new, never opened. A small glass of tea stands beside it. Cozy sofa behind, slightly blurred. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1
+ },
+ {
+  "id": "hv-kida",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same man as in the reference picture but he is a small boy of twelve years: the same messy black curly hair, the same thick eyebrows, the same tired half-closed eyes and the same big black moustache on a round child's face, the same orange tracksuit jacket. Whole body, funny: he stands very small in front of a huge office desk full of paper files, a school backpack on his back and a big brown leather briefcase in his hand, mouth closed. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg"
+  ]
+ },
+ {
+  "id": "hv-stacka",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same shopkeeper as in the reference picture, the same face, the same hair, the same black moustache, light blue shirt, brown apron, long dark trousers, black shoes. Absurd funny scene, whole body seen from the front in his shop: he sweats with wide open eyes, his knees bend, on his back he carries a tall white fridge and on top of the fridge stands a white washing machine with a round glass door, the tower nearly reaches the ceiling. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/seller.jpg"
+  ]
+ },
+ {
+  "id": "hv-carrya",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same shopkeeper as in the reference picture, the same face, the same hair, the same black moustache, light blue shirt, brown apron, long dark trousers, black shoes. Absurd funny scene, whole body seen from the front in his shop: he sweats with wide open eyes, his knees bend, he carries a tall white two-door fridge on his back, tied with a rope over his shoulders. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/seller.jpg"
+  ]
+ },
+ {
+  "id": "hv-huga",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly hair, the same orange tracksuit. Absurd funny scene in a shop full of washing machines and fans: he hugs a tall white fridge with both arms and lays his cheek on its door like on a friend, tired half-closed eyes, mouth closed. No hammer. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg"
+  ]
+ },
+ {
+  "id": "hv-naila",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene in a dusty Iraqi office with the two men of the two reference pictures, their faces and clothes stay the same. The young man in the orange tracksuit stands calmly behind a big wooden desk and lifts a hammer. On the top of the desk lies one big empty white sheet of paper, held by many big iron nails, the desk has cracks. Beside him the old clerk with grey hair, glasses, grey moustache and green knitted vest throws up both arms in shock, white papers fly through the air. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg",
+   "draw/ref/clerk.jpg"
+  ]
+ },
+ {
+  "id": "hv-linea",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same man as in the reference picture, the same face, the same black beard, the same dark blue denim jacket and white shirt, dark blue jeans. Whole body from the head to the knees, seen from the front: he has pulled the white inner lining of his trouser pocket out with one hand, there is a big round hole in the white cloth, a small football falls out of the hole, he looks down at it with wide open shocked eyes, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/friend.jpg"
+  ]
+ },
+ {
+  "id": "hv-pata",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same man as in the reference picture, the same face, the same black beard, the same dark blue denim jacket and white shirt, dark blue jeans. From the head to the knees, seen from the front: very proud, chin up, smile with closed lips, he pats the front pocket of his jeans with one flat hand, his other arm hangs down, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/friend.jpg"
+  ]
+ },
+ {
+  "id": "hv-thiefa",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene in the shop of the second reference picture, full of white washing machines and fans. In front the young man of the first reference picture, the same face and orange tracksuit, sits very calmly on a small stool, holds a small glass of tea and watches. Behind him two separate thieves, both seen completely from head to foot, black masks over their eyes and striped shirts, one at each end, carry a big white fridge sideways through the middle of the picture on tiptoe. No hammer. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg",
+   "draw/ref/shop.jpg"
+  ]
+ },
+ {
+  "id": "hv-barea",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same shop as in the reference picture, the same entrance, the same roof, the same walls and lamps, but now it is completely empty: no machines, no fridges, no fans, only dust, clean squares on the floor where the machines stood and one loose electric cable. Nobody is there. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/shop.jpg"
+  ]
+ },
+ {
+  "id": "hv-sella",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same shopkeeper as in the reference picture, the same face, the same hair, the same black moustache, light blue shirt with rolled up sleeves, brown apron. Seen from the front from the head to the waist, he is shocked, holds his head with both hands, wide open round eyes, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/seller.jpg"
+  ]
+ },
+ {
+  "id": "hv-sisb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same young woman as in the reference picture, the same face, the same round glasses, the same black hair in a high bun, the same purple sweater. Seen from the front from the head to the waist, she is shocked, holds her head with both hands, wide open round eyes, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/sister.jpg"
+  ]
+ },
+ {
+  "id": "hv-webb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Close view of a low wooden table in a living room in bright daylight. On the table lies a thick stack of photocopied white paper pages held together by a black plastic spiral on its long side, the cover page is plain light yellow paper. Thick dusty cobwebs hang all over the stack and a small brown spider with a red nightcap sleeps on top of it. Cozy sofa behind, slightly blurred. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
@@ -22,14 +203,118 @@
   "up": 1
  },
  {
-  "id": "hz-carryc",
+  "id": "hv-kidb",
   "model": "klein4",
-  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, slightly blurred painted background. Absurd funny scene, whole body, seen from the front: a cheerful round Iraqi shopkeeper of about 45: short black hair, thick black moustache, big smile with closed lips, light blue shirt with rolled up sleeves, brown apron, long dark grey trousers and black shoes. Now he sweats with wide open eyes, his knees are bent, he carries a tall white two-door fridge on his back, tied with a rope over his shoulders; the fridge has two closed doors with two long silver handles and is clearly a fridge. Behind him a small shop full of fans and washing machines. He is alone. No writing, no letters, no signs, no flags.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same man as in the reference picture but he is a small boy of twelve years: the same messy black curly hair, the same thick eyebrows, the same tired half-closed eyes and the same big black moustache on a round child's face, the same orange tracksuit jacket. Whole body, funny: he stands very small in front of a huge office desk full of paper files, a school backpack on his back and a big brown leather briefcase in his hand, mouth closed. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg"
+  ]
+ },
+ {
+  "id": "hv-stackb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same shopkeeper as in the reference picture, the same face, the same hair, the same black moustache, light blue shirt, brown apron, long dark trousers, black shoes. Absurd funny scene, whole body seen from the front in his shop: he sweats with wide open eyes, his knees bend, on his back he carries a tall white fridge and on top of the fridge stands a white washing machine with a round glass door, the tower nearly reaches the ceiling. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/seller.jpg"
+  ]
+ },
+ {
+  "id": "hv-carryb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same shopkeeper as in the reference picture, the same face, the same hair, the same black moustache, light blue shirt, brown apron, long dark trousers, black shoes. Absurd funny scene, whole body seen from the front in his shop: he sweats with wide open eyes, his knees bend, he carries a tall white two-door fridge on his back, tied with a rope over his shoulders. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/seller.jpg"
+  ]
+ },
+ {
+  "id": "hv-nailb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene in a dusty Iraqi office with the two men of the two reference pictures, their faces and clothes stay the same. The young man in the orange tracksuit stands calmly behind a big wooden desk and lifts a hammer. On the top of the desk lies one big empty white sheet of paper, held by many big iron nails, the desk has cracks. Beside him the old clerk with grey hair, glasses, grey moustache and green knitted vest throws up both arms in shock, white papers fly through the air. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg",
+   "draw/ref/clerk.jpg"
+  ]
+ },
+ {
+  "id": "hv-lineb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same man as in the reference picture, the same face, the same black beard, the same dark blue denim jacket and white shirt, dark blue jeans. Whole body from the head to the knees, seen from the front: he has pulled the white inner lining of his trouser pocket out with one hand, there is a big round hole in the white cloth, a small football falls out of the hole, he looks down at it with wide open shocked eyes, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/friend.jpg"
+  ]
+ },
+ {
+  "id": "hv-thiefb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene in the shop of the second reference picture, full of white washing machines and fans. In front the young man of the first reference picture, the same face and orange tracksuit, sits very calmly on a small stool, holds a small glass of tea and watches. Behind him two separate thieves, both seen completely from head to foot, black masks over their eyes and striped shirts, one at each end, carry a big white fridge sideways through the middle of the picture on tiptoe. No hammer. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg",
+   "draw/ref/shop.jpg"
+  ]
+ },
+ {
+  "id": "hv-sellb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. The same shopkeeper as in the reference picture, the same face, the same hair, the same black moustache, light blue shirt with rolled up sleeves, brown apron. Seen from the front from the head to the waist, he is shocked, holds his head with both hands, wide open round eyes, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/seller.jpg"
+  ]
+ },
+ {
+  "id": "hv-thiefc",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden sunlight from the side, natural adult proportions. Absurd funny scene in the shop of the second reference picture, full of white washing machines and fans. In front the young man of the first reference picture, the same face and orange tracksuit, sits very calmly on a small stool, holds a small glass of tea and watches. Behind him two separate thieves, both seen completely from head to foot, black masks over their eyes and striped shirts, one at each end, carry a big white fridge sideways through the middle of the picture on tiptoe. No hammer. No writing, no letters, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
    33
   ],
-  "up": 1
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg",
+   "draw/ref/shop.jpg"
+  ]
  }
 ]

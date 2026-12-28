@@ -26,7 +26,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 ## Look today
 
-- nothing
+- reference-for-side-people: Do side people keep their face when their first picture is given as reference? We chose: one reference picture. Expected: 5 of 6 people keep face, hair and clothes, about 30 minutes a picture
 
 ## Still running
 
@@ -79,7 +79,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (97 conclusions)
+## What we know (100 conclusions)
 
 - **all-2d** (the owner said it, 2026-12-28): The owner wants every drawing on every channel in 2D (28-12). No new 3D film. Abu Farhan: the simple 2D look of f03. Hamni: warm 2D. Who Wins: flat balls, the 3D race of 6-1 is out of the plan. Channel 1: flat icons; a new floor only in 2D. A finished 3D film may go out only when its 2D version is not ready.. Proof: the owner, 28-12: make all drawings in 2D, it is better
 - **pay-ai-label** (official, 2026-12-28): A drawn film that is clearly not real needs no AI label. A realistic scene, or a real person who seems to say something, needs it. The label costs neither viewers nor money. An AI figure that gives advice on health, money, law or politics as an expert earns nothing.. Proof: support.google.com/youtube/answer/14328491 and 1311392, read 28-12-2026
@@ -97,6 +97,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **cal-ramadan** (seen, not measured, 2026-12-28): Ramadan begins about 8-2, the feast about 9-3: the biggest weeks for Arabic video. A series must be ready by 5-2. Proof: moon calendar
 - **comment-none** (measured, 2026-12-27): Four films without a question had no comment at all. Every film ends with one easy question that all can answer. Proof: channel 1, 27-12
 - **pour-the-wall** (measured, 2026-12-28): Drawn people with ink lines are cut out by pouring the wall full from the edges (stick/hamni/drawn/flood.py), not by the cutting model: 1 second instead of 16 a picture, whole trousers and curls, gaps between arm and head opened by a point.. Proof: 7 pictures of draw-31 on 28-12: model tore the trousers of 3 and left grey in 2, pouring made 5 of 5 used ones clean
+- **side-people-need-a-reference** (measured, 2026-12-28): Hamni keeps his face from the same words alone, but side people (seller, clerk, friend, sister) do not: from the second picture on, give the first one as reference (draw/ref/, "refs" in jobs.json).. Proof: stranger 28-12: 4 of 4 side people changed face, hair or glasses between two shots
 - **draw-cut** (measured, 2026-12-28): A plain light grey background is cut out cleanly; a coloured one stains the edge, a shelf that touches him sticks. Proof: felt-11, hr-handa
 - **draw-eye** (measured, 2026-12-28): The automatic eye for drawings failed its test (9 of 18): the manager looks at every picture himself until it passes. Proof: exam 2
 - **draw-face** (measured, 2026-12-28): The same words give the same face for Hamni without a reference picture (5 of 5). A reference costs 9 more minutes. Proof: draw-18
@@ -117,6 +118,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **short-joke-needs-air** (measured, 2026-12-28): A Hamni joke of four lines is only 6 to 7 seconds of speech: the silent picture that carries the joke needs its own 1 to 2 seconds, and the film at least 8 seconds. Write after: 1.0 to 2.6 for the joke picture at once.. Proof: h07 6.1 s and h08 7.2 s stopped by the gate on 28-12; with air 8.4 and 9.9 s
 - **stranger-before-voice** (seen, not measured, 2026-12-28): Let the stranger look at a film with test voices BEFORE the real voices are recorded: lines and pictures can still change for nothing. Typical faults he sees: a thing in the picture contradicts the words, the same person drawn differently in two shots, a weak word at the strongest moment, a question at the end shorter than 2 seconds.. Proof: 28-12: four films, eight real faults, five needed new drawings
 - **hashtags** (measured, 2026-12-28): Hashtags that go with more views INSIDE the same Iraqi channel: #تحشيش x2.0 (1.5 to 2.7, 8 channels), #ضحك x1.7 (1.3 to 2.3, 14 channels), #comedy x1.5, #كوميديات x1.5, #اكسبلور x1.45, #العراق x1.4. No effect seen: #ترند, #لايك, #كوميديا, #viral, #fyp. It goes together, no proof of cause. hot.py now lists the hashtags of the last 4 days on YouTube three times a day and marks the rising ones; TikTok and Instagram cannot be read without a login.. Proof: 2,906 films of 46 Iraqi channels, 28-12, each against the films around it
+- **first-picture-not-the-end** (seen, not measured, 2026-12-28): The strange first picture must be a question, never the last picture of the film: whoever sees the man with the fridge on his back at second 0 has seen the joke.. Proof: stranger 28-12 on Hamni 5, both viewers: opening unclear
 - **learn-luck** (measured, 2026-12-28): One film proves nothing: is something really twice as good, the better kind looks better after one film in only 67 of 100 cases, after 3 in 73, after 5 in 78, after 10 in 86. A verdict needs about ten films of each kind or a huge difference. Proof: 2,906 films of 43 Iraqi channels, senses/tries.py --power
 - **learn-pair** (measured, 2026-12-28): Choosing between TWO ideas side by side works: the manager picked the film with at least 5 times the views in 43 of 60 blind pairs (22 and 21 of 30). An opinion about one thing alone was right 0 of 10. Proof: senses/guess.py, only titles seen; the pairs were clear cases, so close ones are harder
 - **learn-wrong** (measured, 2026-12-28): Where the guess was wrong: protests and corruption named plainly run more than names of politicians (748K against 50K); a plain feeling of pupils beat the news of a holiday; the older joke with the known person can beat the absurd animal. Proof: 17 wrong ones of 60 pairs, small number
@@ -150,6 +152,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **buffer-comment** (measured, 2026-12-28): A first comment through Buffer needs a paid plan; through Zernio it is free (Who Wins?); channel 1 by the YouTube API until 5-1. Proof: tests 27 and 28-12
 - **one-post** (measured, 2026-12-27): More posts a day do not go with more views (82 channels). One good film a day on each channel. Proof: radar; big channels may just post less
 - **timer-late** (measured, 2026-12-28): GitHub timers can start 5 to 6 hours late: three early timers wait for the real minute, nothing new goes out before noon, nothing is posted twice. Proof: 25 to 28-12
+- **no-question-about-names** (seen, not measured, 2026-12-28): Never ask Iraqis for strange names: a name shows sect and region, the comments would mock them. Ask for the nickname at home instead.. Proof: stranger 28-12
 - **no-copy** (seen, not measured, 2026-12-26): Learn how others build films, never copy person, words or pictures; no match pictures, no club signs. Proof: from the start
 - **first-second** (measured, 2026-12-25): About two of three viewers swipe in the first second. The first sentence is the subject, no lift, no logo before it. Proof: engaged views 34% and 43% of the first two films
 - **leave-4-6** (measured, 2026-12-28): People leave our films most between second 4 and 6 (food race: 93% at 5 s, 66% at 8 s, 50% at 12 s). The first turn must stand there. Proof: 5 films, two kinds: early
