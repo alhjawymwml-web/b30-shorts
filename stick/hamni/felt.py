@@ -28,7 +28,8 @@ class Puppet:
             o = o.astype(np.float32)
             for a in s.m.get("eyes", []):
                 ex0, ey0, ex1, ey1, eb = [v * u for v in a[:5]]; arch = (a[5] if len(a) > 5 else 4.5) * u; ex0 -= 2 * u; ex1 += 2 * u; t = (X - ex0) / (ex1 - ex0); r = np.sqrt(np.clip(1 - np.abs(2 * t - 1) ** 3, 0, 1)); line = ey0 + (ey1 - ey0) * t; new = line + blink * (eb + 1.5 * u - (ey0 + ey1) / 2) * r; ins = ss(t * (ex1 - ex0) / (1.5 * u)) * ss((1 - t) * (ex1 - ex0) / (1.5 * u))
-                sx, sy = [int(v * u) for v in s.m["lid"]] if "lid" in s.m else (int((ex0 + ex1) / 2), int((ey0 + ey1) / 2 - 7 * u)); skin = np.median(s.im[sy - int(2 * u):sy + int(2 * u) + 1, sx - int(14 * u):sx + int(14 * u), :3].reshape(-1, 3), 0); up = line - arch * r - 1 * u
+                spots = [s.m["lid"]] if "lid" in s.m else [((b[0] + b[2]) / 2, (b[1] + b[3]) / 2 - 7) for b in (a, *s.m["eyes"])]; tone = [np.median(s.im[int(y * u) - int(2 * u):int(y * u) + int(2 * u) + 1, int(x * u) - int(14 * u):int(x * u) + int(14 * u), :3].reshape(-1, 3), 0) for x, y in spots]; best = max(tone, key=sum); skin = tone[0] if sum(tone[0]) > .75 * sum(best) else best;  # a sample that hits the eyebrow is dark: then the skin of the other eye (28-12: one brown lid)
+                up = line - arch * r - 1 * u
                 m = (ss((Y - up) / (1.2 * u)) * ss((new - Y) / (1.2 * u)) * ins)[..., None]; w = (1.0 + 1.5 * r) * u; k = (ss((w - np.abs(Y - new)) / (1.0 * u) + 0.3) * ins)[..., None]
                 o[..., :3] = (o[..., :3] * (1 - m) + skin * m) * (1 - k) + np.array([20, 16, 18], np.float32) * k
             o = o.astype(np.uint8)
