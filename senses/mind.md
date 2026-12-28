@@ -61,7 +61,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (72 conclusions)
+## What we know (73 conclusions)
 
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
 - **floor-watch** (measured, 2026-12-27): Floor 9 with 47 s was watched 24.6 s (52%), floor 8 with 82 s 29.4 s (36%). Proof: Instagram 27-12, first hours
@@ -130,6 +130,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **tomato-wave** (measured, 2026-12-27): A price wave runs for days, not weeks: 779K in 3 days for 15 s of tomatoes; news films 5K to 90K; a common joke by small channels under 100. Proof: YouTube 27-12
 - **trend-rule** (seen, not measured, 2026-12-27): A trend = the same everyday thing with 5 or more Iraqi channels and one film over 200K in 4 days. Then it goes before the planned film, within a day, with a twist only our person can do. Proof: rule of the manager, 27-12
 - **voice-act** (measured, 2026-12-27): Feelings go into the style of each line, never into the text: the model reads the text word for word. Proof: tested 26-12 and 27-12
+- **voice-batch** (seen, not measured, 2026-12-28): One free voice file can hold several films with the same two voices (up to about 10 minutes of sound): voices/talk.txt "hero/f06.json,hero/f07.json 2". Seven films need 3 files for one take in place of 7. Give new partners one of the voices already used, the age and mood go into the style.. Proof: cutter tested on 28-12 with two joined recordings of known length: cuts 0.01 and 0.5 s from the truth, in silence. Not yet tried with a new Google recording
 - **voice-limit** (measured, 2026-12-28): About 10 free voice files a day for each of two models, new at 11:00 Baghdad. One file = one person of one film. Proof: many runs
 - **voice-owner** (the owner said it, 2026-12-26): Voices the owner chose: Puck for channel 1, Fenrir for أبو فرحان. The older Microsoft voice is refused: it sounded Egyptian. Proof: the owner 24-12 and 26-12
 - **ball-form** (measured, 2026-12-26): Ball dramas: first words insult somebody, one absurd object, the quiet one gets strong at 40 to 50% of the time, 20 to 36 s. Middle of the field 505K against 31K for marble races. Proof: 73 channels, 14 days
