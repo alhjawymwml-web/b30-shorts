@@ -1,58 +1,58 @@
-# Eye, 2026-12-28 00:35 Baghdad
+# Eye, 2026-12-28 05:38 Baghdad
 
 Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.
 
 ## Searched today in Iraq (Google)
 
+- شيرين عبد الوهاب (200+): طبيب شيرين يكشف مفاجأة حول خسارة وزنها.. في 25 يوما فقط
+- crystal palace f.c. vs arsenal f.c. standings (2000+): Team news: Dowman one of four changes for Palace trip
+- premier league (100+): Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea
 - ترتيب الدوري الانجليزي (200+): ترتيب الدوري الإنجليزي دون أخطاء الفار.. مَن المستفيد الأكبر ومن الأكثر تضررا؟
-- جورجينا رودريغيز (200+): "شجرة العام".. جورجينا تحوّل قصر كريستيانو إلى تحفة فنية قبل "عيد الميلاد"
-- الطقس غدا (100+): موجة صقيع لمدة 5 أيام.. طقس شديد البرودة حتى ليلة رأس السنة 2027
-- palace vs arsenal (2000+): Crystal Palace 1-1 Arsenal: Gunners frustrated by struggling Eagles
-- ⚠ طماطم (1000+): أسعار الطماطم والبصل تخرج عن السيطرة في إيران وشرقي كوردستان
-- ⚠ الأهرام ضد الزمالك (500+): صفق على الهواء.. رسالة مثيرة من حازم إمام للاعبي الزمالك (فيديو)
-- كريستال بالاس ضد آرسنال (10000+): هدف هافرتز يشعل الجدل.. آرسنال يتلقى ضربة مفاجئة ويهدي مانشستر سيتي فرصة ذهبية
-- الطقس غدًا (200000+): تحذير عاجل من الأرصاد.. نشاط رياح سرعتها تصل 60 كم فى الساعة على هذه المناطق
-- وضعیت هوای فردا (1000+): برگزاری همایش اسب دوانی در روستای وامرزان دامغان
-- الشامي (100+): الشامي ينهار بالبكاء في حفله الأخير.. وتصريح لافت عن أصالة
+- المطربة جنات (100+): أصالة تعتذر بالصوت والصورة وتؤكد: "لم أقصد محمد منير"
+- جورجينا رودريغيز (200+): لم تعجبه تهنئتها.. رونالدو يقاطع جورجينا ويطالبها بإعادتها بلغة أخرى
+- طماطم (1000+): سعر الطماطم والبصل والخضروات في الأسواق اليوم الاثنين 28 ديسمبر 2026
+- الأهرام ضد الزمالك (500+): موكوينا يفتح النار على واقع المدربين بعد تجربة الوداد.. ويثير الجدل بتصريح غير متوقع
+- كريستال بالاس ضد آرسنال (10000+): أرسنال يتعثر ومانشستر يونايتد يغادر مراكز الهبوط
+- الطقس غدًا (200000+): الطقس غدا.. شبورة صباحا وأمطار وتحذير من اضطراب الملاحة بهذه المحافظات
 
 ## Searched today in Saudi Arabia
 
-- ترتيب الدوري الانجليزي (500+): ترتيب الدوري الإنجليزي دون أخطاء الفار.. مَن المستفيد الأكبر ومن الأكثر تضررا؟
-- جورجينا رودريغيز (100+): لم تعجبه تهنئتها.. رونالدو يقاطع جورجينا ويطالبها بإعادتها بلغة أخرى
-- ترتيب الدوري المصري (500+): جدول ترتيب الدوري المصري بعد فوز بيراميدز على الزمالك اليوم
+- محام (200+): وزارة العدل تشطب محاميين وتلغي ترخيصيهما وتحيل 56 محاميًا للتحقيق خلال ديسمبر
+- pyramids fc vs zamalek sc standings (2000+): Video: "Zamalek surprised everyone" as Pyramids snatch narrow win
+- indian idol legends return winner (100+): Ashish Kulkarni on working with Sayli Kamble again on Indian Idol Legends Return: ‘I was the happiest’
+- ترتيبات نادى بيراميدز – نادى الزمالك (20000+): بث مباشر مباراة الزمالك وبيراميدز فى قمة الجولة 13 للدورى المصرى
+- كرياتين (100+): مكمل شهير قد يحسن الذاكرة ويقوي العضلات دون ممارسة الرياضة
+- ترتيب الدوري الانجليزي (500+): ترتيب الدوري الإنجليزي بعد نهاية جولة البوكسينج داي.. أرسنال في الصدارة
+- ⚠ القائد حمدي شكري الصبيحي (1000+): مصادر لـ"عربي21": مقتل قائد المنطقة العسكرية الرابعة في اليمن بمعارك الحوثيين
+- crystal palace vs arsenal (500+): Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea
+- جورجينا رودريغيز (200+): لم تعجبه تهنئتها.. رونالدو يقاطع جورجينا ويطالبها بإعادتها بلغة أخرى
 - ⚠ الوداد الرياضي ضد حسنية أكادير (100+): ما القنوات الناقلة لمباراة الوداد وحسنية أكادير في الدوري المغربي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟
-- الموارد البشرية (200+): الموارد البشرية في 2027.. ما بعد التوظيف والتوطين
-- ⚠ كامل الوزير (200+): "نائب على نفسك".. تشعل خلافاً بين وزير مصري وبرلماني
-- ضمان الاجتماعي المطور (200+): الشروط وخطوات التسجيل.. ما هو نظام الضمان الاجتماعي المطور؟
-- météo demain (100+)
-- أهلية الضمان الاجتماعي المطور (2000+): إعلان نتائج أهلية الضمان الاجتماعي للدورة 61 خلال ساعات
-- زينة (100+): زينة تشجع ابنها من الملعب.. صورتها بجوار الجهاز الفني تثير الجدل
 
 ## Searched today in Egypt
 
-- ترتيب الدوري الانجليزي (500+): مفاجآت وصدمات وكسر عقدة.. لحظات لا تنسى صنعت عام أرسنال في 2026
-- سعر الدولار مقابل الجنيه (1000+): تراجع سعر الدولار مقابل الجنيه خلال منتصف تعاملات اليوم
-- matheus cunha (100+): Retoma à vista? Manchester United dá espetáculo e abandona zona perigosa
-- ترتيب الدوري المصري الان (200+): جدول ترتيب الدوري المصري بعد فوز بيراميدز على الزمالك اليوم
-- premier league table (100+): Crystal Palace 1-1 Arsenal: Gunners frustrated by struggling Eagles
-- حركة حماس (200+): وفد حماس ينقل 3 لاءات قاطعة إلى مجلس السلام عبر مصر
-- كريستال بالاس ضد آرسنال (20000+): "لعب الكرة وهو جنين".. حكاية أوسوريو الذي يطارد هالاند ويهدد صدارة أرسنال في بريميرليج
-- palace vs arsenal (10000+): Crystal Palace 1-1 Arsenal: Gunners frustrated by struggling Eagles
-- ⚠ الوداد الرياضي ضد حسنية أكادير (500+): ما القنوات الناقلة لمباراة الوداد وحسنية أكادير في الدوري المغربي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟
-- كورة بلس (2000+): إصابات وإيقافات ووجهة نظر فنية.. غيابات بالجملة للأهلي أمام الاتحاد السكندري (صور)
+- حالة الطقس غدا (500+): الأرصاد ترفع درجة الاستعداد وتكشف خريطة المحافظات المعرضة للأمطار غدًا
+- موز (200+): هل زيادة البوتاسيوم وتقليل الملح يساعد على خفض ضغط الدم وحماية القلب؟
+- شاروخان (100+): حذف مشهد من فيلم شاروخان King بعد إنذار قانونى
+- premier league (500+): Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea
+- ترتيب الدوري الانجليزي (500+): ترتيب الدوري الإنجليزي بعد نهاية جولة البوكسينج داي.. أرسنال في الصدارة
+- لانا زكي نسيبة (200+): صحف بريطانية تكشف كواليس التراجع عن دعم لانا نسيبة.. الإمارات غاضبة
+- سعر الدولار مقابل الجنيه (1000+): سعر الدولار في مصر يواصل التراجع
+- هل يوم الخميس 31 12 اجازه رسميه (200+): موعد الأعياد الرسمية والمواسم الإسلامية والإجازات في 2027
+- ترتيب الدوري المصري الان (200+): ترتيب الدوري وصراع الهدافين يشتعلان قبل قمة الزمالك وبيراميدز الليلة
+- بوستر مسلسل عشماوي (100+): محمد رمضان يثير الجدل حول «عشماوي».. هل يتأجل إلى 2028؟
 
 ## Searched today in the USA
 
-- patriots nfl standings (10000+): Star QBs face looming questions as NFL braces for potentially historic offseason
-- panthers nfl standings (50000+): Broncos clinch third straight playoff berth thanks to Patriots' loss to Jets
-- ravens head coach (200+): Ravens Week 16 Inactives: Even In A Lost Season, Some Rookies Might Never Play
-- cardinals standings nfl (20000+): Live tracking the NFL playoff picture: Updated chances to make the postseason, win divisions
-- rangers vs blues (1000+): Preview: Blues vs. Rangers St. Louis Blues
-- ⚠ crystal palace contra arsenal (1000+): Havertz's sharp finish breaks deadlock v. Palace
-- grant delpit (500+): Cold weather, bold fashion: Grant Delpit, Cleveland Browns lead NFL Week 16 arrivals
-- browns playoff chances (20000+): Week 16 Saturday doubleheader: What We Learned from Bengals-Colts, Commanders-Vikings
-- juliet mills (200+): ‘Dynasty’ star Maxwell Caulfield reveals how 18-year age gap with older wife benefited him
-- elic ayomanor (200+): NFL Week 16 fantasy sleepers: RB J.K. Dobbins, WR Elic Ayomanor have sneaky upside in semifinals
+- terence steele (200+): Rams' Myles Garrett: Baited Cowboys' Terence Steele into head-butt on 4th down
+- tyler goodson (1000+): Cowboys WR Dealt Season-Ending Injury News
+- von miller (500+): Nik Bonitto Joins Von Miller, Simon Fletcher in Exclusive Broncos Sack Club
+- law and order svu (200+): Dick Wolf's Law & Order: SVU Revelation Makes Benson & Stabler's Season 28 Fate Worse
+- who plays dumbledore in the new harry potter series (500+): How John Lithgow Mastered Dumbledore’s Voice in New ‘Harry Potter’ Series (Exclusive)
+- shavon revel (5000+): Cowboys CB Shavon Revel carted with left ankle injury
+- cam little (5000+): Jake Moody makes 64-yard field goal, Chad Ryland makes 62-yard field goal minutes apart
+- cowboys injury (2000+): Luke Schoonmaker Injury: Injures ankle on SNF
+- celine dion (1000+): Celine Dion Reunites With Beauty and the Beast in 2017
+- brevyn spann-ford (500+): Young Cowboys backup getting audition for starting role in 2027
 
 ## Most read, English Wikipedia
 
@@ -79,28 +79,28 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 
 ## Sport, Iraq
 
-- ناصر ماهر يسجل هدف تقدم بيراميدز أمام الزمالك من ركلة جزاء على السعيد - اليوم السابع
-- بعد اعتذار الأهلي.. هل يتم نقل السوبر المصري من قطر؟ - Kooora
-- ⚠ عودة إمام عاشور و4 تعديلات على قائمة الأهلي لمواجهة الاتحاد السكندري - يلاكورة
-- فيديوهات تصدي أحمد الشناوي لركلة جزاء عدي الدباغ - بيراميدز ضد الزمالك (الدوري المصري) - FilGoal
-- لا قمصان ولا اشتراكات ولا وجبات.. تصعيد جديد من جماهير مانشستر يونايتد ضد الملاك - يلاكورة
-- فرحة «السوبر» لم تكتمل.. إصابة رونالدو تبعده عن مواجهة النصر والوصل - عكاظ
-- ⚠ الأهلي: المحكمة الإدارية ترفض طعن الزمالك بشأن لقب نادي القرن - FilGoal
-- زوجة إنزاجي تكشف موعد عودته لقيادة الهلال - FilGoal
-- "مندهش لأنه قال ذلك".. أسطورة ليفربول ينتقد هجوم ماريسكا العلني على دوناروما - Kooora
+- بوستيكوجلو: النصر نادٍ كبير ولكنني لم أشعر بذلك! - Kooora
+- عبد الله السعيد أفضل لاعب فى مباراة الزمالك وبيراميدز - اليوم السابع
+- اعتذار الأهلي عن السوبر المصري يشعل الجدل.. عقوبة وغرامة - سكاي نيوز عربية
+- محمد السيد وناصر منسي.. دكة بدلاء الزمالك أمام بيراميدز في الدوري - يلاكورة
+- ⚠ أخبار قائمة الأهلي – عودة إمام عاشور أمام الاتحاد السكندري.. وغيابات بالجملة - FilGoal
+- مانشستر يونايتد يحقق فوزاً ثميناً أمام نوتينغهام فورست - beIN SPORTS
+- أرتيتا يفتح النار على لاعبي آرسنال.. ويعترف بالأخطاء القاتلة - Kooora
 - لامبارد يعترف بالحقيقة المرة.. ونجم تشيلسي يكشف سر تألق جواو بيدرو - Kooora
+- بعد خطأ جديد.. تصريح مفاجئ من ماريسكا بشأن دوناروما - سكاي نيوز عربية
+- زوجة إنزاجي تكشف موعد عودته لقيادة الهلال - FilGoal
 
 ## Science, world
 
 - Astronauts remove and replace failed coolant pump module on ISS spacewalk - Space
-- Astronomer Says the Scientific Establishment Is Completely Wrong About Dark Matter - Futurism
 - How to watch the last supermoon of the year - AP News
 - We made some big predictions for 2026 in spaceflight. How did we do? - Ars Technica
-- The Biggest Scientific Discoveries of the Year - Newser
-- ⚠ Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968? - Gizmodo
+- Astronomer Says the Scientific Establishment Is Completely Wrong About Dark Matter - Futurism
+- 22 Incredible Scientific Discoveries Made In 2026 - PinkNews
 - NASA Says Its Moon Base Will Need Military Protection - Futurism
+- A new AI find in a 1968 photo from space: The flash of a nuclear test - The Seattle Times
+- Texas Man Buys 193-Acre Ranch to Flip It, Discovers 100-Million-Year-Old Dinosaur Tracks Instead - Yahoo
 - Has Planet 9 finally shown up? Why astronomers may have fresh evidence of a new world in our Solar System - BBC Sky at Night Magazine
-- What Came Before the Big Bang? And 10 More Cosmic Mysteries. - The New York Times
 - NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images - SciTechDaily
 
 ## Public holidays of the next 7 days

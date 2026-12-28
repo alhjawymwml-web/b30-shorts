@@ -1,4 +1,4 @@
-# Profiles, 2026-12-28 00:38 Baghdad
+# Profiles, 2026-12-28 05:39 Baghdad
 
 Made by `senses/face.py`: what a stranger sees, against `senses/accounts.json`.
 
@@ -11,8 +11,7 @@ Made by `senses/face.py`: what a stranger sees, against `senses/accounts.json`.
 - picture at 48 pixels: contrast 0.16, colour 0.63, stands out 1.04, detail 0.118
 - can change it: owner (this account is not connected)
 
-## youtube @abufarhan.t: 0 followers, 3 to change
-- text is EMPTY -> «أبو فرحان يگول: «أني مو عصبي!» 😤 وبعدها ينفجر 😂 /  / حلقات كارتون قصيرة من البيت والمحل والشارع العراقي. /  / 💬 منو أبو فرحان ببيتكم؟ اكتب بالتعليقات / 🔔 اشترك، حتى تشوف شنو راح يعصبه باچر»
+## youtube @abufarhan.t: 0 followers, 2 to change
 - no search words
 - no country
 - picture at 48 pixels: contrast 0.19, colour 0.52, stands out 0.44, detail 0.109
@@ -48,6 +47,8 @@ Followers for 1,000 views, all time: middle 1.17, best quarter from 2.33, worst 
 - name_letters over 14: x0.94 (x0.56 to x1.48, 30 channels): **no clear effect**
 - contrast over 0.24: x0.91 (x0.56 to x1.42, 31 channels): **no clear effect**
 - stands_out over 0.38: x0.86 (x0.5 to x1.38, 34 channels): **no clear effect**
+
+13 things were tested, so one 'effect' can be pure luck.
 
 Best:
 - 791.3, 102,000: ماذا لو ؟  | 🔥 أهلاً بك في قناتنا! / هنا تجد محتوى متنوعاً يجمع بين المتعة والإبداع، ومقاطع مميزة تستحق المشاهدة. / 🎬 محتوى متجدد ✨ أفكار ومقاطع ممتعة 🚀 كل يوم شيء جديد / اشترك بالقناة وفعّل جرس الإشعارات حتى لا ي

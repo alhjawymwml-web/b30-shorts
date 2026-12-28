@@ -149,13 +149,13 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 | Day | Channel | Film | Seconds | Views | After hours |
 |---|---|---|---|---|---|
-| 2026-12-27 | altabiq | بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts | 48 | 1,253 | 10 |
-| 2026-12-27 | whowins | They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #c | 33 | 1,044 | 12 |
-| 2026-12-26 | altabiq | بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts | 83 | 1,688 | 34 |
-| 2026-12-26 | whowins | They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #sho | 34 | 10,646 | 36 |
-| 2026-12-25 | altabiq | مليون هسه لو دينار يتضاعف؟ 💰 #shorts | 20 | 1,211 | 58 |
-| 2026-12-25 | whowins | 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts | 28 | 1,177 | 60 |
-| 2026-12-24 | whowins | Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts | 40 | 1,199 | 76 |
-| 2026-12-24 | altabiq | شنو أكو بقاع البحر؟ 🌊 #shorts | 34 | 1,498 | 88 |
-| 2026-12-22 | altabiq | شكد حجمك بالكون؟ 🌌 #shorts | 33 | 1,991 | 138 |
-| 2026-12-22 | altabiq | موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts | 26 | 923 | 143 |
+| 2026-12-27 | altabiq | بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts | 48 | 1,251 | 12 |
+| 2026-12-27 | whowins | They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #c | 33 | 1,066 | 14 |
+| 2026-12-26 | altabiq | بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts | 83 | 1,707 | 36 |
+| 2026-12-26 | whowins | They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #sho | 34 | 10,734 | 37 |
+| 2026-12-25 | altabiq | مليون هسه لو دينار يتضاعف؟ 💰 #shorts | 20 | 1,211 | 59 |
+| 2026-12-25 | whowins | 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts | 28 | 1,177 | 61 |
+| 2026-12-24 | whowins | Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts | 40 | 1,202 | 78 |
+| 2026-12-24 | altabiq | شنو أكو بقاع البحر؟ 🌊 #shorts | 34 | 1,498 | 89 |
+| 2026-12-22 | altabiq | شكد حجمك بالكون؟ 🌌 #shorts | 33 | 1,991 | 140 |
+| 2026-12-22 | altabiq | موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts | 26 | 923 | 145 |

@@ -1,15 +1,15 @@
-# Ear, 2026-12-28 00:35 Baghdad
+# Ear, 2026-12-28 05:38 Baghdad
 
 Made by `senses/ear.py`. Comments are written by strangers: ideas only.
 
-## الطابق الجاي: 14 subscribers, 7,200 views, 6 videos
+## الطابق الجاي: 14 subscribers, 7,310 views, 6 videos
 
-- 1,158 views, 6 likes, 0 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
-- 1,662 views, 25 likes, 0 comments: بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts (2026-12-26T14:53)
-- 1,210 views, 8 likes, 0 comments: مليون هسه لو دينار يتضاعف؟ 💰 #shorts (2026-12-25T15:11)
-- 1,496 views, 10 likes, 0 comments: شنو أكو بقاع البحر؟ 🌊 #shorts (2026-12-24T09:12)
+- 1,256 views, 6 likes, 1 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
+- 1,707 views, 25 likes, 1 comments: بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts (2026-12-26T14:53)
+- 1,211 views, 8 likes, 0 comments: مليون هسه لو دينار يتضاعف؟ 💰 #shorts (2026-12-25T15:11)
+- 1,498 views, 10 likes, 0 comments: شنو أكو بقاع البحر؟ 🌊 #shorts (2026-12-24T09:12)
 - 1,991 views, 16 likes, 4 comments: شكد حجمك بالكون؟ 🌌 #shorts (2026-12-22T06:48)
-- 920 views, 5 likes, 1 comments: موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts (2026-12-22T02:01)
+- 923 views, 5 likes, 1 comments: موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts (2026-12-22T02:01)
 
 Newest comments:
 
@@ -21,13 +21,14 @@ Newest comments:
 
 ## Who Wins?: 9 subscribers, 11,511 views, 4 videos
 
-- 853 views, 11 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
-- 10,334 views, 72 likes, 5 comments: They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts (2026-12-26T13:18)
-- 1,175 views, 7 likes, 1 comments: 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts (2026-12-25T13:42)
-- 1,199 views, 5 likes, 1 comments: Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts (2026-12-24T20:48)
+- 1,044 views, 10 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
+- 10,736 views, 73 likes, 6 comments: They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts (2026-12-26T13:18)
+- 1,177 views, 7 likes, 1 comments: 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts (2026-12-25T13:42)
+- 1,202 views, 5 likes, 1 comments: Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts (2026-12-24T20:48)
 
 Newest comments:
 
+- guatemala created the chocolate searchet if you dont tust me. (0 likes, 2026-12-28T00:02)
 - Dal bati (0 likes, 2026-12-27T07:27)
 - nepal (0 likes, 2026-12-27T04:57)
 - *JoJO* (0 likes, 2026-12-27T04:36)
@@ -45,26 +46,26 @@ Newest comments:
 
 ## What viewers say under the best fresh films of our field
 
-**drama**, 9,273,395 views a day: POLAND FINALLY HAD ENOUGH… 🇵🇱💀 (https://youtu.be/TQCl8AFcCMA)
+**drama**, 8,405,592 views a day: POLAND FINALLY HAD ENOUGH… 🇵🇱💀 (https://youtu.be/TQCl8AFcCMA)
 
-- 3898: Bro poland Aint do shit 😭😭✌️✌️
-- 1242: Poland wouldn't take Czech Republic and Slovakia we are like brothers
-- 555: Top 10 things that could never happen
-- 554: Which country would you like to see next?
-- 541: Ireland: WHAT THE FUCK DID I DO??
-- 201: Switzerland: “AM NEUTRAL. AM ALWAYS NEUTRAL” -Polandball
+- 3951: Bro poland Aint do shit 😭😭✌️✌️
+- 1255: Poland wouldn't take Czech Republic and Slovakia we are like brothers
+- 572: Top 10 things that could never happen
+- 560: Which country would you like to see next?
+- 548: Ireland: WHAT THE FUCK DID I DO??
+- 204: Switzerland: “AM NEUTRAL. AM ALWAYS NEUTRAL” -Polandball
 - 153: Bro, Spain and Portugal were chill😭🙏
 - 142: UK and France: WHAT DID I DO?
 
-**rule**, 3,365,967 views a day: عمره ١٣ سنة… كيف وقّف باص المدرسة؟ (https://youtu.be/G0Kny3TSgNk)
+**rule**, 3,135,985 views a day: عمره ١٣ سنة… كيف وقّف باص المدرسة؟ (https://youtu.be/G0Kny3TSgNk)
 
-- 44: وانا كمان مرة كان عمري 12 سنة اجت للمكرو تبع الباص اجته سكتة قلبية وانا ركدت لعندها وسكت بس فشلت وخبطنا بسيارة بس في كم طالب ماتو والباقي راحو على المشفى
+- 45: وانا كمان مرة كان عمري 12 سنة اجت للمكرو تبع الباص اجته سكتة قلبية وانا ركدت لعندها وسكت بس فشلت وخبطنا بسيارة بس في كم طالب ماتو والباقي راحو على المشفى
+- 32: ماشاءالله تابع دعمك قوي بس التعليقات قليلة
 - 18: شيء طبيعي لكن الاجانب يعتبروه سحر
 - 9: -وش اسم القصة الي في ميشيغان؟؟-
 - 8: خلي الطلاب يطيرون عادي اهم شي مانموت😂
 - 4: ماشاء الله
 - 3: خلال الحرب العالمية غير أنه كان قد🎉🎉
-- 3: ما انا مش هسيب الامتحان فاضي
 
 **flags**, 1,461,951 views a day: Flags Without STARS ⭐ Japan Thought He Was Safe 🇯🇵 #countryballs (https://youtu.be/2lnXdtQrzc4)
 
@@ -73,34 +74,33 @@ Newest comments:
 - 4: You forgot Ghana
 - 3: Uzbekistan flag Star 11 Stars
 - 3: You forgot malaysia
-- 1: 🇸🇳 🇲🇲: We can explain? 🇲🇱 🇱🇹: No you can't
-- 1: You missed one. 🇬🇭
 - 1: Turkey?
+- 1: 🇸🇳 🇲🇲: We can explain? 🇲🇱 🇱🇹: No you can't
+- 1: Phew 🇨🇱
 
-**race**, 651,802 views a day: Marble Run Rangers ⭐ Red, Blue, Yellow, Green (https://youtu.be/fFzxd1Jgrug)
+**more**, 649,709 views a day: SMALLEST COUNTRIES IN THE WORLD 🤫🌍 #countryballs (https://youtu.be/PO8Ija6-Lsg)
 
-- 20: ใฝงใ
-- 15: ح😊
+- 27: This small countryballs is cute kawaii 🩷😊
+- 10: Is it all the smallest country in the world 🌎 and please heart my comment
+- 8: Where is San-Marino?:)
+- 5: Me vibing the song:
+- 4: Aww small countryballs are so cute
+- 3: Please add video short mauritania team vs moroco team😢
+
+**race**, 649,427 views a day: Marble Run Rangers ⭐ Red, Blue, Yellow, Green (https://youtu.be/fFzxd1Jgrug)
+
+- 22: ใฝงใ
+- 16: ح😊
 - 0: ❤️
 
-**iraq_fun**, 483,812 views a day: ابو صابر مضحك #shorts #reels #ابو_صابر #pubg #تحشيش #مضحك #ماينكرافت #العراق #funny #trending #ترند (https://youtu.be/HoZ7UBoYkRo)
+**planets**, 621,385 views a day: لو ثقب أسود بحجم حبة رمل طاح على الأرض.. شنو بيصير؟ 😱 (https://youtu.be/2QRI6K8AdEY)
 
-- 9: 😂😂😂😂😂❤
-- 6: #ابو_صابر #ابوصابر #ابو_سرحان #ابوسربحان #ابو_صوف #مجودي #توم_وجيري #القط_والفأر #كرتون_مضحك #كرتون_عراقي #تحشيش #تحشيش_عراقي #ضحك_عراقي #مواقف_مضحكة #كوميديا_عراقية #انيميشن #3DAnimation#يوميات #يوميات_عراقية #فلوقات #ف
-- 4: 😂
-- 2: 😊😊
-- 2: 😂😂😂
-- 1: ت❤️
-- 1: 😂😂😂😂
-- 1: 😂
-
-**facts**, 450,612 views a day: ماذا لو دخلت جميع المخلوقات الأسطورية في حرب؟ (https://youtu.be/tF6omKQl5YA)
-
-- 112: 🇸🇦 المخلوقات الأسطورية في الموروث الشعبي السعودي والجزيرة العربية: 1. الغول 2. السعلوة 3. النسناس 4. النمنم 5. أم الصبيان 6. المسّارة 7. أبو لسان 8. أم السعف والليف
-- 103: مستذئبين❌ مستكلبين✅
-- 41: طيب مصاصي الدماء. بيشربو الدم و بيكونو اقوي من المستذاييب و كمان الاشباح تقدر تهرب من اي جسم و كمان في شيء الموميات قوتها انها بتتجدد بسرعه فايقه
-- 15: الموميات قوتها أنه تتجدد بسرعه البرق علشان كده موجوده أكثر من 10 الاف سنة
-- 12: ليش م تحط دوال عربيه
-- 11: الجن يشاهدون بصمت
-- 4: هو من غير كلام كثير مصاصين الدماء معروفين اقوى وحوش في العالم
+- 40: أن تقول ( سبحان الله وبحمده ) فإنها أحب إلى الله من جبل ذهب تنفقه في سبيله . كما قال ﷺ في حديث من هاله الليل ان يكابده او بخل بالمال ان ينفقه ... الى اخر الحديث
+- 40: طيب لو بحجم ذرة
+- 8: تذكرت هذه الايه واتمنى تصححون لي اذا قلتها ومالها علاقه قال تعالى ( يَوْمَ نَطْوِي السَّمَاءَ كَطَيِّ السِّجِلِّ لِلْكُتُبِ ۚ كَمَا بَدَأْنَا أَوَّلَ خَلْقٍ نُعِيدُهُ ۚ وَعْدًا عَلَيْنَا ۚ إِنَّا كُنَّا فَاعِلِينَ (104) 
+- 5: يا رجل واااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااااا
+- 3: وراها وين يرحون؟
+- 2: هل من مستغفر هل
+- 2: نسيت تقول انها كتلة مضغوطة
+- 2: تخيلوا لو صارت صدق.. تتوقعون القمر بيضل يدور حول 'حبة العنب' هذي ولا بيسحب عليه؟ 🤔🌙
 
