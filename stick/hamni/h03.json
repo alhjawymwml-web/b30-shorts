@@ -1,0 +1,189 @@
+{
+ "id": "h03",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "رقم المرشح 😂 #حمني #العراق #تحشيش #انتخابات #shorts",
+ "idea": "A candidate promises Hamni a job on the first day and gives his number. Hamni saves it. The candidate asks under which name. The phone says: switched off after the elections.",
+ "end": [
+  "شنو أكثر وعد سمعته وما صار؟",
+  "اكتبه بالتعليقات"
+ ],
+ "voices": {
+  "f": [
+   "Zubenelgenubi",
+   ""
+  ],
+  "g": [
+   "Orus",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is a young man from Baghdad of about 24, a graduate without a job. Dry, slow and relaxed, never loud, he sounds as if nothing surprises him any more.",
+  "g": "He is an invented smooth Iraqi candidate of about 40, a warm rich salesman's voice, too friendly, he smiles in every word."
+ },
+ "lines": [
+  {
+   "scene": "vote",
+   "who": "g",
+   "say": "انتخبني، وأعيّنك أول يوم! هذا رقمي.",
+   "after": 0.12,
+   "act": "big warm promise, very friendly, fast and sure",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     0.05,
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "save",
+   "who": "f",
+   "say": "خزنته.",
+   "after": 0.3,
+   "act": "calm, short, polite, typing",
+   "vol": -1,
+   "fx": [
+    [
+     "pop",
+     "e-0.1",
+     0.35
+    ]
+   ]
+  },
+  {
+   "scene": "name",
+   "who": "g",
+   "say": "شسميتني؟",
+   "after": 0.15,
+   "act": "flattered and curious, smiling",
+   "vol": 0
+  },
+  {
+   "scene": "show",
+   "who": "f",
+   "say": "اقرا.",
+   "after": 2.6,
+   "act": "very calm, one short word, turns the telephone round",
+   "vol": -1,
+   "fx": [
+    [
+     "cricket",
+     "e+0.5",
+     0.45
+    ]
+   ]
+  }
+ ],
+ "stage": [
+  {
+   "at": "vote",
+   "bg": "street",
+   "blur": 2,
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.06
+   ],
+   "who": [
+    {
+     "p": "cand",
+     "x": 560,
+     "y": 1990,
+     "z": 1.75,
+     "act": "proud",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "save",
+   "bg": "street",
+   "blur": 3,
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.05
+   ],
+   "who": [
+    {
+     "p": "type",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "calm",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "name",
+   "bg": "street",
+   "blur": 2,
+   "cam": [
+    540,
+    840,
+    1.1,
+    1.16
+   ],
+   "who": [
+    {
+     "p": "cand",
+     "x": 560,
+     "y": 1990,
+     "z": 1.75,
+     "act": "proud",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "show",
+   "bg": "street",
+   "blur": 3,
+   "cam": [
+    470,
+    900,
+    1.0,
+    1.22
+   ],
+   "who": [
+    {
+     "p": "show",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "still",
+     "talk": 1
+    }
+   ],
+   "cap": 1330
+  },
+  {
+   "at": "show.end+1.5",
+   "bg": "street",
+   "blur": 2,
+   "cam": [
+    540,
+    820,
+    1.0,
+    1.25
+   ],
+   "who": [
+    {
+     "p": "cand-shock",
+     "x": 560,
+     "y": 1990,
+     "z": 1.95,
+     "act": "shock"
+    }
+   ],
+   "shake": 6
+  }
+ ]
+}

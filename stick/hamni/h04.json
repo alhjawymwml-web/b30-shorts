@@ -1,0 +1,183 @@
+{
+ "id": "h04",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "ملزمة بالفلافل 😂 #حمني #العراق #تحشيش #امتحانات #shorts",
+ "idea": "The sister worries: exam tomorrow and she has not opened her notes. Hamni already gave them away: his falafel is wrapped in them.",
+ "end": [
+  "منو أكثر واحد يگلك ما قريت ويطلع الأول؟",
+  "اكتب اسمه"
+ ],
+ "voices": {
+  "f": [
+   "Zubenelgenubi",
+   ""
+  ],
+  "g": [
+   "Leda",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is a young man from Baghdad of about 24, a graduate without a job. Dry, slow and relaxed, never loud, he sounds as if nothing surprises him any more.",
+  "g": "She is an Iraqi schoolgirl of about 19 from Baghdad, quick, dramatic, always in panic before an exam, a clear young voice."
+ },
+ "lines": [
+  {
+   "scene": "exam",
+   "who": "g",
+   "say": "باچر امتحان وما فاتحة الملزمة أبد!",
+   "after": 0.12,
+   "act": "panic, dramatic, fast, almost crying",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     0.05,
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "poor",
+   "who": "f",
+   "say": "أدري، خطية. ظلت جديدة.",
+   "after": 0.45,
+   "act": "calm and full of pity for the book, dry",
+   "vol": -1
+  },
+  {
+   "scene": "where",
+   "who": "g",
+   "say": "وين ملزمتي؟!",
+   "after": 0.15,
+   "act": "suspicious, then loud",
+   "vol": 1
+  },
+  {
+   "scene": "open",
+   "who": "f",
+   "say": "أبو الفلافل فتحها.",
+   "after": 2.5,
+   "act": "relaxed and happy for her, chewing a little, as if it is good news",
+   "vol": -1,
+   "fx": [
+    [
+     "thud",
+     "e+0.15",
+     0.5
+    ]
+   ]
+  }
+ ],
+ "stage": [
+  {
+   "at": "exam",
+   "bg": "home",
+   "blur": 2,
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.06
+   ],
+   "who": [
+    {
+     "p": "sister",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "think",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "poor",
+   "bg": "home",
+   "blur": 3,
+   "cam": [
+    540,
+    760,
+    1.12,
+    1.17
+   ],
+   "who": [
+    {
+     "p": "tea",
+     "x": 560,
+     "y": 2040,
+     "z": 1.8,
+     "act": "calm",
+     "talk": 1
+    }
+   ],
+   "cap": 1175
+  },
+  {
+   "at": "where",
+   "bg": "home",
+   "blur": 2,
+   "cam": [
+    540,
+    820,
+    1.14,
+    1.24
+   ],
+   "who": [
+    {
+     "p": "sister",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "burst",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "open",
+   "bg": "home",
+   "blur": 3,
+   "cam": [
+    540,
+    1000,
+    1.0,
+    1.2
+   ],
+   "who": [
+    {
+     "p": "falafel",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "sly",
+     "talk": 1
+    }
+   ],
+   "cap": 1560
+  },
+  {
+   "at": "open.end+0.9",
+   "bg": "home",
+   "blur": 2,
+   "cam": [
+    540,
+    860,
+    1.0,
+    1.2
+   ],
+   "who": [
+    {
+     "p": "sister-shock",
+     "x": 545,
+     "y": 1960,
+     "z": 1.73,
+     "act": "shock"
+    }
+   ],
+   "shake": 6
+  }
+ ]
+}

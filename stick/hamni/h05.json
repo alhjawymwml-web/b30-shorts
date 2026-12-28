@@ -1,0 +1,173 @@
+{
+ "id": "h05",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "خليها علينا 😂 #حمني #العراق #تحشيش #shorts",
+ "idea": "The seller says the polite Iraqi sentence 'leave it on us' (you need not pay). Hamni takes it word for word: the fridge is on the seller's back.",
+ "end": [
+  "منو گالك «خليها علينا» وطلع صدگ؟",
+  "اكتبها بالتعليقات"
+ ],
+ "voices": {
+  "f": [
+   "Zubenelgenubi",
+   ""
+  ],
+  "g": [
+   "Orus",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is a young man from Baghdad of about 24, a graduate without a job. Dry, slow and relaxed, never loud, he sounds as if nothing surprises him any more.",
+  "g": "He is a warm, loud Iraqi shopkeeper of about 45 with a big moustache, over-polite like all Baghdad sellers, he does not mean what he offers."
+ },
+ "lines": [
+  {
+   "scene": "free",
+   "who": "g",
+   "say": "الثلاجة؟ عيب، خليها علينا!",
+   "after": 0.12,
+   "act": "very warm and over-polite, hand on the heart",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     0.05,
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "ok",
+   "who": "f",
+   "say": "تدلل.",
+   "after": 0.35,
+   "act": "calm, short, obedient",
+   "vol": -1
+  },
+  {
+   "scene": "what",
+   "who": "g",
+   "say": "شدتسوي؟!",
+   "after": 0.15,
+   "act": "under a heavy weight, breathless, shocked",
+   "vol": 1,
+   "fx": [
+    [
+     "thud",
+     -0.05,
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "more",
+   "who": "f",
+   "say": "خليتها عليك. بعد أكو غسالة.",
+   "after": 2.2,
+   "act": "very calm and helpful, no laughing",
+   "vol": -1,
+   "fx": [
+    [
+     "cricket",
+     "e+0.2",
+     0.4
+    ]
+   ]
+  }
+ ],
+ "stage": [
+  {
+   "at": "free",
+   "bg": "shop",
+   "blur": 2,
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.06
+   ],
+   "who": [
+    {
+     "p": "seller",
+     "x": 560,
+     "y": 2010,
+     "z": 1.75,
+     "act": "proud",
+     "talk": 1
+    }
+   ]
+  },
+  {
+   "at": "ok",
+   "bg": "shop",
+   "blur": 3,
+   "cam": [
+    540,
+    900,
+    1.0,
+    1.05
+   ],
+   "who": [
+    {
+     "p": "tea",
+     "x": 560,
+     "y": 2040,
+     "z": 1.8,
+     "act": "calm",
+     "talk": 1
+    }
+   ],
+   "cap": 1175
+  },
+  {
+   "at": "what-0.05",
+   "bg": "fridge",
+   "blur": 0,
+   "cam": [
+    560,
+    1000,
+    1.0,
+    1.12
+   ],
+   "who": [],
+   "shake": 10
+  },
+  {
+   "at": "more",
+   "bg": "shop",
+   "blur": 3,
+   "cam": [
+    540,
+    860,
+    1.0,
+    1.1
+   ],
+   "who": [
+    {
+     "p": "tea",
+     "x": 560,
+     "y": 2040,
+     "z": 1.8,
+     "act": "sly",
+     "talk": 1
+    }
+   ],
+   "cap": 1175
+  },
+  {
+   "at": "more.end+0.25",
+   "bg": "fridge",
+   "blur": 0,
+   "cam": [
+    600,
+    760,
+    1.25,
+    1.7
+   ],
+   "who": []
+  }
+ ]
+}

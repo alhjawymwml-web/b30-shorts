@@ -35,7 +35,7 @@ class Puppet:
         if talk > 0.02:
             v = np.clip((Y - top) / np.maximum(H, 1), 0, 1)[..., None]; c = np.array([26, 12, 58], np.float32) * (0.55 + 0.75 * v) + s.grain * 0.5
             t = (((X - s.mx) / (wide * 0.62)) ** 2 + ((Y - (low + 3 * u)) / np.maximum(H * 0.52, 1)) ** 2)[..., None]; c = np.where(t < 1, (np.array([108, 92, 214], np.float32) + s.grain * 1.4) * (1 - 0.22 * t), c)
-            th = ((Y - top) < np.minimum(H * 0.30, 7 * u))[..., None] & ((np.abs(X - s.mx) < wide * 0.62) & (H > 9 * u))[..., None]; c = np.where(th, np.array([222, 236, 240], np.float32) + s.grain * 1.2, c)
+            th = bool(s.m.get("teeth", 1)) & ((Y - top) < np.minimum(H * 0.30, 7 * u))[..., None] & ((np.abs(X - s.mx) < wide * 0.62) & (H > 9 * u))[..., None]; c = np.where(th, np.array([222, 236, 240], np.float32) + s.grain * 1.2, c)
             sh = np.exp(-((Y - top) / (5 * u)).clip(0) ** 2)[..., None]; c = c * (1 - 0.38 * sh); h = hole[..., None]; o = o.astype(np.float32); o[..., :3] = o[..., :3] * (1 - h) + c.clip(0, 255) * h; o[..., 3:] = o[..., 3:] * (1 - h) + 255 * h; o = o.astype(np.uint8)
         r = s.im.copy(); r[y0:y1, x0:x1] = o; return r
     def put(s, bg, X, Y, z=1.0, base=None, tilt=0, nod=0, side=0, sway=0, squash=0, hands=(), flip=False, shadow=0.34, light=1.0, **f):

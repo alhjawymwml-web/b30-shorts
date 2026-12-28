@@ -61,7 +61,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (73 conclusions)
+## What we know (74 conclusions)
 
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
 - **floor-watch** (measured, 2026-12-27): Floor 9 with 47 s was watched 24.6 s (52%), floor 8 with 82 s 29.4 s (36%). Proof: Instagram 27-12, first hours
@@ -81,6 +81,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **draw-face** (measured, 2026-12-28): The same words give the same face for Hamni without a reference picture (5 of 5). A reference costs 9 more minutes. Proof: draw-18
 - **draw-moustache** (measured, 2026-12-28): The model loses the moustache or gives it to a woman or guest: look at every picture. About three tries for 90% sure. Proof: 42 judged pictures
 - **draw-size** (measured, 2026-12-28): Draw at 432x768 and enlarge four times: 17 minutes a picture and sharper than 576x1024 with 34 minutes. Proof: draw-14 and draw-15
+- **ink-cut** (seen, not measured, 2026-12-28): People drawn on a plain wall are cut out best by flooding the wall up to the ink line (stick/hamni/drawn/ink.py): exact to the line, keeps a phone or a paper in the hand. The learned cutter (cut.py) took the phone and the arm away. Give a seed for every gap between arm and body.. Proof: ha-showa-7 with both ways, and ten people of films 2 to 5 on 28-12, looked at
 - **fresh-eyes** (only a guess, 2026-12-28): Somebody who knows nothing about a film finds what the maker cannot see: at h01 the blank paper and the salary that came from nowhere.. Proof: 28-12, one film, one stranger, both faults were real and mended
 - **follow-answer** (seen, not measured, 2026-12-28): Answering comments goes with 21% more reactions. Proof: study of Buffer over 700,000 posts
 - **follow-profile** (measured, 2026-12-28): Picture, name and text of a channel have no clear effect on followers. Middle 1.17 followers for 1,000 views, best quarter from 2.33. Films and series make followers. Proof: 69 Iraqi channels
