@@ -161,7 +161,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **zapier-end** (official, 2026-12-28): The Zapier link (numbers and first comments of channel 1) ends on 2027-01-05: another free way must stand before. Proof: trial
 - **tomato-wave** (measured, 2026-12-27): A price wave runs for days, not weeks: 779K in 3 days for 15 s of tomatoes; news films 5K to 90K; a common joke by small channels under 100. Proof: YouTube 27-12
 - **trend-rule** (seen, not measured, 2026-12-27): A trend = the same everyday thing with 5 or more Iraqi channels and one film over 200K in 4 days. Then it goes before the planned film, within a day, with a twist only our person can do. Proof: rule of the manager, 27-12
-- **how-to-ask-for-a-shout** (measured, 2026-12-28): A shout must be ordered in full: A HUGE EXPLOSION OF RAGE, screams as loud as a human can, voice breaks, hoarse, high pitched, every vowel dragged out; and the letters themselves drawn long with three marks. Then Fenrir reaches 244 to 342 Hz (al-Zaidi film). With only explodes at once, loud he stays at 112 to 137 Hz, that is his calm voice (school film, both takes).. Proof: talk-f04-8 against talk-f08-9, measured with seconds, dB and Hz, 28-12
+- **how-to-ask-for-a-shout** (measured, 2026-12-28): A shout must be ordered in full: A HUGE EXPLOSION OF RAGE, screams as loud as a human can, voice breaks, hoarse, high pitched, every vowel dragged out; and the letters themselves drawn long with three marks. Then Fenrir reaches 244 to 342 Hz (al-Zaidi film). With only explodes at once, loud he stays at 112 to 137 Hz, that is his calm voice (school film, both takes).. Proof: talk-f04-8 against talk-f08-9, measured with seconds, dB and Hz, 28-12. Same day the school film again with the full order: three takes at 296, 332 and 342 Hz in place of 112 and 137
 - **open-voices** (the owner said it, 2026-12-28): Hamni and Abu Farhan speak only with the Google voices. The owner heard the first Hamni film with VoxCPM2 and turned it down at once: not nice at all, leave it. Do not propose an open speech model for Iraqi again unless a new one appears that is clearly better, and then compare it ourselves with the Google take first. ZONOS3-Mini (English only, flatter) stays a reserve for Who Wins? if the Google day limit stops a film.. Proof: owner, 28-12, after hearing h01; before that 61 % of the words of Hamni understood by Whisper
 - **voice-act** (measured, 2026-12-27): Feelings go into the style of each line, never into the text: the model reads the text word for word. Proof: tested 26-12 and 27-12
 - **voice-batch** (seen, not measured, 2026-12-28): One free voice file can hold several films with the same two voices (up to about 10 minutes of sound): voices/talk.txt "hero/f06.json,hero/f07.json 2". Seven films need 3 files for one take in place of 7. Give new partners one of the voices already used, the age and mood go into the style.. Proof: cutter tested on 28-12 with two joined recordings of known length: cuts 0.01 and 0.5 s from the truth, in silence. Not yet tried with a new Google recording
@@ -180,13 +180,13 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 | Day | Channel | Film | Seconds | Views | After hours |
 |---|---|---|---|---|---|
-| 2026-12-27 | altabiq | بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts | 48 | 1,258 | 17 |
-| 2026-12-27 | whowins | They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #c | 33 | 1,067 | 19 |
-| 2026-12-26 | altabiq | بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts | 83 | 1,721 | 41 |
-| 2026-12-26 | whowins | They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #sho | 34 | 10,827 | 43 |
-| 2026-12-25 | altabiq | مليون هسه لو دينار يتضاعف؟ 💰 #shorts | 20 | 1,211 | 65 |
-| 2026-12-25 | whowins | 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts | 28 | 1,177 | 66 |
-| 2026-12-24 | whowins | Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts | 40 | 1,202 | 83 |
-| 2026-12-24 | altabiq | شنو أكو بقاع البحر؟ 🌊 #shorts | 34 | 1,499 | 95 |
-| 2026-12-22 | altabiq | شكد حجمك بالكون؟ 🌌 #shorts | 33 | 1,991 | 145 |
-| 2026-12-22 | altabiq | موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts | 26 | 923 | 150 |
+| 2026-12-27 | altabiq | بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts | 48 | 1,258 | 19 |
+| 2026-12-27 | whowins | They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #c | 33 | 1,067 | 20 |
+| 2026-12-26 | altabiq | بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts | 83 | 1,721 | 42 |
+| 2026-12-26 | whowins | They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #sho | 34 | 10,915 | 44 |
+| 2026-12-25 | altabiq | مليون هسه لو دينار يتضاعف؟ 💰 #shorts | 20 | 1,211 | 66 |
+| 2026-12-25 | whowins | 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts | 28 | 1,177 | 68 |
+| 2026-12-24 | whowins | Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts | 40 | 1,202 | 85 |
+| 2026-12-24 | altabiq | شنو أكو بقاع البحر؟ 🌊 #shorts | 34 | 1,499 | 96 |
+| 2026-12-22 | altabiq | شكد حجمك بالكون؟ 🌌 #shorts | 33 | 1,991 | 147 |
+| 2026-12-22 | altabiq | موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts | 26 | 923 | 151 |

@@ -1,4 +1,4 @@
-# Profiles, 2026-12-28 05:44 Baghdad
+# Profiles, 2026-12-28 12:25 Baghdad
 
 Made by `senses/face.py`: what a stranger sees, against `senses/accounts.json`.
 
@@ -14,10 +14,10 @@ Made by `senses/face.py`: what a stranger sees, against `senses/accounts.json`.
 ## youtube @abufarhan.t: 0 followers, 2 to change
 - no search words
 - no country
-- picture at 48 pixels: contrast 0.19, colour 0.52, stands out 0.44, detail 0.109
+- picture at 48 pixels: contrast 0.24, colour 0.53, stands out 0.55, detail 0.186
 - can change it: owner (this account is not connected)
 
-## tiktok @b30sec: 6 followers, 3 to change
+## tiktok @b30sec: 7 followers, 3 to change
 - name: «ب30 ثانية» -> «الطابق الجاي»
 - text does not ask for anything: add one question or one reason to follow
 - picture is another one -> brand/next-floor-avatar-2.png
