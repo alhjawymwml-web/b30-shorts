@@ -81,6 +81,18 @@
  "stage": [
   {
    "at": "down",
+   "bg": "sick",
+   "blur": 0,
+   "cam": [
+    560,
+    900,
+    1.35,
+    1.12
+   ],
+   "who": []
+  },
+  {
+   "at": "down+1.15",
    "bg": "files",
    "blur": 2,
    "cam": [
