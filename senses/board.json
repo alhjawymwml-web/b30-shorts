@@ -1,5 +1,5 @@
 {
- "made": "2026-12-28 07:49",
+ "made": "2026-12-28 07:58",
  "films": [
   {
    "id": "f03",
@@ -80,13 +80,26 @@
    "date": "2026-12-29",
    "name": "الزيدي وشلون ما يعصب",
    "spare": "farhan-f04-11",
+   "ok": "2026-12-28",
+   "swipe": 25,
+   "checked": {
+    "first": "giant face of al-Zaidi speaks at 0.0, yellow plank: the pupil, al-Zaidi",
+    "point": "the man who teaches calm explodes over tomatoes, the angry-looking one stays calm (stranger said it alone)",
+    "2d": "all drawn, he by our own code",
+    "music": "no music, -14.5 LUFS",
+    "face": "looked at 24 pictures of the final film: moustaches, fingers 1-2-3, sign 120 to 0",
+    "voice": "Google take 2 of talk-f04-1",
+    "flag": "none",
+    "end": "what makes you angry more: electricity, dollar or tomatoes",
+    "stranger": "stays to the end; asked for a name in the picture (done) and a question about the viewer (done)"
+   },
    "done": [
     true,
     true,
     true,
     true,
     false,
-    false
+    true
    ],
    "n": 4,
    "posted": false,
@@ -207,13 +220,13 @@
    "files": 1,
    "done": [
     true,
-    false,
+    true,
     false,
     false,
     false,
     false
    ],
-   "n": 1,
+   "n": 2,
    "posted": false,
    "at": "14:17",
    "due": "2026-12-29",
@@ -981,8 +994,8 @@
    1
   ],
   "المشاهد الغريب": [
-   3,
-   3
+   4,
+   4
   ]
  },
  "result": {
@@ -1263,9 +1276,11 @@
    "id": "a032",
    "day": "2026-12-27",
    "ask": "فيلم الزيدي 2D، والصوت يناسب الانفعال",
-   "state": "open",
+   "state": "done",
    "due": "2026-12-29",
-   "now": "الصوت خلص. الرسم 2D دا يخلص اليوم، وينرسل كامل قبل ما ينزل"
+   "now": "الصوت خلص. الرسم 2D دا يخلص اليوم، وينرسل كامل قبل ما ينزل",
+   "proof": "farhan-f04-2g, gate PASS, sent to the owner 28-12 07:51, in the queue for 29-12 14:17",
+   "closed": "2026-12-28"
   },
   {
    "id": "a033",

@@ -10,7 +10,7 @@
   "https://youtu.be/M1Z-RUgb8Zk (live talk of 27-6-2021; minutes 31, 32, 33 and 99)"
  ],
  "rules": "Only words that they really said, the minute stands on the sign; no picture and no sound of the channel; our own voices, not like theirs. Left out: faith, the party and its leader, the accusations (drugs, certificates). Both are drawn kindly. The guest is Ghalib, not his brother Izzat. The host in the film is Abu Farhan: he never says a word.",
- "words": "NOT YET CHECKED: written down by a speech program; the exact words are heard again with the strong model before anything is recorded.",
+ "words": "Three hearings (YouTube captions of the full talk, the light model twice, 28-12 08:00) agree on: 32:25 she: 750 pages about Shakira; 32:30 he: not about Shakira, about the body; 33:40 she: instead of 750 pages ... about electricity. NOT YET SURE: who says 'I wish it was about Shakira' (32:34), who says 'excellent' (32:40), and the exact words and speaker of the member of parliament (99:17). The strong model hears these after 11:00.",
  "note": "كارتون: نفس كلامهم بلقاء 2021، والرسم والصوت من عدنا",
  "voices": {
   "w": [
@@ -32,49 +32,99 @@
    "who": "w",
    "say": "وانت حضرتك كتبت سبعمية وخمسين صفحة عن شاكيرا!",
    "min": 32,
-   "after": 0.15
+   "after": 0.15,
+   "fx": [
+    [
+     "thud",
+     1.45,
+     0.8
+    ]
+   ],
+   "vol": 2,
+   "act": "lively, quick, sure of herself, accusing with a smile, like a teacher who caught a pupil"
   },
   {
    "scene": "body",
    "who": "m",
    "say": "مو عن شاكيرا. عن الجسد. يا ريت عن شاكيرا!",
    "min": 32,
-   "after": 0.2
+   "after": 0.2,
+   "act": "very calm, slow, deep, dry; the last words with a small sigh, as if he really wished it",
+   "vol": 0
   },
   {
    "scene": "more",
    "who": "m",
    "say": "سوف أكتب أكثر.",
    "min": 32,
-   "after": 0.15
+   "after": 0.15,
+   "act": "calm and proud, a promise",
+   "vol": 0
   },
   {
    "scene": "wow",
    "who": "w",
    "say": "ممتاز! ممتاز! ممتاز! ممتاز!",
    "min": 32,
-   "after": 0.15
+   "after": 0.15,
+   "act": "sarcastic, each word a little louder and faster than the one before",
+   "vol": 1
   },
   {
    "scene": "power",
    "who": "w",
-   "say": "بدال ما تكتبلي سبعمية وخمسين صفحة عن شاكيرا، اكتبلي سبعمية وخمسين صفحة عن الكهرباء!",
+   "say": "بدال ما تكتبلي سبعمية وخمسين صفحة تصف بيها مفاتن وجسد شاكيرا، اكتبلي سبعمية وخمسين صفحة عن الكهرباء!",
    "min": 33,
-   "after": 0.9
+   "after": 1.3,
+   "fx": [
+    [
+     "thud",
+     1.2,
+     0.7
+    ],
+    [
+     "thud",
+     3.6,
+     1.0
+    ],
+    [
+     "off",
+     "e+0.02",
+     1.0
+    ]
+   ],
+   "act": "starts quick, then every word heavier, the last word shouted",
+   "vol": 3
   },
   {
    "scene": "seat",
    "who": "w",
    "say": "أصير نائبة؟",
    "min": 99,
-   "after": 0.2
+   "after": 0.2,
+   "act": "surprised, curious, half whispering in the dark",
+   "vol": -1
   },
   {
    "scene": "yes",
    "who": "m",
    "say": "لا تخافين، تصيرين نائبة.",
    "min": 99,
-   "after": 2.6
+   "after": 2.6,
+   "fx": [
+    [
+     "kettle",
+     "e+0.55",
+     1.1
+    ],
+    [
+     "pop",
+     "e+1.75",
+     0.8
+    ]
+   ],
+   "act": "warm, sleepy, comforting a child in the dark",
+   "vol": -1
   }
  ]
 }

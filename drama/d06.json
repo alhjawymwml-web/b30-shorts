@@ -30,6 +30,6 @@
   {"scene": "iraqi", "who": "iq", "say": "Iraqi minutes.", "after": 0.6, "mood": "krar", "fx": [["sip", "e+0.12", 0.9]]},
   {"scene": "good", "who": "iq", "say": "Good tea. Continue.", "after": 0.35, "mood": "stop", "fx": [["tink", 0.0, 0.9], ["clack", "e+0.05", 1.0], ["tick", "e+0.2", 1.0]]},
   {"scene": "zero", "who": "us", "say": "ZERO! Happy New Year!", "after": 0.95, "mood": "fiesta", "fx": [["boom", 0.0, 1.0], ["cheer", 0.1, 0.9], ["corn", "e-0.3", 0.7], ["cheer", "e-0.2", 0.8]]},
-  {"scene": "again", "who": "nz", "say": "Again? We did this last night.", "before": 0.25, "after": 2.3, "mood": "stop", "fx": [["birds", 0.0, 0.8], ["cricket", "e+0.2", 0.5], ["blip", "e+0.35", 0.6]]}
+  {"scene": "again", "who": "nz", "say": "Again? We did this last night.", "before": 0.25, "after": 2.3, "mood": "stop", "fx": [["birds", 0.0, 0.8], ["cricket", "e+0.2", 0.5], ["blip", "e+0.35", 0.6], ["birds", "e+0.95", 0.7], ["tink", "e+1.55", 0.5]]}
  ]
 }
