@@ -18,7 +18,7 @@ def score(w):
     k = w.get("score")
     if w.get("exam"): return tuple(w["exam"])
     if k == "guesses": r = [x for x in db("guesses") if "right" in x]; return sum(x["right"] for x in r), len(r)
-    if k == "art": r = [x for x in db("art") if x.get("used")][-60:]; return sum(x["used"] == "yes" for x in r), len(r)
+    if k == "art": r = [x for x in db("art") if "faults" in x][-80:]; return sum(not x["faults"] for x in r), len(r)  # without a fault, not "chosen": of two drawings of one scene only one can be chosen
     if k == "voices": r = db("voices")[-60:]; return sum(x["fits"] >= 7 and x["natural"] >= 7 for x in r), len(r)
     if k == "moves": r = [x for x in db("moves") if x.get("how") == "code"]; return sum(bool(x["ok"]) for x in r), len(r)
     if k == "builds": r = [x for x in db("steps") if x["n"] in BUILD][-60:]; return sum(x["ok"] for x in r), len(r)
