@@ -26,11 +26,12 @@ def fetch(a, d):
     return str(p / name)
 
 
-H = json.loads(Path(f"hero/{ep}.json").read_text(encoding="utf-8")); D = json.loads(Path(f"draw/{ep}.json").read_text(encoding="utf-8"))
+felt = ep[0] == "h"  # hNN = a puppet film of حمني: stick/hamni/hNN.json holds words and stage, stick/hamni/film.py moves the puppets
+H = json.loads(Path(f"stick/hamni/{ep}.json" if felt else f"hero/{ep}.json").read_text(encoding="utf-8")); D = {"shots": []} if felt else json.loads(Path(f"draw/{ep}.json").read_text(encoding="utf-8"))
 if talk != "-": L = json.loads(Path(fetch(talk + "/listen.json", 0)).read_text(encoding="utf-8")); H["take"] = f"{talk}/{L['best']}"; made["score"] = max(x["score"] for x in L["takes"])
 if H.get("take"): made["take"] = H["take"]; Path(f"/tmp/flash/voice-{ep}.wav").write_bytes(Path(fetch(H["take"], 0)).read_bytes())
 hp, dp = W / f"{ep}.json", W / f"draw-{ep}.json"; hp.write_text(json.dumps(H, ensure_ascii=False), encoding="utf-8"); run(sys.executable, "hero/build.py", hp, IN); step("sound")
-dp.write_text(json.dumps(D, ensure_ascii=False), encoding="utf-8"); run(sys.executable, "draw/times.py", dp, IN / "t.json", out); D = json.loads(dp.read_text(encoding="utf-8")); step("times")
+if not felt: dp.write_text(json.dumps(D, ensure_ascii=False), encoding="utf-8"); run(sys.executable, "draw/times.py", dp, IN / "t.json", out); D = json.loads(dp.read_text(encoding="utf-8")); step("times")
 
 
 def ready(s):
@@ -56,7 +57,7 @@ def move(s): c = f"w/in/{ep}-{s['n']:02d}.mp4"; run("node", "draw/puppet.js", dp
 
 
 list(ThreadPoolExecutor(4).map(move, [s for s in D["shots"] if made["shots"][s["n"]] == "code"])); dp.write_text(json.dumps(D, ensure_ascii=False), encoding="utf-8"); step("moving")
-run(sys.executable, "draw/join.py", dp, W); step("join")
+run(sys.executable, *(["stick/hamni/film.py", hp, IN / "t.json", W / "f"] if felt else ["draw/join.py", dp, W])); step("puppets" if felt else "join")
 run("node", "hero/cap.js", IN / "t.json", W / "f", IN / "audio.wav", O / "film.mp4", os.environ["FONT"], *H["end"]); step("captions")
 g = subprocess.run([sys.executable, "senses/gate.py", str(O / "film.mp4")], capture_output=True, text=True); made["gate"] = (g.stdout.strip().splitlines() or ["GATE nothing"])[-1]; print(made["gate"])
 run("ffmpeg", "-v", "error", "-y", "-i", O / "film.mp4", "-vf", "fps=2,scale=216:-1,tile=10x6", "-frames:v", 1, "-q:v", 3, O / "sheet.jpg"); step("gate and sheet")
