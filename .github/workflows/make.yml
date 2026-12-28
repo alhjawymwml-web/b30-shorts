@@ -1,5 +1,5 @@
 # One button: words + chosen drawings + voices -> finished film as a pre-release (studio/make.py). Posts nothing.
-name: make  # studio/make.txt on the work branch: "f07 talk-f07-5 farhan-f07-2d" (add "code": all faces move by our own code)
+name: make  # studio/make.txt on the work branch: "f07 talk-f07-5 farhan-f07-2d" (add "code": all faces move by our own code; "talk-f07-5/f07-take2.wav" = this take); every line of the file = one film, all at the same time
 on:
   push:
     branches: [claude/wonderful-pascal-u19bq2]
@@ -7,13 +7,27 @@ on:
 permissions:
   contents: write
 jobs:
+  lines:
+    runs-on: ubuntu-latest
+    outputs: {films: "${{ steps.l.outputs.films }}"}
+    steps:
+      - uses: actions/checkout@v5
+      - id: l
+        run: echo "films=$(jq -Rnc '[inputs | select(test("^[fh][0-9]+ [a-z0-9./-]+ [a-z0-9.-]+( code)?$"))]' < studio/make.txt)" | tee -a "$GITHUB_OUTPUT"
   make:
+    needs: lines
+    if: needs.lines.outputs.films != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        film: ${{ fromJSON(needs.lines.outputs.films) }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      LINE: ${{ matrix.film }}
     steps:
       - uses: actions/checkout@v5
       - run: |
-          read -r LINE < studio/make.txt; [[ "$LINE" =~ ^[fh][0-9]+\ [a-z0-9.-]+\ [a-z0-9.-]+(\ code)?$ ]] || exit 1
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null; python3 -m venv /tmp/v; /tmp/v/bin/pip install -q numpy fonttools==4.69.1 opencv-python-headless==5.1.0.* & 
           mkdir -p /tmp/n; (cd /tmp/n; npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1); wait
           curl -sSfL --retry 5 "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o /tmp/var.ttf; /tmp/v/bin/python -m fontTools.varLib.instancer /tmp/var.ttf wght=800 -o /tmp/bold.ttf > /dev/null 2>&1
