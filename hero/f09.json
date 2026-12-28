@@ -1,0 +1,133 @@
+{
+ "id": "f09",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "الجيران يفرحون بالگول قبلك؟ 😂⚽ #العراق #تحشيش #ضحك #منتخب_العراق #shorts",
+ "idea": "Day of Iraq's first match in the Asian Cup (10-1-2027). The owner wants him as a football coach. Every Iraqi grandfather is the coach, in front of the television, with tomatoes on the carpet as his team. The neighbours' internet is faster: they shout goal while his ball still stands in the middle of the field. Then the current goes off at the goal itself. Message: everybody sees the goal, only the coach does not. No club, no player, no flag, no real match picture. New against the last five films: he does not win and does not explode at the end, he sits in the dark.",
+ "end": [
+  "منو يحرگ عليك الگول؟",
+  "الجيران لو النت؟"
+ ],
+ "voices": {
+  "f": [
+   "Fenrir",
+   ""
+  ],
+  "w": [
+   "Gacrux",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is an old, lovable Baghdad grandfather with a rough deep voice who believes that he is the coach of the national football team, although he only sits in front of his television.",
+  "w": "She is his clever wife of 60, an Iraqi housewife with a dry, sharp tongue."
+ },
+ "lines": [
+  {
+   "scene": "coach",
+   "who": "f",
+   "say": "تقدموا! ارجعوا! تقدموا!",
+   "after": 0.15,
+   "act": "shouts orders at the television like a trainer at the edge of the field, very important, every order against the one before",
+   "vol": 2,
+   "fx": [
+    [
+     "whistle",
+     0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "scene": "deaf",
+   "who": "w",
+   "say": "حجي، التلفزيون ما يسمعك.",
+   "after": 0.12,
+   "act": "dry, tired, she has said it a thousand times",
+   "vol": -1
+  },
+  {
+   "scene": "boss",
+   "who": "f",
+   "say": "شلون ما يسمعني؟ أني المدرب!",
+   "after": 0.35,
+   "act": "deeply offended and proud, slow, presses the last word",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     "e+0.02",
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "goal",
+   "who": "f",
+   "say": "گووووول!",
+   "after": 0.25,
+   "act": "a wild long scream of joy, as if a whole street screams",
+   "vol": 0,
+   "crowd": 1,
+   "fx": [
+    [
+     "cheer",
+     0.05,
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "where",
+   "who": "f",
+   "say": "يا گول؟! الطوبة بعدها بالنص!",
+   "after": 0.2,
+   "act": "totally confused, looks for the goal, voice goes up",
+   "vol": 1
+  },
+  {
+   "scene": "net",
+   "who": "w",
+   "say": "الجيران، نتهم أسرع.",
+   "after": 0.15,
+   "act": "very dry, short, matter of fact",
+   "vol": -1
+  },
+  {
+   "scene": "hush",
+   "who": "f",
+   "say": "لا تفرحوووون قبلي!!",
+   "after": 0.4,
+   "act": "explodes, screams it through the wall at the neighbours, voice breaks",
+   "vol": 3,
+   "fx": [
+    [
+     "thud",
+     0,
+     0.7
+    ],
+    [
+     "off",
+     "e+0.2",
+     1.0
+    ]
+   ]
+  },
+  {
+   "scene": "dark",
+   "who": "w",
+   "say": "راحت الكهرباء. مبروك حجي، دخل الگول.",
+   "after": 2.3,
+   "act": "in complete darkness, very calm, a small pause after the first sentence, then nearly tender",
+   "vol": -1,
+   "fx": [
+    [
+     "cricket",
+     "e+0.1",
+     0.7
+    ]
+   ]
+  }
+ ]
+}

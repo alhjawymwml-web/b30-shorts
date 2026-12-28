@@ -43,6 +43,10 @@ for l in ep["lines"]:
     if l.get("cut"): continue  # recorded, but left out of the film
     if l.get("phone"):  # through a telephone
         q = np.fft.rfft(a); hz = np.fft.rfftfreq(len(a), 1 / SR); a = np.fft.irfft(q * ((hz > 420) & (hz < 3100)), len(a)); a = np.tanh(a * 4 / max(1e-6, np.abs(a).max())) * 0.3
+    if l.get("crowd"):  # one shout becomes a whole street behind the wall: nine copies, higher and lower, not quite together, without the high tones
+        r = np.random.default_rng(5); n9 = int(len(a) * 1.35) + SR // 3; q = np.zeros(n9)
+        for f in np.linspace(0.80, 1.42, 9): b = np.interp(np.arange(0, len(a) - 1, f), np.arange(len(a)), a); i0 = int(r.uniform(0, 0.28) * SR); b = b[: n9 - i0]; q[i0:i0 + len(b)] += b * r.uniform(0.6, 1)
+        F = np.fft.rfft(q); hz = np.fft.rfftfreq(n9, 1 / SR); a = np.fft.irfft(F / (1 + (hz / 1500) ** 4), n9)
     e = np.convolve(np.abs(a), np.ones(900) / 900, "same"); k = np.where(e > 0.02 * max(1e-6, e.max()) + 0.004)[0]
     c0, c1 = max(0, k[0] - int(0.05 * SR)), min(len(a), k[-1] + int(0.08 * SR)); a = a[c0:c1]; a *= 0.12 * 10 ** (l.get("vol", 0) / 20) / max(1e-6, np.sqrt(np.mean(a ** 2)))  # no silence at the ends, one loudness for all, plus the feeling
     ws = [[w, max(0.0, s - c0 / SR), d] for w, s, d in ws]; dur = len(a) / SR; gap = l.get("after", 0.1)

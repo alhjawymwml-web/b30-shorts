@@ -1,0 +1,21 @@
+{
+ "id": "f09",
+ "model": "klein4",
+ "size": [576, 1024],
+ "title": "الجيران يفرحون بالگول قبلك؟ 😂⚽ #العراق #تحشيش #ضحك #منتخب_العراق #shorts",
+ "idea": "Day of Iraq's first match in the Asian Cup (10-1-2027). The owner wants him as a football coach. Every Iraqi grandfather is the coach, in front of the television, with tomatoes on the carpet as his team. The neighbours' internet is faster: they shout goal while his ball still stands in the middle of the field. Then the current goes off at the goal itself. Message: everybody sees the goal, only the coach does not. No club, no player, no flag, no real match picture. New against the last five films: he does not win and does not explode at the end, he sits in the dark.",
+ "look": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags.",
+ "shop": "a simple Iraqi living room in the evening: plain warm orange wall, a red carpet on the floor, a small low table with one glass of tea, blue light of a television from the front",
+ "refs": {"F": "draw/ref/F.jpg"},
+ "people": {"F": "Abu Farhan, a grumpy but lovable Iraqi grandfather of about 65: smooth tanned skin with only two or three lines on the face, thick grey eyebrows as two simple shapes, a big grey moustache as one simple shape, a large round reddish nose, sleepy eyes, plain white skullcap, plain cream-white collarless dishdasha shirt with one chest pocket and a pen, and today a silver whistle on a cord around his neck and a blue sports cap worn on top of the skullcap", "W": "Um Farhan, his sharp and clever Iraqi wife of about 60, drawn very simply: round face with smooth tanned skin, two thick dark eyebrows, small nose, plain black headscarf that covers all the hair, plain long purple house dress with small white dots"},
+ "sound": "",
+ "shots": [
+  {"n": 1, "at": "coach", "draw": "{F} kneels on the red carpet in {shop} behind eleven red tomatoes that stand in rows like a football team, he shouts with a wide open mouth and points forward with one arm like a trainer. The tomatoes are big in front. Medium shot from the front, he is alone in the picture.", "seeds": [7, 11, 23]},
+  {"n": 2, "at": "deaf", "draw": "{W} in {shop} holds a small glass of tea, tired half-closed eyes, one eyebrow raised, mouth a little open. Medium shot from the front, she is alone in the picture.", "seeds": [7, 11, 23]},
+  {"n": 3, "at": "boss", "draw": "{F} in {shop}, very offended and proud, one hand on his chest on the whistle, chin up, mouth open. Medium close-up from the front, he is alone in the picture.", "seeds": [7, 11, 23]},
+  {"n": 4, "at": "goal", "draw": "{F} in {shop} freezes, huge round eyes, mouth shut, he looks to the side at the wall, one red tomato falls out of his hand. Close-up from the front, he is alone in the picture.", "seeds": [7, 11, 23], "hush": "where"},
+  {"n": 5, "at": "net", "draw": "{W} in {shop} points with her thumb at the wall behind her, calm dry face, mouth a little open, a small glass of tea in the other hand. Medium shot from the front, she is alone in the picture.", "seeds": [7, 11, 23]},
+  {"n": 6, "at": "hush", "draw": "{F} in {shop} EXPLODES with anger: whole face bright red like a tomato, huge round eyes, mouth wide open and shouting, thick steam out of both ears, squeezed tomatoes in both fists, red juice drops fly. Medium shot from the front, he is alone in the picture.", "seeds": [7, 11, 23]},
+  {"n": 7, "at": "dark", "draw": "A living room in complete darkness: everything is nearly black dark blue. {F} sits still in the dark, only his round white eyes, his white skullcap and his grey moustache can be seen well, mouth shut, very sad eyes, a tomato in his hand. Medium close-up from the front, he is alone in the picture.", "seeds": [7, 11, 23], "quiet": 1}
+ ]
+}
