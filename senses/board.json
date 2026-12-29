@@ -1,60 +1,6 @@
 {
- "made": "2026-12-28 21:59",
+ "made": "2026-12-29 03:12",
  "films": [
-  {
-   "id": "f03",
-   "c": "abufarhan",
-   "date": "2026-12-28",
-   "name": "الطماطة بالمثقال",
-   "ok": "2026-12-28",
-   "swipe": 4,
-   "checked": {
-    "first": "tomato on gold with a glint at 0.0, loupe at 0.8",
-    "point": "a tomato as dear as a jewel, joke on prices (stranger said it alone)",
-    "2d": "all drawn",
-    "music": "no music, voice and effects, -14.5 LUFS",
-    "face": "looked at all ten shots",
-    "voice": "Google take 12",
-    "flag": "none",
-    "end": "he screams until 26.5, question: price and province",
-    "stranger": "left the old opening at 1.2, stays 4 to 5 with the new one"
-   },
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": true,
-   "at": "14:17",
-   "due": null,
-   "mark": "posted"
-  },
-  {
-   "id": "d03",
-   "c": "whowins",
-   "date": "2026-12-28",
-   "name": "الهند ترجع الصفر",
-   "ok": "2026-12-27",
-   "after": "E2ICU0FCPsY",
-   "files": 0,
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": true,
-   "at": "16:07",
-   "due": null,
-   "mark": "posted"
-  },
   {
    "id": "f11",
    "c": "abufarhan",
@@ -87,7 +33,7 @@
    "posted": false,
    "at": "14:17",
    "due": "2026-12-28",
-   "mark": "today"
+   "mark": "late"
   },
   {
    "id": "hole",
@@ -142,7 +88,7 @@
    "posted": false,
    "at": "14:17",
    "due": "2026-12-29",
-   "mark": "fine"
+   "mark": "today"
   },
   {
    "id": "d07",
@@ -177,7 +123,7 @@
    "posted": false,
    "at": "16:07",
    "due": "2026-12-29",
-   "mark": "fine"
+   "mark": "today"
   },
   {
    "id": "d06",
@@ -743,42 +689,42 @@
    "id": "l01",
    "name": "توفالو (الفيلم الطويل)",
    "files": 11,
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "in_time": true
   },
   {
    "id": "d09",
    "name": "منو يدفع الحساب؟ (الزيتونة)",
    "files": 6,
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "in_time": true
   },
   {
    "id": "d08",
    "name": "كندا والدنمارك: أكثر حرب مؤدبة",
    "files": 3,
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "in_time": true
   },
   {
    "id": "l02",
    "name": "أنغيلا (.ai)، الفيلم الطويل الثاني",
    "files": 9,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "in_time": true
   },
   {
    "id": "f09",
    "name": "أبو فرحان مدرب المنتخب (يوم لعبة العراق)",
    "files": 1,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "in_time": true
   },
   {
    "id": "f07",
    "name": "إحنا بلد النفط",
    "files": 1,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "in_time": true
   }
  ],
@@ -835,8 +781,8 @@
    60
   ],
   "الناشر": [
-   6,
-   6
+   7,
+   8
   ],
   "كاتب النكات": [
    2,
@@ -859,7 +805,7 @@
     "subs_goal": 100,
     "middle": 1202,
     "goal": 5000,
-    "best": 10958,
+    "best": 10969,
     "films": 5
    },
    "altabiq": {
@@ -867,15 +813,15 @@
     "subs_goal": 100,
     "middle": 1500,
     "goal": 3000,
-    "best": 1991,
+    "best": 1992,
     "films": 6
    },
    "abufarhan": {
     "subs": 0,
     "subs_goal": 100,
-    "middle": 3,
+    "middle": 6,
     "goal": 3000,
-    "best": 3,
+    "best": 6,
     "films": 1
    }
   },
@@ -895,7 +841,7 @@
     "id": "E2ICU0FCPsY",
     "c": "whowins",
     "t": "They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts",
-    "views": 10958,
+    "views": 10969,
     "times": 9.2,
     "answered": true
    }

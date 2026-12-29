@@ -1,38 +1,38 @@
-# What Iraq passes around, 2026-12-28 21:57 Baghdad
+# What Iraq passes around, 2026-12-29 03:09 Baghdad
 
 Made by `senses/people.py`: the films were watched with picture, sound and comments. Ideas only: the manager decides, checks facts and the rules in senses/brain.md.
 
 ## They talk about
 
-- الگاز خلص نص الشهر والعالم تحتار تطبخ بشنو!
-- واحد يشتري موبايل بآلاف والبيت كله يشحنه بلكاع!
-- العريس ينگز يدور التمن والچاي بوسط العرس!
-- الطلاب يضمون الصمونة جوة الرحلة ويهربون من الدرس!
+- الناس كلها دحكت على السائحة الروسية الي طلبت يوسفي من سائق مصري وصدمها برده!
+- البنك المركزي صار يكرر التحذيرات حتى محد يشارك بياناته السرية وينبگ الهوا.
+- الكتل والكافيهات ملتهية بمصاريف المعيشة وخطوبة فلان وطلعة فلان.
+- شكو واحد دايخ بالدوام وينتظر ريحة ريوگ الصبح لو چاي الشغل.
 
 ## Why things run
 
-- الحيلة البسيطة والكدية بالبيت تصنع تفاعل عالي لأن الكل عايشها.
-- المواقف السريعة بين الأزواج والأخوان تفوز أكثر من الخطب والسياسة.
-- النهاية المفتوحة اللي تسأل المشاهد تجبره يعلق ويشارك.
-- التركيز على تفاصيل البيت والأكل يلمس گلب العراقي مباشرة.
+- الخدعة البسيطة بالمأكل والمشرب أو المواقف اليومية (مثل اليوسفي والدولمة) تجذب الكل لأنها مألوفة تماماً.
+- صدمة العكس المفاجئ بالرد أو السلوك تصنع ضحكة فورية وتدفع الشخص للمشاركة.
+- الاختصار الشديد بالفيديوهات (أقل من 25 ثانية) يضمن إعادة المشاهدة أكثر من مرة.
+- النهاية التي تترك سؤالاً مباشراً أو تفاعلاً تجبر المتابع على الرد أو الإشارة لصديق.
 
 ## Ideas (of 15)
 
-- **15 abufarhan: چاي أبو فرحان**. أبو فرحان يحاسب الزبون على گطرة الچاي. Start: أبو فرحان صافن على الاستكان المكسور بالمحل. Turn: يطلع الزبون ناسي فلوسه ويريدها ديّن. End: اگعد ببيتك و اشرب چاي بلاش وريحني! Question: منو يسويها وياك بالمحل؟ Now because: الناس تحب سوالف الديون البسيطة بالمحلات.
-- **15 altabiq: الطابق العاشر**. بالطابق العاشر، الموبايل يشحن وحده بس ينقص من عمرك! Start: شاشة موبايل ترتفع بطارية وحدها بدون سيم. Turn: تكتشف إن كل واحد الموبايل ماكله لعداده الحقيقي. End: شكد صارلك متصفح؟ Question: شكد تستخدم موبايلك باليوم؟ Now because: الناس كلها مكلوبة بالموبايلات ونسيان الوقت.
-- **15 abufarhan: طماطة أبو فرحان**. أبو فرحان يبيع الطماطة بالمثقال لأن صعد سعرها. Start: أبو فرحان يوزن طماطاية وحدة بميزان ذهب دقيق. Turn: الزبون يشتري بس طماطاية وحدة للزينة. End: باجر أبيعها بالقطرة مو بالمثقال! Question: منو يتذكر رخص الطماطة القديم؟ Now because: الناس تحجي عن الأسعار بطريقة كوميدية.
-- **15 altabiq: الطابق الثامن**. بالطابق الثامن، كل كلمة تحجيها تسجل بجدول الحجية! Start: سجل قديم ينفتح وحده وبخط غريب. Turn: تطلع الحجية حافظة كل كذبة جذبتها وأنت طفل. End: محد يفلت من سجل الحجية! Question: منو يسألك كل يوم أكلت؟ Now because: ذكريات البيت والأم تلمس كل عراقي.
-- **15 whowins: Tomato Battle**. Italy and Mexico fight over who owns the best red sauce. Start: Two red tomato balls shouting at each other. Turn: Iraq walks in with a big pot of Dolma and beats them both. End: Dolma takes the crown! Question: What is your favorite comfort food? Now because: Food pride brings everyone together online.
-- **14 whowins: Coffee vs Tea**. Coffee and Tea fight over who wakes up the tired worker. Start: A cup of Iraqi tea and coffee shaking hands in a cafe. Turn: Tea brings out the heavy cardamom and wins the morning. End: Tea rules the morning! Question: Tea or coffee to start your day? Now because: Morning routines are universal and funny.
+- **15 abufarhan: اليوسفي المستورد**. أبو فرحان يبيع اليوسفي بالمثقال مثل الذهب للزبون العجول. Start: زبون يطلب كيلو يوسفي بسرعة. Turn: أبو فرحان يطلع ميزان صائغ ذهب ويوزن الحبة وحدة وحدة. End: هي مو طماطة يمعود، هاي يوسفي بغدادي أصلي! Question: منو منكم يوزن الأكل بالبيت هيك؟ Now because: الناس تحب سوالف البيع والشراء والأسعار بطريقة كوميدية خفيفة.
+- **15 altabiq: الطابق العاشر**. بالطابق العاشر، ممنوع تفتح تليفونك إذا عندك رصيد زايد. Start: شخص يباوع على الشاشة ويمسح رسائل البنك. Turn: الجهاز يبدي يخصم رصيد بدون ما تحس ويرجعك طابق لجوة. End: الرسائل السرية ما تحميك من السحب! Question: شكد بقى برصيدك لحد هسة؟ Now because: تحذيرات البنك المركزي والبيانات السرية حديث الشارع العراقي.
+- **15 whowins: The Tangerine Deal**. A tourist asks for a tangerine, but the driver treats it like top-secret gold. Start: A tourist holding up a tangerine in front of a taxi. Turn: The driver pulls out a security safe to store a single fruit. End: No free citrus in this zone! Question: What fruit causes the biggest fights in your country? Now because: The viral story of the Russian tourist asking a driver for fruit is everywhere.
+- **15 abufarhan: نسيان الشاي**. أبو فرحان ينسى استكان الشاي لحد ما يبرد ويصير مرق! Start: أبو فرحان يصب الشاي ويلهى بالمحل. Turn: من يرجع يشربه يلقاه ثخين وصار طعمه عجيب. End: هذا مو چاي، هذا تخدير مركز! Question: منو يشرب چاي بارد بالدوام؟ Now because: الناس تعشق سوالف الشاي والروتين اليومي بالمحلات.
+- **15 altabiq: الطابق الحادي عشر**. بالطابق الحادي عشر، كل كلمة تقولها تسجلها الجدران. Start: شخص يحكي بصوت عالي ويكتشف صدى صوته غريب. Turn: الجدران تبدي تعيد كل الأسرار الي حكيتها لصحابك. End: دير بالك شتحچي بالشارع! Question: منو يفضحك أسرع، صاحبك لو جدار البيت؟ Now because: الناس تحب قصص الأسرار والحيشان القديمة.
+- **15 whowins: The Coffee Escape**. Coffee beans disappear across borders when nobody is looking. Start: A steaming cup of coffee sitting alone on a map. Turn: Neighboring countries deploy full armies just to steal the aroma. End: Sleep is canceled tonight. Question: How many cups do you drink a day? Now because: Global coffee traditions and morning habits always trend.
 
 ## Change in our coming films
 
-- أبو فرحان يبيع الطماطة بالمثقال: الرسم كان بدون تعبير وجه قوي بالأول. -> تكبير عيون أبو فرحان وهو يباوع بميزان الذهب لزيادة الكوميديا.
+- أبو فرحان يبيع الطماطة بالمثقال: الحوار كان طويل وصار ملل باول ثانيتين -> تقصير اللقطة الأولى وجعل الميزان يظهر مباشرة بصدمة بصرية سريعة
 
 ## Watched
 
-- 650,354: 😭 العروس تبجي: أريد چاي! ☕ والعريس بقى بدون #مقالب_الأعراس #عراقي #sho (https://youtu.be/D5M3TA65dGM): A crying bride tells her groom she wants tea with cardamom, and instantly a tea vendor appears. Why: It plays on simple, relatable cravings mixed with instant comedic relief. People: Expressing joy and amusement through simple emojis.
-- 966,806: زهراء وابن خالها… جواب عراقي غير متوقّع! 😂🤣#زهراء #العراق #بغداد #ضحك_ (https://youtu.be/QAvJuN0fMuc): Two men joke about a newborn baby girl's future cooking skills and makeup habits. Why: It shows a warm, lighthearted family joke that feels authentic and sweet. People: Users share laughter emojis and playfully react to the baby's funny expressions.
-- 321,620: تفضلو 😂#الشعب_الصيني_ماله_حل😂😂#pov#ترند#العراق#اكسبلور#تصميم#تحشيش#ترن (https://youtu.be/p67QkCPAw3Q): A student in class acts like a bizarre cleric while eating stews off the floor under his desk. Why: It parodies dramatic Arabic speech using traditional Shia mourning food rituals in a funny school context. People: Viewers share funny school eating habits and joke about dropping pens into the stew.
-- 325,094: #اكسبلور #دويتو #funny #shorts #المصحف #القرآن_الكريم #سوريا #العراق (https://youtu.be/Fg2ZXPf3BSI): Two women play a prank game and wager money on which funny video makes a man laugh. Why: People stay for the competitive banter, funny internet clips, and the unexpected turn into religious commentary. People: The top comments express deep religious devotion and praise to God. ⚠ faith
-- 323,113: نجمه وريمه 😂 البث كامل بلقناة ❗ #اكسبلور #العراق #تيك_توك #foryou #ترن (https://youtu.be/56lm4FRduL8): Two sisters goof around and catch each other making funny slip-ups in a casual room setting. Why: It captures an unfiltered, funny family moment that feels deeply relatable to anyone with siblings. People: Commenters are laughing at the funny verbal slip-ups and the awkward timing.
+- 636,216: 😭 العروس تريد أمها! 🍲 والعريس هو اللي صار يبجي 😂 #مقالب_الأعراس #عراقي (https://youtu.be/t8dx82jI2G4): A crying bride demanding her mother is surprised when mom rides in on a motorcycle with a pot of food. Why: It blends emotional wedding drama with a hilarious Iraqi maternal intervention. People: Viewers are laughing at the funny contrast between tears and food.
+- 414,652: طلبت الدولمة بألف انطاها وحدة🤣 #shorts (https://youtu.be/rZEWJOphPcQ): A street vendor haggles over a single piece of stuffed grape leaves for a thousand dinars, turning a serious street sale into a playful sketch. Why: It combines everyday street bargaining with a lighthearted joke that makes people smile and share it with friends. People: The comments are laughing at the joke and sending hearts and emojis to appreciate the street humor.
+- 298,450: لقطة من عزاء الكينج #اكسبلور #الجزائر #العراق #مصر #السعودية #الامارات (https://youtu.be/7Os44TPbP20): An Egyptian actor arrives at a funeral surrounded by heavy bodyguards like a warlord, making people mock his dramatic grand entrance. Why: People love to mock celebrities who take themselves too seriously and act bigger than they are. People: Commenters are mocking his massive ego, fake security, and desperate need for attention at a funeral. ⚠ faith
+- 495,862: اضحك من قلبك #اكسبلور #دويتو #funny #shorts #المصحف #القرآن_الكريم #سو (https://youtu.be/3uzttw7D0sE): A mother and siblings playfully dramatize exaggerated grievances over prank calls. Why: It combines humorous family dynamics with absurd pranks in a relatable way. People: Viewers react with laughter and religious expressions of praise or blessings.
+- 488,287: يوميات عراقية #ضحك عراقي#تحشيش عراقي#مسلسلات# #comedy #explore #funny  (https://youtu.be/l8Uk2ZGIuas): A young woman eats all the dessert bowls while her mother is away. Why: It captures a funny, relatable moment of irresistible temptation that makes people laugh and share. People: The comments praise how delicious the food looks and laugh at the funny trick.

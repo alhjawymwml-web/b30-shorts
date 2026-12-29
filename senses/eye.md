@@ -1,58 +1,58 @@
-# Eye, 2026-12-28 21:56 Baghdad
+# Eye, 2026-12-29 03:09 Baghdad
 
 Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.
 
 ## Searched today in Iraq (Google)
 
-- الأهلي ضد الاتحاد السكندري (200+): جدول مباريات اليوم الإثنين 28 ديسمبر 2026 .. القنوات الناقلة والمعلقين
+- يوسفي (100+): سائحة روسية تطلب اليوسفي من سائق مصري.. فتفاجأ برد فعله
+- الأهلي ضد الاتحاد السكندري (500+): جدول مباريات اليوم الإثنين 28 ديسمبر 2026 .. القنوات الناقلة والمعلقين
+- البنك المركزي العراقي (1000+): لحماية أموالك من السرقة.. البنك المركزي الاتحادي يحدد 5 بيانات سرية يحظر مشاركتها
 - حمزة عبد الكريم (100+): قبل شروط اللاعب وبرشلونة.. حمزة عبد الكريم على أعتاب ناد جديد كووورة
-- ⚠ e (100+): Five arrested after fight at Little Rock Chuck E. Cheese, police say
+- e (100+): E-bike and electric scooter-related injuries are steadily rising. What a doctor wants you to know
+- ⚠ نادية أرسلان (1000+): حقيقة ارتباط عادل إمام بنادية أرسلان.. ابنتها تخرج عن صمتها
 - وزارة المالية (1000+)
-- لامين يامال (1000+): أنظار العالم تتجه إلى دبي لمتابعة جوائز "غلوب سوكر 2026"
-- موعد اذان المغرب (200+): موعد أذان العشاء اليوم الإثنين في القاهرة والمحافظات
-- هيفاء وهبي (200+): هيفاء وهبي تفاجئ جمهورها بإطلالة جريئة وأنثوية في أبوظبي
-- خبر (500+): فنلندا تكشف تفاصيل اتصال بوتين بشأن الصاروخ الروسي
-- كلوب سوكر (100+): حكيمي ويامال ومبابي.. أبرز المتوجين بجوائز جلوب سوكر 2026
-- جنات (500+): تزامنا مع التحقيق.. جنات تتبرأ: منير ليس المقصود
+- لامين يامال (1000+): تصريح مثير من مبابي عن فوز الريال بدوري الأبطال.. ورونالدو يعلق
+- موعد اذان المغرب (200+): للصائمين، موعد أذان المغرب اليوم الإثنين 19 رجب في القاهرة والمحافظات
+- هيفاء وهبي (500+): إطلالة جريئة وأنثوية.. هيفاء وهبي بفستان من المخمل والدانتيل في أبوظبي
 
 ## Searched today in Saudi Arabia
 
-- ترتيبات نادى الجونه – غزل المحلة (1000+): علاء عبد العال يعلن تشكيل الجونة لمواجهة غزل المحلة في الدوري
-- مستثمر (100+): السعودية تعوّض 16 ألف مستثمر تضرروا من التلاعب بسهم "دار الأركان"
-- al ahly vs al ittihad (1000+): Official XIs confirmed for tonight's Egyptian League clash: 2nd placed Al Ahly SC vs 4th placed Al Ittihad Alexandria at Al Salam Stadium
-- هطول (1000+): من يناير إلى مارس.. هطول أمطار أعلى من المعدل الطبيعي على أجزاء واسعة من السعودية
-- الأهلي ضد الاتحاد السكندري (10000+): بث مباشر لمباراة الأهلي ضد الاتحاد السكندري في الدوري المصري
-- جلوب سوكر (100+): يامال بعد التتويج: تمثيل برشلونة متعة.. وهذه رسالتي للأطفال
-- جنات (2000+): «الشاهدة الوحيدة».. «المهن الموسيقية»: جنات ليست متهمة بالإساءة لمنير
-- মাশরাফি মর্তুজা (200+): মাশরাফি বিন মুর্তজা ও তার বাবা গ্রেপ্তার
-- ⚠ أسعد حسن الشيباني (200+): وزير خارجية مصر في أول زيارة إلى سوريا منذ سقوط الأسد.. ماذا بحث مع الشيباني؟
-- همام الهمامي (200+): صفقة همام.. فصل جديد في صراع الهلال والنصر
+- al ahly sc vs al ittihad alexandria club standings (5000+): Al Ahly keep up Pyramids chase with three-goal win over Ittihad
+- عاصفة رعدية (200+): فيضانات وثلوج كثيفة.. عاصفة تضرب أمريكا وتربك رحلات عيد الميلاد
+- porto vs nacional (500+): Licensable picture: Protest in solidarity with Cuba in Istanbul
+- ⚠ houthis attack saudi arabia (200+): Coalition: Air Defenses Intercept and Destroy Two UAVs Launched by the Terrorist Houthi Militia toward Western Saudi Arabia and One toward Riyadh Regi
+- نمو (200+): «التعليم»: إلزام المعلمين باستخدام تطبيق «نمو» لمتابعة قدراتهم.. رقمياً
+- ترتيبات نادى الجونه – غزل المحلة (1000+): أخبار ألحقه بأسوأ بداية له في الدوري.. المحلة يزيد أوجاع الجونة بهزيمته
+- مستثمر (100+): هيئة السوق المالية السعودية تعلن تعويض 16 ألف متضرر من سهم دار الأركان
+- six kings slam (100+): رياضي / موزيتي وديوكوفيتش يتأهلان إلى نهائي بطولة "Six Kings Slam" للتنس بالرياض
+- هطول (500+): الأردن عام 2026 ينتهي بمنخفض جوي وأمطار الخير .. تسلسل زمني لموعد بدء الأمطار وتطورات الحالة الجوية حتى الأربعاء
+- الأهلي ضد الاتحاد السكندري (20000+): الأهلي يهزم الاتحاد السكندري بثلاثية
 
 ## Searched today in Egypt
 
-- مباريات الأهلي (200+): مواعيد مباريات الأهلي والزمالك وبيراميدز فى كأس مصر.. مواجهات قوية بدور الـ16
-- تردد اون سبورت (5000+): مصطفى زيكو يقود هجوم بيراميدز أمام الزمالك فى قمة الجولة بالدوري المصري
-- جوائز جلوب سوكر (500+): الأهلي يحتفل بجائزة النادي التاريخي من جلوب سوكر: اسمنا مالي الكون
-- اون سبورت بث مباشر (10000+): بالكربون.. تسلل الزمالك المثير أمام بيراميدز احتسب من قبل على الأهلي (فيديو)
-- محمد هنيدي (100+): محمد رمضان يحذف فيديو ترويجى لأغنيته.. اعرف السبب
-- امير عيد (100+): طليقة أمير عيد تكشف سراً: هو طلب الانفصال وارتبط من ساعتها
-- al ahly vs al ittihad (20000+): Al Ahly wrap up training ahead of Ittihad Alexandria game
-- مركز بيانات (200+): مشروع بريطاني ألماني لمراكز بيانات في مصر باستثمارات 14 مليار دولار
-- رضا البحراوي بطل ع الابطال (100+): رضا البحراوى يطرح أحدث أغانيه بعنوان "بطل ع الأبطال"
-- تسعير (2000+): رسميًا بعد قرار لجنة التسعير.. سعر أنبوبة البوتاجاز للمنازل اليوم الاثنين
+- porto vs nacional (200+): Cubans gather as the government called for a protest following US strikes on Cuban military facilities, in Havana
+- فيلم برشامة (100+): دراما رمضان خارج المنافسة.. مسلسلات الأوف سيزون الأكثر بحثًا في 2026.. ونقاد يكشفون الأسباب
+- بورتو (200+): بورتو يستضيف ناسيونال بحثًا عن إنهاء العام في صدارة الدوري
+- عمرو واكد (1000+): إحالة خالد أبو النجا وعمرو واكد وبلال فضل إلى محاكمة الإرهاب في قضية "فيلم نسور الجمهورية"
+- digger (100+): Tom Cruise’s 'Digger' Arrives On Streaming This Week
+- هداف الدوري المصري (200+): باتريك شيك يتصدر هدافي الدوري الألماني فى حصاد 2026.. وهاري كين وصيفًا
+- النادى الاهلى (200+): 250 ألف دولار لكل فريق يشارك في السوبر المصري
+- جورجينا رودريغيز (100+): لم تعجبه تهنئتها.. رونالدو يقاطع جورجينا ويطالبها بإعادتها بلغة أخرى
+- بيت الزكاة والصدقات المصري (100+): بيت الزكاة والصدقات بالعريش يبدأ تقديم خدماته بتسجيل 122 حالة خلال ديسمبر
+- مباريات الأهلي (500+): طريق الكبار لربع نهائي كأس مصر.. مواعيد مباريات الأهلي والزمالك وبيراميدز
 
 ## Searched today in the USA
 
-- cholangiocarcinoma (200+): Genetic Drivers of Cholangiocarcinoma Revealed
-- michael hawkins jr (500+): Michael Hawkins to return for 2027 season at WVU
-- st. brown availability lions giants (2000+): Amon-Ra St. Brown Doing All He Can To Play Monday Night vs. The Giants, Per Jay Glazer
-- golden knights vs wild (5000+): NHL Tonight: Golden Knights-Wild, Lightning-Hurricanes highlight seven-game Monday
-- al ahly vs al ittihad (200+): Today's Football Matches (28 Dec 2026): Al Ahly, FC Porto, Simba SC and Braga – Kick-Off Times (GMT) and TV Channels
-- robinhood (1000+): Robinhood Customer Assets Could Hit $1 Trillion By 2030 As HOOD Evolves Beyond Trading, Predicts Northwise Projects
-- jauan jennings (1000+): Jauan Jennings agrees to sign with Commanders practice squad
-- shedeur sanders stays in bounds (500+): Shedeur Sanders shares mind-numbing answer when asked about staying in bounds on crucial play in Browns' loss
-- the irishman (500+): Robert De Niro's 3.5-Hour Gangster Comeback Officially Sets New Release
-- marítimo vs braga (500+): Franclim quer «mudar rapidamente» o «registo penoso» do SC Braga fora de casa
+- elizabeth holmes (5000+): Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her
+- chow chow (10000+): Pope Leo’s New Chow Chow Puppy, Max, Melts Hearts
+- elizabeth holmes documentary (500+): 2026 Minnesota Film Critics Association (MNFCA) Winners: ‘You Can See Everything,’ ‘The Debut,’ ‘The Invite’
+- lions inactives today (5000+): Philadelphia Eagles head coach Nick Sirianni reflects on prioritizing players' personal goals with team goals
+- syracuse vs duke (200+): Everything to know about No. 15 Duke before it faces Syracuse
+- grand theft auto (1000+): The Group Representing 38,000 ER Doctors Told Rockstar 'This Is Not A Game' And Wants Violence Out Of 'GTA 6' Hospitals
+- ⚠ amd chip export law january (200+): Chip stocks fall as Trump lets AI chip export limits on China become law
+- 2027 haircut trends (1000+): The 7 Haircut Trends That’ll Be Everywhere in 2027
+- when is super bowl 2027 (5000+)
+- pelicans vs raptors (10000+): New Orleans Pelicans vs Toronto Raptors Prediction, Picks & Odds NBA Monday
 
 ## Most read, English Wikipedia
 
@@ -79,29 +79,29 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 
 ## Sport, Iraq
 
-- ⚠ تشكيل الأهلى ضد الاتحاد السكندرى فى الدورى.. إمام وصلاح أساسيان - اليوم السابع
-- السعيد ليس الأفضل.. تقييم لاعبي بيراميدز والزمالك (صور) - يلاكورة
-- الأهلي يحتفل بجائزة النادي التاريخي من جلوب سوكر: اسمنا مالي الكون - اليوم السابع
-- قبل شروط اللاعب وبرشلونة.. حمزة عبد الكريم على أعتاب ناد جديد كووورة - Kooora
-- دوناروما يحسم موقفه من الانتقال إلى إنتر ميلان - يلاكورة
-- إبراهيم فايق: بطولة السوبر المصري دخلت مرحلة صعبة - صدى البلد
-- بوستيكوجلو: لم أشعر بأن النصر ناد كبير أمام الوصل.. ونحتاج إلى دعم القائمة للمنافسة - FilGoal
-- عباس يدعم الزمالك بـ41 مليونا.. ويطلق تصريحات قوية بعد لقاء بيراميدز - Kooora
-- 5 تساؤلات مهمة عن مواجهة الزمالك وبيراميدز فى الدوري المصري الليلة - اليوم السابع
-- مانشستر يونايتد يحقق فوزاً ثميناً أمام نوتينغهام فورست - beIN SPORTS
+- موعد مباراة الأهلى القادمة بعد ثلاثية الاتحاد السكندرى فى الدورى - اليوم السابع
+- أفضل لاعبة.. حفل جوائز "جلوب سوكر" 2026 - يلاكورة
+- "بعد شهرين أو ثلاثة".. رونالدو يتحدث علناً عن اعتزال كرة القدم - العربية
+- دي زيربي يكشف الجانب الآخر من أزمة عمر مرموش: أحبه وأتألم بسببه! - Kooora
+- تقرير هولندي يوضح حقيقة تفكير أياكس في ضم حمزة عبد الكريم - FilGoal
+- ⚠ شيكابالا يفتح النار على مجلس الزمالك بعد الخسارة: "مشفش حد فيكم في الانتخابات" - Masrawy
+- مؤتمر قمصان: لم نرغب في تكرار سيناريو سيراميكا أمام الاتحاد.. ولا نعلم من سيلعب اللقاء المقبل - FilGoal
+- في غياب لبيب.. 5 قرارات من مجلس إدارة الزمالك - FilGoal
+- 250 ألف دولار لكل فريق يشارك في السوبر المصري - العربية
+- الأهلي يفوز على ساك اعتباريًا وزد يتغلب على الزمالك فى دورى الكرة النسائية - اليوم السابع
 
 ## Science, world
 
-- NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live - Space
-- Video Astronauts perform emergency spacewalk - ABC News - Breaking News, Latest News and Videos
 - The moon and sun team up for another banner year of space spectaculars in 2027 - AP News
+- Video Astronauts perform emergency spacewalk - ABC News - Breaking News, Latest News and Videos
+- NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live - Space
 - Our 6 favorite astrophotos of 2026, captured by you - Space
 - How to watch the last supermoon of the year - AP News
-- For 100 Years, Scientists Have Been Glued to This Offbeat Experiment - The New York Times
-- Why zombie-ant corpses linger longer - Ars Technica
 - Rare 140,000-year-old bone reveals new secrets of a mysterious human relative - Science Daily
-- Physicist Says the Universe May Have Created Natural Time Machines - Futurism
+- 22 Incredible Scientific Discoveries Made In 2026 - PinkNews
 - A New Study Suggests Gravity Could Somehow Be Flipped in The Quantum Realm - ScienceAlert
+- Physicist Says the Universe May Have Created Natural Time Machines - Futurism
+- NASA's Roman telescope captures 10 million stars sparkling in the biggest galaxy bound to the Milky Way — Space photo of the week - Live Science
 
 ## Public holidays of the next 7 days
 
