@@ -191,19 +191,20 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **farhan-face-2d** (the owner said it, 2026-12-28): The owner chose the picture of Abu Farhan 28-12: number 1, red, skullcap flying, steam (brand/farhan-avatar-2d.png, drawn by brand/farhan-face.js); banner brand/farhan-banner-2d.png with the calm and the exploding face. Refused before: a picture cut out of a film scene. A channel picture is drawn for itself, few big shapes, one strong feeling, looked at round and at 48 px; four faces in one sheet and one number as answer works well. Name and sentence stay. The owner puts it on the page by hand.. Proof: the owner's answer 28-12: 1
 - **farhan-page-live** (seen, not measured, 2026-12-28): New 2D picture and banner of Abu Farhan are live on YouTube since 28-12 06:18, before his first film (0 films, 0 followers then). So all numbers of this channel belong to the 2D page. Instagram picture not seen from here.. Proof: looked at the live avatar and banner 28-12 06:20
 
-## What we posted on YouTube (12 films, newest number)
+## What we posted on YouTube (13 films, newest number)
 
 | Day | Channel | Film | Seconds | Views | After hours |
 |---|---|---|---|---|---|
-| 2026-12-28 | whowins | India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs # | 28 | 3,553 | 19 |
-| 2026-12-28 | abufarhan | أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #العراق #تحشيش #ضحك #shorts | 29 | 6 | 21 |
-| 2026-12-27 | altabiq | بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts | 48 | 1,284 | 42 |
-| 2026-12-27 | whowins | They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #c | 33 | 1,098 | 43 |
-| 2026-12-26 | altabiq | بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts | 83 | 1,780 | 66 |
-| 2026-12-26 | whowins | They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #sho | 34 | 10,989 | 67 |
-| 2026-12-25 | altabiq | مليون هسه لو دينار يتضاعف؟ 💰 #shorts | 20 | 1,211 | 89 |
-| 2026-12-25 | whowins | 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts | 28 | 1,178 | 91 |
-| 2026-12-24 | whowins | Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts | 40 | 1,203 | 108 |
-| 2026-12-24 | altabiq | شنو أكو بقاع البحر؟ 🌊 #shorts | 34 | 1,500 | 119 |
-| 2026-12-22 | altabiq | شكد حجمك بالكون؟ 🌌 #shorts | 33 | 1,992 | 170 |
-| 2026-12-22 | altabiq | موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts | 26 | 923 | 174 |
+| 2026-12-29 | whowins | Don't fall in the hole! 12 countries, 1 winner 🕳️🏆 منو يفوز؟ #shorts | 30 | 685 | 3 |
+| 2026-12-28 | whowins | India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs # | 28 | 6,508 | 28 |
+| 2026-12-28 | abufarhan | أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #العراق #تحشيش #ضحك #shorts | 29 | 7 | 30 |
+| 2026-12-27 | altabiq | بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts | 48 | 1,291 | 50 |
+| 2026-12-27 | whowins | They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #c | 33 | 1,206 | 52 |
+| 2026-12-26 | altabiq | بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts | 83 | 1,798 | 74 |
+| 2026-12-26 | whowins | They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #sho | 34 | 11,013 | 76 |
+| 2026-12-25 | altabiq | مليون هسه لو دينار يتضاعف؟ 💰 #shorts | 20 | 1,217 | 98 |
+| 2026-12-25 | whowins | 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts | 28 | 1,178 | 99 |
+| 2026-12-24 | whowins | Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts | 40 | 1,203 | 116 |
+| 2026-12-24 | altabiq | شنو أكو بقاع البحر؟ 🌊 #shorts | 34 | 1,500 | 128 |
+| 2026-12-22 | altabiq | شكد حجمك بالكون؟ 🌌 #shorts | 33 | 1,992 | 178 |
+| 2026-12-22 | altabiq | موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts | 26 | 923 | 183 |

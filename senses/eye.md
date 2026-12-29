@@ -1,58 +1,58 @@
-# Eye, 2026-12-29 11:12 Baghdad
+# Eye, 2026-12-29 19:29 Baghdad
 
 Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.
 
 ## Searched today in Iraq (Google)
 
-- المديرية العامة للتعليم المهني (500+): التربية تعلن جدول امتحانات الدور التمهيدي للدراسة المهنية 2026–2027
-- حالة الطقس (1000+): النزاهة: الحبس خمس سنوات لمسؤول في شركة نفط الشمال عن جريمة تضخم الأموال والكسب غير المشروع
-- hava durumu (100+): 3 kent için ‘sarı kodlu’ uyarı
-- ⚠ مطر (2000+): تصعيد إسرائيلي بالضفة.. وغزة تتأهب لمنخفض جوي جديد
-- ⚠ سوريا (100+): نتنياهو: على سوريا تطبيع علاقاتها مع إسرائيل أولا
-- امريكا وكوبا (500+): اجتماع طارئ لمجلس الأمن اليوم بشأن الضربات الأمريكية على كوبا
-- يوسفي (100+): اليوسفي.. كيف صار رائحة رأس السنة في روسيا؟
-- الأهلي ضد الاتحاد السكندري (1000+): جدول مباريات اليوم الإثنين 28 ديسمبر 2026 .. القنوات الناقلة والمعلقين
-- البنك المركزي العراقي (2000+): لحماية أموالك من السرقة.. البنك المركزي الاتحادي يحدد 5 بيانات سرية يحظر مشاركتها
-- حمزة عبد الكريم (200+): قبل شروط اللاعب وبرشلونة.. حمزة عبد الكريم على أعتاب ناد جديد كووورة
+- فيدل كاسترو (1000+): تحليل: "لم ننتهِ بعد".. كيف زاد ترامب الغموض بشأن خطواته المقبلة تجاه كوبا؟
+- دولار أمريكي (200+): سندات الخزانة الأميركية تهبط بعد هجوم كوبا وسط مخاوف تضخمية ومالية
+- الفنانة جنات (500+): بعد وقفها عن الغناء بمصر.. أصالة تحذف اعتذارها لمحمد منير
+- ⚠ كتائب حزب الله (2000+): مصدر رفيع لواع: تفاهمات جديدة لحسم ملف حصر السلاح بيد الدولة قبل نهاية حزيران المقبل
+- كرة القدم (200+): الأكبر سعة والأبعد اكتمالا.. أين يقف المغرب فعليا أمام برنابيو وكامب نو في سباق نهائي 2030؟
+- مجلس الوزراء (1000+): مجلس الوزراء يعقد جلسته الاعتيادية برئاسة الزيدي » وكالة الانباء العراقية (واع) اخبار العراق
+- جوائز جلوب سوكر (100+): رونادلدو ومبابي يحصدان أبرز جوائز غلوب سوكر 2026
+- راتب (5000+): العمل تطلق رواتب العمال المتقاعدين المضمونين لشهر كانون الثاني 2027
+- 2027 (200+): What's changing for retirees in Medicare, Social Security, and more in 2027
+- فينيسيوس جونيور (500+): فينيسيوس مستاء من جماهير ريال مدريد.. ويدرس الرحيل في الصيف
 
 ## Searched today in Saudi Arabia
 
-- تكافل الراجحي (100+): "لومي" ترسي عقد تأمين أسطول مركباتها "تكافل الراجحي" بـ12.2 مليون دولار
-- پاکستان (200+): کابل: باید از گسترش تنش‌ میان ایران و همسایگان جلوگیری شود
-- big ticket (200+): Meet the man who announces new millionaires in the UAE every month
-- ليونيل ميسي (100+): بعد تتويج رونالدو بلقب «الأعظم».. ميسي يشعل الجدل بصورة!
-- منفذ الوديعة (2000+): منفذ الوديعة اليوم.. زحمة شديدة وتكدس سيارات ودعوات لتأجيل السفر إلى السعودية عبر المنفذ حتى إشعار آخر - [فيديو]
-- nuggets vs timberwolves (100+): Timberwolves 113-101 Nuggets (Dec 28, 2026) Game Recap
-- sheikh hasina (1000+): Sheikh Hasina’s foiled homecoming tests India's gamble on Bangladesh
-- البنك الأهلي المصري (200+): البنك الأهلي يقصر استخدام تطبيقاته الإلكترونية على مصر وشرائح الاتصالات المحلية
-- suns vs warriors (200+): Suns 110-107 Warriors (Dec 28, 2026) Game Recap
-- ⚠ خوليان كينيونيس (2000+): وفاة زوجة كينيونيس.. والقادسية يطالب باحترام خصوصيته
+- الأول بارك (200+): الأول بارك يعلن أسعار تذاكر الديربي.. والمقاعد الأرضية الأغلى
+- south africa women's national cricket team vs india women's national cricket team match scorecard (10000+): India Women Vs South Africa Women 2nd T20I Live Streaming: When And Where To Watch IND-W Vs SA-W Match?
+- किंग (100+): शाहरुख़ ख़ान ने अपने सोशल मीडिया हैंडल से हटाया 'किंग' का ट्रेलर, अब फ़िल्म के 'बुर्क़ा सीन' पर क्यों हो रहा है विवाद?
+- العين ضد عجمان (2000+): اليوم.. 3 مباريات في افتتاح الجولة السابعة المؤجلة
+- سوق مالية (200+): السعودية تخفض متطلبات رأس مال شركات الوساطة 80% لجذب شركات عالمية
+- جامعة أم القرى مكة المكرمة (1000+): استعراض الخطط التطويرية لجامعة أم القرى أمام سعود بن مشعل
+- طلائع الجيش ضد سيراميكا كليوباترا (1000+): جراديشار يقود هجوم سيراميكا أمام طلائع الجيش بالدوري
+- تشاد (200+): الجزائر تتحرك لاحتواء التوتر بين تشاد والنيجر.. قمة مرتقبة لتوقيع "إعلان الجزائر"
+- تجارة (500+): ستقدم وزارة الصناعة والتجارة الدعم القانوني للشركات في عام 2027.
+- محمد بن سلمان (200+): الحرمان الشريفان وضيوف الرحمن في فكر الأمير محمد بن سلمان (69)
 
 ## Searched today in Egypt
 
-- فائدة (2000+): الدين العام الأمريكي يسجل مستوى قياسياً عند 40.87 تريليون دولار - الأخبار والإحصاءات
-- حسام حسن (1000+): خد فلوسه على القهوة.. تفاصيل إنتهاء أزمة حسام حسن مع اتحاد الكرة
-- كريم فؤاد (1000+): «ودّع اللاعبين».. رحيل نجم الأهلي عن الفريق وتحديد وجهته الجديدة (تفاصيل)
-- wetter (200+): Wetter: Milde Temperaturen und Regen zum Jahresabschluss
-- ⚠ غادي أيزنكوت (100+): غزة بين مهلة نزع سلاح حماس وشبح العودة إلى الحرب مجددا
-- ظاهرة جوية (100000+): الطقس اليوم.. أجواء شتوية شديد البرودة ليلا وأمطار والصغرى بالقاهرة 11 درجة
-- بدر عبد العاطي (500+): الخارجية المصرية للعربية: مرحلة جديدة من التعاون مع سوريا
-- قوات الدعم السريع (200+): رفع مصر مستوى التحذير من المساس بالسودان... اصطفاف يعقد حسابات إثيوبيا
-- الذهب اليوم (100+): سعر جرام الذهب عيار 21 اليوم الثلاثاء.. المعدن الأصفر يستقر عند 5595 جنيها في مصر
-- فيلم (200+): ياسمينا العبد وصلاح الجهينى ومعتز هشام يحضرون العرض الخاص لفيلم «ممسوس»
+- العين ضد عجمان (200+): رامي ربيعة ينتظر مواجهة قوية مع العين ضد عجمان فى الدوري الإماراتى
+- wadi degla vs asyut petrol (100+): التعادل الإيجابي يحسم الشوط الأول بين وادي دجلة وبترول أسيوط
+- فيدل كاسترو (500+): جيش ضعيف بلا طائرات مقاتلة وأسلحة عفا عليها الزمن.. مبررات ترامب لضرب كوبا
+- el gaish vs ceramica cleopatra (1000+): Tala'ea El Gaish SC - Ceramica Cleopatra betting tip & best odds 29.12.2026
+- طلائع الجيش ضد سيراميكا كليوباترا (5000+): انتهاء الشوط الأول من مباراة سيراميكا والطلائع بالتعادل السلبي في الدوري
+- مبادرة (500+): الجامعة العربية تطرح "مبادرة رمضان".. وقف إطلاق النار بمناطق النزاعات
+- خضار (500+): أسعار الخضراوات والفاكهة اليوم الثلاثاء 29-12-2026 فى المنوفية
+- كرة السلة (100+): سبورتنج يصعّد ضد الأهلي بشكوى رسمية لاتحاد السلة بسبب أحداث نهائي دوري السيدات
+- ⚠ مصطفى مدبولي (500+): وزيرة الإسكان: الاتفاق مع 3 شركات كبرى لإجراء دراسات لترشيد استهلاك الطاقة والمياه بالمدن الجديدة
+- سفينة (500+): تداول 73 ألف طن بضائع داخل ميناء دمياط اليوم
 
 ## Searched today in the USA
 
-- seahawks playoff picture after lions (100+): A rooting guide for Seahawks fans as playoff picture comes into focus
-- sofia vergara (100+): Sofía Vergara’s Backless Floral Maxi Meets Zoey Deutch’s Black Minidress
-- mlb lockout (100+): Abdul El-Sayed 'sad' Tarik Skubal left Tigers, has MLB lockout idea
-- ⚠ mark ruffalo (100+): Novelist William Kennedy, who made Albany his muse, dies at 98
-- ali larter (100+): When does Season 3 of ‘Landman’ start? New season release date update
-- blue (500+): Blue Star Donuts closes all four Portland locations after 14 years
-- sf weather (200+): Storm live updates: Flood Watch in effect for entire Bay Area; Blizzard Warning for Sierra Nevada
-- tom felton (100+): Draco Malfoy gets a stylish makeover in HBO's 'Harry Potter' series
-- el chapo (100+): Kate del Castillo sigue con su defensa luego de ganar un fallo en el caso del Chapo Guzmán
-- 2026 movies (100+): The Best Horror Movies of 2026
+- ⚠ mike waltz (200+): Opinion Trump’s Strikes on Cuba Are a Cold War Trap
+- south africa vs india (1000+): India Women Vs South Africa Women 2nd T20I Live Streaming: When And Where To Watch IND-W Vs SA-W Match?
+- fidel castro daughter (1000+): Exclusive Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’
+- canelo unfinished business rematch (1000+): Canelo called out for rematch 'the fans have been waiting for': "We have unfinished business"
+- ncis (1000+): ‘NCIS’ star Sean Murray addresses the question of McGee’s future on the show
+- oregon football (2000+): Everything you need to know about Tuesday’s Valero Alamo Bowl
+- matt dinniman new book release (200+): Matt Dinniman Confirms New Release Coming Ahead of Dungeon Crawler Carl Book 9
+- ⚠ hollywood legend dies (20000+): Eve Brenner, Actress in ‘The Great Mouse Detective’ and ‘Baskets,’ Dies at 101
+- emilie kiser (500+): My Year of Grieving My Son in Front of Millions
+- kelly ripa (200+): Kelly Ripa Supports Lola's Upcoming London Music Show
 
 ## Most read, English Wikipedia
 
@@ -79,29 +79,29 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 
 ## Sport, Iraq
 
-- موعد مباراة الأهلى القادمة بعد ثلاثية الاتحاد السكندرى فى الدورى - اليوم السابع
-- أفضل لاعبة.. حفل جوائز "جلوب سوكر" 2026 - يلاكورة
-- دي زيربي يكشف الجانب الآخر من أزمة عمر مرموش: أحبه وأتألم بسببه! - Kooora
-- بعد تتويج رونالدو بجائزة "الأعظم" في حفل جلوب سوكر .. ميسي ينشر صورة تثير الجدل - Goal.com
-- مواعيد مباريات اليوم الثلاثاء 29 – 12 - 2026 والقنوات الناقلة - اليوم السابع
-- تقرير هولندي يوضح حقيقة تفكير أياكس في ضم حمزة عبد الكريم - FilGoal
-- الأهلى يتوج بدورى المرتبط لسيدات السلة على حساب سبورتنج - اليوم السابع
-- محمد السيد وناصر منسي.. دكة بدلاء الزمالك أمام بيراميدز في الدوري - يلاكورة
-- موتسيبي يحدد موعد الإعلان عن مستضيف كأس أمم إفريقيا 2028 - beIN SPORTS
-- ⚠ شيكابالا يفتح النار على مجلس الزمالك بعد الخسارة: "مشفش حد فيكم في الانتخابات" - Masrawy
+- سبورت: اجتماع مع ديكو يحسم مستقبل حمزة عبد الكريم مع برشلونة - FilGoal
+- 6 شروط لإنقاذ الموسم.. لغة الأرقام تكشف سر غضب دي زيربي من عمر مرموش - يلاكورة
+- سبورتنج يطالب اتحاد السلة بتحقيق عاجل فى تجاوزات مباراة سيدات الأهلى - اليوم السابع
+- موعد مباراة الأهلي المقبلة بعد الفوز على الاتحاد السكندري بالدوري - Masrawy
+- الأهلي وصلاح يكتبان تاريخ مصر في جلوب سوكر.. 5 جوائز عالمية - اليوم السابع
+- أمين عمر حكما لمباراة نواذيبو ضد ويليت في دوري أبطال إفريقيا - FilGoal
+- رسميًا.. اتحاد الكرة يعلن تخفيض عقوبة معتمد جمال لمباراة واحدة - يلاكورة
+- شوبير يكشف ورطة أبو ريدة مع قطر بعد اعتذار الأهلي عن السوبر - Kooora
+- تفاصيل إصابة شيكو بانزا في الزمالك.. التهابات شديدة في العضلة الضامة - اليوم السابع
+- رسميًا .. ريال مدريد يعلن التخلي عن لاعبه بعد قرار مورينيو المفاجئ! - Goal.com
 
 ## Science, world
 
 - NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test - Space
-- A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space - PBS
 - Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair - Spaceflight Now
+- A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space - PBS
 - Our 6 favorite astrophotos of 2026, captured by you - Space
 - How to watch the last supermoon of the year - AP News
-- Rare 140,000-year-old bone reveals new secrets of a mysterious human relative - Science Daily
+- Scientists put a duck’s bare feet in a tank colder than ice water. Then the bird started burning more energy to save its toes - Yahoo
 - The 20 biggest (and weirdest) discoveries of 2026 everyone should know about - BBC Science Focus Magazine
-- APOD: 2026 December 26 - Starry Night by Jean-François Millet - NASA Science (.gov)
-- A New Study Suggests Gravity Could Somehow Be Flipped in The Quantum Realm - ScienceAlert
-- NASA Says Its Moon Base Will Need Military Protection - Futurism
+- A planet between Mars and Jupiter could mean the end of life on Earth - The Brighter Side of News
+- Rare 140,000-year-old bone reveals new secrets of a mysterious human relative - Science Daily
+- 'The Last of Us' fungus: Zombie-ant corpses really do last - Phys.org
 
 ## Public holidays of the next 7 days
 

@@ -1,11 +1,11 @@
 {"id":"film AUVngQKWbnw","tool":"film forecast","d":"2026-12-28","say":0.71}
 {"id":"film qRE8I9VSLI8","tool":"film forecast","d":"2026-12-28","say":-0.44,"real":1738,"right":false}
-{"id":"film qx4PrPbwSSU","tool":"film forecast","d":"2026-12-28","say":-0.38}
-{"id":"speed 5iiomA_9X-o","tool":"growth forecast","d":"2026-12-28","say":2906,"age":9.5}
+{"id":"film qx4PrPbwSSU","tool":"film forecast","d":"2026-12-28","say":-0.38,"real":1289,"right":true}
+{"id":"speed 5iiomA_9X-o","tool":"growth forecast","d":"2026-12-28","say":2906,"age":9.5,"real":1158,"right":false}
 {"id":"speed AUVngQKWbnw","tool":"growth forecast","d":"2026-12-28","say":10,"age":7.7}
 {"id":"speed E2ICU0FCPsY","tool":"growth forecast","d":"2026-12-28","say":11897,"age":33.3,"real":10932,"right":true}
 {"id":"speed qRE8I9VSLI8","tool":"growth forecast","d":"2026-12-28","say":1950,"age":31.8,"real":1738,"right":true}
-{"id":"speed qx4PrPbwSSU","tool":"growth forecast","d":"2026-12-28","say":3980,"age":7.9}
+{"id":"speed qx4PrPbwSSU","tool":"growth forecast","d":"2026-12-28","say":3980,"age":7.9,"real":1289,"right":false}
 {"id":"speed wUtaLCEbSUM","tool":"growth forecast","d":"2026-12-28","say":6413,"age":5.8}
 {"id":"trend 2026-12-28 احد","tool":"trend stays 2 days","d":"2026-12-28","say":0.5}
 {"id":"trend 2026-12-28 اعتقال","tool":"trend stays 2 days","d":"2026-12-28","say":0.5}
@@ -45,7 +45,9 @@
 {"id":"trend 2026-12-29 امارات","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
 {"id":"trend 2026-12-29 امني","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
 {"id":"trend 2026-12-29 امنيه","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
+{"id":"trend 2026-12-29 ايران","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
 {"id":"trend 2026-12-29 بدون","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
+{"id":"trend 2026-12-29 بيت","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
 {"id":"trend 2026-12-29 تصميم","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
 {"id":"trend 2026-12-29 جندي","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
 {"id":"trend 2026-12-29 جيش","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
@@ -64,6 +66,7 @@
 {"id":"trend 2026-12-29 علم","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
 {"id":"trend 2026-12-29 قوات","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
 {"id":"trend 2026-12-29 كتائب","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
+{"id":"trend 2026-12-29 ماذا","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
 {"id":"trend 2026-12-29 مقالب","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
 {"id":"trend 2026-12-29 ههههههه","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
 {"id":"trend 2026-12-29 وزراء","tool":"trend stays 2 days","d":"2026-12-29","say":0.5}
