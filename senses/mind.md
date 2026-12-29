@@ -1,4 +1,4 @@
-# How the manager thinks, 2026-12-29
+# How the manager thinks, 2026-12-30
 
 Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every decision (`mind.py about WORD`), write the decision down before the result is known.
 
@@ -29,11 +29,11 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 - floor-short: How long is a floor story? We chose: 47 s. Expected: floor 9 watched longer than floor 8 (36%)
 - floor-facts: Channel 1: floor stories or facts? We chose: floors. Expected: floors beat facts at 48 h
+- f03-tomato: First 2D film of أبو فرحان: tomatoes We chose: tomatoes. Expected: over 5,000 at 48 h
+- pass-pictures-trend: Make a film tonight from the trend pictures leave the streets (481K)? We chose: no. Expected: tomato film of today over 1,500 views in 48 hours without a new trend film
 
 ## Still running
 
-- 2026-12-30 f03-tomato: tomatoes. Expected: over 5,000 at 48 h
-- 2026-12-30 pass-pictures-trend: no. Expected: tomato film of today over 1,500 views in 48 hours without a new trend film
 - 2026-12-31 f04-2d: our own code draws the guest (draw/guest.js), the model only Abu Farhan; two lines are left out. Expected: looks like f03, no fault in the gate, over 5K at 48 h
 - 2026-12-31 farhan-look-40: green striped polo shirt, stubble. Expected: the owner says yes; f04 with him holds as well as the tomato film
 - 2027-01-01 photo-early: 30-12, Peru moves to 3-1. Expected: more than the middle of the last five Who Wins? films at 48 h
@@ -195,16 +195,16 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 | Day | Channel | Film | Seconds | Views | After hours |
 |---|---|---|---|---|---|
-| 2026-12-29 | whowins | Don't fall in the hole! 12 countries, 1 winner 🕳️🏆 منو يفوز؟ #shorts | 30 | 685 | 3 |
-| 2026-12-28 | whowins | India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs # | 28 | 6,508 | 28 |
-| 2026-12-28 | abufarhan | أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #العراق #تحشيش #ضحك #shorts | 29 | 7 | 30 |
-| 2026-12-27 | altabiq | بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts | 48 | 1,291 | 50 |
-| 2026-12-27 | whowins | They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #c | 33 | 1,206 | 52 |
-| 2026-12-26 | altabiq | بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts | 83 | 1,798 | 74 |
-| 2026-12-26 | whowins | They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #sho | 34 | 11,013 | 76 |
-| 2026-12-25 | altabiq | مليون هسه لو دينار يتضاعف؟ 💰 #shorts | 20 | 1,217 | 98 |
-| 2026-12-25 | whowins | 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts | 28 | 1,178 | 99 |
-| 2026-12-24 | whowins | Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts | 40 | 1,203 | 116 |
-| 2026-12-24 | altabiq | شنو أكو بقاع البحر؟ 🌊 #shorts | 34 | 1,500 | 128 |
-| 2026-12-22 | altabiq | شكد حجمك بالكون؟ 🌌 #shorts | 33 | 1,992 | 178 |
-| 2026-12-22 | altabiq | موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts | 26 | 923 | 183 |
+| 2026-12-29 | whowins | Don't fall in the hole! 12 countries, 1 winner 🕳️🏆 منو يفوز؟ #shorts | 30 | 933 | 8 |
+| 2026-12-28 | whowins | India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs # | 28 | 7,156 | 33 |
+| 2026-12-28 | abufarhan | أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #العراق #تحشيش #ضحك #shorts | 29 | 10 | 34 |
+| 2026-12-27 | altabiq | بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts | 48 | 1,291 | 55 |
+| 2026-12-27 | whowins | They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #c | 33 | 1,210 | 57 |
+| 2026-12-26 | altabiq | بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts | 83 | 1,809 | 79 |
+| 2026-12-26 | whowins | They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #sho | 34 | 11,016 | 80 |
+| 2026-12-25 | altabiq | مليون هسه لو دينار يتضاعف؟ 💰 #shorts | 20 | 1,223 | 103 |
+| 2026-12-25 | whowins | 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts | 28 | 1,178 | 104 |
+| 2026-12-24 | whowins | Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts | 40 | 1,203 | 121 |
+| 2026-12-24 | altabiq | شنو أكو بقاع البحر؟ 🌊 #shorts | 34 | 1,500 | 133 |
+| 2026-12-22 | altabiq | شكد حجمك بالكون؟ 🌌 #shorts | 33 | 1,992 | 183 |
+| 2026-12-22 | altabiq | موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts | 26 | 923 | 188 |

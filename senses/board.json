@@ -1,5 +1,5 @@
 {
- "made": "2026-12-29 19:50",
+ "made": "2026-12-30 00:50",
  "films": [
   {
    "id": "f11",
@@ -36,26 +36,6 @@
    "mark": "late"
   },
   {
-   "id": "hole",
-   "c": "whowins",
-   "date": "2026-12-29",
-   "name": "لعبة الفتحة بعلم العراق (طلب المالك)",
-   "auto": 1,
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": true,
-   "at": "16:07",
-   "due": null,
-   "mark": "posted"
-  },
-  {
    "id": "f10",
    "c": "abufarhan",
    "date": "2026-12-30",
@@ -88,7 +68,7 @@
    "posted": false,
    "at": "14:17",
    "due": "2026-12-29",
-   "mark": "today"
+   "mark": "late"
   },
   {
    "id": "d07",
@@ -123,7 +103,7 @@
    "posted": false,
    "at": "16:07",
    "due": "2026-12-29",
-   "mark": "today"
+   "mark": "late"
   },
   {
    "id": "d06",
@@ -158,7 +138,7 @@
    "posted": false,
    "at": "16:07",
    "due": "2026-12-30",
-   "mark": "fine"
+   "mark": "today"
   },
   {
    "id": "h02",
@@ -192,7 +172,7 @@
    "posted": false,
    "at": "17:47",
    "due": "2026-12-30",
-   "mark": "fine"
+   "mark": "today"
   },
   {
    "id": "f04",
@@ -689,42 +669,42 @@
    "id": "l01",
    "name": "توفالو (الفيلم الطويل)",
    "files": 11,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "in_time": true
   },
   {
    "id": "d09",
    "name": "منو يدفع الحساب؟ (الزيتونة)",
    "files": 6,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "in_time": true
   },
   {
    "id": "d08",
    "name": "كندا والدنمارك: أكثر حرب مؤدبة",
    "files": 3,
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "in_time": true
   },
   {
    "id": "l02",
    "name": "أنغيلا (.ai)، الفيلم الطويل الثاني",
    "files": 9,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "in_time": true
   },
   {
    "id": "f09",
    "name": "أبو فرحان مدرب المنتخب (يوم لعبة العراق)",
    "files": 1,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "in_time": true
   },
   {
    "id": "f07",
    "name": "إحنا بلد النفط",
    "files": 1,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "in_time": true
   }
  ],
@@ -781,8 +761,8 @@
    60
   ],
   "الناشر": [
-   7,
-   8
+   8,
+   10
   ],
   "كاتب النكات": [
    2,
@@ -803,9 +783,9 @@
    "whowins": {
     "subs": 15,
     "subs_goal": 100,
-    "middle": 1206,
+    "middle": 1210,
     "goal": 5000,
-    "best": 11013,
+    "best": 11016,
     "films": 6
    },
    "altabiq": {
@@ -819,9 +799,9 @@
    "abufarhan": {
     "subs": 0,
     "subs_goal": 100,
-    "middle": 7,
+    "middle": 10,
     "goal": 3000,
-    "best": 7,
+    "best": 10,
     "films": 1
    }
   },
@@ -841,7 +821,7 @@
     "id": "E2ICU0FCPsY",
     "c": "whowins",
     "t": "They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts",
-    "views": 11013,
+    "views": 11016,
     "times": 9.3,
     "answered": true
    },
@@ -849,8 +829,8 @@
     "id": "wUtaLCEbSUM",
     "c": "whowins",
     "t": "India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts",
-    "views": 6508,
-    "times": 5.4,
+    "views": 7156,
+    "times": 5.9,
     "answered": false
    }
   ],

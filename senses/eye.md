@@ -1,58 +1,58 @@
-# Eye, 2026-12-29 19:29 Baghdad
+# Eye, 2026-12-30 00:47 Baghdad
 
 Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.
 
 ## Searched today in Iraq (Google)
 
-- فيدل كاسترو (1000+): تحليل: "لم ننتهِ بعد".. كيف زاد ترامب الغموض بشأن خطواته المقبلة تجاه كوبا؟
-- دولار أمريكي (200+): سندات الخزانة الأميركية تهبط بعد هجوم كوبا وسط مخاوف تضخمية ومالية
-- الفنانة جنات (500+): بعد وقفها عن الغناء بمصر.. أصالة تحذف اعتذارها لمحمد منير
-- ⚠ كتائب حزب الله (2000+): مصدر رفيع لواع: تفاهمات جديدة لحسم ملف حصر السلاح بيد الدولة قبل نهاية حزيران المقبل
-- كرة القدم (200+): الأكبر سعة والأبعد اكتمالا.. أين يقف المغرب فعليا أمام برنابيو وكامب نو في سباق نهائي 2030؟
-- مجلس الوزراء (1000+): مجلس الوزراء يعقد جلسته الاعتيادية برئاسة الزيدي » وكالة الانباء العراقية (واع) اخبار العراق
-- جوائز جلوب سوكر (100+): رونادلدو ومبابي يحصدان أبرز جوائز غلوب سوكر 2026
-- راتب (5000+): العمل تطلق رواتب العمال المتقاعدين المضمونين لشهر كانون الثاني 2027
-- 2027 (200+): What's changing for retirees in Medicare, Social Security, and more in 2027
-- فينيسيوس جونيور (500+): فينيسيوس مستاء من جماهير ريال مدريد.. ويدرس الرحيل في الصيف
+- بنفيكا ضد سبورتينغ (200+): تشكيلة مباراة بنفيكا وسبورتينغ لشبونة في الدوري البرتغالي الممتاز يوم الثلاثاء
+- hull vs leeds (200+): Hull City 0-4 Leeds United: Daniel Farke's side brush aside Hull to move into top four
+- everton vs man city (1000+): +LIVESTREAMs/) Everton vs Man City Live Free Premier League Full…
+- إيفرتون ضد مان سيتي (10000+): بطولة إنكلترا: ماريسكا يحذر لاعبي مانشستر سيتي من إيفرتون
+- spurs vs brighton (500+): Marmoush strikes but Brighton fightback denies Spurs
+- تمويل (500+): بشرى سارة للضباط والمراتب.. استحصال تمويل لصرف هذه المستحقات
+- هال سيتي ضد ليدز (1000+): هال سيتي يستضيف ليدز يونايتد في مواجهة متكافئة
+- توتنهام ضد برايتون (2000+): فيديو: 4 دقائق تكفي.. مرموش يرد على دي زيربي بأفضل طريقة ممكنة
+- مطار (100+): توضيح من "المركزي" العراقي بشأن بيع الدولار في المطارات
+- فيرجيل فان دايك (100+): تأثير صلاح.. فان دايك يوافق على الانتقال إلى طرابزون سبور
 
 ## Searched today in Saudi Arabia
 
-- الأول بارك (200+): الأول بارك يعلن أسعار تذاكر الديربي.. والمقاعد الأرضية الأغلى
-- south africa women's national cricket team vs india women's national cricket team match scorecard (10000+): India Women Vs South Africa Women 2nd T20I Live Streaming: When And Where To Watch IND-W Vs SA-W Match?
-- किंग (100+): शाहरुख़ ख़ान ने अपने सोशल मीडिया हैंडल से हटाया 'किंग' का ट्रेलर, अब फ़िल्म के 'बुर्क़ा सीन' पर क्यों हो रहा है विवाद?
-- العين ضد عجمان (2000+): اليوم.. 3 مباريات في افتتاح الجولة السابعة المؤجلة
-- سوق مالية (200+): السعودية تخفض متطلبات رأس مال شركات الوساطة 80% لجذب شركات عالمية
-- جامعة أم القرى مكة المكرمة (1000+): استعراض الخطط التطويرية لجامعة أم القرى أمام سعود بن مشعل
-- طلائع الجيش ضد سيراميكا كليوباترا (1000+): جراديشار يقود هجوم سيراميكا أمام طلائع الجيش بالدوري
-- تشاد (200+): الجزائر تتحرك لاحتواء التوتر بين تشاد والنيجر.. قمة مرتقبة لتوقيع "إعلان الجزائر"
-- تجارة (500+): ستقدم وزارة الصناعة والتجارة الدعم القانوني للشركات في عام 2027.
-- محمد بن سلمان (200+): الحرمان الشريفان وضيوف الرحمن في فكر الأمير محمد بن سلمان (69)
+- benfica vs sporting (200+): How to watch Benfica vs Sporting: Live streams, TV channels & kick-off time for Primeira Liga 2026/27 fixture
+- derby county vs sheffield united (200+): TEAM NEWS: Derby County vs Sheffield United
+- everton vs man city (5000+): Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream
+- إيفرتون ضد مان سيتي (5000+): تغطية مباشرة لمباراة إيفرتون ومانشستر سيتي في الدوري الإنجليزي الممتاز
+- ⚠ كتائب حزب الله (100+): «كتائب حزب الله» العراقية: مخرجات إيجابية للمحادثات مع الزيدي
+- shree charani (100+): Sree Charani becomes first bowler from Test-playing nations to record 50 T20I wickets in a calendar year
+- deepti sharma (100+): IND v SA: Underbowling Deepti Sharma could prove costly for India against South Africa
+- هال سيتي ضد ليدز (1000+): الدوري الإنجليزي.. ليدز يتقدم بثلاثية وتوتنهام يتعادل مع برايتون
+- hull vs leeds (2000+): Hull City 0-4 Leeds United: Daniel Farke's side brush aside Hull to move into top four
+- samsung galaxy s27 ultra (200+): Samsung Galaxy S27 Ultra colors leak - GSMArena.com news
 
 ## Searched today in Egypt
 
-- العين ضد عجمان (200+): رامي ربيعة ينتظر مواجهة قوية مع العين ضد عجمان فى الدوري الإماراتى
-- wadi degla vs asyut petrol (100+): التعادل الإيجابي يحسم الشوط الأول بين وادي دجلة وبترول أسيوط
-- فيدل كاسترو (500+): جيش ضعيف بلا طائرات مقاتلة وأسلحة عفا عليها الزمن.. مبررات ترامب لضرب كوبا
-- el gaish vs ceramica cleopatra (1000+): Tala'ea El Gaish SC - Ceramica Cleopatra betting tip & best odds 29.12.2026
-- طلائع الجيش ضد سيراميكا كليوباترا (5000+): انتهاء الشوط الأول من مباراة سيراميكا والطلائع بالتعادل السلبي في الدوري
-- مبادرة (500+): الجامعة العربية تطرح "مبادرة رمضان".. وقف إطلاق النار بمناطق النزاعات
-- خضار (500+): أسعار الخضراوات والفاكهة اليوم الثلاثاء 29-12-2026 فى المنوفية
-- كرة السلة (100+): سبورتنج يصعّد ضد الأهلي بشكوى رسمية لاتحاد السلة بسبب أحداث نهائي دوري السيدات
-- ⚠ مصطفى مدبولي (500+): وزيرة الإسكان: الاتفاق مع 3 شركات كبرى لإجراء دراسات لترشيد استهلاك الطاقة والمياه بالمدن الجديدة
-- سفينة (500+): تداول 73 ألف طن بضائع داخل ميناء دمياط اليوم
+- بنفيكا ضد سبورتينغ (200+): القنوات الناقلة لمباراة بنفيكا ضد سبورتينغ لشبونة اليوم في الدوري البرتغالي مع الموعد والتشكيلة
+- ترتيبات الدوري الإنجليزي (100+): موعد مباراة ليفربول وأستون فيلا فى الدورى الإنجليزى والقنوات الناقلة
+- مطار القاهرة الدولي (200+): رسوم مغادرة مطار القاهرة الدولي 2027.. قيمة الزيادة وطريقة تحصيلها
+- كأس السوبر التركي (200+): أون سبورت تعلن نقل مباريات السوبر التركي بمشاركة محمد صلاح
+- pl (200+): Spełni się czarny scenariusz ws. Rosji? Tak powinna zareagować Polska
+- مباريات الدوري الإنجليزي (100+): فرصة أخيرة بالسعر القديم.. هل يخطف إيفرتون هدف آرسنال ومانشستر يونايتد؟
+- premier league (1000+): English Premier League results & fixtures (Matchday 18) - World - Sports
+- مولودية الجزائر ضد الساورة (200+): منافس الزمالك.. مولودية الجزائر ينجو بتعادل مثير على أرضه في الدوري
+- جمال الغندور (100+): خبر في الجول - اجتماع الثلاثاء يحسم مصير الغندور وسمير عثمان بـ لجنة الحكام
+- إيفرتون ضد مان سيتي (10000+): مان سيتي يواجه إيفرتون الليلة لملاحقة أرسنال على صدارة الدوري الإنجليزي
 
 ## Searched today in the USA
 
-- ⚠ mike waltz (200+): Opinion Trump’s Strikes on Cuba Are a Cold War Trap
-- south africa vs india (1000+): India Women Vs South Africa Women 2nd T20I Live Streaming: When And Where To Watch IND-W Vs SA-W Match?
-- fidel castro daughter (1000+): Exclusive Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’
-- canelo unfinished business rematch (1000+): Canelo called out for rematch 'the fans have been waiting for': "We have unfinished business"
-- ncis (1000+): ‘NCIS’ star Sean Murray addresses the question of McGee’s future on the show
-- oregon football (2000+): Everything you need to know about Tuesday’s Valero Alamo Bowl
-- matt dinniman new book release (200+): Matt Dinniman Confirms New Release Coming Ahead of Dungeon Crawler Carl Book 9
-- ⚠ hollywood legend dies (20000+): Eve Brenner, Actress in ‘The Great Mouse Detective’ and ‘Baskets,’ Dies at 101
-- emilie kiser (500+): My Year of Grieving My Son in Front of Millions
-- kelly ripa (200+): Kelly Ripa Supports Lola's Upcoming London Music Show
+- cj carr (500+): Notre Dame is an elite college football program again. It was a long journey back - The Athletic
+- riley green meets elderly fan (200+): Riley Green Surprises Grandmother After Her Viral Reaction to Concert Tickets
+- chicago budget (200+): City Council Passes Budget After Weeks Of Political Infighting And Public Outcry
+- matt milano (5000+): Source: Former All-Pro LB Matt Milano signs with Bears on practice squad
+- francesca eastwood (2000+): 'The best dad in the world': Clint Eastwood's kids remember the man behind the Hollywood legend in personal tributes
+- alexandr wang (1000+): At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant
+- avengers doomsday 2027 theater version (500+): ‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive)
+- benfica (500+): Benfica - Sporting
+- elon musk spacex nvidia deal (500+): Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips
+- nfl week 18 scheduling challenges (200+): The NFL has a potential Week 18 mess, and it could become a regular occurrence
 
 ## Most read, English Wikipedia
 
@@ -79,29 +79,29 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 
 ## Sport, Iraq
 
+- عمر مرموش يتقدم لتوتنهام علي برايتون في الدقيقة 3 - اليوم السابع
+- الأهلي يحتفل بدوري المرتبط للطائرة سيدات بانتصارين على الزمالك في يوم واحد - يلاكورة
 - سبورت: اجتماع مع ديكو يحسم مستقبل حمزة عبد الكريم مع برشلونة - FilGoal
-- 6 شروط لإنقاذ الموسم.. لغة الأرقام تكشف سر غضب دي زيربي من عمر مرموش - يلاكورة
-- سبورتنج يطالب اتحاد السلة بتحقيق عاجل فى تجاوزات مباراة سيدات الأهلى - اليوم السابع
+- بعد تمرده على الزمالك.. تقرير إماراتي: الأهلي يطلب ضم خوان بيزيرا - Kooora
+- مصدر ليلا كورة: الزمالك يصرف جزء من مستحقات اللاعبين المتأخرة - يلاكورة
 - موعد مباراة الأهلي المقبلة بعد الفوز على الاتحاد السكندري بالدوري - Masrawy
-- الأهلي وصلاح يكتبان تاريخ مصر في جلوب سوكر.. 5 جوائز عالمية - اليوم السابع
-- أمين عمر حكما لمباراة نواذيبو ضد ويليت في دوري أبطال إفريقيا - FilGoal
-- رسميًا.. اتحاد الكرة يعلن تخفيض عقوبة معتمد جمال لمباراة واحدة - يلاكورة
-- شوبير يكشف ورطة أبو ريدة مع قطر بعد اعتذار الأهلي عن السوبر - Kooora
+- "لم يحرض على الانسحاب".. اتحاد الكرة المصري يعلن قرارًا مفاجئًا بشأن عقوبة معتمد جمال - Kooora
 - تفاصيل إصابة شيكو بانزا في الزمالك.. التهابات شديدة في العضلة الضامة - اليوم السابع
-- رسميًا .. ريال مدريد يعلن التخلي عن لاعبه بعد قرار مورينيو المفاجئ! - Goal.com
+- الأهلي وصلاح يكتبان تاريخ مصر في جلوب سوكر.. 5 جوائز عالمية - اليوم السابع
+- صراع ثلاثي على استضافة كأس أمم أفريقيا 2028 - اليوم السابع
 
 ## Science, world
 
-- NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test - Space
-- Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair - Spaceflight Now
+- Astronauts complete successful 3-spacewalk repair of critical ISS cooling system - CBS News
 - A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space - PBS
-- Our 6 favorite astrophotos of 2026, captured by you - Space
-- How to watch the last supermoon of the year - AP News
-- Scientists put a duck’s bare feet in a tank colder than ice water. Then the bird started burning more energy to save its toes - Yahoo
-- The 20 biggest (and weirdest) discoveries of 2026 everyone should know about - BBC Science Focus Magazine
+- NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test - Space
+- The year... in space: The best space stories of 2026 - WMUR
+- The top 10 astronomical discoveries of 2026 - Space
 - A planet between Mars and Jupiter could mean the end of life on Earth - The Brighter Side of News
-- Rare 140,000-year-old bone reveals new secrets of a mysterious human relative - Science Daily
-- 'The Last of Us' fungus: Zombie-ant corpses really do last - Phys.org
+- 2027 Will Kick Off With A 'Fireball' Shower Of 'Blue' Meteors - HuffPost UK
+- APOD: 2026 December 29 - The Rings and Moons of Uranus - NASA Science (.gov)
+- How to watch the last supermoon of the year - AP News
+- Queensland Pitch Drop Experiment Reaches Its 100th Anniversary - The New York Times
 
 ## Public holidays of the next 7 days
 

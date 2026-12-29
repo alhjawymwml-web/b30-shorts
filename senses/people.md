@@ -1,35 +1,37 @@
-# What Iraq passes around, 2026-12-29 19:29 Baghdad
+# What Iraq passes around, 2026-12-30 00:48 Baghdad
 
 Made by `senses/people.py`: the films were watched with picture, sound and comments. Ideas only: the manager decides, checks facts and the rules in senses/brain.md.
 
 ## They talk about
 
-- الكل يسولف عن غلاء أسعار الطماطة وتذبذب السوق.
-- تجهيزات العوائل والطلاب للامتحانات اليومية بالمدارس.
-- سوالف الأعراس وحركات المعازيم والشرفيات بالمعازيم.
+- الكل يحچي بأسعار الطماطة اللي صارت تنافس الذهب بالسوق.
+- مباراة مانشستر سيتي وإيفرتون شاغلة بال العراقيين بالگهاوي.
+- تنظيف الشوارع من الصور والبوسترات صار موضوع العائلة بكل بيت.
+- الناس تسولف بقرار الـ 20 دونم لكل عائلة وشلون راح تتقسم.
 
 ## Why things run
 
-- الحيلة الصغيرة الصادرة من البيت أو المدرسة تضرب أرقام عالية لأن الكل جربها.
-- المقاطع القصيرة (أقل من 20 ثانية) اللي فيها خدعة مكشوفة بسرعة تتشارك فوراً.
-- النهاية التي تطرح سؤالاً بسيطاً تشجع الناس على التعليق ومشاركة تجاربهم.
+- Family tricks (mother faking pain) work because they touch a universal nerve of guilt and love.
+- Extreme food cravings (kebab at a wedding) win by mixing formal settings with messy street reality.
+- Abu Farhan's 'rage' works when it's against a common annoyance like high prices or technology.
+- Short films (under 12s) win because they give the punchline before the Iraqi viewer scrolls away.
 
 ## Ideas (of 15)
 
-- **15 abufarhan: خدعة الجبس والسن المكسور**. خدعة الكذب على دكاني تدور عليك وترجع لك Start: طفل يرجع كيس جبس مفتوح لأبو فرحان ويگول: عمي لكيتها فارغة! Turn: أبو فرحان يباوع للچيس ويلگه أثر عضة سن ويسأله: وين سنك المحفور هنا؟ End: ولك طابوقة سنك معلگة بالچيس! عوف الجبس وتعال اكنس المحل! Question: هم جربت تحاليت على صاحب المحل وأنت صغير وانكشفت؟ 😂👇 Now because: مقاطع حيل الأطفال مع أصحاب المحلات تحصد ملايين المشاهدات للواقعية والضحك.
-- **15 abufarhan: أمي تگول سجّلها على الدفتر**. لا تحاول تستغفل أبو فرحان وتنسبها لأمك Start: ولد صغير ياخذ حلويات من المحل ويگول: أبو فرحان سجلها على أمي! Turn: أبو فرحان يطلع الموبايل ويدگ على أمه سبيكر: خالة ابنج يگول انطيه حلويات عالدين؟ الأم تصيح: ولك أني دزيته يجيب صمون بالفلوس! End: ها عيني؟ نسيت الفلوس بجيبك لو العقل طار؟ Question: شنو أغرب شغلة اشتريتها بدون علم أهلك وسجلتها عالدين؟ 😂 Now because: مواضيع الدين بالدكاكينات العائلية تجربة شعبية يمر بها كل بيت عراقي.
-- **15 altabiq: طابق خدعة النوم المزيّف**. جسمك يكشف كذبتك لما تسوي نفسك نايم Start: بالطابق السطشر، غرفة بيها ناس يسوون نفسهم نايمين لما يدخل أحد! Turn: حقيقة علمية غريبة: لما تسوي نفسك نايم، حركة رمش عينك وتسارع تنفسك هي اللي تكسرك قدام أمك بدون ما تدري! End: يعني أمك مو عرافة، بس رمشة عينك هي اللي فضحتك! Question: شنو الكذبة اللي جنت تتوقع أمك ما تكشفها بس كشفتها بـ5 ثواني؟ 👇 Now because: قصص التظاهر بالنوم والهروب من شغل البيت موقف يومي يعيشه الشباب والأطفال.
-- **15 altabiq: طابق ورقة الامتحان الصفراء**. خدعة مسح الإجابة بالريق تخرب الورقة وتفضحك Start: بالطابق الخامس، طلاب يحاولون يمسحون حبر القلم الجاف بالمسطرة والريق! Turn: المعلم يباوع للورقة ويلگه شق بكبر البيت ويكتشف إن الطالب مسح الجواب الغلط وكتب فوق الشق! End: الورقة انشگت والكذبة انفضحت والدرجة طارت! Question: منو منكم جرب يمسح الحبر بالمسطرة وانشكّت ورقة امتحانه؟ 📝😂 Now because: المواقف المدرسية والخدع الفاشلة في الامتحانات تلامس كل الطلاب والأهالي.
-- **14 whowins: The Whisky War**. Two nations fought over an island using bottles of alcohol instead of weapons Start: Canada and Denmark countryballs standing on a tiny frozen island glare at each other. Turn: Canada takes down the Danish flag and leaves a bottle of Canadian Whisky. Next day, Denmark replaces the flag and leaves Danish Schnapps! End: They 'fought' for 49 years just to trade free drinks! Question: Which country has the best peaceful trick in history? 🇨🇦🇩🇰👇 Now because: Wholesome lighthearted historical countryball rivalries perform exceptionally well globally.
-- **14 whowins: The Liechtenstein 81st Soldier**. Liechtenstein sent 80 soldiers to war and came back with 81 Start: Liechtenstein countryball marches out with 80 soldiers looking worried. Turn: They saw no fighting, made an Austrian friend on the way back, and returned home with 81 people! End: Zero casualties, plus one new buddy! Question: Who is the friendliest country in the world? 🇱🇮👇 Now because: Funny true historical anomalies with a wholesome twist get massive engagement.
+- **14 abufarhan: طماطة بالنيشان**. Abu Farhan treats a single tomato like a piece of jewelry because of the price. Start: A customer asks for a kilo of tomatoes. Turn: Abu Farhan pulls out a velvet box with one tomato and a magnifying glass. End: اشتريت لو بس تتفرج؟ Question: بيش الكيلو يمكم اليوم؟ Now because: Tomato prices are a hot word in the data.
+- **14 abufarhan: البصمة القاتلة**. Abu Farhan tries to record a serious voice note but his wife interrupts for something trivial. Start: Abu Farhan holding the phone, finger on the mic, face serious. Turn: His wife screams 'The water tank is overflowing!' right into the mic. End: طارت الهيبة يا أم فرحان! Question: منو يخرب بصماتكم بالبيت؟ Now because: Based on 'Parents and smartphones' being a top relatable theme.
+- **14 whowins: The Spicy Bet**. Mexico challenges India to a spicy food contest, but Iraq wins with a surprise 'Amba'. Start: Mexico ball and India ball are breathing fire. Turn: Iraq ball walks in, dips bread in yellow Amba, and doesn't even blink. End: Yellow is the new red. Question: Which country has the spiciest food? 👇 Now because: Mexico and India food themes are already proven winners on the channel.
+- **14 whowins: Zero Gravity**. The UK and USA laugh at India for having 'nothing', so India takes back the Zero. Start: UK ball and USA ball counting their billions. Turn: India ball grabs the '0' from their numbers, leaving them with just '1'. End: Never mock the one who gave you the Zero. Question: What is your country's greatest invention? Now because: The 'Zero' video is currently the channel's top-performing forecast.
+- **13 altabiq: طابق الممنوع تشبع**. A floor where the elevator won't open its doors to let you out until you finish a plate of Dolma. Start: The elevator stops, doors open to a table full of food. Turn: A grandmother appears and says the sensor only works when the plate is empty. End: الخروج من الطابق يحتاج معدة حديد. Question: منو ببيتكم ما يخليكم تگومون إذا ما تخلصون الماعون؟ Now because: Dolma and 'not being full' are high-performing Iraqi triggers.
+- **11 altabiq: مطار بدون فلوس**. A floor that looks like Baghdad airport where you pay for everything with 'prayers' instead of dollars. Start: A traveler wants to buy water at the airport floor. Turn: The seller says: 'No dollars, just give me a prayer for my mother.' End: أغلى عملة بالعالم هي دعوة صادقة. Question: شنو أغلى شي اشتريته بدعوة؟ Now because: Dollar exchange at airports is a top search trend today.
 
 ## Change in our coming films
 
+- أبو فرحان يبيع الطماطة بالمثقال: 0 views/likes because the ' المثقال' concept might be too slow for the first 2 seconds. -> Start with Abu Farhan screaming 'It's gold, not tomatoes!' while holding a single tomato with tweezers.
+- They Said Mexico Has No Real Food: Already a hit, but comments are mostly about other countries. -> Add a 2-second 'teaser' at the end showing the next challenger (like Italy or Turkey) to keep the comment war going.
 
 ## Watched
 
-- 487,408: لا تتحدى طفل عراقي 😂 #ضحك #قصص #العراق (https://youtu.be/rthXKsfKz2o): A clever young boy outsmarts an arrogant village leader in a traditional coffeehouse riddle contest. Why: The witty punchline and humorous Iraqi storytelling make the clever underdog victory fun to share. People: Viewers praise the funny Iraqi dialect, laugh at the kid's clever trick, and ask for more folktales.
-- 1,684,648: راح تفلسوني اليوم 😂 بس فدوة لضحكتهم (https://youtu.be/volSmJEhMSU): A dramatic father jokingly despairs in a supermarket aisle as his young children continuously add snacks to an already overflowing shopping cart. Why: It captures a universally relatable and humorous parenting struggle about kids filling the cart with snacks. People: Viewers laugh at the father's exaggerated panic and share their own similar grocery shopping experiences with children.
-- 439,663: بتسافر العراق تجبلي طبق دولما 🇮🇶؟ (https://youtu.be/ddWXNnkY68M): A man accepts a challenge to fly immediately from Lebanon to Iraq to buy authentic dolma and bring it back for dinner. Why: Viewers are entertained by the extreme speed and cross-border effort taken just to deliver a fresh meal. People: Viewers joke that even dolma gets to travel more than they do and propose new culinary challenges across the Arab world.
-- 382,654: #العراق #تحشي #اكسبلور #تحشيش #كوميديات (https://youtu.be/mBt6pxFWyHk): In a comedic bank robbery skit, an older man accused of being the thief opens his completely empty wallet to prove he has no money to steal. Why: It turns the stress of being broke into a hilarious, highly relatable comedic situation. People: Viewers quote the funny lines and praise the humor.
-- 363,316: #اكسبلور #دويتو #ضحك #المصحف #القارئ #السعودية #سوريا #العراق #كوميديا (https://youtu.be/XVxhngJifhY): A girl complains about her broken phone screen, so her father humorously tries to entertain her with silly old-school home games. Why: Viewers find the father's physical comedy hilarious and relate to generational differences over smartphone use. People: Viewers laugh at the funny household antics and respond to the religious text pop-up mid-video.
+- 516,366: واخيراً عرفت بنتي الحقيقية 🥺😱 #shorts #اكسبلور #trending #العراق #السع (https://youtu.be/rUHJGbD29oM): A mother faces three clones claiming to be her daughter and fakes a stomach ache to identify the real one by who rushes to help her. Why: It combines relatable Iraqi family humor with a sweet message about genuine filial care. People: Viewers react with mixed laughing and crying emojis to the silly yet sweet depiction of mother-daughter love.
+- 544,349: 😭 العروس تريد كباب بالليل! 🍢 والعريس صار فحم 😂 #مقالب_الأعراس #عراقي # (https://youtu.be/z0FatbrHWHs): A crying bride demands charcoal kebab at her wedding, leading a street kebab vendor on a motorized cart to ride right into the venue. Why: The dramatic contrast between a fancy wedding and a smoking street kebab cart creates absurd physical humor. People: Viewers find the bride's intense craving for kebab hilarious and relatable.
+- 504,772: #اكسبلور #دويتو #shorts #funny #المصحف #القرآن_الكريم #سوريا #العراق (https://youtu.be/k6ddsoE5GK0): A split-screen video combines a drama skit about lost money with a cake-baking demonstration, interrupted by an embedded prayer clip. Why: Viewers are drawn in by the baking process and drama skit, then stay to answer the embedded prayer with blessings. People: The comments are overwhelmingly saying Amen to the boy reciting prayers from the Quran in the video. ⚠ faith
