@@ -1,38 +1,39 @@
-# What Iraq passes around, 2026-12-29 03:09 Baghdad
+# What Iraq passes around, 2026-12-29 11:12 Baghdad
 
 Made by `senses/people.py`: the films were watched with picture, sound and comments. Ideas only: the manager decides, checks facts and the rules in senses/brain.md.
 
 ## They talk about
 
-- الناس كلها دحكت على السائحة الروسية الي طلبت يوسفي من سائق مصري وصدمها برده!
-- البنك المركزي صار يكرر التحذيرات حتى محد يشارك بياناته السرية وينبگ الهوا.
-- الكتل والكافيهات ملتهية بمصاريف المعيشة وخطوبة فلان وطلعة فلان.
-- شكو واحد دايخ بالدوام وينتظر ريحة ريوگ الصبح لو چاي الشغل.
+- الجو صار بارد والناس بدت تطلع الصوبات والبطانيات القديمة.
+- الطلاب مخبوصين بجدول الامتحانات وما يعرفون يقرون لو ينامون.
+- البنك المركزي يحذر من سرقة البيانات والناس خايفة على فلوسها بالموبايل.
+- سالفة الكاهي والگيمر بالعرس صارت ترند والكل يشتهي ريوگ دسم.
 
 ## Why things run
 
-- الخدعة البسيطة بالمأكل والمشرب أو المواقف اليومية (مثل اليوسفي والدولمة) تجذب الكل لأنها مألوفة تماماً.
-- صدمة العكس المفاجئ بالرد أو السلوك تصنع ضحكة فورية وتدفع الشخص للمشاركة.
-- الاختصار الشديد بالفيديوهات (أقل من 25 ثانية) يضمن إعادة المشاهدة أكثر من مرة.
-- النهاية التي تترك سؤالاً مباشراً أو تفاعلاً تجبر المتابع على الرد أو الإشارة لصديق.
+- Food as a universal peace offering or mood fixer (Kahi/Qaymar).
+- Small domestic 'frauds' or secrets being exposed by family members.
+- The contrast between a serious situation (wedding/exam) and a trivial desire (tea/chips).
+- Hyper-local nostalgia that isn't sad, but functional (old heaters, specific school pens).
 
 ## Ideas (of 15)
 
-- **15 abufarhan: اليوسفي المستورد**. أبو فرحان يبيع اليوسفي بالمثقال مثل الذهب للزبون العجول. Start: زبون يطلب كيلو يوسفي بسرعة. Turn: أبو فرحان يطلع ميزان صائغ ذهب ويوزن الحبة وحدة وحدة. End: هي مو طماطة يمعود، هاي يوسفي بغدادي أصلي! Question: منو منكم يوزن الأكل بالبيت هيك؟ Now because: الناس تحب سوالف البيع والشراء والأسعار بطريقة كوميدية خفيفة.
-- **15 altabiq: الطابق العاشر**. بالطابق العاشر، ممنوع تفتح تليفونك إذا عندك رصيد زايد. Start: شخص يباوع على الشاشة ويمسح رسائل البنك. Turn: الجهاز يبدي يخصم رصيد بدون ما تحس ويرجعك طابق لجوة. End: الرسائل السرية ما تحميك من السحب! Question: شكد بقى برصيدك لحد هسة؟ Now because: تحذيرات البنك المركزي والبيانات السرية حديث الشارع العراقي.
-- **15 whowins: The Tangerine Deal**. A tourist asks for a tangerine, but the driver treats it like top-secret gold. Start: A tourist holding up a tangerine in front of a taxi. Turn: The driver pulls out a security safe to store a single fruit. End: No free citrus in this zone! Question: What fruit causes the biggest fights in your country? Now because: The viral story of the Russian tourist asking a driver for fruit is everywhere.
-- **15 abufarhan: نسيان الشاي**. أبو فرحان ينسى استكان الشاي لحد ما يبرد ويصير مرق! Start: أبو فرحان يصب الشاي ويلهى بالمحل. Turn: من يرجع يشربه يلقاه ثخين وصار طعمه عجيب. End: هذا مو چاي، هذا تخدير مركز! Question: منو يشرب چاي بارد بالدوام؟ Now because: الناس تعشق سوالف الشاي والروتين اليومي بالمحلات.
-- **15 altabiq: الطابق الحادي عشر**. بالطابق الحادي عشر، كل كلمة تقولها تسجلها الجدران. Start: شخص يحكي بصوت عالي ويكتشف صدى صوته غريب. Turn: الجدران تبدي تعيد كل الأسرار الي حكيتها لصحابك. End: دير بالك شتحچي بالشارع! Question: منو يفضحك أسرع، صاحبك لو جدار البيت؟ Now because: الناس تحب قصص الأسرار والحيشان القديمة.
-- **15 whowins: The Coffee Escape**. Coffee beans disappear across borders when nobody is looking. Start: A steaming cup of coffee sitting alone on a map. Turn: Neighboring countries deploy full armies just to steal the aroma. End: Sleep is canceled tonight. Question: How many cups do you drink a day? Now because: Global coffee traditions and morning habits always trend.
+- **15 whowins: The Cold War**. Countries compare how they fight the winter flu. Start: UK uses medicine, USA uses soup, Iraq enters the room. Turn: Iraq puts a giant wool blanket (Bataniya) over everyone and forces them to drink 'Tea with Lemon'. End: The Bataniya wins by suffocation! Question: What is your country's secret medicine? Now because: Flu season and cold weather search trends.
+- **15 whowins: The Spicy Liar**. Mexico and Iraq have a contest to see who can handle 'the heat'. Start: Mexico eats a habanero and smiles. Iraq takes a bite of a small green pepper. Turn: Iraq acts tough but secretly drinks a whole gallon of milk behind the flag. End: It's not spicy, it's just 'warm'! Question: Tag a friend who pretends to love spicy food but cries. Now because: High engagement on Mexico food videos in our stats.
+- **14 abufarhan: البيبسي والبرد**. Abu Farhan refuses to sell cold Pepsi because it's winter, then gets caught. Start: A customer shivering in the rain asks for a cold Pepsi. Turn: Abu Farhan explodes about 'sore throats' but is seen hiding a glass of ice-cold Pepsi under the counter. End: It's for my joints, not my throat! Question: Who drinks cold drinks even in the freezing cold? Now because: The weather in Iraq is dropping and everyone is arguing about heaters.
+- **14 abufarhan: قلم الإعفاء**. Abu Farhan sells a 'magic pen' that guarantees success in exams. Start: A student asks for a pen that 'knows the answers' for the finals. Turn: Abu Farhan gives him a pen that only writes 'I forgot' when it touches the paper. End: At least it's honest like your brain! Question: Tag someone who needs a magic pen for the exams. Now because: Vocational and general exam schedules were just announced.
+- **13 altabiq: طابق الرمز السري**. A floor where you can't enter unless you give your phone's secret data. Start: The elevator asks for your '5 secret data points' mentioned by the Central Bank. Turn: The 'Bank Security' on this floor is just an Iraqi mother who knows your password because she saw the pattern on the screen. End: Your mother is the real Central Bank. Question: Who in your house knows all your secrets? Now because: Central Bank of Iraq's warning about sharing 5 secret data points.
+- **13 altabiq: طابق الكاهي**. A floor where the perfume is replaced with the smell of hot Kahi and Qaymar. Start: People in suits enter an elevator but start sniffing the air like crazy. Turn: The floor is a giant breakfast table where the 'Bride' from the viral video is the manager. End: In Iraq, food is the only valid currency for happiness. Question: What is the best Iraqi breakfast: Kahi or Falafel? Now because: Viral video of the crying bride stopping for Kahi and Qaymar.
 
 ## Change in our coming films
 
-- أبو فرحان يبيع الطماطة بالمثقال: الحوار كان طويل وصار ملل باول ثانيتين -> تقصير اللقطة الأولى وجعل الميزان يظهر مباشرة بصدمة بصرية سريعة
+- أبو فرحان يبيع الطماطة بالمثقال: Too slow, no explosion. -> Make the customer ask for 'imported' tomatoes, then Abu Farhan explodes because local ones are cheaper/better.
+- India Took Back the ZERO: Too educational. -> Make the Zero a physical ball that India takes away, causing other countries' bank accounts to collapse visually.
 
 ## Watched
 
-- 636,216: 😭 العروس تريد أمها! 🍲 والعريس هو اللي صار يبجي 😂 #مقالب_الأعراس #عراقي (https://youtu.be/t8dx82jI2G4): A crying bride demanding her mother is surprised when mom rides in on a motorcycle with a pot of food. Why: It blends emotional wedding drama with a hilarious Iraqi maternal intervention. People: Viewers are laughing at the funny contrast between tears and food.
-- 414,652: طلبت الدولمة بألف انطاها وحدة🤣 #shorts (https://youtu.be/rZEWJOphPcQ): A street vendor haggles over a single piece of stuffed grape leaves for a thousand dinars, turning a serious street sale into a playful sketch. Why: It combines everyday street bargaining with a lighthearted joke that makes people smile and share it with friends. People: The comments are laughing at the joke and sending hearts and emojis to appreciate the street humor.
-- 298,450: لقطة من عزاء الكينج #اكسبلور #الجزائر #العراق #مصر #السعودية #الامارات (https://youtu.be/7Os44TPbP20): An Egyptian actor arrives at a funeral surrounded by heavy bodyguards like a warlord, making people mock his dramatic grand entrance. Why: People love to mock celebrities who take themselves too seriously and act bigger than they are. People: Commenters are mocking his massive ego, fake security, and desperate need for attention at a funeral. ⚠ faith
-- 495,862: اضحك من قلبك #اكسبلور #دويتو #funny #shorts #المصحف #القرآن_الكريم #سو (https://youtu.be/3uzttw7D0sE): A mother and siblings playfully dramatize exaggerated grievances over prank calls. Why: It combines humorous family dynamics with absurd pranks in a relatable way. People: Viewers react with laughter and religious expressions of praise or blessings.
-- 488,287: يوميات عراقية #ضحك عراقي#تحشيش عراقي#مسلسلات# #comedy #explore #funny  (https://youtu.be/l8Uk2ZGIuas): A young woman eats all the dessert bowls while her mother is away. Why: It captures a funny, relatable moment of irresistible temptation that makes people laugh and share. People: The comments praise how delicious the food looks and laugh at the funny trick.
+- 674,824: 😭 ليش العروس تبجي؟! 🥐 وصل الطلب فجأة #مقالب_الأعراس #عراقي #shorts (https://youtu.be/-jJxV8nDxtQ): A crying bride immediately cheers up when a street vendor drives into the wedding with a tray of hot kahi and qaymar. Why: It uses lighthearted Iraqi humor to turn serious wedding drama into a relatable joke about traditional food. People: Viewers laugh at the exaggerated drama and the actor's funny surprise entrance.
+- 306,004: ​عروس عراقية دخلت العرس الغلط! 😂💍 ردة فعل العريس والضيوف #shorts #كومي (https://youtu.be/Elsi9mQSa8I): A second bride unexpectedly walks up to a seated wedding couple and jokingly asks the groom what he is doing in her venue before everyone bursts out laughing. Why: The funny twist and lighthearted prank catch viewers off guard and make them laugh. People: People find the prank adorable, hilarious, and heartwarming.
+- 347,129: أحكام صادمة يطلقها صباح الخزاعي على أبرز الشخصيات العراقية #السؤال_الص (https://youtu.be/bWOyULTK2a0): An Iraqi political analyst gives sharp, rapid-fire critiques of various local and international leaders during a televised interview. Why: It provokes strong reactions by attacking powerful Iraqi leaders and making a controversial claim about Donald Trump. People: Commenters are split between supporting his harsh critiques of local leaders and mocking his claim that Trump will go to heaven. ⚠ insult
+- 301,455: #اكسبلور #دويتو #كوميديات #funny #s #المصحف #القرآن_الكريم #سوريا #الع (https://youtu.be/Z4XnSpNr1n8): A woman tricks several shopkeepers into giving her free rice samples so she can pocket the money her mother gave her to buy it. Why: It blends a relatable social comedy skit with a religious interlude and satisfying food preparation visuals. People: The viewers are almost exclusively expressing their love and reverence for the Holy Quran featured in the video. ⚠ faith
+- 345,970: طلايب حفلة التخرج😂🎓#تخرج #ترند #اكسبلور #طلاب (https://youtu.be/YQK-pAKvzck): A celebratory graduation event in Iraq devolves into a violent physical altercation among the students. Why: The jarring contrast between a formal milestone and sudden aggression makes it both shocking and controversial. People: Users are mocking the 'tradition' of fighting at graduations while others blame poor upbringing for the chaos.

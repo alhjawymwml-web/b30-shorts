@@ -7,13 +7,13 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - Forecast from title, length and hour: right in 56 of 100 pairs of films it had never seen (coin 50, range 54 to 59). It may help to choose between two titles.
 - Pushes a film up on Iraqi channels: word الله x1.14, word عراقي x1.14, word ضحك x1.14, word النجف x1.13, word تحشيش x1.13, politics x1.12, word رييس x1.12, husband/wife/bride x1.12, length under 12 s x1.11, known cartoon or game x1.10, brother/sister/children x1.10, word في x1.10
 - Pulls it down: word مقاطع x0.89, word الاصطناعي x0.89, football x0.91, length under 60 s x0.91, number in the title x0.91, word تصميم x0.91, word شنو x0.92, word ايران x0.92, word بسبب x0.93, length over 60 s x0.93
-- A film grows from one age to the next (middle): 6-12 h x2.0 (491 films), 12-24 h x1.68 (421 films), 24-48 h x1.28 (253 films), 48-72 h x1.09 (203 films)
-- Our films, whowins (middle 4,255 at 48 h): x2.57 They Said Mexico Has No Real Food.; x1.0 India Took Back the ZERO. Now a Mi (forecast); x0.29 They Said Ethiopia Gave Us Nothing (forecast)
-- Our films, abufarhan (middle 12 at 48 h): x1.0 أبو فرحان يبيع الطماطة بالمثقال 😂🍅 (forecast)
-- Our films, altabiq (middle 1,738 at 48 h): x1.0 بالطابق الثامن، كل واحد فوگ راسه ر; x0.83 بالطابق التاسع، ممنوع تگول شبعت! 🍲 (forecast)
+- A film grows from one age to the next (middle): 6-12 h x2.0 (514 films), 12-24 h x1.68 (432 films), 24-48 h x1.27 (268 films), 48-72 h x1.09 (213 films)
+- Our films, whowins (middle 5,312 at 48 h): x2.06 They Said Mexico Has No Real Food.; x1.0 India Took Back the ZERO. Now a Mi (forecast); x0.21 They Said Ethiopia Gave Us Nothing (forecast)
+- Our films, abufarhan (middle 8 at 48 h): x1.0 أبو فرحان يبيع الطماطة بالمثقال 😂🍅 (forecast)
+- Our films, altabiq (middle 1,738 at 48 h): x1.0 بالطابق الثامن، كل واحد فوگ راسه ر; x0.78 بالطابق التاسع، ممنوع تگول شبعت! 🍲 (forecast)
 - Judge marks better than a coin (14 pairs; under 30 pairs this is a guess): drawing 0.68 of 14, surprise 0.64 of 14, laughs 0.61 of 14, funny 0.61 of 14, comments 0.57 of 14, tags 0.54 of 14
-- Voices: 113 lines heard, middle 7.1 of 10; feelings that come out best: crying 8.8, smile 8.3, child 8.2, stretched 8.2, screams 8.1, rage 8.1; worst: explodes 6.1, laughing 6.3, relaxed 6.7, sweet 6.8
-- Followers: Who Wins?: 14 (+0 in 2 days); أبو فرحان: 0 (+0 in 2 days); الطابق الجاي: 14 (+0 in 2 days)
+- Voices: 113 lines heard, middle 7.1 of 10; feelings that come out best: crying 8.8, smile 8.3, child 8.2, stretched 8.2, rage 8.1, screams 8.1; worst: explodes 6.1, laughing 6.3, relaxed 6.7, sweet 6.8
+- Followers: Who Wins?: 14 (+0 in 2 days, 0.0 for 1,000 views); أبو فرحان: 0 (+0 in 2 days, 0.0 for 1,000 views); الطابق الجاي: 14 (+0 in 2 days, 0.0 for 1,000 views)
 - Drawings: 16 of 100 are used as they are (154 judged), 98 were corrected, 31 drawn again. One shot needs about 13 tries to be 90% sure.
 - Faults that come back: wrong thing 8x, wrong moustache 5x, double part 4x, weak face 3x (0% with our sentence against 40% without), moustache lost 2x, missing hand 2x, broken body 1x
 - Used at once: talk of hands 11% (100) against 26% (54), strong feeling 5% (22) against 18% (132), long text 12% (69) against 20% (85), something in the hand 13% (67) against 18% (87), close-up 22% (37) against 15% (117)
@@ -32,39 +32,39 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 
 - film forecast: 3 forecasts, 1 checked, 0 of 100 right
 - growth forecast: 6 forecasts, 2 checked, 100 of 100 right
-- trend stays 2 days: 59 forecasts, 0 checked, no result yet
+- trend stays 2 days: 60 forecasts, 0 checked, no result yet
 - picture eye: 264 forecasts, 73 checked, 88 of 100 right
 
 ## Data bases
 
 - art: 449
 - asks: 68
-- board: 1
+- board: 2
 - decisions: 46
 - films: 4,065
 - followers: 6
-- forecasts: 68
+- forecasts: 69
 - found: 40
 - guesses: 60
-- ideas: 30
+- ideas: 36
 - judge: 14
 - knowledge: 106
 - moves: 229
 - other-platforms: 73
 - ours: 12
 - profiles: 5
-- speed: 598
+- speed: 623
 - staff: 17
 - stay: 7
-- steps: 370
-- tags: 5
-- trends: 103
+- steps: 379
+- tags: 6
+- trends: 110
 - voices: 113
-- watched: 40
+- watched: 45
 
 ## Day by day
 
 | day | films known | film forecast right | judge pairs | lines in all data bases |
 |---|---|---|---|---|
 | 2026-12-28 | 2906 | 0.517 | 14 | 5,257 |
-| 2026-12-29 | 4065 | 0.563 | 14 | 6,525 |
+| 2026-12-29 | 4065 | 0.563 | 14 | 6,580 |

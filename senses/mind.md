@@ -195,15 +195,15 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 | Day | Channel | Film | Seconds | Views | After hours |
 |---|---|---|---|---|---|
-| 2026-12-28 | whowins | India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs # | 28 | 1,814 | 11 |
-| 2026-12-28 | abufarhan | أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #العراق #تحشيش #ضحك #shorts | 29 | 6 | 13 |
-| 2026-12-27 | altabiq | بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts | 48 | 1,272 | 33 |
-| 2026-12-27 | whowins | They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #c | 33 | 1,085 | 35 |
-| 2026-12-26 | altabiq | بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts | 83 | 1,775 | 57 |
-| 2026-12-26 | whowins | They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #sho | 34 | 10,969 | 59 |
-| 2026-12-25 | altabiq | مليون هسه لو دينار يتضاعف؟ 💰 #shorts | 20 | 1,211 | 81 |
-| 2026-12-25 | whowins | 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts | 28 | 1,177 | 82 |
-| 2026-12-24 | whowins | Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts | 40 | 1,202 | 99 |
-| 2026-12-24 | altabiq | شنو أكو بقاع البحر؟ 🌊 #shorts | 34 | 1,500 | 111 |
-| 2026-12-22 | altabiq | شكد حجمك بالكون؟ 🌌 #shorts | 33 | 1,992 | 161 |
-| 2026-12-22 | altabiq | موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts | 26 | 923 | 166 |
+| 2026-12-28 | whowins | India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs # | 28 | 3,553 | 19 |
+| 2026-12-28 | abufarhan | أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #العراق #تحشيش #ضحك #shorts | 29 | 6 | 21 |
+| 2026-12-27 | altabiq | بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts | 48 | 1,284 | 42 |
+| 2026-12-27 | whowins | They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #c | 33 | 1,098 | 43 |
+| 2026-12-26 | altabiq | بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts | 83 | 1,780 | 66 |
+| 2026-12-26 | whowins | They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #sho | 34 | 10,989 | 67 |
+| 2026-12-25 | altabiq | مليون هسه لو دينار يتضاعف؟ 💰 #shorts | 20 | 1,211 | 89 |
+| 2026-12-25 | whowins | 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts | 28 | 1,178 | 91 |
+| 2026-12-24 | whowins | Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts | 40 | 1,203 | 108 |
+| 2026-12-24 | altabiq | شنو أكو بقاع البحر؟ 🌊 #shorts | 34 | 1,500 | 119 |
+| 2026-12-22 | altabiq | شكد حجمك بالكون؟ 🌌 #shorts | 33 | 1,992 | 170 |
+| 2026-12-22 | altabiq | موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts | 26 | 923 | 174 |
