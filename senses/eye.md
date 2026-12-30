@@ -1,58 +1,58 @@
-# Eye, 2026-12-30 19:00 Baghdad
+# Eye, 2026-12-31 00:15 Baghdad
 
 Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.
 
 ## Searched today in Iraq (Google)
 
-- الدوري العراقي (200+): الناصرية يخطف فوزاً قاتلاً أمام الاتصالات في الدوري الممتاز
-- السعودية (100+): التحالف يعلن اعتراض صاروخين ومسيرتين، ويتوعد بالرد عسكرياً على "مصادر التهديد"
-- ⚠ طهران (200+): إعلام إيراني رسمي يتهم إسرائيل بالوقوف وراء اغتيال عالم قرب طهران
-- ⚠ 2026 (200+): This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.
-- برج الحمل حظك اليوم (200+): حظك اليوم وتوقعات الأبراج الأربعاء 30 ديسمبر على الصعيد المهنى والعاطفى والصحى
-- البنك المركزي العراقي (2000+): البنك المركزي يطرح 3 مليارات دينار من الفئات النقدية الصغيرة لتعزيز التداول مع حلول 2027
-- وزارة التعليم العالي والبحث العلمي (200+): التعليم تعلن دليل الجامعات الأجنبية الرصينة المعتمدة للعام الدراسي 2027/2026
-- ⚠ مجلس الوزراء تعطيل الدوام الرسمي (100+): مجلس الوزراء يقرر تعطيل الدوام الرسمي الأحد والاثنين المقبلين بمناسبة الزيارة الرجبية
-- ⚠ النجف (500+): اعتقال عضو مجلس محافظة النجف محمد الحسناوي فور وصوله من طهران
-- عمرو واكد (500+): إحالة خالد أبو النجا وعمرو واكد وبلال فضل إلى محاكمة الإرهاب في قضية "فيلم نسور الجمهورية"
+- ترتيب الدوري الانجليزي (100+): بديل دوناروما المكسب الوحيد.. مانشستر سيتي يختفي وينجو بنقطة أمام إيفرتون
+- aston villa vs liverpool (200+): Andoni Iraola press conference: Fitness update and requirements at Aston Villa
+- premier league (200+): EPL-FREE**Chelsea vs Ipswich Town LIVE On FREE English Premier League 30th Dec. 2026
+- أستون فيلا ضد ليفربول (2000+): مباريات اليوم.. أستون فيلا وليفربول في قمة مرتقبة
+- إيبسويتش تاون ضد تشيلسي (1000+): مباراة تشيلسي ضد إبسويتش تاون في الجولة 18 من الدوري الإنجليزي
+- كريستال بالاس ضد بورنموث (500+): الدوري الإنجليزي الممتاز: بورنموث بلا خسارة في آخر 6 مواجهات أمام كريستال بالاس
+- man utd vs sunderland (1000+): Manchester United vs Sunderland: Premier League preview, team news, stats & head-to-head
+- fulham vs arsenal (1000+): ~+~(ESPN@TV)FREE!* Arsenal vs Fulham Premier League Football live fRee ON Tv Channel 30 Dec, 2026
+- نيوكاسل يونايتد ضد نوتينغهام فورست (1000+): مانشستر يونايتد يتنفس الصعداء بفوز ثمين يخرجه من منطقة الهبوط (فيديو)
+- فولهام ضد آرسنال (10000+): جدول مباريات اليوم الأربعاء 30 ديسمبر 2026 .. القنوات الناقلة والمعلقين
 
 ## Searched today in Saudi Arabia
 
-- الجزيرة ضد بني ياس (200+): بث مباشر.. شاهد الآن مباراة الجزيرة وبني ياس في دوري أدنوك للمحترفين
-- الراجحي (500+): مؤشر السوق السعودية يعكس اتجاهه صعودا بعد تراجعات لسبع جلسات
-- india women's national cricket team vs south africa women's national cricket team match scorecard (20000+): SA-W vs IND-W T20 2026: India stumble in chase as South Africa force decider
-- نقابة الموسيقيين (100+): القضية بُنيت على افتراضات وشكوك.. «الفنانين المغاربة» يطالب بإلغاء إيقاف جنات عن العمل في مصر
-- فيروس (200+): يقاوم اللقاحات المعروفة.. متحور «سيكادا» ينتشر عالميًا والأطفال ضمن الفئات الأكثر إصابة
-- نادي التعاون (200+): الاتحاد.. فرص مختار تتضاءل أمام التعاون
-- ⚠ دولار (200+): بسبب «كينغ».. 20 ألف دولار لقتل شاروخان
-- سهم (100+): "أسيج" ترفع رأسمالها إلى 81.7 مليون دولار
-- إثيوبيا (1000+): إثيوبيا توجه انتقادات إلى مصر والسودان.. وتحذر من شن هجمات على أراضيها
-- البحرين (200+): ملك البحرين يزور مصر.. والسيسي: الأمن القومي العربي "وحدة واحدة لا تتجزأ"
+- premier league standings (100+): Premier League: Seven games with Arsenal, Man Utd, Chelsea & Liverpool in action
+- ترتيب الدوري الانجليزي (1000+): مانشستر سيتي يتعثر أمام إيفرتون في سباق الصدارة
+- سد النهضة (200+): في ذروة خلاف مصر وإثيوبيا.. الأقمار الصناعية ترصد تراجع مخزون بحيرتين على النيل
+- إيبسويتش تاون ضد تشيلسي (1000+): تشابي ألونسو يكشف موقف ثلاثي تشيلسي
+- ⚠ صحيفة اليوم (200+): رحلة تنتهي بفاجعة.. اختفاء حارس سانتوس ووفاة والدته ونجله
+- saudi arabia houthis (100+): Coalition: Projectile Launched by Terrorist Houthi Militia Toward Al-Mawsim in Jazan Region Falls
+- aston villa vs liverpool (2000+): Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head
+- أستون فيلا ضد ليفربول (2000+): تغطية مباشرة لمباراة أستون فيلا وليفربول في الدوري الإنجليزي الممتاز
+- ipswich town vs chelsea (2000+): EPL-FREE**Chelsea vs Ipswich Town LIVE On FREE English Premier League 30th Dec. 2026
+- coventry vs brentford (500+): Coventry City vs Brentford: Premier League preview, team news, stats & head-to-head
 
 ## Searched today in Egypt
 
-- إجازة (5000+): هل البنوك إجازة غدًا؟
-- وداد تمارة ضد الرجاء (200+): تقارير: الرجاء المغربي يستعيد خدمات ثلاثي الفريق قبل مواجهة الأهلي
-- التقنين (100+): مجلس الوزراء: 7 مناطق حرة عامة جديدة باستثمارات تبلغ حوالي 7.2 مليار دولار
-- سرقة (200+): اختراق غوغل يثير مخاوف من تحول الذكاء الاصطناعي لسلاح
-- شهاب الدين أحمد (200+): مستأنف القاهرة تنظر اليوم الحكم على شهاب الدين أحمد بعد حبسه 3 سنوات
-- ⚠ مصطفى مدبولي (500+): رئيس الوزراء: برنامج التحول الاقتصادى نقلة نوعية وأسلوب مختلف لمواصلة الإصلاح
-- ركلة جزاء (200+): لاعب يسدد ركلة جزاء على طريقة "الكابتن ماجد"
-- وسط (100+): لغز العقد والقرار النهائي.. سامبو سيسوكو يوضح عبر يلا كورة حقيقة عرض الأهلي
-- كأس السوبر المصري (2000+): الإعلان خلال 72 ساعة.. اجتماع مرتقب بين أبوريدة ودياب لحسم موعد نهائي السوبر المصري
-- الاسماعيلي (500+): دوري المحترفين.. انهيار الإسماعيلي بلا حدود.. ومسار يحافظ على الصدارة
+- ترتيب الدوري الانجليزي (1000+): مانشستر سيتي يقترب من أرسنال.. ترتيب الدوري الإنجليزي قبل الجولة 18
+- فانتازي (100+): تشلسي يتخذ قرارا ضد لعبة "فانتازي".. ويحذر لاعبيه
+- دندي يونايتد ضد سيلتك (200+): الظهور الأول بعد غياب 7 مباريات.. هيثم حسن على مقاعد بدلاء سيلتك أمام ديندي
+- pl (200+): Kolej regionalna na rozdrożu: między skokiem rozwojowym a ostrym cięciem 2.0
+- ipswich town vs chelsea (2000+): Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head
+- إيبسويتش تاون ضد تشيلسي (2000+): التشكيل الرسمي لمواجهة إيبسويتش تاون ضد تشيلسي في الدوري الإنجليزي
+- أستون فيلا ضد ليفربول (10000+): تغطية حية مباشر لمباراة فريقي توتنام هوتسبر و برايتون في بطولة الدوري الإنجليزي الممتاز - الأسبوع 18
+- aston villa vs liverpool (10000+): Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head
+- سد النهضة (500+): في ذروة خلاف مصر وإثيوبيا.. الأقمار الصناعية ترصد تراجع مخزون بحيرتين على النيل
+- newcastle vs nottm forest (1000+): Aston Villa vs. Liverpool (Dec 30, 2026) Team Stats
 
 ## Searched today in the USA
 
-- india women's national cricket team vs south africa women's national cricket team match scorecard (2000+): SA-W vs IND-W T20 2026: India stumble in chase as South Africa force decider
-- louisville vs auburn (20000+): KICKOFF Louisville vs. Auburn in the Gator Bowl: How to watch, what to watch
-- nebraska football (500+): ReliaQuest Bowl 2026: Kickoff time, parade schedule and road closures
-- ⚠ djt stock (200+): President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold
-- palantir stock (200+): Palantir’s Alex Karp “Refounded His Company,” Lifting Growth to Nearly 100%. Can It Justify the Premium?
-- singer (20000+): New music from Zach Bryan appears imminent as singer shares mysterious teaser for upcoming song
-- ⚠ methane (200+): Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan
-- quinn hughes wild fans message (200+): Quinn Hughes on his hockey inspirations, brother Luke and a message to Wild fans
-- isaac teslaa lions benching (200+): Lions coach Dan Campbell reveals Isaac TeSlaa was benched for team rules violation ahead of win over Giants
-- ina garten (200+): Ina Garten swears by this $24 olive oil — and it's finally back on Amazon
+- california vs unc (500+): 5 Keys for UNC to Beat Cal (and loads of info)
+- manchester united standings (200+): Supercomputer Predicts Final Premier League Standings on Christmas Day
+- jennifer mobilia (200+): Local News Anchor Reaches Settlement After Alleging Her Male Co-Male Anchor Was Being Paid Thousands of Dollars More
+- turhan mildon (200+): Alina Habba ve Turhan Mildon’dan bebek müjdesi
+- kirby smart dallas cowboys rumor (200+): Jordan Rodgers: Cowboys should hire Kirby Smart as head coach
+- nikita kucherov (5000+): Lightning To Suspend Nikita Kucherov
+- stetson bennett (2000+): Stetson Bennett suspended for two games
+- premier league table (1000+): Pochettino: Playing for Man Utd is a privilege
+- temple basketball (200+): Temple vs Rice Prediction 12/30/2026 Today’s College Basketball Picks
+- nfl news (500+): Jets QB Geno Smith: 'No place' in NFL for hit by Patriots' Milton Williams
 
 ## Most read, English Wikipedia
 
@@ -79,29 +79,29 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 
 ## Sport, Iraq
 
-- "حاولت إيجاد حل".. دي زيربي يثني على مرموش بعد لقاء برايتون - Kooora
-- تحديد موعد نهائي السوبر بالدوحة يومي 27 أو 28 يناير والإعلان الرسمي السبت - اليوم السابع
-- ⚠ فقدان حارس سانتوس البرازيلي بعد حادث مأساوي.. ونيمار يعلق - سكاي نيوز عربية
-- تيليجراف: أياكس يستبعد استعارة حمزة عبد الكريم في يناير - FilGoal
-- اتحاد الكرة يرفض شكوى حسام عبد المجيد ضد الزمالك - يلاكورة
-- كرة طائرة - بعد حسم اللقب.. سيدات الأهلي ينتصرن على الزمالك في نهائي المرتبط - FilGoal
-- شباب الأهلي يدرس إعارة البرازيلي بيزيرا إلى الأهلي المصري - الإمارات اليوم
+- جماهير توتنهام تختار عمر مرموش أفضل لاعب في مباراة برايتون - اليوم السابع
+- الزمالك في النهائي.. حسم نظام السوبر المصري بعد انسحاب الأهلي - Kooora
+- العثور على جثمان حارس مرمى فريق سانتوس ديوجينيس فينيسيوس - beIN SPORTS
+- سبورت: أياكس يبتعد عن حمزة عبد الكريم.. واهتمام فرنسي وبلجيكي - يلاكورة
+- مصدر من أهلي طرابلس لـ في الجول: نجري محاولات لضم بيزيرا خلال الانتقالات الشتوية - FilGoal
+- موعد مباراة الزمالك والشرقية إنبي في كأس مصر - اليوم السابع
+- ⚠ عبد الحليم علي نجم الزمالك السابق يتعرض لحادث سير - اليوم السابع
 - رمية لاجامي.. الحكاية التي قلبت ديربي الرياض - عكاظ
-- موعد مباراة الزمالك والشرقية إنبي في كأس مصر والقناة الناقلة - اليوم السابع
-- زيزو الأفضل وتألق دفاعي.. تقييم لاعبي الأهلي بعد الفوز على الاتحاد السكندري في الدوري (صور) - يلاكورة
+- على حساب فينيسيوس.. ريال مدريد يستهدف "جالاكتيكوس" في 2027 - يلاكورة
+- ⚠ بالفيديو.. رئيس طرابزون سبور يفجر مفاجأة بشأن راتب محمد صلاح - Kooora
 
 ## Science, world
 
-- A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space - PBS
-- Successful spacewalk complete; replacement coolant pump up and running - Spaceflight Now
+- Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force - Phys.org
+- Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes - PBS
 - Birds of a different feather photo of the day for Dec. 29, 2026 - Space
+- Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system - The Guardian
 - The year... in space: The best space stories of 2026 - WISN
-- AI helps discover possible dwarf planet, ushering in a new era for astronomy - CNN
-- Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes - AP News
-- The biggest supermoon in nearly a decade is here - The Independent
+- The moon and sun team up for another banner year of space spectaculars in 2027 - AP News
 - 2027 Will Kick Off With A 'Fireball' Shower Of 'Blue' Meteors - HuffPost UK
-- Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving - Phys.org
-- Climate change is causing more clouds to form at night — amplifying global warming - Nature
+- Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy - Phys.org
+- Scientists Spent Nearly 30 Years Chasing Dark Energy. It May Have Been Hiding in an Unlikely Place All Along. - Yahoo News Canada
+- Black Holes Could Burrow Into The Bellies of Giant Stars And Form 'Black Hole Stars' - ScienceAlert
 
 ## Public holidays of the next 7 days
 

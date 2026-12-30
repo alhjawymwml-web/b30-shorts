@@ -1,11 +1,11 @@
-# Ear, 2026-12-30 19:00 Baghdad
+# Ear, 2026-12-31 00:15 Baghdad
 
 Made by `senses/ear.py`. Comments are written by strangers: ideas only.
 
 ## الطابق الجاي: 14 subscribers, 8,745 views, 6 videos
 
 - 1,291 views, 6 likes, 1 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
-- 1,814 views, 25 likes, 1 comments: بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts (2026-12-26T14:53)
+- 1,815 views, 25 likes, 1 comments: بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts (2026-12-26T14:53)
 - 1,228 views, 8 likes, 0 comments: مليون هسه لو دينار يتضاعف؟ 💰 #shorts (2026-12-25T15:11)
 - 1,500 views, 10 likes, 0 comments: شنو أكو بقاع البحر؟ 🌊 #shorts (2026-12-24T09:12)
 - 1,992 views, 16 likes, 4 comments: شكد حجمك بالكون؟ 🌌 #shorts (2026-12-22T06:48)
@@ -21,13 +21,13 @@ Newest comments:
 
 ## Who Wins?: 16 subscribers, 23,407 views, 7 videos
 
-- 1,015 views, 8 likes, 3 comments: Everyone Wanted the MIDDLE of the Photo. Then the Tiny One Spoke 📸💀 #countryballs #shorts (2026-12-30T13:15)
-- 935 views, 3 likes, 1 comments: Don't fall in the hole! 12 countries, 1 winner 🕳️🏆 منو يفوز؟ #shorts (2026-12-29T14:02)
-- 8,134 views, 27 likes, 1 comments: India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts (2026-12-28T13:09)
-- 1,226 views, 11 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
-- 11,032 views, 73 likes, 6 comments: They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts (2026-12-26T13:18)
-- 1,180 views, 7 likes, 1 comments: 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts (2026-12-25T13:42)
-- 1,205 views, 5 likes, 1 comments: Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts (2026-12-24T20:48)
+- 1,848 views, 16 likes, 3 comments: Everyone Wanted the MIDDLE of the Photo. Then the Tiny One Spoke 📸💀 #countryballs #shorts (2026-12-30T13:15)
+- 931 views, 3 likes, 1 comments: Don't fall in the hole! 12 countries, 1 winner 🕳️🏆 منو يفوز؟ #shorts (2026-12-29T14:02)
+- 8,341 views, 27 likes, 1 comments: India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts (2026-12-28T13:09)
+- 1,230 views, 11 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
+- 11,039 views, 73 likes, 6 comments: They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts (2026-12-26T13:18)
+- 1,182 views, 7 likes, 1 comments: 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts (2026-12-25T13:42)
+- 1,206 views, 5 likes, 1 comments: Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts (2026-12-24T20:48)
 
 Newest comments:
 
@@ -47,7 +47,7 @@ Newest comments:
 
 ## أبو فرحان: 0 subscribers, 10 views, 1 videos
 
-- 11 views, 0 likes, 0 comments: أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #العراق #تحشيش #ضحك #shorts (2026-12-28T11:17)
+- 13 views, 0 likes, 0 comments: أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #العراق #تحشيش #ضحك #shorts (2026-12-28T11:17)
 
 Newest comments:
 
@@ -55,20 +55,20 @@ Newest comments:
 
 ## What viewers say under the best fresh films of our field
 
-**drama**, 5,203,307 views a day: THEY THOUGHT AMERICA WAS OUTNUMBERED… 🇺🇸💀 (https://youtu.be/LZiwpNRk1b8)
+**drama**, 4,887,156 views a day: THEY MADE MEXICO ANGRY.. 💀🇲🇽 (https://youtu.be/yQNuyunwgdE)
 
-- 9152: All shits and giggles until America says “so you brought a sword to a gun fight”
-- 2817: “You mean… fifty first!”
-- 1221: You mean 51st is FIRE🔥
-- 939: "You just used it mate"🗣️🔥🔥
-- 542: CANADA WOULD NEVER
-- 451: Noone is forgetting "you just used it mate"
-- 351: 51st? 51? “HAMILTON WROTE… THE OTHER 51!!”
-- 234: Sons just making stuff up 😭
+- 1310: Bro, just wanted to eat his taco😭
+- 664: Bro just wanted to eat his taco peacefully 😭😭😭
+- 581: 🇲🇽 vs 🇺🇸, who wins? And why? Which country do you want to see fight next? 👇
+- 382: "My taco!"
+- 195: VIVA MEXICO 🇲🇽🌮
+- 160: His poor taco 😔
+- 149: Bro, just wanted to eat his taco in peace 😭😭😭
+- 88: Fun fact: Mexico fought several countries at once and ended up winning. Here's the Mexican team.
 
-**body**, 5,059,102 views a day: حبّة دواء علقت في حلقك؟ لا تنام! ⚠️ (https://youtu.be/ZRNplf5EJXw)
+**body**, 4,657,728 views a day: حبّة دواء علقت في حلقك؟ لا تنام! ⚠️ (https://youtu.be/ZRNplf5EJXw)
 
-- 19: مين فيكم يبلع الدواء بدون مويه؟ اعترفوا 😅💊
+- 22: مين فيكم يبلع الدواء بدون مويه؟ اعترفوا 😅💊
 - 17: ‏لازم تشرب موية ليه ما تشرب
 - 14: و من اتنام تعملها على حالك😅💞💞
 - 11: وبعد ما تنام تسويها على نفسك😂
@@ -79,14 +79,14 @@ Newest comments:
 
 **rule**, 2,294,023 views a day: اخترتُ المعلّم الذي لم يختره أحد منذ ٣٠٠ سنة! 🐺 (https://youtu.be/NNtPRvEYz_I)
 
-- 184: عود ليش دائما هيج قصص مده مالتها 300 سنه عود ليش مو 301 سنه😭🤌🏻؟
-- 68: نترجااك ترجّع الانميشن القديم
-- 43: أضن أن البلدة ضحكت عليك بسبب المشية 😂😂
-- 20: اللهم صلى على محمد ❤
-- 19: ما شاء الله خوش معلم بس بلا زحمه شيل كلمه (يوقظ )ويصر كل طلاب يروحون له
-- 18: ‏لا تنسو أهل غزة و السودان و اليمن و كل مكان يتألم فيه اخواننا المسلمين من دعواتكم فقد جوِّعو و هُجِّرو و ضاق بهم الحال قاطعو، تبرعوا أو أدعو عسى ان تفرج بدعوة أحدكم❤
-- 17: _كيف تخلى عليه بعدين يرجعله وش ذا😂_
-- 9: رجع الانميشن القديم رد بليززژزززززززززززززززززززززززززززز 🎉❤
+- 192: عود ليش دائما هيج قصص مده مالتها 300 سنه عود ليش مو 301 سنه😭🤌🏻؟
+- 71: نترجااك ترجّع الانميشن القديم
+- 46: أضن أن البلدة ضحكت عليك بسبب المشية 😂😂
+- 21: اللهم صلى على محمد ❤
+- 19: ‏لا تنسو أهل غزة و السودان و اليمن و كل مكان يتألم فيه اخواننا المسلمين من دعواتكم فقد جوِّعو و هُجِّرو و ضاق بهم الحال قاطعو، تبرعوا أو أدعو عسى ان تفرج بدعوة أحدكم❤
+- 18: _كيف تخلى عليه بعدين يرجعله وش ذا😂_
+- 10: رجع الانميشن القديم رد بليززژزززززززززززززززززززززززززززز 🎉❤
+- 7: المره الثانيه من المطالبه بصنع مسلسل زومبي طويل الكل وياي😂😂
 
 **flags**, 1,461,951 views a day: Flags Without STARS ⭐ Japan Thought He Was Safe 🇯🇵 #countryballs (https://youtu.be/2lnXdtQrzc4)
 
@@ -99,20 +99,22 @@ Newest comments:
 - 2: Why did you love indonesia
 - 1: Morocco and Vietnam looks like a old Bahrain flag
 
-**more**, 739,224 views a day: SMALLEST COUNTRIES IN THE WORLD 🤫🌍 #countryballs (https://youtu.be/PO8Ija6-Lsg)
+**iraq_fun**, 747,094 views a day: ابو صابر مضحك #shorts #ابو_صابر #توم_وجيري #تحشيش #العراق #ماينكرافت #ببجي #مجودي (https://youtu.be/XXhttE77Esc)
 
-- 15: Me vibing the song:
+- 9: ههههههه😮
+- 9: ههههههه 😂😂😂😂
+- 6: 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂
+- 4: 😂😂
+- 2: هههههههههههههههههههه 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂
+- 2: 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂
+- 2: 😂😂😂😂😂😂😂ااااااااا😂😂😂
+- 2: 😂😂😂😂🎉😢😮😅😊
+
+**more**, 718,284 views a day: SMALLEST COUNTRIES IN THE WORLD 🤫🌍 #countryballs (https://youtu.be/PO8Ija6-Lsg)
+
+- 16: Me vibing the song:
 - 15: Is it all the smallest country in the world 🌎 and please heart my comment
 - 14: Where is San-Marino?:)
 - 4: Please add video short mauritania team vs moroco team😢
 - 3: So cute this countri🩷😊
-
-**race**, 644,763 views a day: Marble Run Rangers ⭐ Red, Blue, Yellow, Green (https://youtu.be/fFzxd1Jgrug)
-
-- 25: ใฝงใ
-- 21: ح😊
-- 2: What is this bs even abt???
-- 1: ❤️
-- 0: Ok
-- 0: ❤️
 

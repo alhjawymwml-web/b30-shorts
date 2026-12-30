@@ -1,5 +1,5 @@
 {
- "made": "2026-12-30 19:21",
+ "made": "2026-12-31 00:22",
  "films": [
   {
    "id": "f11",
@@ -71,41 +71,6 @@
    "mark": "late"
   },
   {
-   "id": "d07",
-   "c": "whowins",
-   "date": "2026-12-30",
-   "name": "الصورة الجماعية",
-   "spare": "سباق كرات",
-   "checked": {
-    "first": "the big USA ball shouts at tiny Luxembourg at 0.0, the name is there from the first picture",
-    "point": "the big ones fight for the middle, tiny Luxembourg gets it because it is the richest per person (stranger said it alone)",
-    "2d": "drawn balls, red carpet, a chart; no 3D",
-    "music": "-14.0 LUFS, music under the voices (gate 28-12 11:09)",
-    "flag": "no holy names; India and China without a map",
-    "end": "the photo is posted, hearts fly, WHO BELONGS IN THE MIDDLE? is answered with one country",
-    "money": "new against d01 to d04: nobody gives anything back, nobody comes for food; six want one place and the smallest wins by a number",
-    "ours": "all drawn by our code, voices Google, numbers with sources in the text",
-    "stranger": "stays to the end, danger at 8 to 11 s: 1.2 s cut there; did not understand the question about the row and the cut sign: both changed",
-    "voice": "two viewers with sound (3.8 and 3.7 flash) wrote down every line word for word, voices distinct, accents 9/10; score 8 and 8"
-   },
-   "swipe": 23,
-   "ok": "2026-12-28",
-   "files": 0,
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "n": 4,
-   "posted": true,
-   "at": "16:07",
-   "due": "2026-12-29",
-   "mark": "posted"
-  },
-  {
    "id": "d06",
    "c": "whowins",
    "date": "2026-12-31",
@@ -138,7 +103,7 @@
    "posted": false,
    "at": "16:07",
    "due": "2026-12-30",
-   "mark": "today"
+   "mark": "late"
   },
   {
    "id": "h02",
@@ -172,7 +137,7 @@
    "posted": false,
    "at": "17:47",
    "due": "2026-12-30",
-   "mark": "today"
+   "mark": "late"
   },
   {
    "id": "f04",
@@ -205,7 +170,7 @@
    "posted": false,
    "at": "14:17",
    "due": "2026-12-31",
-   "mark": "fine"
+   "mark": "today"
   },
   {
    "id": "d04",
@@ -239,7 +204,7 @@
    "posted": false,
    "at": "16:07",
    "due": "2026-12-31",
-   "mark": "fine"
+   "mark": "today"
   },
   {
    "id": "story-s01-74",
@@ -279,7 +244,7 @@
    "posted": false,
    "at": "18:37",
    "due": "2026-12-31",
-   "mark": "fine"
+   "mark": "today"
   },
   {
    "id": "d09",
@@ -669,42 +634,42 @@
    "id": "l01",
    "name": "توفالو (الفيلم الطويل)",
    "files": 11,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "in_time": true
   },
   {
    "id": "d09",
    "name": "منو يدفع الحساب؟ (الزيتونة)",
    "files": 6,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "in_time": true
   },
   {
    "id": "d08",
    "name": "كندا والدنمارك: أكثر حرب مؤدبة",
    "files": 3,
-   "day": "2026-12-30",
+   "day": "2026-12-31",
    "in_time": true
   },
   {
    "id": "l02",
    "name": "أنغيلا (.ai)، الفيلم الطويل الثاني",
    "files": 9,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "in_time": true
   },
   {
    "id": "f09",
    "name": "أبو فرحان مدرب المنتخب (يوم لعبة العراق)",
    "files": 1,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "in_time": true
   },
   {
    "id": "f07",
    "name": "إحنا بلد النفط",
    "files": 1,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "in_time": true
   }
  ],
@@ -761,8 +726,8 @@
    60
   ],
   "الناشر": [
-   8,
-   10
+   9,
+   12
   ],
   "كاتب النكات": [
    2,
@@ -783,9 +748,9 @@
    "whowins": {
     "subs": 16,
     "subs_goal": 100,
-    "middle": 1226,
+    "middle": 1849,
     "goal": 5000,
-    "best": 11032,
+    "best": 11039,
     "films": 7
    },
    "altabiq": {
@@ -799,9 +764,9 @@
    "abufarhan": {
     "subs": 0,
     "subs_goal": 100,
-    "middle": 12,
+    "middle": 13,
     "goal": 3000,
-    "best": 12,
+    "best": 13,
     "films": 1
    }
   },
@@ -821,16 +786,16 @@
     "id": "E2ICU0FCPsY",
     "c": "whowins",
     "t": "They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts",
-    "views": 11032,
-    "times": 9.3,
+    "views": 11039,
+    "times": 9.2,
     "answered": true
    },
    {
     "id": "wUtaLCEbSUM",
     "c": "whowins",
     "t": "India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts",
-    "views": 8138,
-    "times": 6.7,
+    "views": 8341,
+    "times": 6.8,
     "answered": false
    }
   ],
