@@ -6,7 +6,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 - opinion: 0 of 10
 - test: 4.5 of 5
-- numbers: 2 of 2
+- numbers: 2 of 3
 
 (15 of these were filled in on 28-12 from memory, and mistakes are remembered better: only the later ones are a fair count.)
 
@@ -29,7 +29,6 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 - floor-short: How long is a floor story? We chose: 47 s. Expected: floor 9 watched longer than floor 8 (36%)
 - floor-facts: Channel 1: floor stories or facts? We chose: floors. Expected: floors beat facts at 48 h
-- f03-tomato: First 2D film of أبو فرحان: tomatoes We chose: tomatoes. Expected: over 5,000 at 48 h
 - pass-pictures-trend: Make a film tonight from the trend pictures leave the streets (481K)? We chose: no. Expected: tomato film of today over 1,500 views in 48 hours without a new trend film
 
 ## Still running
@@ -66,6 +65,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 |---|---|---|---|---|
 | 2026-12-28 | Do side people keep their face when their first picture is given as reference? | one reference picture | test | partly right: Seller, friend, sister and clerk keep their face with a reference picture (seller in 6 of 6 pictures). Hamni himself loses the moustache in every picture with the thieves (3 of 3) and seen from the side, and hands go wrong (a third hand) |
 | 2026-12-28 | How do we get more free voices and finish films faster? | several films with the same two voices in one Google recording; the open models are tried now for the English channel first | numbers | right: 28-12: four Hamni films in one recording, 2 takes = 2 requests in place of 8; all lines of h01, h02, h03, h05 cut at the right place, films hamni-h01-1, h02-2, h03-2, h05-1 made from them. Same day: 8 films recorded instead of 3 or 4 |
+| 2026-12-28 | First 2D film of أبو فرحان: tomatoes | tomatoes | numbers | WRONG: middle 11 views at 48 h (1 films), hoped for 5,000 |
 | 2026-12-28 | Can our puppet engine move a drawn 2D person? | our own code | test | right: clean in 27 of 27 pictures looked at, free and without a daily limit |
 | 2026-12-28 | The owner asks what we need | a list of tasks for him | opinion | WRONG: the owner felt left alone with the work |
 | 2026-12-28 | How many long views give 4,000 hours? | 48,000 (5 minutes each) | opinion | WRONG: wrong twice: nobody watches 5 of 7 minutes, and from 2027-02-01 the goal is 8,000 hours, not 4,000 (it stood in brain.md since 27-12). About 160,000 views of 3 minutes |
@@ -191,20 +191,21 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **farhan-face-2d** (the owner said it, 2026-12-28): The owner chose the picture of Abu Farhan 28-12: number 1, red, skullcap flying, steam (brand/farhan-avatar-2d.png, drawn by brand/farhan-face.js); banner brand/farhan-banner-2d.png with the calm and the exploding face. Refused before: a picture cut out of a film scene. A channel picture is drawn for itself, few big shapes, one strong feeling, looked at round and at 48 px; four faces in one sheet and one number as answer works well. Name and sentence stay. The owner puts it on the page by hand.. Proof: the owner's answer 28-12: 1
 - **farhan-page-live** (seen, not measured, 2026-12-28): New 2D picture and banner of Abu Farhan are live on YouTube since 28-12 06:18, before his first film (0 films, 0 followers then). So all numbers of this channel belong to the 2D page. Instagram picture not seen from here.. Proof: looked at the live avatar and banner 28-12 06:20
 
-## What we posted on YouTube (13 films, newest number)
+## What we posted on YouTube (14 films, newest number)
 
 | Day | Channel | Film | Seconds | Views | After hours |
 |---|---|---|---|---|---|
-| 2026-12-29 | whowins | Don't fall in the hole! 12 countries, 1 winner 🕳️🏆 منو يفوز؟ #shorts | 30 | 934 | 18 |
-| 2026-12-28 | whowins | India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs # | 28 | 7,495 | 43 |
-| 2026-12-28 | abufarhan | أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #العراق #تحشيش #ضحك #shorts | 29 | 10 | 45 |
-| 2026-12-27 | altabiq | بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts | 48 | 1,291 | 65 |
-| 2026-12-27 | whowins | They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #c | 33 | 1,219 | 67 |
-| 2026-12-26 | altabiq | بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts | 83 | 1,810 | 89 |
-| 2026-12-26 | whowins | They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #sho | 34 | 11,032 | 91 |
-| 2026-12-25 | altabiq | مليون هسه لو دينار يتضاعف؟ 💰 #shorts | 20 | 1,227 | 113 |
-| 2026-12-25 | whowins | 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts | 28 | 1,180 | 114 |
-| 2026-12-24 | whowins | Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts | 40 | 1,205 | 131 |
-| 2026-12-24 | altabiq | شنو أكو بقاع البحر؟ 🌊 #shorts | 34 | 1,500 | 143 |
-| 2026-12-22 | altabiq | شكد حجمك بالكون؟ 🌌 #shorts | 33 | 1,992 | 193 |
-| 2026-12-22 | altabiq | موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts | 26 | 923 | 198 |
+| 2026-12-30 | whowins | Everyone Wanted the MIDDLE of the Photo. Then the Tiny One Spoke 📸💀 #c | 23 | 1,055 | 3 |
+| 2026-12-29 | whowins | Don't fall in the hole! 12 countries, 1 winner 🕳️🏆 منو يفوز؟ #shorts | 30 | 935 | 26 |
+| 2026-12-28 | whowins | India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs # | 28 | 8,138 | 51 |
+| 2026-12-28 | abufarhan | أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #العراق #تحشيش #ضحك #shorts | 29 | 12 | 53 |
+| 2026-12-27 | altabiq | بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts | 48 | 1,291 | 74 |
+| 2026-12-27 | whowins | They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #c | 33 | 1,226 | 75 |
+| 2026-12-26 | altabiq | بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts | 83 | 1,814 | 98 |
+| 2026-12-26 | whowins | They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #sho | 34 | 11,032 | 99 |
+| 2026-12-25 | altabiq | مليون هسه لو دينار يتضاعف؟ 💰 #shorts | 20 | 1,228 | 121 |
+| 2026-12-25 | whowins | 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts | 28 | 1,180 | 123 |
+| 2026-12-24 | whowins | Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts | 40 | 1,205 | 140 |
+| 2026-12-24 | altabiq | شنو أكو بقاع البحر؟ 🌊 #shorts | 34 | 1,500 | 151 |
+| 2026-12-22 | altabiq | شكد حجمك بالكون؟ 🌌 #shorts | 33 | 1,992 | 202 |
+| 2026-12-22 | altabiq | موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts | 26 | 923 | 206 |

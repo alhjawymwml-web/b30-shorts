@@ -1,58 +1,58 @@
-# Eye, 2026-12-30 10:50 Baghdad
+# Eye, 2026-12-30 19:00 Baghdad
 
 Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.
 
 ## Searched today in Iraq (Google)
 
-- ⚠ مضيق هرمز (100+): الحرب في المنطقة انفجار 4 ناقلات نفط في هرمز وطهران تحذر سيول
-- الطقس (100000+): طقس العراق.. أمطار وثلوج وانخفاض في درجات الحرارة
-- آبوهوا (500+)
-- weather (5000+): Better weather seen ahead
-- hava durumu (200+): 14 il için alarm verildi: Sağanak, Fırtına ve kar geliyor! Meteoroloji il il uyardı: Yeni yılda hava nasıl olacak?
-- بنفيكا ضد سبورتينغ (200+): Marco Silva قبل ديربي Sporting: مجرد ثلاث نقاط ولا يحدد أي شيء
-- hull vs leeds (200+): *ｆＲＥＥ Sweden vs Germany 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ
-- الدوري الإنجليزي الممتاز (1000+): جدول مباريات اليوم الأربعاء 30 ديسمبر 2026 .. القنوات الناقلة والمعلقين
-- everton vs man city (2000+): Key talking points from Tuesday's matches
-- إيفرتون ضد مان سيتي (10000+): صورة: الجدل التحكيمي يزداد في البريميرليج.. هل يستحق هالاند الطرد أمام إيفرتون؟
+- الدوري العراقي (200+): الناصرية يخطف فوزاً قاتلاً أمام الاتصالات في الدوري الممتاز
+- السعودية (100+): التحالف يعلن اعتراض صاروخين ومسيرتين، ويتوعد بالرد عسكرياً على "مصادر التهديد"
+- ⚠ طهران (200+): إعلام إيراني رسمي يتهم إسرائيل بالوقوف وراء اغتيال عالم قرب طهران
+- ⚠ 2026 (200+): This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.
+- برج الحمل حظك اليوم (200+): حظك اليوم وتوقعات الأبراج الأربعاء 30 ديسمبر على الصعيد المهنى والعاطفى والصحى
+- البنك المركزي العراقي (2000+): البنك المركزي يطرح 3 مليارات دينار من الفئات النقدية الصغيرة لتعزيز التداول مع حلول 2027
+- وزارة التعليم العالي والبحث العلمي (200+): التعليم تعلن دليل الجامعات الأجنبية الرصينة المعتمدة للعام الدراسي 2027/2026
+- ⚠ مجلس الوزراء تعطيل الدوام الرسمي (100+): مجلس الوزراء يقرر تعطيل الدوام الرسمي الأحد والاثنين المقبلين بمناسبة الزيارة الرجبية
+- ⚠ النجف (500+): اعتقال عضو مجلس محافظة النجف محمد الحسناوي فور وصوله من طهران
+- عمرو واكد (500+): إحالة خالد أبو النجا وعمرو واكد وبلال فضل إلى محاكمة الإرهاب في قضية "فيلم نسور الجمهورية"
 
 ## Searched today in Saudi Arabia
 
-- ⚠ ناقلة نفط (200+): إيران.. انفجار 3 ناقلات في هرمز وترمب يتحدث عن اتفاق وشيك
-- amitabh bachchan (100+): Amitabh Bachchan reportedly offers Rs2 billion to settle Jalsa dispute
-- صفاء أبو السعود (100+): صفاء أبو السعود تفاجئ جمهورها في رمضان 2027
-- ⚠ عبد الرحيم دقلو (200+): فيديو متداول لـ"ظهور عبدالرحيم دقلو مع رئيس وزراء إثيوبيا مؤخراً".. هذه حقيقته
-- ⚠ mohammed shami (100+): 'Keep It To Yourself': Mohammed Shami After Azam Khan's Attack Over Estranged Wife
-- دفاع مدني (2000+): "الدفاع المدني" يعلن زوال الخطر في جازان
-- kings vs 76ers (100+): Clock strikes midnight for LeBron James as fastest career triple-double lands on his birthday (eve)
-- australia national cricket team vs new zealand national cricket team (5000+): Ball by Ball Commentary & Live Score - AUS vs NZ, 3rd Test
-- lakers vs rockets (500+): Luka Doncic cleared to return as Lakers host Rockets on Tuesday night
-- météo (200+): Météo très venteuse et pluvieuse pour le changement d’année
+- الجزيرة ضد بني ياس (200+): بث مباشر.. شاهد الآن مباراة الجزيرة وبني ياس في دوري أدنوك للمحترفين
+- الراجحي (500+): مؤشر السوق السعودية يعكس اتجاهه صعودا بعد تراجعات لسبع جلسات
+- india women's national cricket team vs south africa women's national cricket team match scorecard (20000+): SA-W vs IND-W T20 2026: India stumble in chase as South Africa force decider
+- نقابة الموسيقيين (100+): القضية بُنيت على افتراضات وشكوك.. «الفنانين المغاربة» يطالب بإلغاء إيقاف جنات عن العمل في مصر
+- فيروس (200+): يقاوم اللقاحات المعروفة.. متحور «سيكادا» ينتشر عالميًا والأطفال ضمن الفئات الأكثر إصابة
+- نادي التعاون (200+): الاتحاد.. فرص مختار تتضاءل أمام التعاون
+- ⚠ دولار (200+): بسبب «كينغ».. 20 ألف دولار لقتل شاروخان
+- سهم (100+): "أسيج" ترفع رأسمالها إلى 81.7 مليون دولار
+- إثيوبيا (1000+): إثيوبيا توجه انتقادات إلى مصر والسودان.. وتحذر من شن هجمات على أراضيها
+- البحرين (200+): ملك البحرين يزور مصر.. والسيسي: الأمن القومي العربي "وحدة واحدة لا تتجزأ"
 
 ## Searched today in Egypt
 
-- هافانا (100+): روبيو يكشف هدف أمريكا النهائي المراد تحقيقه في كوبا
-- صفاء أبو السعود (200+): «شايلة موبايلها حلق في ودانها».. صفاء أبو السعود تعود للجمهور بمسلسل «أم عويس»
-- 30 ديسمبر (2000+): انخفاض أم استقرار.. تحديث سعر جرام الذهب اليوم الأربعاء 30 ديسمبر 2026
-- خوان ألفينا (500+): مصدر لـ يلا كورة يكشف حقيقة مفاوضات الأهلي للتعاقد مع خوان بيزيرا
-- دولار (200+): العملة الخضراء الآن.. آخر تحديث لـ الدولار الأمريكي اليوم الأربعاء 30-12-2026 مقابل العملات
-- شمس الزناتي (100+): بعد تصوير 90% من مشاهده.. ما مصير «شمس الزناتي 2»؟
-- جامعه الطفل (100+): الخميس .. فتح باب التسجيل بالدورة الـ11 لجامعة الطفل بجامعة بنها
-- النماذج الاسترشادية موقع وزارة التربية والتعليم 2027 (200+)
-- بركان كيلاويا (200+): مشاهد تحبس الأنفاس، ثورة بركان هاواي في أمريكا وحممه وصلت لارتفاع ناطحة سحاب (فيديو)
-- خوليان كينيونيس (500+): بعد وفاتها.. من هي آنا غابرييلا أماتو التي رافقت كينيونيس في مشواره الكروي؟
+- إجازة (5000+): هل البنوك إجازة غدًا؟
+- وداد تمارة ضد الرجاء (200+): تقارير: الرجاء المغربي يستعيد خدمات ثلاثي الفريق قبل مواجهة الأهلي
+- التقنين (100+): مجلس الوزراء: 7 مناطق حرة عامة جديدة باستثمارات تبلغ حوالي 7.2 مليار دولار
+- سرقة (200+): اختراق غوغل يثير مخاوف من تحول الذكاء الاصطناعي لسلاح
+- شهاب الدين أحمد (200+): مستأنف القاهرة تنظر اليوم الحكم على شهاب الدين أحمد بعد حبسه 3 سنوات
+- ⚠ مصطفى مدبولي (500+): رئيس الوزراء: برنامج التحول الاقتصادى نقلة نوعية وأسلوب مختلف لمواصلة الإصلاح
+- ركلة جزاء (200+): لاعب يسدد ركلة جزاء على طريقة "الكابتن ماجد"
+- وسط (100+): لغز العقد والقرار النهائي.. سامبو سيسوكو يوضح عبر يلا كورة حقيقة عرض الأهلي
+- كأس السوبر المصري (2000+): الإعلان خلال 72 ساعة.. اجتماع مرتقب بين أبوريدة ودياب لحسم موعد نهائي السوبر المصري
+- الاسماعيلي (500+): دوري المحترفين.. انهيار الإسماعيلي بلا حدود.. ومسار يحافظ على الصدارة
 
 ## Searched today in the USA
 
-- stable ronaldo (100+): Streamer begins 72-hour isolation in white room with no phone and canned chicken for food
-- ⚠ vin diesel (100+): Vin Diesel's $346M Action Sequel Is Coming to Paramount+
-- ubisoft (100+): Ubisoft sets 23–24 January PvP test for Heroes of Might and Magic III Remake
-- ⚠ wendy's (2000+): Court to consider sale of 215 Meritage restaurants
-- malin akerman (200+): 9 Years Later, CBS' Canceled 138-Episode Series Hits Half a Billion Minutes Viewed
-- 911 (100+): Woman calls 911 after spouse witnesses highway accident, Hartford CT
-- countdown nye (100+): R3HAB Curates Energetic Tunes Ahead Of Countdown NYE 2026 [Playlist]
-- fresno weather (100+): SF: Zoo To Close Saturday Because Of Stormy Weather
-- a24 (200+): A24's Biggest Movie Ever Officially Described as a "Lynchian" Fantasy Action Epic
-- sfgate (200+): Chevys in Roseville says goodbye after more than 30 years
+- india women's national cricket team vs south africa women's national cricket team match scorecard (2000+): SA-W vs IND-W T20 2026: India stumble in chase as South Africa force decider
+- louisville vs auburn (20000+): KICKOFF Louisville vs. Auburn in the Gator Bowl: How to watch, what to watch
+- nebraska football (500+): ReliaQuest Bowl 2026: Kickoff time, parade schedule and road closures
+- ⚠ djt stock (200+): President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold
+- palantir stock (200+): Palantir’s Alex Karp “Refounded His Company,” Lifting Growth to Nearly 100%. Can It Justify the Premium?
+- singer (20000+): New music from Zach Bryan appears imminent as singer shares mysterious teaser for upcoming song
+- ⚠ methane (200+): Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan
+- quinn hughes wild fans message (200+): Quinn Hughes on his hockey inspirations, brother Luke and a message to Wild fans
+- isaac teslaa lions benching (200+): Lions coach Dan Campbell reveals Isaac TeSlaa was benched for team rules violation ahead of win over Giants
+- ina garten (200+): Ina Garten swears by this $24 olive oil — and it's finally back on Amazon
 
 ## Most read, English Wikipedia
 
@@ -79,29 +79,29 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 
 ## Sport, Iraq
 
-- فيديو: مرموش يترك بصمته.. توتنهام يفرط في تقدمه أمام برايتون - Kooora
-- الأهلي يحتفل بدوري المرتبط للطائرة سيدات بانتصارين على الزمالك في يوم واحد - يلاكورة
-- مصدر بالأهلى ينفى التفاوض لضم خوان بيزيرا: «الحديث غير صحيح بالمرة» - اليوم السابع
-- صحفي هولندي يفجر مفاجأة بشأن انتقال حمزة عبدالكريم إلى أياكس - العربية
-- من اليابان إلى استاد السلام.. سر احتفال زيزو على طريقة "لوفي" - FilGoal
-- تشكيل مانشستر سيتي - دوناروما على مقاعد البدلاء.. وهالاند يقود الهجوم أمام إيفرتون - FilGoal
-- خبر في الجول - صرف جزء من المستحقات المتأخرة للاعبي الزمالك - FilGoal
-- ضربة جديدة لحسام حسن.. علي ماهر يدرس قرارًا مفاجئًا في منتخب مصر - إرم نيوز
-- اكتفى بفوز وحيد.. علاء عبد العال يرحل عن تدريب الجونة - FilGoal
-- تفاصيل إصابة شيكو بانزا في الزمالك.. التهابات شديدة في العضلة الضامة - اليوم السابع
+- "حاولت إيجاد حل".. دي زيربي يثني على مرموش بعد لقاء برايتون - Kooora
+- تحديد موعد نهائي السوبر بالدوحة يومي 27 أو 28 يناير والإعلان الرسمي السبت - اليوم السابع
+- ⚠ فقدان حارس سانتوس البرازيلي بعد حادث مأساوي.. ونيمار يعلق - سكاي نيوز عربية
+- تيليجراف: أياكس يستبعد استعارة حمزة عبد الكريم في يناير - FilGoal
+- اتحاد الكرة يرفض شكوى حسام عبد المجيد ضد الزمالك - يلاكورة
+- كرة طائرة - بعد حسم اللقب.. سيدات الأهلي ينتصرن على الزمالك في نهائي المرتبط - FilGoal
+- شباب الأهلي يدرس إعارة البرازيلي بيزيرا إلى الأهلي المصري - الإمارات اليوم
+- رمية لاجامي.. الحكاية التي قلبت ديربي الرياض - عكاظ
+- موعد مباراة الزمالك والشرقية إنبي في كأس مصر والقناة الناقلة - اليوم السابع
+- زيزو الأفضل وتألق دفاعي.. تقييم لاعبي الأهلي بعد الفوز على الاتحاد السكندري في الدوري (صور) - يلاكورة
 
 ## Science, world
 
-- Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system - The Guardian
-- The “impossible” LED breakthrough that could change everything - Science Daily
-- Birds of a different feather photo of the day for Dec. 29, 2026 - Space
-- The year... in space: The best space stories of 2026 - Gulf Coast News and Weather
 - A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space - PBS
+- Successful spacewalk complete; replacement coolant pump up and running - Spaceflight Now
+- Birds of a different feather photo of the day for Dec. 29, 2026 - Space
+- The year... in space: The best space stories of 2026 - WISN
+- AI helps discover possible dwarf planet, ushering in a new era for astronomy - CNN
 - Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes - AP News
-- The top 10 astronomical discoveries of 2026 - Space
-- A planet between Mars and Jupiter could mean the end of life on Earth - The Brighter Side of News
-- How to watch the last supermoon of the year - AP News
-- 'The Last of Us' fungus: Zombie-ant corpses really do last - Phys.org
+- The biggest supermoon in nearly a decade is here - The Independent
+- 2027 Will Kick Off With A 'Fireball' Shower Of 'Blue' Meteors - HuffPost UK
+- Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving - Phys.org
+- Climate change is causing more clouds to form at night — amplifying global warming - Nature
 
 ## Public holidays of the next 7 days
 

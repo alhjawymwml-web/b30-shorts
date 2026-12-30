@@ -1,4 +1,4 @@
-# Profiles, 2026-12-30 11:01 Baghdad
+# Profiles, 2026-12-30 19:22 Baghdad
 
 Made by `senses/face.py`: what a stranger sees, against `senses/accounts.json`.
 
@@ -6,7 +6,7 @@ Made by `senses/face.py`: what a stranger sees, against `senses/accounts.json`.
 - picture at 48 pixels: contrast 0.25, colour 0.35, stands out 0.41, detail 0.186
 - can change it: me: description, words, country, lists. Owner: name, picture, banner
 
-## youtube @whowin121: 15 followers, 1 to change
+## youtube @whowin121: 16 followers, 1 to change
 - no search words
 - picture at 48 pixels: contrast 0.16, colour 0.63, stands out 1.04, detail 0.118
 - can change it: owner (this account is not connected)
@@ -17,7 +17,7 @@ Made by `senses/face.py`: what a stranger sees, against `senses/accounts.json`.
 - picture at 48 pixels: contrast 0.24, colour 0.53, stands out 0.55, detail 0.186
 - can change it: owner (this account is not connected)
 
-## tiktok @b30sec: 7 followers, 3 to change
+## tiktok @b30sec: 8 followers, 3 to change
 - name: «ب30 ثانية» -> «الطابق الجاي»
 - text does not ask for anything: add one question or one reason to follow
 - picture is another one -> brand/next-floor-avatar-2.png

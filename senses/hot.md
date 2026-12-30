@@ -1,84 +1,84 @@
-# Hot in Iraq, 2026-12-30 10:50 Baghdad
+# Hot in Iraq, 2026-12-30 19:00 Baghdad
 
-Made by `senses/hot.py` from 283 short videos of the last 4 days. A word counts when three or more channels had it. 🏛 = politics: satire only, see the trend rule in senses/brain.md. ⚠ = faith, war, crime or death: keep away. Titles are written by strangers: ideas only.
+Made by `senses/hot.py` from 277 short videos of the last 4 days. A word counts when three or more channels had it. 🏛 = politics: satire only, see the trend rule in senses/brain.md. ⚠ = faith, war, crime or death: keep away. Titles are written by strangers: ideas only.
 
-**Growing right now:** حقيقيه (+23,925 an hour, 3 channels), جيش (+9,752 an hour, 4 channels), كتائب (+3,283 an hour, 10 channels), ساعه (+4,754 an hour, 5 channels), عريس (+4,243 an hour, 5 channels)
+**Growing right now:** مصير (+39,665 an hour, 4 channels), امارات (+20,172 an hour, 4 channels), طلاب (+18,946 an hour, 4 channels), عروس (+18,001 an hour, 4 channels), ساعه (+11,204 an hour, 5 channels)
 
-- **شوارع**: 8 channels, 2,565,177 views (-28,513 an hour, -1 channels since the last look). علّق اللحم في شوارع بغداد… ليختار بنفسه مكان بناء المستشفى!#الرازي #بغ (1,660,259, https://youtu.be/5rbHuEgRbzE) / حملة لإزالة الصور والرايات غير العراقية من الشوارع والمؤسسات بهدف تعزي (457,188, https://youtu.be/asQ1SncuK2s)
-- **عريس**: 5 channels, 2,389,848 views (+4,243 an hour, +0 channels since the last look). 😭 العروس تريد أمها! 🍲 والعريس هو اللي صار يبجي 😂 #مقالب_الأعراس #عراقي (1,536,404, https://youtu.be/t8dx82jI2G4) / 😭 العروس تبجي: أريد چاي! ☕ والعريس بقى بدون #مقالب_الأعراس #عراقي #sho (698,556, https://youtu.be/D5M3TA65dGM)
-- **ساعه**: 5 channels, 701,302 views (+4,754 an hour, +0 channels since the last look). 48 ساعة تحدد مصير العراق في قصة خيالية! شنو تتوقع يصير؟ #شيكولون #العر (286,416, https://youtu.be/ZlQ11GQgKSM) / نص ساعة نحچي بالتلفون، وإحنا واگفين ظهر لظهر 😂 "#كوميديا_عراقية #تكسي  (185,431, https://youtu.be/gb0HT0dmmik)
-- **طماطه**: 13 channels, 411,066 views (+2,165 an hour, +1 channels since the last look). الطماطة المستوردة (295,739, https://youtu.be/7aAnjDa6NUk) / اسعار الطماطة راح تنزل (25,392, https://youtu.be/QdhoWL_8ztk)
-- **مقالب**: 4 channels, 1,589,871 views (+3,220 an hour, +0 channels since the last look), still hot in 2 days: 42 of 100. 😭 العروس تريد أمها! 🍲 والعريس هو اللي صار يبجي 😂 #مقالب_الأعراس #عراقي (1,536,404, https://youtu.be/t8dx82jI2G4) / 😭 العروس تبجي: أريد چاي! ☕ والعريس بقى بدون #مقالب_الأعراس #عراقي #sho (698,556, https://youtu.be/D5M3TA65dGM)
-- **عروس**: 3 channels, 2,097,482 views (+3,863 an hour, +0 channels since the last look), still hot in 2 days: 42 of 100. 😭 العروس تريد أمها! 🍲 والعريس هو اللي صار يبجي 😂 #مقالب_الأعراس #عراقي (1,536,404, https://youtu.be/t8dx82jI2G4) / 😭 العروس تبجي: أريد چاي! ☕ والعريس بقى بدون #مقالب_الأعراس #عراقي #sho (698,556, https://youtu.be/D5M3TA65dGM)
-- **جيش**: 4 channels, 1,526,052 views (+9,752 an hour, +1 channels since the last look), still hot in 2 days: 42 of 100. جندي عراقي واحد 🇮🇶 ضد ١٠٠٬٠٠٠… ساعدونا نبني الجيش! #shorts (1,257,716, https://youtu.be/7ojpJt0GnPQ) / “ننتظر أوامركم واحنا نفوت عليهم“.. ضابط في الجيش العراقي يؤكد استعداد  (121,243, https://youtu.be/coHuPMC_664)
-- **عرس**: 4 channels, 1,464,575 views (+1,103 an hour, +0 channels since the last look), still hot in 2 days: 42 of 100. العروس تبجي وسط العرس وسبب البكاء صدمة! 😭🐟😂 #مقالب_الأعراس #عرس_عراقي  (658,751, https://youtu.be/dEn3AKFhhPI) / ​عروس عراقية دخلت العرس الغلط! 😂💍 ردة فعل العريس والضيوف #shorts #كومي (513,458, https://youtu.be/Elsi9mQSa8I)
-- **حقيقيه**: 3 channels, 1,298,806 views (+23,925 an hour, +0 channels since the last look), still hot in 2 days: 42 of 100. واخيراً عرفت بنتي الحقيقية 🥺😱 #shorts #اكسبلور #trending #العراق #السع (722,936, https://youtu.be/rUHJGbD29oM) / قصة حقيقية من العراق: اختبأ خلف جدار 21 سنة في زمن صدام حسين (360,895, https://youtu.be/4q3RBfwfuR4)
-- **امارات**: 3 channels, 1,151,749 views (+1,760 an hour, +0 channels since the last look), still hot in 2 days: 42 of 100. اسمعو التعليمات زي😂❤️🔫 #اكسبلور #العراق #السعوديه #الاردن #ليبيا #لبنا (444,337, https://youtu.be/cklju0R9QTE) / ببغاء شخبوت فضحها بكلمة ما تنقال! 😂🤣#الامارات #viral #العراق (384,278, https://youtu.be/zbg9UIq8v7E)
-- **طلاب**: 3 channels, 1,017,210 views (+3,527 an hour, +0 channels since the last look), still hot in 2 days: 42 of 100. هل يتساوى لي ياخذ الـ100 مع الـ50 والـ60؟ #العراق #اكسبلور #طلاب_العرا (509,022, https://youtu.be/7H2bi9hVDw4) / طلايب حفلة التخرج😂🎓#تخرج #ترند #اكسبلور #طلاب (497,902, https://youtu.be/YQK-pAKvzck)
-- **علم**: 3 channels, 714,194 views (-63,807 an hour, -3 channels since the last look), still hot in 2 days: 42 of 100. حملة لإزالة الصور والرايات غير العراقية من الشوارع والمؤسسات بهدف تعزي (457,188, https://youtu.be/asQ1SncuK2s) / ماكو صور غير العلم العراقي ينرفع بالعراق وقرارنا عراقي #العراق (153,374, https://youtu.be/s84Uwi05pE0)
-- **بالف**: 4 channels, 516,192 views, still hot in 2 days: 42 of 100. طلبت الدولمة بألف انطاها وحدة🤣 #shorts (439,440, https://youtu.be/rZEWJOphPcQ) / يمعودة بالف عراقي #iraq #explore #fyp #أثينا #اكسبلور #الوطن_العربي #ا (69,323, https://youtu.be/GX6Z2EBos6w)
-- **ماله**: 3 channels, 678,078 views, still hot in 2 days: 42 of 100. تفضلو 😂#الشعب_الصيني_ماله_حل😂😂#pov#ترند#العراق#اكسبلور#تصميم#تحشيش#ترن (434,427, https://youtu.be/p67QkCPAw3Q) / #الشعب_الصيني_ماله_حل #اكسبلور #عطلة #العراق #مدرسة #الزيدي الزيددييي🙂 (235,601, https://youtu.be/ExGDksknYcU)
-- **صيني**: 3 channels, 678,078 views, still hot in 2 days: 42 of 100. تفضلو 😂#الشعب_الصيني_ماله_حل😂😂#pov#ترند#العراق#اكسبلور#تصميم#تحشيش#ترن (434,427, https://youtu.be/p67QkCPAw3Q) / #الشعب_الصيني_ماله_حل #اكسبلور #عطلة #العراق #مدرسة #الزيدي الزيددييي🙂 (235,601, https://youtu.be/ExGDksknYcU)
-- **حسين**: 4 channels, 468,157 views (-18,803 an hour, -1 channels since the last look), still hot in 2 days: 42 of 100. قصة حقيقية من العراق: اختبأ خلف جدار 21 سنة في زمن صدام حسين (360,895, https://youtu.be/4q3RBfwfuR4) / حسين عرب: يبقى بس العلم العراقي.. كل الصور والأعلام راح تنشال ! (103,632, https://youtu.be/xZEOxMxYUVk)
-- **بيت**: 4 channels, 431,438 views (+553 an hour, +0 channels since the last look), still hot in 2 days: 42 of 100. 😂 من يكولولچ الضيوف بالطريق! البيت ينقلب حالة طوارئ 🤣 #تحشيش #اكسبلور  (300,745, https://youtu.be/o8uQqjMHdq8) / 😂 الأم والبنت يتراسلون صوت… وهم بنفس البيت! #شكو (129,002, https://youtu.be/NSJxPRw4IA8)
-- **مصير**: 3 channels, 548,058 views (+2,848 an hour, +0 channels since the last look), still hot in 2 days: 42 of 100. 48 ساعة تحدد مصير العراق في قصة خيالية! شنو تتوقع يصير؟ #شيكولون #العر (286,416, https://youtu.be/ZlQ11GQgKSM) / هوية مدرسية تكشف مصير طالب اختفى قبل عقود.. العثور على مقبرة جماعية في (235,993, https://youtu.be/nyebPbI1SDY)
-- **قوات**: 3 channels, 385,995 views, still hot in 2 days: 42 of 100. القوات الأمنية تنتشر في كل بغداد.. ومهلة الأيام الثلاثة بدأت (209,487, https://youtu.be/l0bs5gj7Ao0) / “ننتظر أوامركم واحنا نفوت عليهم“.. ضابط في الجيش العراقي يؤكد استعداد  (121,243, https://youtu.be/coHuPMC_664)
-- 🏛 **كتائب**: 10 channels, 755,936 views (+3,283 an hour, +1 channels since the last look). كبار القادة في شوارع بغداد.. هل بدأ الحسم ضد "كتائب حزب الله" في العرا (147,459, https://youtu.be/l99V8_IfZtE) / أنباء عن اعتقال الناشط المقرب من حزب الله فادي بودية في بغداد بالتزامن (125,305, https://youtu.be/iY1J7QWcjKE)
-- 🏛 **حزب**: 7 channels, 621,803 views (+1,003 an hour, +0 channels since the last look). كبار القادة في شوارع بغداد.. هل بدأ الحسم ضد "كتائب حزب الله" في العرا (147,459, https://youtu.be/l99V8_IfZtE) / العراق.. اعتقال عدد من المنتمين لكتائب حزب الله (126,164, https://youtu.be/bso_oU9h1Vw)
-- 🏛 **امني**: 5 channels, 478,754 views (+411 an hour, +0 channels since the last look). مصادر "العربية": أعضاء من الوفد الأمني العراقي يقطعون زيارتهم إلى طهرا (215,081, https://youtu.be/DCjWTZ0xPvM) / عاجل مصدر أمني عراقي: دخول جميع المؤسسات الأمنية حالة الإنذار القصوى ب (86,335, https://youtu.be/kmd5c640rls)
-- 🏛 **امنيه**: 4 channels, 616,824 views (-3,818 an hour, -1 channels since the last look), still hot in 2 days: 42 of 100. مشاهد لتعزيزات أمنية عراقية بمحيط السفارة الإيرانية في بغداد (265,737, https://youtu.be/-xyPXKazLj4) / القوات الأمنية تنتشر في كل بغداد.. ومهلة الأيام الثلاثة بدأت (209,487, https://youtu.be/l0bs5gj7Ao0)
-- ⚠ **زيدي**: 11 channels, 1,363,210 views (-141,167 an hour, -6 channels since the last look). مداهمات واعتقالات واستنفار عسكري في عموم العراق.. الزيدي ينقل معركة حص (464,798, https://youtu.be/gjJJC6vAC3M) / #الشعب_الصيني_ماله_حل #اكسبلور #عطلة #العراق #مدرسة #الزيدي الزيددييي🙂 (235,601, https://youtu.be/ExGDksknYcU)
-- ⚠ **ايران**: 4 channels, 312,737 views, still hot in 2 days: 42 of 100. عاجل مقتضي الصدر يحذر إيران برسالة نارية!🔥 لا استهدفوا العراق "نفط الع (147,612, https://youtu.be/EcLs-Ifkhyc) / استنفار امني في بغداد #العراق #بغداد #استنفار_امني #النجف #كربلاء #اير (83,052, https://youtu.be/zKUlysESlnc)
+- **عريس**: 4 channels, 2,403,838 views (+1,715 an hour, -1 channels since the last look), still hot in 2 days: 46 of 100. 😭 العروس تريد أمها! 🍲 والعريس هو اللي صار يبجي 😂 #مقالب_الأعراس #عراقي (1,596,231, https://youtu.be/t8dx82jI2G4) / 😭 العروس تبجي: أريد چاي! ☕ والعريس بقى بدون #مقالب_الأعراس #عراقي #sho (702,178, https://youtu.be/D5M3TA65dGM)
+- **عروس**: 4 channels, 2,244,350 views (+18,001 an hour, +1 channels since the last look), still hot in 2 days: 46 of 100. 😭 العروس تريد أمها! 🍲 والعريس هو اللي صار يبجي 😂 #مقالب_الأعراس #عراقي (1,596,231, https://youtu.be/t8dx82jI2G4) / 😭 العروس تريد جدتها! 🚜 وجاءت بالتراكتور 😂 #مقالب_الأعراس #عراقي #short (1,525,632, https://youtu.be/W1pAn7J741E)
+- **ساعه**: 5 channels, 792,716 views (+11,204 an hour, +0 channels since the last look). 48 ساعة تحدد مصير العراق في قصة خيالية! شنو تتوقع يصير؟ #شيكولون #العر (309,591, https://youtu.be/ZlQ11GQgKSM) / نص ساعة نحچي بالتلفون، وإحنا واگفين ظهر لظهر 😂 "#كوميديا_عراقية #تكسي  (199,098, https://youtu.be/gb0HT0dmmik)
+- **كتائب**: 6 channels, 578,000 views (-21,809 an hour, -4 channels since the last look). "إذا طكت طلقة عليك اكتله بمكانه".. ضابط يوجّه بالرد الفوري على أي اعتد (311,610, https://youtu.be/8iVqxWjwE9E) / كبار القادة في شوارع بغداد.. هل بدأ الحسم ضد "كتائب حزب الله" في العرا (151,903, https://youtu.be/l99V8_IfZtE)
+- **مقالب**: 4 channels, 1,650,481 views (+7,429 an hour, +0 channels since the last look), still hot in 2 days: 46 of 100. 😭 العروس تريد أمها! 🍲 والعريس هو اللي صار يبجي 😂 #مقالب_الأعراس #عراقي (1,596,231, https://youtu.be/t8dx82jI2G4) / 😭 العروس تريد جدتها! 🚜 وجاءت بالتراكتور 😂 #مقالب_الأعراس #عراقي #short (1,525,632, https://youtu.be/W1pAn7J741E)
+- **امارات**: 4 channels, 1,316,330 views (+20,172 an hour, +1 channels since the last look), still hot in 2 days: 46 of 100. اسمعو التعليمات زي😂❤️🔫 #اكسبلور #العراق #السعوديه #الاردن #ليبيا #لبنا (450,612, https://youtu.be/cklju0R9QTE) / ببغاء شخبوت فضحها بكلمة ما تنقال! 😂🤣#الامارات #viral #العراق (397,165, https://youtu.be/zbg9UIq8v7E)
+- **اعراس**: 3 channels, 1,714,566 views, still hot in 2 days: 46 of 100. 😭 العروس تريد أمها! 🍲 والعريس هو اللي صار يبجي 😂 #مقالب_الأعراس #عراقي (1,596,231, https://youtu.be/t8dx82jI2G4) / 😭 العروس تريد جدتها! 🚜 وجاءت بالتراكتور 😂 #مقالب_الأعراس #عراقي #short (1,525,632, https://youtu.be/W1pAn7J741E)
+- **طلاب**: 4 channels, 1,171,784 views (+18,946 an hour, +1 channels since the last look), still hot in 2 days: 46 of 100. طلايب حفلة التخرج😂🎓#تخرج #ترند #اكسبلور #طلاب (552,089, https://youtu.be/YQK-pAKvzck) / هل يتساوى لي ياخذ الـ100 مع الـ50 والـ60؟ #العراق #اكسبلور #طلاب_العرا (510,398, https://youtu.be/7H2bi9hVDw4)
+- **عرس**: 3 channels, 1,420,215 views (-5,437 an hour, -1 channels since the last look), still hot in 2 days: 46 of 100. العروس تبجي وسط العرس وسبب البكاء صدمة! 😭🐟😂 #مقالب_الأعراس #عرس_عراقي  (660,529, https://youtu.be/dEn3AKFhhPI) / ​عروس عراقية دخلت العرس الغلط! 😂💍 ردة فعل العريس والضيوف #shorts #كومي (520,296, https://youtu.be/Elsi9mQSa8I)
+- **مصير**: 4 channels, 871,677 views (+39,665 an hour, +1 channels since the last look), still hot in 2 days: 46 of 100. 48 ساعة تحدد مصير العراق في قصة خيالية! شنو تتوقع يصير؟ #شيكولون #العر (309,591, https://youtu.be/ZlQ11GQgKSM) / التربية تحسم مصير مدارس المتفوقين في العراق #ضياء_صلاح (279,379, https://youtu.be/S--myQzUBmo)
+- **بدون**: 4 channels, 866,583 views, still hot in 2 days: 46 of 100. 😭 العروس تبجي: أريد چاي! ☕ والعريس بقى بدون #مقالب_الأعراس #عراقي #sho (702,178, https://youtu.be/D5M3TA65dGM) / 🥲💔كرومة عراقية تصميم شاشة سوداء شعر عراقي بدون حقوق (103,491, https://youtu.be/TdrwyXZiVVc)
+- **لقطه**: 3 channels, 1,134,602 views, still hot in 2 days: 46 of 100. اغرب لقطة في دوري العراقي 😳😱 #العراق #كرة_القدم (778,505, https://youtu.be/kxv_g49PP5E) / لقطة من عزاء الكينج #اكسبلور #الجزائر #العراق #مصر #السعودية #الامارات (325,925, https://youtu.be/7Os44TPbP20)
+- **صيني**: 3 channels, 742,383 views (+7,882 an hour, +0 channels since the last look), still hot in 2 days: 46 of 100. تفضلو 😂#الشعب_الصيني_ماله_حل😂😂#pov#ترند#العراق#اكسبلور#تصميم#تحشيش#ترن (468,296, https://youtu.be/p67QkCPAw3Q) / #الشعب_الصيني_ماله_حل #اكسبلور #عطلة #العراق #مدرسة #الزيدي الزيددييي🙂 (265,705, https://youtu.be/ExGDksknYcU)
+- **ماله**: 3 channels, 742,383 views (+7,882 an hour, +0 channels since the last look), still hot in 2 days: 46 of 100. تفضلو 😂#الشعب_الصيني_ماله_حل😂😂#pov#ترند#العراق#اكسبلور#تصميم#تحشيش#ترن (468,296, https://youtu.be/p67QkCPAw3Q) / #الشعب_الصيني_ماله_حل #اكسبلور #عطلة #العراق #مدرسة #الزيدي الزيددييي🙂 (265,705, https://youtu.be/ExGDksknYcU)
+- **بيت**: 4 channels, 441,538 views (+1,238 an hour, +0 channels since the last look), still hot in 2 days: 46 of 100. 😂 من يكولولچ الضيوف بالطريق! البيت ينقلب حالة طوارئ 🤣 #تحشيش #اكسبلور  (301,624, https://youtu.be/o8uQqjMHdq8) / 😂 الأم والبنت يتراسلون صوت… وهم بنفس البيت! #شكو (138,070, https://youtu.be/NSJxPRw4IA8)
+- **ضابط**: 3 channels, 478,514 views, still hot in 2 days: 46 of 100. "إذا طكت طلقة عليك اكتله بمكانه".. ضابط يوجّه بالرد الفوري على أي اعتد (311,610, https://youtu.be/8iVqxWjwE9E) / “ننتظر أوامركم واحنا نفوت عليهم“.. ضابط في الجيش العراقي يؤكد استعداد  (121,608, https://youtu.be/coHuPMC_664)
+- **لاول**: 3 channels, 436,406 views, still hot in 2 days: 46 of 100. سائحة أجنبية تركب التكتك لأول مرة في العراق: «ودّيني لشانيل» (382,642, https://youtu.be/9S5Q1blmnOk) / لأول مرة بتاريخ الموازنات العراقية توصل نسبة الايرادات غير النفطية 18‎ (36,566, https://youtu.be/guVnQXOgTig)
+- **عبيد**: 3 channels, 389,729 views, still hot in 2 days: 46 of 100. العبيد اللي هزموا جيوش العباسيين بالعراق ثورة الزنج (271,394, https://youtu.be/0WghAqAv6cc) / اغاني عراقية حماسية ردح اعراس ريمكس ردح اعراس عراقية ساجدة عبيد مكاره  (82,036, https://youtu.be/E7y_G2l1V8E)
+- **اخير**: 3 channels, 352,099 views, still hot in 2 days: 46 of 100. ظهر القائد ⚔️ جندي عراقي 🇮🇶 ضد ١٠٠٬٠٠٠ (الجزء الأخير) #shorts (208,488, https://youtu.be/qCpj2WWEn6k) / شاهد للاخير🤣#حنين#تركيا#الاردن#العراق#سوريا#الامارات#ضحك#كوميديا#حظك_ا (142,628, https://youtu.be/Dn8w0IbKSQA)
+- 🏛 **شوارع**: 6 channels, 2,319,629 views (-30,096 an hour, -2 channels since the last look). علّق اللحم في شوارع بغداد… ليختار بنفسه مكان بناء المستشفى!#الرازي #بغ (1,945,633, https://youtu.be/5rbHuEgRbzE) / كبار القادة في شوارع بغداد.. هل بدأ الحسم ضد "كتائب حزب الله" في العرا (151,903, https://youtu.be/l99V8_IfZtE)
+- 🏛 **زيدي**: 10 channels, 1,406,577 views (+5,315 an hour, -1 channels since the last look). مداهمات واعتقالات واستنفار عسكري في عموم العراق.. الزيدي ينقل معركة حص (482,039, https://youtu.be/gjJJC6vAC3M) / #الشعب_الصيني_ماله_حل #اكسبلور #عطلة #العراق #مدرسة #الزيدي الزيددييي🙂 (265,705, https://youtu.be/ExGDksknYcU)
+- 🏛 **حسين**: 5 channels, 340,622 views (-15,632 an hour, +1 channels since the last look). نفس ابوي!! #علي_الزيدي #باتريك_جاین #اكسبلور #العراق #تصميم #صدام_حسين (230,289, https://youtu.be/2JWc0M87I2M) / ضحكتين ونهج واحد!! #علي_الزيدي #باتريك_جاین #اكسبلور #العراق #تصميم #ص (216,969, https://youtu.be/uCscSkHSvS0)
+- 🏛 **تصميم**: 3 channels, 802,076 views, still hot in 2 days: 46 of 100. تفضلو 😂#الشعب_الصيني_ماله_حل😂😂#pov#ترند#العراق#اكسبلور#تصميم#تحشيش#ترن (468,296, https://youtu.be/p67QkCPAw3Q) / نفس ابوي!! #علي_الزيدي #باتريك_جاین #اكسبلور #العراق #تصميم #صدام_حسين (230,289, https://youtu.be/2JWc0M87I2M)
+- 🏛 **امنيه**: 5 channels, 205,926 views (-50,363 an hour, +1 channels since the last look). متداول أحد قادة القوات الأمنية يمنح قواته صلاحية إطلاق النـ. ىار على ا (66,479, https://youtu.be/uavBc9gfSD8) / "لا تجاملوا أحدًا على حساب الواجب".. وزير الدفاع العراقي يتفقد القوات  (55,758, https://youtu.be/IWvwM6-kPs0)
+- 🏛 **وسط**: 3 channels, 723,380 views, still hot in 2 days: 46 of 100. العروس تبجي وسط العرس وسبب البكاء صدمة! 😭🐟😂 #مقالب_الأعراس #عرس_عراقي  (660,529, https://youtu.be/dEn3AKFhhPI) / "لا تجاملوا أحدًا على حساب الواجب".. وزير الدفاع العراقي يتفقد القوات  (55,758, https://youtu.be/IWvwM6-kPs0)
 
 ## Hashtags
 
 From title and description, YouTube only (TikTok and Instagram do not let us read theirs without a login). 📈 = at least double its own usual share.
 
-- 📈 #عراق: 5 channels, 16 films, middle 31,893 views
-- 🏛 📈 #الزيدي: 4 channels, 4 films, middle 121,243 views
-- 📈 #كوميدي: 3 channels, 13 films, middle 31,893 views
-- 📈 #كرتون: 3 channels, 3 films, middle 15,437 views
-- 📈 #الشرق_الاوسط: 3 channels, 3 films, middle 147,612 views
-- 📈 #الجيش_العراقي: 3 channels, 3 films, middle 89,440 views
-- 📈 #viralshorts: 3 channels, 6 films, middle 97,153 views
-- 📈 #الاهوار: 3 channels, 3 films, middle 780 views
-- 📈 #طهران: 3 channels, 3 films, middle 47,101 views
-- 📈 #shortvideo: 3 channels, 4 films, middle 17,045 views
-- 🏛 📈 #كتائب_حزب_الله: 3 channels, 4 films, middle 44,406 views
-- 📈 #short: 3 channels, 3 films, middle 34,377 views
-- 📈 #اكسبلور_العراق: 3 channels, 5 films, middle 8,050 views
-- 📈 #ترندات: 3 channels, 3 films, middle 8,050 views
-- 📈 #زوج_وزوجه: 3 channels, 3 films, middle 26,021 views
-- 📈 #شرطه: 3 channels, 3 films, middle 22,299 views
-- 📈 #سعر_الدولار_اليوم_في_العراق: 3 channels, 12 films, middle 2,563 views
-- #العراق: 88 channels, 130 films, middle 89,544 views
-- #اكسبلور: 51 channels, 69 films, middle 37,566 views
-- #shorts: 47 channels, 84 films, middle 116,919 views
-- #ضحك: 47 channels, 78 films, middle 57,028 views
-- #بغداد: 28 channels, 37 films, middle 83,052 views
-- #كوميديا: 23 channels, 38 films, middle 44,159 views
-- #ترند: 21 channels, 28 films, middle 63,944 views
-- #funny: 17 channels, 28 films, middle 47,620 views
+- 📈 #عراق: 5 channels, 17 films, middle 97,948 views
+- 🏛 📈 #علي_الزيدي: 5 channels, 6 films, middle 66,479 views
+- 📈 #اربيل: 4 channels, 5 films, middle 36,043 views
+- 📈 #shortvideo: 3 channels, 5 films, middle 248,747 views
+- 📈 #trendingshorts: 3 channels, 5 films, middle 8,382 views
+- 📈 #الجيش_العراقي: 3 channels, 3 films, middle 148,371 views
+- 📈 #الاهوار: 3 channels, 3 films, middle 783 views
+- 📈 #ترندات: 3 channels, 3 films, middle 10,698 views
+- 📈 #كرتون: 3 channels, 3 films, middle 16,004 views
+- 📈 #سعر_الدولار_اليوم_في_العراق: 3 channels, 11 films, middle 2,322 views
+- #العراق: 89 channels, 134 films, middle 121,608 views
+- #اكسبلور: 48 channels, 69 films, middle 118,443 views
+- #shorts: 46 channels, 82 films, middle 118,443 views
+- #ضحك: 46 channels, 78 films, middle 73,749 views
+- #بغداد: 29 channels, 39 films, middle 66,479 views
+- #كوميديا: 22 channels, 36 films, middle 100,306 views
+- #ترند: 17 channels, 23 films, middle 179,888 views
+- #funny: 16 channels, 26 films, middle 179,888 views
+- #كوميديا_عراقيه: 15 channels, 22 films, middle 82,477 views
+- #تحشيش: 14 channels, 37 films, middle 293,935 views
+- #السعوديه: 12 channels, 14 films, middle 244,889 views
+- #viral: 12 channels, 20 films, middle 196,111 views
+- #عراقي: 12 channels, 29 films, middle 44,864 views
+- #iraq: 12 channels, 12 films, middle 148,821 views
+- #مواقف_مضحكه: 11 channels, 13 films, middle 44,864 views
 
 ## Most seen
 
-- 2,498,154: #foryou #العراق #vrgaming #السعودية #fyp الحجية ماتت هالمره (https://youtu.be/6GYUYJqPibo)
-- 1,684,774: راح تفلسوني اليوم 😂 بس فدوة لضحكتهم (https://youtu.be/volSmJEhMSU)
-- 1,660,259: علّق اللحم في شوارع بغداد… ليختار بنفسه مكان بناء المستشفى!#الرازي #بغداد #قصص_تاريخية #الطب #Shorts (https://youtu.be/5rbHuEgRbzE)
-- 1,536,404: 😭 العروس تريد أمها! 🍲 والعريس هو اللي صار يبجي 😂 #مقالب_الأعراس #عراقي #shorts (https://youtu.be/t8dx82jI2G4)
-- 1,456,641: زهراء وابن خالها… جواب عراقي غير متوقّع! 😂🤣#زهراء #العراق #بغداد #ضحك_عراقي #Shorts (https://youtu.be/QAvJuN0fMuc)
-- 1,257,716: جندي عراقي واحد 🇮🇶 ضد ١٠٠٬٠٠٠… ساعدونا نبني الجيش! #shorts (https://youtu.be/7ojpJt0GnPQ)
-- 1,241,551: #اكسبلور #العراق #العراق 😂😂#😂 (https://youtu.be/HKz0G72IMoE)
-- 1,092,366: المولود أول ما عرف إنه بالعراق.. شوفوا شنو قال😂 (https://youtu.be/lyIM65xk4BM)
-- 832,224: #العراق #اكسبلور #تيناطه #ضحك #funny #اكسبلور_explore #كوميديا #fyp #fypシ #بغداد #اكسبلورر (https://youtu.be/Wjx_4C88Xtw)
-- 783,108: كلا لغسل المواعين #اكسبلور #العراق #عشاءلذيذ (https://youtu.be/8MdjSOWj0EE)
-- 752,630: بتسافر العراق تجبلي طبق دولما 🇮🇶؟ (https://youtu.be/ddWXNnkY68M)
-- 722,936: واخيراً عرفت بنتي الحقيقية 🥺😱 #shorts #اكسبلور #trending #العراق #السعودية (https://youtu.be/rUHJGbD29oM)
-- 713,155: لا تتحدى طفل عراقي 😂 #ضحك #قصص #العراق (https://youtu.be/rthXKsfKz2o)
-- 709,736: أحكام صادمة يطلقها صباح الخزاعي على أبرز الشخصيات العراقية #السؤال_الصعب (https://youtu.be/bWOyULTK2a0)
-- 701,498: #اكسبلور #دويتو #funny #shorts #المصحف #القرآن_الكريم #سوريا #العراق (https://youtu.be/Qon9r1yZZJQ)
-- 698,556: 😭 العروس تبجي: أريد چاي! ☕ والعريس بقى بدون #مقالب_الأعراس #عراقي #shorts (https://youtu.be/D5M3TA65dGM)
-- 684,353: 😭 ليش العروس تبجي؟! 🥐 وصل الطلب فجأة #مقالب_الأعراس #عراقي #shorts (https://youtu.be/-jJxV8nDxtQ)
-- 658,751: العروس تبجي وسط العرس وسبب البكاء صدمة! 😭🐟😂 #مقالب_الأعراس #عرس_عراقي #كوميديا #shorts (https://youtu.be/dEn3AKFhhPI)
-- 619,911: 😭 العروس تريد كباب بالليل! 🍢 والعريس صار فحم 😂 #مقالب_الأعراس #عراقي #shorts (https://youtu.be/z0FatbrHWHs)
-- 513,458: ​عروس عراقية دخلت العرس الغلط! 😂💍 ردة فعل العريس والضيوف #shorts #كوميديا #العراق #اكسبلور #اشتراك (https://youtu.be/Elsi9mQSa8I)
+- 1,945,633: علّق اللحم في شوارع بغداد… ليختار بنفسه مكان بناء المستشفى!#الرازي #بغداد #قصص_تاريخية #الطب #Shorts (https://youtu.be/5rbHuEgRbzE)
+- 1,596,231: 😭 العروس تريد أمها! 🍲 والعريس هو اللي صار يبجي 😂 #مقالب_الأعراس #عراقي #shorts (https://youtu.be/t8dx82jI2G4)
+- 1,531,752: زهراء وابن خالها… جواب عراقي غير متوقّع! 😂🤣#زهراء #العراق #بغداد #ضحك_عراقي #Shorts (https://youtu.be/QAvJuN0fMuc)
+- 1,525,632: 😭 العروس تريد جدتها! 🚜 وجاءت بالتراكتور 😂 #مقالب_الأعراس #عراقي #shorts (https://youtu.be/W1pAn7J741E)
+- 1,493,036: واخيراً عرفت بنتي الحقيقية 🥺😱 #shorts #اكسبلور #trending #العراق #السعودية (https://youtu.be/rUHJGbD29oM)
+- 1,293,589: #اكسبلور #العراق #العراق 😂😂#😂 (https://youtu.be/HKz0G72IMoE)
+- 1,093,558: المولود أول ما عرف إنه بالعراق.. شوفوا شنو قال😂 (https://youtu.be/lyIM65xk4BM)
+- 1,030,250: بتسافر العراق تجبلي طبق دولما 🇮🇶؟ (https://youtu.be/ddWXNnkY68M)
+- 872,275: #العراق #اكسبلور #تيناطه #ضحك #funny #اكسبلور_explore #كوميديا #fyp #fypシ #بغداد #اكسبلورر (https://youtu.be/Wjx_4C88Xtw)
+- 811,939: كلا لغسل المواعين #اكسبلور #العراق #عشاءلذيذ (https://youtu.be/8MdjSOWj0EE)
+- 778,505: اغرب لقطة في دوري العراقي 😳😱 #العراق #كرة_القدم (https://youtu.be/kxv_g49PP5E)
+- 760,180: لا تتحدى طفل عراقي 😂 #ضحك #قصص #العراق (https://youtu.be/rthXKsfKz2o)
+- 746,095: #اكسبلور #دويتو #funny #shorts #المصحف #القرآن_الكريم #سوريا #العراق (https://youtu.be/Qon9r1yZZJQ)
+- 741,584: أحكام صادمة يطلقها صباح الخزاعي على أبرز الشخصيات العراقية #السؤال_الصعب (https://youtu.be/bWOyULTK2a0)
+- 702,178: 😭 العروس تبجي: أريد چاي! ☕ والعريس بقى بدون #مقالب_الأعراس #عراقي #shorts (https://youtu.be/D5M3TA65dGM)
+- 687,669: 😭 ليش العروس تبجي؟! 🥐 وصل الطلب فجأة #مقالب_الأعراس #عراقي #shorts (https://youtu.be/-jJxV8nDxtQ)
+- 675,869: يوميات عراقية#ضحك عراقي#تحشيش عراقي#مسلسلات# #comedy #explore #reels #funny #foryou #food (https://youtu.be/FzqQ9GPF09E)
+- 660,529: العروس تبجي وسط العرس وسبب البكاء صدمة! 😭🐟😂 #مقالب_الأعراس #عرس_عراقي #كوميديا #shorts (https://youtu.be/dEn3AKFhhPI)
+- 658,812: 😭 العروس تريد كباب بالليل! 🍢 والعريس صار فحم 😂 #مقالب_الأعراس #عراقي #shorts (https://youtu.be/z0FatbrHWHs)
+- 654,136: شاب عراقي بدأ رحلته مع تحديات الحياة منذ عام 1998، واليوم اختار أن يغيّر طريقه نحو الأفضل. 🤍 (https://youtu.be/MDjFXrJzsLg)
