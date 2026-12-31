@@ -1,5 +1,5 @@
 {
- "made": "2026-12-31 16:34",
+ "made": "2026-12-31 16:37",
  "films": [
   {
    "id": "f11",
@@ -12,21 +12,24 @@
     "point": "both viewers and the stranger said it: everybody finds his way blindfolded, the Iraqi knows the generator by its voice",
     "2d": "drawn by our code and klein pictures, ink lines, flat",
     "flag": "none",
-    "end": "he has lost his voice, his own rhyme; complete the line yourself",
+    "end": "three men fall smiling, six eyes blink in the dark, the viewer completes the verse",
     "money": "new: a poetry duel, own verses, own ending",
     "ours": "line of the poet Dr. Wisam al-Rubaie named in the text, answer ours; obvious drawn cartoon, satire line and voice note in the text",
-    "stranger": "7/10; wallet verse was dead, now a moth and a salary slip of 250; dark picture lighter; spelling mended",
+    "stranger": "third new viewer 31-12: 7/10, stays to the end, sends it to friends, the end hits; his two faults (wallet shot, street) mended and looked at in farhan-f11-7",
     "music": "no music; stage echo only; -14.5 LUFS, peak -3.1",
     "face": "looked at at 2 pictures a second: same cap, moustache, nose, two hands",
-    "voice": "take 2 of 3 of talk-f11-8, chosen by measure (first half rises 188 to 230 Hz, second falls 191 to 144) and by two viewers (8 and 8 against 8 and 4), Iraqi 10, no wrong word"
+    "voice": "take 2 of 3 of talk-f11-8, chosen by measure (first half rises 188 to 230 Hz, second falls 191 to 144) and by two viewers (8 and 8 against 8 and 4), Iraqi 10, no wrong word",
+    "pull": "a poetry duel: which rhyme comes next, and will his voice hold; the third verse is ours and unknown",
+    "moral": "we see with our eyes tied, and they have them open and do not see; then they fall into the hole, seen in the picture"
    },
    "swipe": 33,
+   "ok": "2026-12-31",
    "done": [
     true,
     true,
     true,
     false,
-    false,
+    true,
     false
    ],
    "n": 3,
@@ -1173,7 +1176,7 @@
    "ask": "حمني شخصية مرسومة 2D، بمواضيع الشارع والجامعات والسياسة وبجرأة",
    "state": "open",
    "due": "2026-12-30",
-   "now": "ثمن أفلام جاهزة وكلها انرسلت للمالك 28-12 قبل النشر: 2 (30-12)، 3 (31-12)، 1 (5-1)، 4 (6-1)، 5 (7-1)، 6 (9-1)، 7 (10-1 الساعة 13:00)، 8 (11-1). باقي سماع أصوات 1 و4 و6 و7 و8 بالأداة 29-12 بعد الـ11. ثلاثة جديدات (13 إلى 15-1) مكتوبات ودا ينرسمن"
+   "now": "فيلم 2 «السستم واگع» ينزل 1-1 الساعة 17:47، وفيلم 3 يوم 5-1. الباقي يحتاج نهايات جديدة وصوت ومشاهد جديد"
   },
   {
    "id": "a045",
@@ -1302,7 +1305,7 @@
    "ask": "فيديو للقاء عزت الشابندر ومها الدوري: نفس كلامهم بالضبط بس مرسوم 2D، لأن العراقيين يرجعون يشوفونه ويتونسون عليه",
    "state": "open",
    "due": "2027-01-01",
-   "now": "الفيلم كامل بالصوت وانرسل للمالك 28-12 الساعة 12:25. بالطابور ليوم 31-12 الساعة 14:17، وإذا ما عجبه ينشال",
+   "now": "انرسم من جديد 31-12 بعد مشاهدين اثنين (6.5 و6)، وانصلحت ملاحظاتهم. ينزل 1-1 الساعة 14:17 بعد ما يندز للمالك",
    "moved": [
     [
      "2026-12-30",
@@ -1344,7 +1347,7 @@
    "ask": "فيلم ثاني للزيدي: فيديو يقرا بي شعر «شد عين النوارس»، وأبو فرحان يرد عليه بشعر بنفس الوزن والقافية، والصوت لازم يتضبط حتى يطلع إلقاء شعر مو كلام عادي",
    "state": "open",
    "due": "2026-12-31",
-   "now": "الفيلم كامل بالصوت وانرسل للمالك 28-12 الساعة 12:25. الإلقاء انختار من 3 بالقياس وبمشاهدين (8 و8). بالطابور ليوم 30-12 الساعة 14:17",
+   "now": "النسخة الأخيرة دا تتركب (31-12): نهاية جديدة يوگعون بيها بالبالوعة. آخر مشاهد جديد 7 من 10. تندز كاملة للمالك وتنزل الليلة قبل الـ22:00",
    "moved": [
     [
      "2026-12-31",
@@ -1370,7 +1373,7 @@
    "ask": "قناة أبو فرحان: عوف شغلة «أني مو عصبي»، وخلي أبو فرحان أربعيني مو شايب",
    "state": "open",
    "due": "2026-12-31",
-   "now": "written down",
+   "now": "الشكل رقم 3 (أربعيني، شارب أسود) بالأفلام الثلاثة الجديدة: الشعر، اللقاء، الزيدي. جملة «أني مو عصبي» انشالت. تتسكر من ينزل الشعر",
    "moved": [
     [
      "2026-12-29",
@@ -1400,7 +1403,7 @@
    "ask": "سوي شخصية أبو فرحان قريبة على أبو نعال",
    "state": "open",
    "due": "2026-12-31",
-   "now": "written down",
+   "now": "الروح بس (شعبي، يحچي وجع الناس)، بدون اسمه ولا صوته ولا جمله. أول فيلم بهالروح هو الشعر",
    "moved": [
     [
      "2026-12-29",
