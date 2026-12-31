@@ -73,9 +73,9 @@
   {
    "scene": "moral",
    "who": "f",
-   "say": "الملزمة اللي ما تفتحها، غيرك يفتحها.",
+   "say": "لا تخافين، الفلافل ناجحة.",
    "after": 2.2,
-   "act": "quiet and warm, straight to the listener, like an old proverb that he has just understood himself; every word clear, a small smile at the end",
+   "act": "sleepy and dead calm, still completely in his role, says it as if it was the most normal thing; no smile in the voice, every word clear",
    "vol": 0
   }
  ],
