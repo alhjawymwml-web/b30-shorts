@@ -1,0 +1,209 @@
+{
+ "id": "f14",
+ "sound": "",
+ "size": [
+  576,
+  1024
+ ],
+ "title": "غالب الشابندر ضد مها الدوري 🥊 الجولة 1 😂 #العراق #تحشيش #ضحك #كارتون #shorts",
+ "idea": "The owner's wish of 31-12: the talk as a night of wrestling, both are announced, only the strongest and funniest words, several rounds. Round 1 ends when the light goes out: the winner is the man with the generator.",
+ "note": "كارتون: نفس كلامهم بلقاء 2021، والرسم والصوت من عدنا",
+ "board": {
+  "mute": [
+   "in1",
+   "in2",
+   "round"
+  ],
+  "ask": 0.3
+ },
+ "shots": [
+  {
+   "n": 20,
+   "at": "in1",
+   "own": "draw/debate.js",
+   "view": "enter",
+   "who": "m"
+  },
+  {
+   "n": 21,
+   "at": "in2",
+   "own": "draw/debate.js",
+   "view": "enter",
+   "who": "w"
+  },
+  {
+   "n": 22,
+   "at": "round",
+   "own": "draw/debate.js",
+   "view": "vs"
+  },
+  {
+   "n": 1,
+   "at": "book",
+   "own": "draw/debate.js",
+   "view": "w",
+   "gag": "book",
+   "glass": 1,
+   "word": "سبعمية",
+   "cap": 1530,
+   "hud": [
+    [
+     "شاكيرا",
+     0.62,
+     "m"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "at": "body",
+   "own": "draw/debate.js",
+   "view": "m",
+   "brow": 1,
+   "pen": 1,
+   "hud": [
+    [
+     0,
+     0.62,
+     "m"
+    ],
+    [
+     "الجسد",
+     0.72,
+     "w"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "at": "more",
+   "own": "draw/debate.js",
+   "view": "two",
+   "smile": 1,
+   "shut": 1,
+   "sink": 0.05,
+   "cap": 1010,
+   "hud": [
+    [
+     0,
+     0.62,
+     "m"
+    ],
+    [
+     0,
+     0.72,
+     "w"
+    ],
+    [
+     "أكثر",
+     0.45,
+     "w"
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "at": "power",
+   "own": "draw/debate.js",
+   "view": "w",
+   "gag": "book",
+   "glass": 1,
+   "word": "سبعمية",
+   "cap": 1530,
+   "hud": [
+    [
+     0,
+     0.62,
+     "m"
+    ],
+    [
+     0,
+     0.45,
+     "w"
+    ]
+   ]
+  },
+  {
+   "n": 71,
+   "at": "power:مفاتن-0.05",
+   "own": "draw/debate.js",
+   "view": "two",
+   "pairs": 1,
+   "glass": 1,
+   "brow": 1,
+   "sink": 0.04,
+   "slide": 0.42,
+   "cap": 850,
+   "hud": [
+    [
+     0,
+     0.62,
+     "m"
+    ],
+    [
+     0,
+     0.45,
+     "w"
+    ],
+    [
+     "شاكيرا",
+     0.25,
+     "m"
+    ]
+   ]
+  },
+  {
+   "n": 72,
+   "at": "power:اكتبلي-0.05",
+   "own": "draw/debate.js",
+   "view": "w",
+   "gag": "book",
+   "glass": 1,
+   "only2": 1,
+   "word2": "اكتبلي",
+   "cap": 1530,
+   "hud": [
+    [
+     0,
+     0.25,
+     "m"
+    ],
+    [
+     0,
+     0.45,
+     "w"
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "at": "power:الكهرباء-0.12",
+   "own": "draw/debate.js",
+   "view": "two",
+   "pairs": 1,
+   "gag": "dark",
+   "word": "الكهرباء>",
+   "sink": 0.3,
+   "cap": 850,
+   "hud": [
+    [
+     0,
+     0.25,
+     "m"
+    ],
+    [
+     0,
+     0.45,
+     "w"
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "at": "win",
+   "own": "draw/home.js",
+   "set": "candle",
+   "push": 0.1
+  }
+ ]
+}

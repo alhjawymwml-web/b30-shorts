@@ -1,0 +1,242 @@
+{
+ "id": "f14",
+ "fps": 24,
+ "real": 1,
+ "music": false,
+ "plate": "",
+ "title": "غالب الشابندر ضد مها الدوري 🥊 الجولة 1 😂 #العراق #تحشيش #ضحك #كارتون #shorts",
+ "idea": "The owner's wish of 31-12: the talk as a night of wrestling, both are announced, only the strongest and funniest words, several rounds. Round 1 ends when the light goes out: the winner is the man with the generator.",
+ "source": [
+  "https://youtu.be/M1Z-RUgb8Zk (live talk of 27-6-2021; minutes 32 and 33)"
+ ],
+ "rules": "Only words that they really said, the minute stands on the sign; no picture and no sound of the channel; our own voices, not like theirs. Left out: faith, the party and its leader, the accusations (drugs, certificates). Both are drawn kindly. The guest is Ghalib, not his brother Izzat. The host in the film is Abu Farhan: he never says a word. The words of the ring announcer and of Abu Farhan are ours; the sign 'real words, 2021' stands only over their own words.",
+ "words": "Heard six times: the light model three times (28-12 08:00) and gemini-3.6-flash twice for each place (28-12 11:05). They agree on every sentence used here. 'Excellent' four times is HIS answer, not hers; 'well done, so there will be another 750 pages' is hers. Left out because the hearings differ: her words while she laughs (32:34), and 'I am a soldier, not a leader' (99:26, it is about her party).",
+ "voices": {
+  "w": [
+   "Kore",
+   ""
+  ],
+  "m": [
+   "Charon",
+   ""
+  ],
+  "f": [
+   "Fenrir",
+   ""
+  ],
+  "a": [
+   "Alnilam",
+   ""
+  ]
+ },
+ "end": [
+  "منو يفوز بالجولة الثانية؟",
+  "غالب لو مها؟"
+ ],
+ "lines": [
+  {
+   "scene": "in1",
+   "who": "a",
+   "say": "غالِبْ الشّاااابَنْدَررر!",
+   "after": 0.12,
+   "vol": 3,
+   "show": "غالب الشابندر!",
+   "hall": 0.3,
+   "fx": [
+    [
+     "thud",
+     0.02,
+     1.2
+    ],
+    [
+     "cheer",
+     0.3,
+     0.4
+    ],
+    [
+     "cheer",
+     1.6,
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "in2",
+   "who": "a",
+   "say": "ضِدْ! مَها الدّووورييي!",
+   "after": 0.12,
+   "vol": 3,
+   "show": "ضد! مها الدوري!",
+   "hall": 0.3,
+   "tight": 0.12,
+   "fx": [
+    [
+     "thud",
+     0.02,
+     1.2
+    ],
+    [
+     "thud",
+     "w1",
+     1.2
+    ],
+    [
+     "cheer",
+     "w1",
+     0.4
+    ],
+    [
+     "cheer",
+     "w1+1.3",
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "round",
+   "who": "a",
+   "say": "الجولة الأولى!",
+   "after": 0.35,
+   "vol": 3,
+   "hall": 0.3,
+   "fx": [
+    [
+     "thud",
+     0.15,
+     1.3
+    ],
+    [
+     "bell",
+     "e-0.05",
+     1.0
+    ],
+    [
+     "bell",
+     "e+0.2",
+     1.0
+    ]
+   ]
+  },
+  {
+   "scene": "book",
+   "who": "w",
+   "say": "وانت حضرتك كتبت سبعمية وخمسين صفحة عن شاكيرا!",
+   "min": 32,
+   "after": 0.15,
+   "fx": [
+    [
+     "thud",
+     1.45,
+     0.8
+    ],
+    [
+     "kick",
+     "e-0.35",
+     1.2
+    ]
+   ],
+   "vol": 2,
+   "group": 3
+  },
+  {
+   "scene": "body",
+   "who": "m",
+   "say": "مو شاكيرا. عن الجسد! مو عن شاكيرا.",
+   "min": 32,
+   "after": 0.15,
+   "vol": 0,
+   "group": 3,
+   "fx": [
+    [
+     "kick",
+     "w3+0.2",
+     1.0
+    ]
+   ]
+  },
+  {
+   "scene": "more",
+   "who": "m",
+   "say": "إي إي، عن الجسد. وسوف أكتب أكثر!",
+   "min": 32,
+   "after": 0.12,
+   "vol": 0,
+   "group": 3,
+   "fx": [
+    [
+     "kick",
+     "e-0.3",
+     1.1
+    ]
+   ]
+  },
+  {
+   "scene": "power",
+   "who": "w",
+   "say": "بدال ما تكتبلي سبعمية وخمسين صفحة تصف بيها مفاتن وجسد شاكيرا، اكتبلي سبعمية وخمسين صفحة عن الكهرباء!",
+   "min": 33,
+   "after": 1.7,
+   "fx": [
+    [
+     "thud",
+     1.2,
+     0.7
+    ],
+    [
+     "thud",
+     3.6,
+     1.0
+    ],
+    [
+     "off",
+     "e+0.02",
+     1.0
+    ],
+    [
+     "cricket",
+     "e+0.75",
+     0.5
+    ],
+    [
+     "kettle",
+     "e+1.7",
+     1.1
+    ],
+    [
+     "pop",
+     "e+2.9",
+     0.8
+    ]
+   ],
+   "vol": 3,
+   "group": 3
+  },
+  {
+   "scene": "win",
+   "who": "f",
+   "say": "الفايز بالجولة الأولى.. أبو المولدة!",
+   "after": 2.6,
+   "vol": 1,
+   "fx": [
+    [
+     "bell",
+     0.0,
+     0.6
+    ],
+    [
+     "on",
+     "e+0.05",
+     0.9
+    ],
+    [
+     "hum",
+     "e+0.2",
+     1.2
+    ]
+   ]
+  }
+ ],
+ "credit": "كارتون: نفس كلامهم بلقاء 2021، والرسم والصوت من عدنا",
+ "take": "hero/takes/f14.wav",
+ "tempo": 1.05
+}

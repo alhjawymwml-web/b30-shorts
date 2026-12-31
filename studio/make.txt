@@ -1,1 +1,1 @@
-f10 talk-f10-12/f10-take1.wav farhan-f10-11 code
+f14 hero/takes/f14.wav farhan-f14-1 code

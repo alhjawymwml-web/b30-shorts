@@ -99,12 +99,39 @@ function book(X, Y, z, r, title, sub, col = "#b3243c", col2 = "#7e1428", ink = "
   x.fillStyle = ink; x.textAlign = "center"; x.textBaseline = "middle"; x.direction = "rtl"; if (bolt) { D([[36, -262], [-96, -40], [-14, -40], [-52, 128], [92, -112], [6, -112], [66, -262]], "#fff", 8); x.fillStyle = ink; x.font = "118px S"; x.fillText(title, -4, 208); } else { x.font = "150px S"; x.fillText(title, -4, -70); x.font = "76px S"; x.fillText(sub, -4, 60); } x.restore();
 }
 let HOST = {};
+// ---- a night of wrestling: both walk in, VS, then two bars of strength over the talk
+const write = (w, X, Y, z, fill, edge = "#120d18", k = 0.22) => { x.font = `${z}px S`; x.textAlign = "center"; x.textBaseline = "middle"; x.direction = "rtl"; x.lineWidth = z * k; x.strokeStyle = edge; x.strokeText(w, X, Y); x.fillStyle = fill; x.fillText(w, X, Y); };
+const CORNER = { m: ["#0b2f8f", "#2f7bff", "#8fc4ff"], w: ["#7a0818", "#e8203c", "#ff9a8a"] };
+function rays(t, q, X = 540, Y = 760) { x.fillStyle = q[0]; x.fillRect(-900, -900, W + 1800, H + 1800); for (let i = 0; i < 18; i++) { const a = (i / 18) * Math.PI * 2 + t * 0.5; x.fillStyle = i % 2 ? q[1] : q[0]; x.beginPath(); x.moveTo(X, Y); x.lineTo(X + 2200 * Math.cos(a), Y + 2200 * Math.sin(a)); x.lineTo(X + 2200 * Math.cos(a + 0.175), Y + 2200 * Math.sin(a + 0.175)); x.closePath(); x.fill(); } soft(X, Y, 620, 620, "255,255,255", 0.5); }
+function sparks(t, col) { for (let i = 0; i < 46; i++) { const q = (t * (0.5 + 0.6 * hash(i)) + hash(i + 7)) % 1; x.save(); x.globalAlpha = 1 - q; x.fillStyle = i % 3 ? "#ffd65a" : col; x.translate(hash(i + 3) * W, 1920 - 1700 * q); x.rotate(i + t * 6); x.fillRect(-7, -14, 14, 28); x.restore(); } }
+const plate = (w, Y, z, col, k, dir) => { x.save(); x.translate(540 + dir * 1300 * (1 - k), Y); x.rotate(-0.05); P([[-640, -z * 0.72], [640, -z * 0.72], [640, z * 0.72], [-640, z * 0.72]]); x.fillStyle = col; x.fill(); x.fillStyle = "#ffd65a"; x.fillRect(-640, -z * 0.72 - 10, 1280, 12); x.fillRect(-640, z * 0.72 - 2, 1280, 12); write(w, 0, 4, z, "#fff"); x.restore(); };
+function enter(t, who) {
+  const q = CORNER[who], dir = who === "m" ? -1 : 1, k = ease(t / 0.3), hit = Math.exp(-Math.max(0, t - 0.28) * 7) * (t > 0.28 ? 1 : 0), z0 = 0.98 + 0.05 * t; x.save(); x.translate(12 * hit * Math.sin(t * 90), 14 * hit * Math.cos(t * 77)); rays(t, q);
+  x.save(); cam(z0, 540, 760, 540 + dir * 900 * (1 - k), 780); (who === "m" ? man : woman)(t, 0, who === "m" ? { look: 0, brow: -0.2 - 0.5 * ease((t - 1) / 0.3) + 1.1 * ease((t - 1.5) / 0.25), smile: 0 } : { look: 0, brow: 0.2, live: 0.1, shut: 1 }); if (who === "w") { const u = ease((t - 0.9) / 0.25), Y = 1240 - 150 * u; hand(236, Y, -0.12 + 0.08 * Math.sin(t * 9) * u, "point", "w", -1.35); sleeve(-1, 236, Y + 110); } x.restore();
+  x.fillStyle = lin(0, 1500, 0, 1760, [[0, "rgba(10,6,16,0)"], [1, "rgba(10,6,16,1)"]]); x.fillRect(-900, 1500, W + 1800, 900); sparks(t, q[2]); plate(who === "m" ? "غالب الشابندر" : "مها الدوري", 1330, 150, q[1], ease((t - 0.18) / 0.22), dir); plate(who === "m" ? "السلاح: 750 صفحة" : "السلاح: سؤال واحد", 1530, 76, "#120d18", ease((t - 0.75) / 0.2), -dir); x.restore();
+  if (t < 0.09) { x.fillStyle = "rgba(255,255,255,0.75)"; x.fillRect(0, 0, W, H); }
+}
+function versus(t) {
+  const k = ease(t / 0.2), hit = t > 0.18 ? Math.exp(-(t - 0.18) * 6) : 0; x.save(); x.translate(16 * hit * Math.sin(t * 95), 16 * hit * Math.cos(t * 83));
+  for (const [who, dir, X, Y, pts] of [["m", -1, 330, 640, [[-60, -60], [W + 60, -60], [W + 60, 760], [-60, 1100]]], ["w", 1, 760, 1500, [[W + 60, 780], [W + 60, H + 60], [-60, H + 60], [-60, 1120]]]]) { x.save(); P(pts); x.clip(); rays(t, CORNER[who], X, Y); cam(0.92, 540, 760, X + dir * 900 * (1 - k), Y); (who === "m" ? man : woman)(t, 0, who === "m" ? { look: 0.8, brow: 0 } : { look: -0.6, brow: 0.1, live: 0.1, shut: 1 }); x.restore(); }
+  P([[-60, 1096], [W + 60, 756], [W + 60, 784], [-60, 1124]]); x.fillStyle = "#ffd65a"; x.fill(); const z = 1 + 2.4 * (1 - ease((t - 0.1) / 0.2)); if (t > 0.1) { x.save(); x.translate(540, 940); x.rotate(-0.1); x.scale(z, z); x.direction = "ltr"; write("VS", 0, 0, 400, "#ffd65a", "#120d18", 0.16); x.restore(); }
+  sparks(t, "#fff"); plate("الجولة الأولى", 1740, 120, "#120d18", ease((t - 0.35) / 0.2), 1); x.restore();
+}
+const lifeAt = (T, who) => { let v = 1, was = 1, at = -9; for (const [w, k, q] of s.hud) { if (q !== who) continue; const z = typeof w === "number" ? -9 : tm.words.find((r) => r.t >= SC.t - 0.01 && r.w.includes(w)).t + 0.12; if (T >= z) { was = v; v = k; at = z; } } return [v, was, at]; };
+function hud(i, T) {  // "hud": [[word or 0, strength left, whose], ..]
+  if (s.gag === "dark" && T > (s.show || 1e9)) return; x.setTransform(1, 0, 0, 1, 0, 0); let last = -9;
+  for (const [who, X, d, nm] of [["m", 40, 1, "غالب"], ["w", 1040, -1, "مها"]]) { const [v, was, at] = lifeAt(T, who), u = T - at, now = v + (was - v) * (1 - ease((u - 0.25) / 0.4)), sh = u < 0.35 ? 9 * Math.sin(u * 90) * (1 - u / 0.35) : 0, w = 420; last = Math.max(last, at); x.save(); x.translate(X + sh, 96); x.scale(d, 1); x.fillStyle = "#120d18"; x.fillRect(-10, -10, w + 20, 68); x.fillStyle = "#4b4454"; x.fillRect(0, 0, w, 48); x.fillStyle = "#fff"; x.fillRect(0, 0, w * now, 48); x.fillStyle = v > 0.55 ? "#36d05c" : v > 0.3 ? "#ffb21f" : "#ff3b30"; x.fillRect(0, 0, w * v, 48); x.fillStyle = "rgba(255,255,255,0.35)"; x.fillRect(0, 4, w * v, 10); x.restore(); write(nm, X + d * 90, 190, 62, who === "m" ? "#9fd0ff" : "#ffb0a6"); }
+  E(540, 120, 74, 74, "#ffd65a", 9); write("1", 540, 126, 92, "#120d18", "#ffd65a", 0.01); write("كلام حقيقي من لقاء 2021", 540, 236, 38, "#fff"); const u = T - last; if (u >= 0 && u < 0.3 && last > s.from) { x.fillStyle = `rgba(255,255,255,${0.32 * (1 - u / 0.3)})`; x.fillRect(0, 0, W, H); }
+  for (const who of ["m", "w"]) { const [, , at] = lifeAt(T, who), q = T - at; if (q < 0 || q > 0.75 || at < s.from) continue; const far = s.view !== "two" && s.view !== who, Y = far ? 330 : s.view === "two" ? (who === "m" ? 1330 : 470) : 640, zz = far ? 0.72 : 1, z = 1 + 1.4 * (1 - ease(q / 0.14)); x.save(); x.globalAlpha = q > 0.6 ? (0.75 - q) / 0.15 : 1; x.translate(far ? (who === "m" ? 220 : 860) : who === "m" ? 850 : 230, Y); x.rotate(0.15); x.scale(z * zz, z * zz); x.beginPath(); for (let k = 0; k < 24; k++) { const r = k % 2 ? 110 : 176, a = (k / 24) * Math.PI * 2; x[k ? "lineTo" : "moveTo"](r * Math.cos(a), r * Math.sin(a)); } x.closePath(); x.fillStyle = "#ffd21f"; x.strokeStyle = "#120d18"; x.lineWidth = 10; x.fill(); x.stroke(); write("طااخ!", 0, 4, 84, "#e8203c", "#fff", 0.16); x.restore(); }
+}
 function host(X, Y, w, mood) { const im = HOST[mood], h = (w * im.height) / im.width; x.drawImage(im, X - w / 2, Y - h, w, h); }  // Y = the edge of the desk
 function cam(z, X, Y, sx = 540, sy = 820) { x.translate(sx, sy); x.scale(z, z); x.translate(-X, -Y); }
 
 function draw(i) {
   const t = i / F, T = s.from + t, W1 = mouthOf(T, "w"), M1 = mouthOf(T, "m"); let v = 0; for (let k = Math.max(0, i - 14); k <= i; k++) v += (mouthOf(s.from + k / F, "w") - v) * 0.18; v = cl(v * 1.7 + (s.gag === "hands" ? 0.25 : 0)); const g = s.gag, p = i / n;
   x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = "#000"; x.fillRect(0, 0, W, H);
+  if (s.view === "enter") return enter(t, s.who);
+  if (s.view === "vs") return versus(t);
   if (s.view === "w") {
     const jump = 1 - ease(t / 0.18); cam(0.92 + 0.10 * ease(p) + 0.25 * jump, 540, 760, 540 + (v > 0.5 ? 5 * Math.sin(t * 60) * v : 0), 800); studio(t); woman(t, W1, { glass: s.glass, brow: 1, look: s.look ?? 0.4 });
     if (g !== "book") womanHands(t, v, t, { pairs: s.pairs || 1 }); else { const r = -0.12 + 0.22 * Math.sin(t * 7) * (0.3 + 0.7 * v); hand(236, 1088 - 50 * v, r, "point", "w", -1.25); sleeve(-1, 236, 1196 - 50 * v); } if (g === "book") { const q = s.only2 ? 0 : ease((T - (s.show || s.from + 0.2)) / 0.22); book(880, 1070 + 1300 * (1 - q), 0.58, 0.09 + 0.02 * Math.sin(t * 9), "750", "صفحة"); if (s.show2) { const q2 = ease((T - s.show2) / 0.2); if (q2 > 0) book(874, 1064 - 1000 * (1 - q2), 0.62, -0.06 + 0.02 * Math.sin(t * 9), "750", "", "#ffc928", "#d99a00", "#1b1210", 1); } } desk();
@@ -123,6 +150,7 @@ function draw(i) {
   } else {  // the host between two storms: our own figure, he never says a word
     cam(1 + 0.12 * ease(p), 540, 900, 540, 900); studio(t); host(540, 1604, 1040, s.mood || "calm"); desk(); for (let k = 0; k < (s.tea || 0); k++) glass(150 + (k % 6) * 156, 1580 - Math.floor(k / 6) * 118 + (k % 2) * 6);
   }
+  if (s.hud) hud(i, T);
   if (g === "dark") { const q = T - (s.show || s.from); if (q > 0) { const f = q < 0.12 ? 0.6 : q < 0.2 ? 0.2 : 0.89; x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = `rgba(4,3,12,${f})`; x.fillRect(0, 0, W, H); if (q > 0.2) eyes(t, W1, M1); } }
 }
 function glass(X, Y) { D([[X - 34, Y - 104], [X - 22, Y - 60], [X - 34, Y - 4], [X + 34, Y - 4], [X + 22, Y - 60], [X + 34, Y - 104]], "rgba(255,255,255,0.25)", 6); D([[X - 24, Y - 50], [X - 32, Y - 7], [X + 32, Y - 7], [X + 24, Y - 50]], "#a8481a", 0); E(X, Y, 50, 11, "#e9e6f2", 5); }
