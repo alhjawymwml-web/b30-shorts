@@ -1,38 +1,36 @@
-# What Iraq passes around, 2026-12-31 19:20 Baghdad
+# What Iraq passes around, 2027-01-01 00:20 Baghdad
 
 Made by `senses/people.py`: the films were watched with picture, sound and comments. Ideas only: the manager decides, checks facts and the rules in senses/brain.md.
 
 ## They talk about
 
-- الولد يطلب من أبوه فلوس والمولدة صايرة تطفى كل ساعة.
-- العروس تريد أكل بالليل والعريس صار يركض بالشارع.
-- الكهرباء تخبرنا دخلت طاقة شمسية والبيت بعده على الماطور.
-- الناس تدور خردة بالأسواق وماكو واحد عنده فكة.
+- من خلص رأس السنة والكل يدور على الراتب شوكت ينزل.
+- الولد يسهران للعطلة والبيت كله يكلبهة نظافة من الصبح.
+- الخطار يدقون الباب وانت بعدك نايم بملابس البيت.
 
 ## Why things run
 
-- أفضل الفيديوهات قصيرة تحت 12 ثانية أو تعتمد على مقالب الزواج والعائلة.
-- الكوميديا تنجح عندما تمس مشكلة يومية مثل الطباخ أو الفكة أو الكهرباء.
-- الجمهور يشارك الفيديو عندما ينتهي بسؤال بسيط أو موقف محرج ومفاجئ.
-- القصص القريبة من البيت العراقي تضمن تفاعلاً أسرع من السياسة والتاريخ.
+- المواقف اليومية البسيطة التي تخص العائلة والبيت تحقق تفاعلاً أعلى.
+- المفاجأة غير المتوقعة في نهاية الفيديو تجعل الناس تشاركه.
+- الأسلوب الساخر واللطيف يلامس حياة العراقيين اليومية.
 
 ## Ideas (of 15)
 
-- **14 abufarhan: أبو فرحان والفكة**. أبو فرحان يرفض يبيع علبة جلي لأن الزبون ما عنده فكة. Start: زبون ينطي أبو فرحان ورقة أبو الخمسين ألف. Turn: أبو فرحان يطلع صندوق بي بيض مسگوف ويگله جيب غيرها. End: روح جيب فكة وتعال. Question: منو صار وياكم نفس الموقف ودار ربع العراق؟ Now because: أزمة الفكة والفلوس الصغيرة موجودة بكل دكان عراقي اليوم.
-- **14 altabiq: الطابق العاشر**. بالطابق العاشر، الموبايل يشحن وحده بس البطارية تخلص بعشر دقايق. Start: شاب يباوع على شاشة جهازه وهي تصعد للمية بالمية. Turn: وفجأة يطفى الجهاز ويطلع صوت طفل يبچي. End: جهازك أخذ عشر سنين من عمرك. Question: شكد تبقى ضام موبايلك بإيدك باليوم؟ Now because: الناس كلها اليوم لازكة بالموبايل وناسية البيت.
-- **14 abufarhan: أبو فرحان والماطور**. أبو فرحان يطفي المولدة بوكت الماتش ويحرك دم الحارة. Start: تلفزيون الدكان يقطع بنص طوبة. Turn: أبو فرحان يطلع يشرب جلاس ليمون ويگله الطافي ينام. End: الكهرباء عدنا إيجار. Question: بيا دقيقة طفت المولدة يمكم اليوم؟ Now because: أزمة الكهرباء والمولدات مستمرة ويانا بكل موسم.
-- **14 altabiq: الطابق الحادي عشر**. بالطابق الحادي عشر، كل أكلة تطلبها توصل بس بعد ما تبرد. Start: صينية دولمة حارة تدور بالممر. Turn: تفتح القبر وتلقاها تمن وتبريد. End: أكل أمك يضل أطيب شي. Question: شنو أكتر أكلة تحبها وتطلبها بالليل؟ Now because: كل البيوت العراقية تحكي عن أكل الليل والطلبات السريعة.
-- **13 whowins: The Missing Zero**. Countryball Iraq tries to buy bread with a huge bill and nobody accepts it. Start: Iraq ball holds a giant note at the bakery. Turn: The baker ball gives him a single tiny coin back. End: Where did the zero go? Question: What is the smallest coin in your country? Now because: Cash and small change issues happen everywhere.
-- **13 whowins: Coffee Wars**. Two countryballs fight over who invented the morning coffee. Start: A steaming cup of coffee between two balls. Turn: A third tiny ball drinks it all and runs away. End: Coffee is gone, war is over. Question: How many cups do you drink before noon? Now because: Coffee trends and morning routines are universal.
+- **15 abufarhan: أبو فرحان والدينار**. الزبون يشتري دينار طماطة ويحاسب بكرت مئوية. Start: أبو فرحان يحسب الفلوس بالمثقال. Turn: الزبون يطلع ما عنده كاش ويدفع بطاقة. End: شايف لك طماطة تقسيط؟ Question: صارت وياك تشتري شي وتنسى المحفظة؟ Now because: الكل يحكي عن غلاء الأسعار والدفع الإلكتروني.
+- **15 abufarhan: أبو فرحان والكهرباء**. أبو فرحان ينتظر مولدة المنطقة تطفي ويخلص الشحن. Start: الموبايل يكتب 1 بالمية. Turn: الكهرباء الوطنية ترجع دقيقة وتطفي قبل لا يشحن. End: رحم الله امرئ عرف حد وطنيته. Question: منو مثلك يركض وراء الشاحنة بالبيت؟ Now because: انقطاع الكهرباء المستمر يشغل بال الجميع.
+- **15 altabiq: الطابق الحادي عشر**. الطابق الحادي عشر هو المكان اللي تختفي بيه كل الجواريب الضائعة. Start: تفتح غسالة الملابس وتلقى فردة وحدة. Turn: تلقى الجورب الثاني متزوج ومستقر بالطابق الحادي عشر. End: وين تروح الفردة الثانية دائماً؟ Question: وين تضيع جواريبكم بالغسالة؟ Now because: لغز غسيل الملابس يعاني منه كل بيت عراقي.
+- **14 altabiq: الطابق العاشر**. الطابق العاشر في أي عمارة عراقية ممنوع تصعده بدون خابور شاي. Start: صعدت للمصعد وداس غير رقم. Turn: الباب ينفتح على استكان شاي معلق بالسقف. End: العراقي ما يعيش بدون چاي. Question: تشرب چاي بالصيف لو تكتفي بالثلج؟ Now because: الناس تبحث عن قصص غريبة ومسلية.
+- **14 whowins: Tea vs Coffee**. Tea and coffee fight over who wakes up the tired worker. Start: A cup of Iraqi tea runs fast with a clock. Turn: Coffee arrives on a rocket but spills on the desk. End: Tea wins the morning. Question: Tea or coffee to start your day? Now because: Everyone needs a hot drink in the cold morning.
+- **14 whowins: Bread vs Rice**. Rice and bread argue who rules the Iraqi lunch table. Start: A giant pot of red qeema appears. Turn: Bread jumps in and steals the plate. End: No escape from rice. Question: Tashreeb or Biryani for lunch? Now because: Food debates always win comments.
 
 ## Change in our coming films
 
-- farhan-f14-2: النقاش السياسي طويل وما يهم الطفل أو الشاب العراقي البسيط. -> نغير الحوار إلى مشادة بين أبو فرحان وزبون يريد يشترى طماطم بالتقسيط الممل.
+- farhan-f14-2: الكلمات طويلة وصعبة على الطفل يستوعبها بسرعة. -> تقصير الجملة وجعل أبو فرحان يغضب من سعر الكهرباء مباشرة.
 
 ## Watched
 
-- 732,893: 😭 العروس تريد حماتها! 🛺 والعريس انصدم 😂 #مقالب_الأعراس #عراقي #shorts (https://youtu.be/2cpvKZHhjx4): A crying bride at her wedding insists on getting soup from her mother-in-law, who arrives immediately in a golf cart. Why: It plays on classic family humor and exaggeration that everyone recognizes. People: Viewers laugh at the dramatic joke and send laughing emojis.
-- 637,404: طفل بلع دگمة حديد… والأم سوّت أخطر غلطتين يسوّيهن كل بيت عراقي! ⚠️👶 (https://youtu.be/lzTNfI796yg): An animated medical public service video explains what to do and what not to do when a child swallows a button. Why: Parents share it because it combines entertaining cartoon animation with crucial, potentially life-saving first-aid instructions for toddlers. People: Viewers share personal childhood stories of swallowing objects, ask medical questions, and praise the helpful animation style.
-- 461,115: قطة الشارع😂 #ضحك #السعودية #العراق #دويتو #fun #اكسبلور #الامارات #ببج (https://youtu.be/HenPcli1NMo): People in spider masks and an orange kitten looking in a mirror. Why: It mixes cute animals with playful kids in masks. People: They talk about the characters and send heart emojis.
-- 341,345: اغلبكم شاف هذا الفيديو؟ #foryou #اكسبلور #ضحك #العراق (https://youtu.be/-JVAALVpaJE): A man recites rhymes mocking an Iraqi official's quote about closing eyes. Why: People use humor to talk about bad economic conditions and empty promises. People: People add their own funny rhymes about tomatoes, prices, and days off.
-- 341,422: كريتوس و ازمة الخردة #gaming #godofwar #العراق (https://youtu.be/sfNmUhXG7No): Kratos visits various places in Iraq and complains that nobody has small change (khurda), eventually confronting the Central Bank governor. Why: It cleverly pairs a famous video game warrior with a very real, frustrating local economic nuisance in Iraq. People: Viewers are laughing at Kratos's struggles with petty cash and the absurdity of putting him in a typical Iraqi market and bus.
+- 507,561: 😭 العريس يبجي ويريد جدته! 👵 والنهاية ضحكت الكل 😂 #مقالب_الأعراس #عراقي (https://youtu.be/Anx4Bz68SWQ): A groom hysterically cries during his wedding demanding his grandmother until she rolls in on an electric scooter bringing him homemade halawa. Why: The over-the-top comedic acting and absurd entrance of the grandmother deliver a funny twist on wedding drama. People: Viewers find the childish tantrum hilarious and drop laughing emojis.
+- 416,857: #foryou #العراق #minecraft #السعودية #fyp مشاكلي مع القرويين (https://youtu.be/kwG9h6kaQ1Q): A player shoots a sheep in Minecraft that turns out to be a disguised villager, who then gets attacked inside a house by an armed villager. Why: The funny Iraqi voiceover dub and chaotic gameplay twists make viewers laugh. People: Viewers express love and enjoyment for the video with heart emojis.
+- 442,364: ابويه مسلفك مية دينار ..بخيل بغداد طاح بيد فقير 😂 #ضحك #قصص #العراق (https://youtu.be/JCiozsLEmvo): A wealthy, arrogant merchant in Baghdad is outsmarted by a clever poor man in a humorous courtroom trial about paying a debt with the sound of money. Why: People share and watch it because it cleverly uses traditional wit and humor to bring down the arrogant and greedy. People: The comments are laughing at the clever twist and the merchant getting a taste of his own medicine.
+- 340,015: � أبو نؤاس يستقبل السنة الجديدة بأ (https://youtu.be/ulUTxcBsv50): People in Christmas costumes walk and dance on stilts and in mascots in Baghdad. Why: It shows an unusual and joyful holiday celebration in the streets. People: Viewers are laughing at the funny costumes and dancing, while a few debate religious views.
+- 399,557: كبرت القطة😂 #ضحك #السعودية #العراق #دويتو #fun #اكسبلور #الامارات #ببج (https://youtu.be/HA0pZHYh1NI): People dress up in Spiderman suits with funny regional details to celebrate a cat's birthday party. Why: It combines a globally recognized superhero with absurdly domestic and mundane pet-loving humor in a lighthearted way. People: The commenters are expressing pure laughter and affection through emojis.

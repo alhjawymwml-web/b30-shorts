@@ -1,5 +1,5 @@
 {
- "made": "2027-01-01 00:23",
+ "made": "2027-01-01 00:25",
  "films": [
   {
    "id": "f11",
@@ -686,56 +686,7 @@
    "queue": "farhan-f11-10"
   }
  ],
- "staff": {
-  "المدير": [
-   47,
-   70
-  ],
-  "المتنبئ": [
-   52,
-   100
-  ],
-  "لجنة المشاهدين": [
-   5.5,
-   14
-  ],
-  "الكشّاف": [
-   0,
-   0
-  ],
-  "الرسام": [
-   62,
-   80
-  ],
-  "فاحص الرسم": [
-   9,
-   18
-  ],
-  "المعلّق": [
-   40,
-   60
-  ],
-  "المحرّك": [
-   164,
-   164
-  ],
-  "المنتج": [
-   52,
-   60
-  ],
-  "الناشر": [
-   10,
-   14
-  ],
-  "كاتب النكات": [
-   2,
-   2
-  ],
-  "المشاهد الغريب": [
-   16,
-   16
-  ]
- },
+ "staff": {},
  "result": {
   "found": {
    "all": 41,
@@ -746,9 +697,9 @@
    "whowins": {
     "subs": 16,
     "subs_goal": 100,
-    "middle": 1257,
+    "middle": 1256,
     "goal": 5000,
-    "best": 11045,
+    "best": 11049,
     "films": 8
    },
    "altabiq": {
@@ -784,7 +735,7 @@
     "id": "E2ICU0FCPsY",
     "c": "whowins",
     "t": "They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts",
-    "views": 11045,
+    "views": 11049,
     "times": 9.3,
     "answered": true
    },
@@ -792,8 +743,8 @@
     "id": "wUtaLCEbSUM",
     "c": "whowins",
     "t": "India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts",
-    "views": 8847,
-    "times": 7.3,
+    "views": 8974,
+    "times": 7.4,
     "answered": true
    }
   ],

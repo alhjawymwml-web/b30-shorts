@@ -1,58 +1,58 @@
-# Eye, 2026-12-31 19:20 Baghdad
+# Eye, 2027-01-01 00:20 Baghdad
 
 Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.
 
 ## Searched today in Iraq (Google)
 
-- تيبو كورتوا (200+): كورتوا يخرج برسالة لجماهير ريال مدريد بعد الإصابة.. ويعلن موعد العودة
-- الخلود ضد الحزم (200+): متابعة مباشرة.. مباراة الخلود ضد الحزم بث مباشر في دوري روشن السعودي إحصائيات لحظية
-- ⚠ بنيامين نتنياهو (100+): شقة نتنياهو تفجر عاصفة سياسية وسخرية في إسرائيل
-- ⚠ محمد جميل المياحي (100+): المياحي في أول بيان بعد إطلاق سراحه: سألتقي أهالي واسط بعد الزيارة الرجبية
-- فيروز (200+): فيروز في أحدث ظهور.. صورة جديدة مع ابنتها ورسالة مؤثرة
-- قمح (200+): القمح يتجه لتحقيق أول مكاسب سنوية منذ 2022 بفعل اضطرابات الحروب
-- طاقة كهربائية (500+): الكهرباء تعلن دخول 800 ميغاواط من الطاقة الشمسية إلى الخدمة خلال 2027...
-- هديه (500+): متحور أوميكرون أم إنفلونزا؟ حقيقة دور البرد المنتشر في مصر وأعراضه
-- صابرين (200+): صابرين تنهار في جنازة والدتها.. وترفض نظارة بوسي شلبي
-- game (100+): NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more
+- عيد رأس السنة (200+): حملات تفتيشية.. مباحث الآداب تكثف انتشارها الأمني ليلة رأس السنة بالجيزة
+- قران (200+): «كلمتان خفيفتان على اللسان».. محمد كمال يكشف فضل التسبيح
+- قانون المالية (200+)
+- منفذ زرباطية الحدودي (100+): المنافذ تعلن ضبط عجلة محملة بمادة اللية الصناعية معدة للتهريب في زرباطية » وكالة الانباء العراقية (واع) اخبار العراق
+- جنازة (1000+): صابرين تنهار في جنازة والدتها.. وترفض نظارة بوسي شلبي
+- الاتحاد ضد التعاون (1000+): هدية جديدة للنصيري.. فيسينج يفتح النار على إلينيخينا: أنت لست ميسي!
+- ⚠ علي شمخاني (200+): الخطة 110.. أسرار استعداد إيران لما بعد خامنئي وشبهات تجسس تلاحق شمخاني
+- معايده راس السنه (1000+): قبل بداية 2027.. أجمل رسائل التهنئة بمناسبة رأس السنة الجديدة
+- نادي الكرمة (100+): الكرمة بطل الشتاء في الدوري العراقي
+- تيبو كورتوا (2000+): شاهد بالفيديو.. لحظة سقوط كورتوا وإصابته في تدريبات ريال مدريد
 
 ## Searched today in Saudi Arabia
 
-- ⚠ houthis attack saudi arabia (1000+): Coalition: Air Defense Intercepts and Destroys Ballistic Missile Launched by the Terrorist Houthi Militia toward Riyadh Region
-- 2026 (100+): The Current staff reflects on 2026
-- الاتحاد ضد التعاون (1000+): رياضي / مدرب الاتحاد يؤكد جاهزية فريقه لمواجهة التعاون في الدوري السعودي
-- وقود (100+): «يقين» ينفي شائعات ازدحام محطات الوقود وانقطاع المواد البترولية
-- العربية (200+): ارتفاع طلبات إعانة البطالة الأسبوعية في أميركا
-- egypt cup (100+): Elkhashab strike knocks Zamalek out of the Egypt Cup
-- الاتفاق (200+): الاتفاق يستهل الجولة الـ17 بانتصار على الفيحاء
-- في الجول (200+): السوبر المصري.. بيراميدز يواجه المصري في الإسماعيلية والزمالك ينتظر الفائز بالدوحة
-- বাংলাদেশ ব্যাংক (100+): প্রথমবারের মতো একটি ব্যাংক বন্ধের সিদ্ধান্ত হয়েছে: গভর্নর
-- الخلود ضد الحزم (5000+): دومينغيز يقود هجوم الخلود أمام الحزم في الرس بحثًا عن أول فوز في 5 مواجهات مباشرة
+- ⚠ عيد رأس السنة (1000+): الشرطة المصرية تستنفر لتأمين احتفالات رأس السنة و«عيد الميلاد»
+- اسعار البنزين (200+): تخفيض أسعار السولار والبنزين بنوعيه 90 و95 وتثبيت أسعار الكاز والغاز
+- ⚠ سبق (200+): عام / وزارة الخارجية: المملكة تعرب عن تعازيها ومواساتها لتركيا في ضحايا حادثة الحافلة في مدينة أرضروم شرقي البلاد
+- ⚠ countdown new year (200+): Licensable picture: Police intervene in anti-government protest in West Jerusalem
+- starry (200+): These Two Seiko Astron GPS Solar Limited-Edition Watches Take Inspiration From a Newborn Star
+- count down (200+): Will Netflix have a 2027 New Year’s Eve countdown? Free NYE countdowns for kids
+- دعاء السنة الجديدة (100+): دعاء استقبال العام الجديد 2027 .. أدعية لطلب الرزق والمغفرة وتحقيق الأمنيات
+- سعر الدولار مقابل الجنيه المصري اليوم (2000+): سعر الدولار في مصر يسجل خسارة جديدة
+- countdown (5000+): 'New Year's Rockin' Eve 2027’ to feature record 55 performances
+- new year's day (200+): Is Costco closed on New Year’s Eve? The grocery chains open today and tomorrow
 
 ## Searched today in Egypt
 
-- مباراة الأهلي القادمة (200+): من اليابان إلى استاد السلام.. سر احتفال زيزو على طريقة "لوفي"
-- عدي دباغ (200+): عقوبات الدوري.. إيقاف الشيبي وكهربا وثنائي الزمالك.. وتغريم عدي الدباغ
-- العربية (200+): قائمة «سيدتي» لعام 2026: أبرز صُنّاع الكوميديا العربية
-- موعد أذان المغرب (200+): موعد أذان العشاء اليوم الخميس 22 رجب في القاهرة والمحافظات
-- الخلود ضد الحزم (200+): تغطية مباشرة لمباراة الخلود والحزم في دوري روشن السعودي
-- محمد عبد الناصر (1000+): الأهلي يعلن التعاقد مع محمد عبد الناصر لمدة 5 مواسم
-- سلمان بن عبد العزيز آل سعود (100+): السعودية.. الملك سلمان الابن الـ25 للملك عبدالعزيز من البدايات للمناصب بذكرى ميلاده الـ91
-- تردد ام بي سي مصر كوميدي (100+): تحت شعار قناة كل المصريين.. إكسترا نيوز تنطلق بثوبها الجديد السبت
-- نتائج مباريات اليوم (200+): بعد وداع كأس مصر.. موعد مباراة الزمالك المقبلة
-- في الجول (2000+): موعد ونظام السوبر.. في الجول يكشف تفاصيل اجتماع اتحاد الكرة والرابطة ومسؤولي الأندية
+- فيلم حدوته (200+): لأول مرة بعد 49 ليلة.. «حدوتة» يتنازل عن صدارة شباك تذاكر السينما فى مصر
+- ⚠ مايا دياب (2000+): «بشوفه في حفلات كتير».. عمرو أديب ينتقد بوسي بسبب إمام عاشور
+- هيفاء وهبي (2000+): سانت ليفانت من حفل رأس السنة بالعاصمة الجديدة: بحب مصر كتير
+- district 5 (100+): California’s most scenic highway is crumbling into the Pacific. Can it survive?
+- واتساب (2000+): واتساب يختبر ميزة جديدة.. 3 أسئلة تحسم مصيرك
+- spider man brand new day (200+): ‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days
+- سيد معوض (200+): سيد معوض: الدوري ضاع من الزمالك.. ونتمنى إخراجه من الكأس للتفرغ لبطولة أفريقيا
+- هشام يكن (200+): مصدر لـ يلا كورة: الأهلي يستقبل عروضا لمباريات ودية في قطر والإمارات
+- تيبو كورتوا (200+): ضربة قوية لمورينيو.. 8 مباريات قد يغيب عنها كورتوا بعد إصابته مع ريال مدريد
+- فيلم ممسوس (500+): «ممسوس» يكتسح شباك تذاكر السينما فى أول أيام عرضه.. بالأرقام
 
 ## Searched today in the USA
 
-- january social security payment schedule (500+): January 2027 Social Security schedule: Early SSI dates
-- stock (500+): S&P 500 slides for a fourth day as final session kicks off, cutting 2026's gain to less than 7%: Live updates
-- ⚠ appetizers for new years eve (200+): 3 recipes for a casual New Year’s Eve party
-- jj gabriel (500+): JJ Gabriel deal agreed by Real Madrid and Man United - sources
-- upcoming green card changes 2027 (1000+): Green Card Update: Four Major Changes Coming in January
-- ⚠ collision (2000+): Aviation bill stemming from 2025 midair crash over Potomac River signed into law
-- covid news today (2000+): Maps Show How COVID, Flu, RSV Outbreaks Compare as Perijove Wave Peaks
-- jay leno (1000+): Jay Leno Drives the Ultra-Rare 1964 Studebaker Avanti R3, One of Only 9 Ever Made
-- al-kholood club - al-hazm (500+): Al Kholood vs Al Hazem Preview & Prediction
-- miniseries (1000+): Netflix's 8-Part Thriller Miniseries Based On A Bestseller Is Impossible To Stop Watching
+- william shatner (1000+): William Shatner & Ben Folds’ Award-Winning Movie Is Now Streaming for Free
+- qatar (500+): Qatar, Oman FMs discuss regional de-escalation
+- james madison basketball (200+): Arkansas State vs James Madison Prediction 12/31/2026 Today’s College Basketball Picks
+- pascal siakam (200+): What I’m hearing on Pacers’ Pascal Siakam predicament and other NBA trade talk - The Athletic
+- five-star dl kellan hall (200+): Kentucky is finalist for blue-chip defensive tackle Kellan Hall
+- miami fl vs nc state (200+): Justin Gainey on NC State's 85-75 loss to No. 18 Miami: 'We didn't protect the paint well enough'
+- cyber threats emergency virginia (1000+): Virginia is the 5th state this month to declare a cyber emergency
+- big ten vs sec bowl games 2026 (200+): Guide to Postseason Big Ten football
+- tyler herro (200+): Detroit could help Bucks solve their Tyler Herro dilemma
+- wisconsin football (200+): Live from Orlando: Citrus Bowl Coverage 12-31
 
 ## Most read, English Wikipedia
 
@@ -79,29 +79,29 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 
 ## Sport, Iraq
 
-- إنبي يصعق الزمالك في كأس مصر.. ركلة جزاء ضائعة وهدف قاتل يُنهي أحلام الأبيض - اليوم السابع
+- موعد مباراة النصر والهلال في الدوري السعودي والقنوات الناقلة - اليوم السابع
+- ملخص وهدف مباراة الزمالك ضد الشرقية إنبي في كأس مصر - annahar.com
+- وائل جمعة لـ في الجول: غياب أفشة وأقطاي أمام منتخب السويس بتروجت لأسباب فنية - FilGoal
 - تشكيل منتخب الشباب - محمد هيثم يقود الهجوم أمام السودان وديا.. وصفوت بديل - FilGoal
-- الصفقة الشتوية الأولى.. الأهلي يعلن ضم محمد عبد الناصر - FilGoal
-- لجنة المسابقات توقف كهربا 3 مباريات وتغرم الزمالك 100 ألف جنيه - اليوم السابع
-- كأس مصر.. ناصر ماهر يقود تشكيل بيراميدز وعودة أسامة فيصل لهجوم البنك الأهلي - يلاكورة
-- ريال مدريد يكشف طبيعة إصابة كورتوا - FilGoal
-- 3 دوريات أوروبية واهتمام خليجي.. هل يغادر بقرار الأهلي في يناير؟ - Kooora
-- موعد مباراة الأهلى ومنتخب السويس بتروجيت بكأس مصر والقنوات الناقلة - اليوم السابع
-- الأهلي يعوّض غيابه عن السوبر المصري بعرض مالي ضخم .. ما التفاصيل؟ - صدى البلد
-- العثور على جثمان حارس مرمى فريق سانتوس ديوجينيس فينيسيوس - beIN SPORTS
+- موعد مباراة بيراميدز المقبلة بعد عبور عقبة البنك الأهلي في كأس مصر - يلاكورة
+- الأهلي المصري يزيح الستار عن أولى صفقاته الشتوية - Kooora
+- رسميا.. ريال مدريد يضم "موهبة مانشستر يونايتد" - يلاكورة
+- جماهير توتنهام تختار عمر مرموش أفضل لاعب في مباراة برايتون - اليوم السابع
+- نبيل عماد لـ في الجول: أدرس عروضا مصرية وخليجية بعد فسخ عقدي مع النجمة - FilGoal
+- تقرير يكشف مدة غياب كورتوا بعد إصابته في الكاحل - FilGoal
 
 ## Science, world
 
+- From Hubble to Roman to Webb, 2026 was the year of the space telescope - Space
 - Birds of a different feather photo of the day for Dec. 29, 2026 - Space
-- Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force - Phys.org
-- Successful spacewalk complete; replacement coolant pump up and running - Spaceflight Now
-- These are the best space images of 2026 captured by photographers from across the globe - BBC Sky at Night Magazine
 - All the eclipses, supermoons, meteor showers and planets to spot in 2027 - CNN
-- How life could survive Mars' harsh conditions - Phys.org
-- Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes - PBS
-- Mysterious Objects Spotted by JWST Could Be 'Black Hole Stars' - ScienceAlert
 - One of the year’s strongest meteor showers will kick off 2027 under nearly moonless skies - Cleveland.com
-- ⚠ Michigan expert says tiny 'snow fleas' make natural antifreeze and recycle dead plants - Yahoo
+- Mysterious Objects Spotted by JWST Could Be 'Black Hole Stars' - ScienceAlert
+- How life could survive Mars' harsh conditions - Phys.org
+- Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force - Phys.org
+- Counting Down to 2027: One - NASA Science (.gov)
+- Everything everywhere not all at once: why scientists are working to redefine the second - The Guardian
+- The first stunning visuals from NASA's Roman Space Telescope - Boing Boing
 
 ## Public holidays of the next 7 days
 
