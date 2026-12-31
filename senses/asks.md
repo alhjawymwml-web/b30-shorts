@@ -1,6 +1,6 @@
 # What the owner asked for (loaded in every session, made by senses/asks.py)
 
-70 asks since 2026-12-25: 31 done with proof, 20 still owed, 16 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
+71 asks since 2026-12-25: 31 done with proof, 21 still owed, 16 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
 - **2026-12-30** `a044` حمني شخصية مرسومة 2D، بمواضيع الشارع والجامعات والسياسة وبجرأة | now: فيلم 2 «السستم واگع» ينزل 1-1 الساعة 17:47، وفيلم 3 يوم 5-1. الباقي يحتاج نهايات جديدة وصوت ومشاهد جديد
@@ -18,6 +18,7 @@
 - **2027-01-09** `a043` اسم شعبي للقناة الأولى: حمني، بكل المنصات | now: كلشي جاهز، يوتيوب يفتح تغيير الاسم حوالي 8-1. تيك توك وياهم
 - **2027-01-09** `a048` رسم 2D لكل شي، ماكو 3D جديد | now: أفلام المعلومات صارت كلها 2D. باقي الزيدي والدولار والكهرباء، دا ينرسمون
 - **2027-01-10** `a018` أبو فرحان مدرب كرة قدم | now: چانت فكرة بدون موعد. هسه عده فيلم بيوم لعبة العراق، النص ينكتب لحد 7-1
+- **2027-01-10** `a071` نبقى يومية نعدل ونصحح وما نوصل لنتيجة: وگف دوامة التعديل، تعديل مرة وحدة وينزل بموعده والجمهور يحكم بالأرقام | now: written down
 - **2027-01-11** `a036` أداة تغير الرسم والمحتوى والقصص للأحسن | now: 11 سؤال من أغلاطنا قبل كل فيلم. تنجح إذا الأخطاء المكررة تنزل للصفر
 - **2027-01-11** `a037` أداة تعرف إذا الفيلم ينجح ويا الجمهور العراقي | now: موجودة بس ضعيفة: 5.5 من 14 صح. ما نعتمد عليها لحد ما تصير أحسن
 - **2027-01-11** `a039` أداة تزيد المتابعين | now: تحسب وتقترح، بس المتابعين ما زادوا: 14 و9 وصفر
