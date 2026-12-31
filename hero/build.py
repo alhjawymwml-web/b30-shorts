@@ -2,7 +2,7 @@
 Each person has one Gemini file, made by voices/gemini.py ("voice N h01"), or the whole talk is one file: "take": "TAG/FILE" (voices/talk.py, a feeling for every line). --fake uses a tone in place of the voices.
 "show" = the caption, word for word as many words as "say" ("say" of a poem carries vowel signs and long vowels for the voice; nobody wants to read them). "beat": 3.1 = this line lasts so many seconds (stretched by a fifth at most, the pitch stays): the half lines of a poem need the same length. "hall": 0.2 = the echo of a hall. "tempo" of an episode: 1 = as recorded (a poem), else 1.05.
 "group": 3 = words of one caption (else 4). "vol" in a line = louder or quieter than the talk in dB, so that a shout is louder than a whisper."""
-import json, re, subprocess, sys, wave
+import json, os, re, subprocess, sys, wave
 import numpy as np
 
 SR = 44100

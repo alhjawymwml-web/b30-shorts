@@ -94,7 +94,13 @@
    "after": 2.4,
    "act": "completely serious advice, a clear pause in the middle, then the last two words short and dry",
    "vol": -1,
-   "fx": []
+   "fx": [
+    [
+     "laugh-host",
+     "e+0.1",
+     0.5
+    ]
+   ]
   }
  ],
  "stage": [
