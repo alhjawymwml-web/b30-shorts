@@ -35,11 +35,12 @@
   {
    "scene": "hook",
    "who": "f",
-   "say": "ولك شوف! الخيار صاير موز!",
+   "say": "شِدْ عينَك.. واسْمَعِ الرَّد!",
    "after": 0.2,
    "vol": 2,
-   "act": "spoken, a shout of real shock, fast, as if he had caught a thief in the act",
-   "tight": 0.12
+   "act": "spoken, right into the face of the listener: a loud sharp order on the first two words, then a sly promise",
+   "tight": 0.12,
+   "show": "شد عينك.. واسمع الرد!"
   },
   {
    "scene": "z1",
@@ -63,27 +64,6 @@
     [
      "pop",
      "w2+0.42",
-     0.5
-    ]
-   ]
-  },
-  {
-   "scene": "z2",
-   "who": "g",
-   "say": "شِدْ عينِ الغُرابْ ويْروحْ لِلمووتَه",
-   "after": 0.25,
-   "vol": 0,
-   "act": "SECOND HALF LINE: pitch and loudness FALL to the end, the last word is long, dark and closed. Heavier than the line before, he draws out ghu-RAAB, the last word MOO-ta like a door that closes",
-   "show": "شد عين الغراب ويروح للموته",
-   "fake": 9,
-   "poem": 1,
-   "hall": 0.16,
-   "beat": 2.6,
-   "group": 3,
-   "fx": [
-    [
-     "pop",
-     "w2+0.36",
      0.5
     ]
    ]
@@ -145,7 +125,7 @@
   {
    "scene": "moral",
    "who": "f",
-   "say": "نگدر نشد العين.. ونشد الحلگ.. بس الجوع ما ينشد!",
+   "say": "العين تنشد.. والحلگ ينشد.. بس الجوع ما ينشد!",
    "after": 0.3,
    "vol": 0,
    "act": "spoken, calm and true like a man who knows it from his own house; the last three words slow and firm"
