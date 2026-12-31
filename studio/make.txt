@@ -1,2 +1,3 @@
-h02 talk-h02-14/h02-take2.wav hamni-h02-5
-h03 talk-h03-14/h03-take1.wav hamni-h03-4
+f11 talk-f11-8/f11-take2.wav farhan-f11-3 code
+f10 talk-f10-12/f10-take1.wav farhan-f10-4 code
+f04 talk-f04-14/f04-take1.wav farhan-f04-3 code
