@@ -1,6 +1,6 @@
 {
  "plan": [
-  {"id": "l01", "date": "2027-01-02", "ok": false},
+  {"id": "l01", "date": "2027-01-02", "ok": true},
   {"id": "l02", "date": "2027-01-09", "ok": false}
  ],
  "posted": []
