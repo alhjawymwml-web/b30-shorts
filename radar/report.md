@@ -6,9 +6,9 @@ Made by `radar/radar.py` from public YouTube feeds. Do not edit. Growth is views
 
 | Video | Age | Views | An hour | At 24 h | At 48 h |
 |---|---|---|---|---|---|
-| [بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts](https://www.youtube.com/shorts/qx4PrPbwSSU) | 99 h | 1,291 | 0 | 1.3K | 1.3K |
+| [بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts](https://www.youtube.com/shorts/qx4PrPbwSSU) | 99 h | 1,292 | 0 | 1.3K | 1.3K |
 | [بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts](https://www.youtube.com/shorts/qRE8I9VSLI8) | 123 h | 1,815 | 0 | 1.6K | 1.7K |
-| [مليون هسه لو دينار يتضاعف؟ 💰 #shorts](https://www.youtube.com/shorts/epuBMYmmr-s) | 147 h | 1,228 | 0 | 1.1K | 1.2K |
+| [مليون هسه لو دينار يتضاعف؟ 💰 #shorts](https://www.youtube.com/shorts/epuBMYmmr-s) | 147 h | 1,229 | 0 | 1.1K | 1.2K |
 | [شنو أكو بقاع البحر؟ 🌊 #shorts](https://www.youtube.com/shorts/reaKHBwq7v8) | 177 h | 1,500 | 0 | - | 1.5K |
 | [شكد حجمك بالكون؟ 🌌 #shorts](https://www.youtube.com/shorts/Vey1OZjSrx0) | 227 h | 1,992 | 0 | - | - |
 | [موبايلك ياخذ 10 سنين من عمرك ⏳ #shorts](https://www.youtube.com/shorts/cRBssBHQcA4) | 232 h | 923 | 0 | - | - |
@@ -66,7 +66,7 @@ Made by `radar/radar.py` from public YouTube feeds. Do not edit. Growth is views
 | 41.3x | 1.5M | 17K | 3 d | rule | yufi | [بطارية لكل شخص ؟ #السعودية #قصص #قصص_رعب #قصص_قصيرة](https://www.youtube.com/shorts/gyfXndV6hXI) |
 | 41.3x | 1.4M | 69 | 5 d | rule | حكايات المدينة | [كل بيت له جمل عملاق… وإحنا باعوا لنا عنز وقالوا: بتكبر 🐐](https://www.youtube.com/shorts/1PbKSjgSLtw) |
 | 40.9x | 1.1M | 1.4K | 5 d | drama | HanniBall | [Liechtenstein Sent 80 Soldiers to War… 81 Came Back! 😂🇱🇮](https://www.youtube.com/shorts/BmK10XOpX18) |
-| 38.9x | 996K | 624 | 6 d | iraq_fun | مرتضى الجياشي | [ابو صابر مضحك #shorts #reels #ابو_صابر #pubg #تحشيش #مضحك #ماينكرافت #](https://www.youtube.com/shorts/HoZ7UBoYkRo) |
+| 38.9x | 996K | 623 | 6 d | iraq_fun | مرتضى الجياشي | [ابو صابر مضحك #shorts #reels #ابو_صابر #pubg #تحشيش #مضحك #ماينكرافت #](https://www.youtube.com/shorts/HoZ7UBoYkRo) |
 | 37.3x | 955K | 772 | 7 d | iraq_fun | مرتضى الجياشي | [ابوصابر  الطماطة#shorts #reels #توم_وجيري #أبو_صابر #تحشيش #العراق #ما](https://www.youtube.com/shorts/OO_-eb9N-e4) |
 | 34.9x | 2.5M | 5.7K | 13 d | body | AbuSamra | [علقت شوكة سمك في حلقي… هل الرز ينزّلها؟ 🐟](https://www.youtube.com/shorts/AnBJU9NVBHQ) |
 | 31.3x | 419K | 3.8K | 4 d | rule | Srx Clips | [قطع الكهرباء عن بيت عجوز… والسبب صادم!   قصة قصيرة](https://www.youtube.com/shorts/e2b7_AEIMIU) |
@@ -77,14 +77,14 @@ Made by `radar/radar.py` from public YouTube feeds. Do not edit. Growth is views
 
 | An hour | Views | Age | Format | Channel | Video |
 |---|---|---|---|---|---|
-| 198K | 279K | 1 h | body | AbuSamra | [مويه دخلت أذنك وما طلعت؟ لا تدخّل عود! 👂](https://www.youtube.com/shorts/_dsatYAftIs) |
+| 198K | 280K | 1 h | body | AbuSamra | [مويه دخلت أذنك وما طلعت؟ لا تدخّل عود! 👂](https://www.youtube.com/shorts/_dsatYAftIs) |
 | 141K | 1.1M | 8 h | drama | Vexorian | [Every Flag Has A Twin.. 🤫 #countryballs #shorts](https://www.youtube.com/shorts/3XnkNJ7iCFw) |
-| 120K | 2.6M | 24 h | drama | CountryBros | [Russia Turned America’s Flag Into a Prison 🇷🇺🇺🇸💀](https://www.youtube.com/shorts/CIWSKGIgLo4) |
+| 121K | 2.6M | 24 h | drama | CountryBros | [Russia Turned America’s Flag Into a Prison 🇷🇺🇺🇸💀](https://www.youtube.com/shorts/CIWSKGIgLo4) |
 | 105K | 939K | 9 h | rule | عوالم صغار | [كلٌّ وُلد بلون… وأنا وُلدتُ بالحبر! 🖤](https://www.youtube.com/shorts/DJ5f4aCwr2U) |
 | 99K | 2.7M | 32 h | drama | Ruined Ball | [THEY WOKE UP INDONESIA 💀 #countryballs](https://www.youtube.com/shorts/zQ-_rNjE8_Q) |
 | 97K | 804K | 8 h | drama | Ruined Ball | [THEY WOKE UP INDIA 💀 #countryballs](https://www.youtube.com/shorts/3_ULNIQz88I) |
 | 93K | 2.9M | 28 h | iraq_fun | مرتضى الجياشي | [ابو صابر  مضحك  #shorts #ابو_صابر #توم_وجيري #تحشيش #العراق #ماينكرافت](https://www.youtube.com/shorts/XXhttE77Esc) |
-| 83K | 476K | 6 h | drama | Vexorian | [THEY UNDERESTIMATED AUSTRALIA… 🇦🇺💀](https://www.youtube.com/shorts/6c8cl3121a8) |
+| 84K | 482K | 6 h | drama | Vexorian | [THEY UNDERESTIMATED AUSTRALIA… 🇦🇺💀](https://www.youtube.com/shorts/6c8cl3121a8) |
 | 77K | 454K | 6 h | drama | GeoTurkAnimation | [IF BRAZIL WENT INSANE.. 🇧🇷💀](https://www.youtube.com/shorts/MHi_6vvY9Iw) |
 | 63K | 559K | 9 h | rule | من الصفر | [كرفان وسط الصحراء نسويه بسهولة](https://www.youtube.com/shorts/aCiPgYjsuM0) |
 | 61K | 2.3M | 31 h | drama | Ruined Ball | [ENDLESS WARS 4 😱 #countryballs](https://www.youtube.com/shorts/EUXYj-Ct7Ts) |
