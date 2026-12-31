@@ -1,1 +1,1 @@
-hero/f11.json 2 
+stick/hamni/h12.json 2

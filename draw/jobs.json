@@ -1,49 +1,169 @@
 [
  {
-  "id": "look-a",
+  "id": "hq-guesta",
   "model": "klein4",
-  "prompt": "Modern 2D television cartoon for adults: clean dark outline, flat colours with one soft shadow tone, realistic human proportions with only a light caricature, no giant nose, no thin neck, not a pirate, not a villain. An Iraqi man of 42 from a popular quarter of Baghdad: warm brown skin, broad friendly tired face, thick black moustache, two days of black stubble, short black hair combed to the side and a little thin in front, dark circles under his eyes, solid build with a round belly. He wears a light grey dishdasha with an open collar and a red and white checked shemagh thrown over one shoulder, a string of amber worry beads in one hand. He raises the other hand as in an argument, eyebrows up, a mocking half smile. He stands in an ordinary poor Baghdad side street in daylight: yellow brick houses, water tank on a roof, tangled electric wires, a parked old white car, softly drawn. Nothing written anywhere, no flags, no signs. One man alone, front view, from the knees up, face clearly visible and large, exactly two arms and two hands.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden light from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. He sits very upright and serious like an important guest, both hands folded in front of him, chin up, half-closed tired eyes. In front of his chest, well below the chin, stands one black studio microphone that covers no part of the face. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no numbers, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
-   7,
-   23
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg"
+  ]
+ },
+ {
+  "id": "hq-guestb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden light from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. He sits very upright and serious like an important guest, both hands folded in front of him, chin up, half-closed tired eyes. In front of his chest, well below the chin, stands one black studio microphone that covers no part of the face. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no numbers, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg"
+  ]
+ },
+ {
+  "id": "hq-hosta",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden light from the side, natural adult proportions. An invented Iraqi television host of about 38: smooth shaven long face, no beard, no moustache, no glasses, short brown hair combed back, elegant dark blue suit, white shirt, mustard yellow tie, holding small blank white cards in one hand, the other hand open as he asks a question, eyebrows up, curious. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no numbers, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
   ],
   "up": 1
  },
  {
-  "id": "look-b",
+  "id": "hq-hostb",
   "model": "klein4",
-  "prompt": "Modern 2D television cartoon for adults: clean dark outline, flat colours with one soft shadow tone, realistic human proportions with only a light caricature, no giant nose, no thin neck, not a pirate, not a villain. An Iraqi taxi driver of 42: warm brown skin, square face, thick black moustache, black stubble, thick black hair a little messy, strong eyebrows, a small belly. He wears a faded dark blue polo shirt and brown trousers with a belt, a small towel around his neck because of the heat, car keys in one hand, the other hand open as if he asks 'why?', tired but witty eyes. He stands in an ordinary poor Baghdad side street in daylight: yellow brick houses, water tank on a roof, tangled electric wires, a parked old white car, softly drawn. Nothing written anywhere, no flags, no signs. One man alone, front view, from the knees up, face clearly visible and large, exactly two arms and two hands.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden light from the side, natural adult proportions. An invented Iraqi television host of about 38: smooth shaven long face, no beard, no moustache, no glasses, short brown hair combed back, elegant dark blue suit, white shirt, mustard yellow tie, holding small blank white cards in one hand, the other hand open as he asks a question, eyebrows up, curious. Seen from the front from the head to the waist, exactly two arms, mouth closed, plain empty light grey background, nothing else in the picture. No writing, no letters, no numbers, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
-   7,
-   23
+   21
   ],
   "up": 1
  },
  {
-  "id": "look-c",
+  "id": "hq-falla",
   "model": "klein4",
-  "prompt": "Modern 2D television cartoon for adults: clean dark outline, flat colours with one soft shadow tone, realistic human proportions with only a light caricature, no giant nose, no thin neck, not a pirate, not a villain. An Iraqi father of 42 in front of his house: warm brown skin, round face, full black moustache, black stubble, short black hair standing up a little from sleep, heavy eyelids, a clear belly. He wears a white sleeveless cotton undershirt and dark striped pyjama trousers, a checked black and white shemagh around his neck, a small glass of dark tea in one hand, the other hand on his hip, an expression of 'what now?'. He stands in an ordinary poor Baghdad side street in daylight: yellow brick houses, water tank on a roof, tangled electric wires, a parked old white car, softly drawn. Nothing written anywhere, no flags, no signs. One man alone, front view, from the knees up, face clearly visible and large, exactly two arms and two hands.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden light from the side, natural adult proportions. An invented Iraqi television host of about 38: smooth shaven long face, no beard, no moustache, no glasses, short brown hair combed back, elegant dark blue suit, white shirt, mustard yellow tie, has fallen half over his desk with laughter: head on the desk on one arm, eyes pressed shut, mouth wide open laughing, tears, the other hand beats on the desk, blank white cards fly through the air. Dark cosy television studio with two warm lamps behind him, one microphone lies on its side. No writing, no letters, no numbers, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
-   7,
-   23
+   7
   ],
   "up": 1
  },
  {
-  "id": "look-d",
+  "id": "hq-fallb",
   "model": "klein4",
-  "prompt": "Modern 2D television cartoon for adults: clean dark outline, flat colours with one soft shadow tone, realistic human proportions with only a light caricature, no giant nose, no thin neck, not a pirate, not a villain. An Iraqi market porter and small shopkeeper of 42: sunburnt brown skin, strong bony but normal face, thick black moustache, black stubble, a black and white checked shemagh wound loosely on his head the way Iraqi workers wear it, some black hair visible at the temples, broad shoulders. He wears a dusty beige dishdasha with rolled up sleeves and a dark old waistcoat over it, both hands show empty palms, a wise ironic smile. He stands in an ordinary poor Baghdad side street in daylight: yellow brick houses, water tank on a roof, tangled electric wires, a parked old white car, softly drawn. Nothing written anywhere, no flags, no signs. One man alone, front view, from the knees up, face clearly visible and large, exactly two arms and two hands.",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden light from the side, natural adult proportions. An invented Iraqi television host of about 38: smooth shaven long face, no beard, no moustache, no glasses, short brown hair combed back, elegant dark blue suit, white shirt, mustard yellow tie, has fallen half over his desk with laughter: head on the desk on one arm, eyes pressed shut, mouth wide open laughing, tears, the other hand beats on the desk, blank white cards fly through the air. Dark cosy television studio with two warm lamps behind him, one microphone lies on its side. No writing, no letters, no numbers, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1
+ },
+ {
+  "id": "hq-nighta",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm lamp light in a dark blue night, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny scene at night in a small bedroom: he sits at a tiny desk and is almost buried by huge mountains of paper and thick books that reach the ceiling on both sides, both hands in his hair, very tired eyes, mouth closed. The wall behind him is full of blank papers joined by a tangle of red strings. Eleven empty small tea glasses on the desk, one desk lamp. No writing, no letters, no numbers, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg"
+  ]
+ },
+ {
+  "id": "hq-nightb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm lamp light in a dark blue night, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny scene at night in a small bedroom: he sits at a tiny desk and is almost buried by huge mountains of paper and thick books that reach the ceiling on both sides, both hands in his hair, very tired eyes, mouth closed. The wall behind him is full of blank papers joined by a tangle of red strings. Eleven empty small tea glasses on the desk, one desk lamp. No writing, no letters, no numbers, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg"
+  ]
+ },
+ {
+  "id": "hq-gota",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden light from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny scene in the early morning in a small bedroom full of paper mountains: he stands in front of a wall full of blank papers joined by a tangle of red strings, one finger raised high in triumph like a great scientist, chest out, messy hair, dark rings under the eyes, small proud smile with closed lips, golden sunrise through the window behind him. No writing, no letters, no numbers, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg"
+  ]
+ },
+ {
+  "id": "hq-gotb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, warm golden light from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Absurd funny scene in the early morning in a small bedroom full of paper mountains: he stands in front of a wall full of blank papers joined by a tangle of red strings, one finger raised high in triumph like a great scientist, chest out, messy hair, dark rings under the eyes, small proud smile with closed lips, golden sunrise through the window behind him. No writing, no letters, no numbers, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg"
+  ]
+ },
+ {
+  "id": "hq-gonea",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, pale cold daylight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Funny sad scene in a small bedroom: he stands alone in the middle in front of a completely bare empty wall with only a few nails and one short red string hanging from a nail, one finger is still raised high, the smile is gone, wide stunned eyes, mouth closed. The floor and the desk are completely empty, one last blank paper sails down through the air. No writing, no letters, no numbers, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg"
+  ]
+ },
+ {
+  "id": "hq-goneb",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, pale cold daylight from the side, natural adult proportions. The same young man as in the reference picture, the same face, the same curly black hair, the same thick black moustache, the same orange tracksuit. Funny sad scene in a small bedroom: he stands alone in the middle in front of a completely bare empty wall with only a few nails and one short red string hanging from a nail, one finger is still raised high, the smile is gone, wide stunned eyes, mouth closed. The floor and the desk are completely empty, one last blank paper sails down through the air. No writing, no letters, no numbers, no signs, no flags.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   21
+  ],
+  "up": 1,
+  "refs": [
+   "draw/ref/hamni.jpg"
+  ]
+ },
+ {
+  "id": "hq-room",
+  "model": "klein4",
+  "prompt": "Still of a hand-drawn 2D cartoon film for adults: clean thin dark ink outlines, soft two-tone shading, two warm lamps, natural adult proportions. Empty cosy television talk show studio without any people: dark teal wall with wooden slats, two warm glowing floor lamps left and right, a green plant, a small round wooden table in front, the middle of the picture is free. No writing, no letters, no numbers, no signs, no flags.",
   "w": 432,
   "h": 768,
   "seeds": [
    7,
-   23
+   21
   ],
   "up": 1
  }

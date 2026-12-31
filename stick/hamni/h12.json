@@ -1,0 +1,101 @@
+{
+ "id": "h12",
+ "fps": 24,
+ "music": false,
+ "plate": "",
+ "title": "سنتين يحاول يفهم بولونيا 😂 #حمني #العراق #بولونيا #جامعات #طلاب #ضحك #shorts",
+ "idea": "A talk show: did you understand the Bologna system? Hamni, deadly serious: two years I tried, yesterday I understood it, today they cancelled it. And the new one? I do not want to understand it, I am afraid they cancel it. (Joke 2, chosen by the owner 1-1.)",
+ "end": [
+  "شگد بقيت تفهم بولونيا؟",
+  "اكتبها بالتعليقات"
+ ],
+ "voices": {
+  "f": [
+   "Zubenelgenubi",
+   ""
+  ],
+  "g": [
+   "Orus",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "He is a young man from Baghdad of about 24, guest of a television talk. Completely serious, slow, dignified and sure of himself like a great professor. He never laughs, never notices that he is funny.",
+  "g": "He is an invented Iraqi television host of about 38, bright, curious, friendly, clear studio voice, fast."
+ },
+ "lines": [
+  {
+   "scene": "ask",
+   "who": "g",
+   "say": "فهمت نظام بولونيا؟",
+   "after": 0.1,
+   "act": "quick, direct question, curious",
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     0.05,
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "yes",
+   "who": "f",
+   "say": "إي. سنتين أحاول.",
+   "after": 0.15,
+   "act": "very serious, slow and dignified, a small pause after the first word",
+   "vol": -1,
+   "fx": []
+  },
+  {
+   "scene": "got",
+   "who": "f",
+   "say": "فهمته البارحة.",
+   "after": 0.35,
+   "act": "quiet deep pride, like a scientist after a great discovery",
+   "vol": -1,
+   "fx": [
+    [
+     "pop",
+     "e-0.1",
+     0.35
+    ]
+   ]
+  },
+  {
+   "scene": "gone",
+   "who": "f",
+   "say": "واليوم لغوه.",
+   "after": 1.0,
+   "act": "flat, dead calm, the pride is gone, no complaint",
+   "vol": -1,
+   "fx": [
+    [
+     "cricket",
+     "e+0.2",
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "new",
+   "who": "g",
+   "say": "والنظام الجديد؟",
+   "after": 0.3,
+   "act": "careful, holds back a laugh",
+   "vol": 0,
+   "fx": []
+  },
+  {
+   "scene": "moral",
+   "who": "f",
+   "say": "ما أريد أفهمه... أخاف يلغوه.",
+   "after": 2.4,
+   "act": "completely serious advice, a clear pause in the middle, then the last two words short and dry",
+   "vol": -1,
+   "fx": []
+  }
+ ],
+ "stage": []
+}
