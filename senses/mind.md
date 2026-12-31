@@ -50,6 +50,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-09 hamni-2d: 2D, at least two weeks. Expected: middle of his first three films at least double the last six films of the channel
 - 2027-01-09 long-first: the long film. Expected: 2,000 views after 7 days, 35% watched
 - 2027-01-10 one-a-day: one. Expected: followers grow each week
+- 2027-01-10 one-round: one round of mending, then post on its day, real viewers decide. Expected: 3 films of the third channel posted by 8-1, each with one round, at least one over 1000 views
 - 2027-01-11 firm: twelve posts: ten tools we already have, scored from their own data, and two agents hired only for a task. Expected: by 11-1 the hired writer or stranger changed at least 3 of 4 films, and one suspended judge passed an exam or was let go
 - 2027-01-11 community-post: only answers on our own films now (already part of the 17:58 and 20:52 rounds); stories of the day's film when an account has about 100 followers; never messages, likes or comments to strangers. Expected: no loss of growth: new viewers come from the films
 - 2027-01-11 system-board: one plan and one board that reads the real files, six stages with a last day, a spare for every film. Expected: at least 9 of 10 planned films go out on their day, no empty day, reserve full by 5-1
