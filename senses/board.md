@@ -1,4 +1,4 @@
-# لوحة الشركة، 2026-12-31 00:22
+# لوحة الشركة، 2026-12-31 11:02
 
 تنكتب وحدها من `senses/board.py`. القواعد بـ `senses/system.md`، والخطة بـ `senses/plan.json`.
 
@@ -49,13 +49,13 @@
 
 | القناة | المتابعين | الوسط لآخر 5 أفلام | أعلى فيلم |
 |---|---|---|---|
-| Who Wins? | 16 من 100 | 1849 من 5000 | 11039 |
+| Who Wins? | 16 من 100 | 2042 من 5000 | 11045 |
 | الطابق الجاي ← حمني | 14 من 100 | 1500 من 3000 | 1992 |
-| أبو فرحان | 0 من 100 | 13 من 3000 | 13 |
+| أبو فرحان | 0 من 100 | 15 من 3000 | 15 |
 
 أفلام خلصت بآخر 7 أيام: 27
-- 🔥 They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts: 11039 مشاهدة، 9.2 أضعاف الوسط. وراه فيلم
-- 🔥 India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts: 8341 مشاهدة، 6.8 أضعاف الوسط. 🔴 يريد فيلم وراه خلال 3 أيام
+- 🔥 They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts: 11045 مشاهدة، 9.3 أضعاف الوسط. وراه فيلم
+- 🔥 India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts: 8493 مشاهدة، 7.0 أضعاف الوسط. 🔴 يريد فيلم وراه خلال 3 أيام
 - 🔴 يريد درس بعد 48 ساعة: They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts
 - 🔴 يريد درس بعد 48 ساعة: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts
 - 🔴 يريد درس بعد 48 ساعة: India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts

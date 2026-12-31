@@ -1,293 +1,293 @@
 {
- "at": "2026-12-30T21:15:03.634391+00:00",
+ "at": "2026-12-31T07:54:08.985702+00:00",
  "trends IQ": [
   {
-   "t": "ترتيب الدوري الانجليزي",
+   "t": "جوز",
    "n": "100+",
-   "why": "بديل دوناروما المكسب الوحيد.. مانشستر سيتي يختفي وينجو بنقطة أمام إيفرتون"
+   "why": "لصحة الدماغ.. توقيت تناول الجوز قد يصنع الفارق"
+  },
+  {
+   "t": "شركة نفط الشمال",
+   "n": "200+",
+   "why": "النزاهة: الحبس خمس سنوات لمسؤول في شركة نفط الشمال عن جريمة تضخم الأموال والكسب غير المشروع"
+  },
+  {
+   "t": "ترتيبات الدوري الإنجليزي",
+   "n": "200+",
+   "why": "الدوري الإنجليزي.. 140 عامًا من المنافسة"
+  },
+  {
+   "t": "new year's eve",
+   "n": "5000+",
+   "why": "Licensable picture: People camp to secure prime viewing spots for the New Year's Eve fireworks in Sydney"
+  },
+  {
+   "t": "ليلة رأس السنة",
+   "n": "10000+",
+   "why": "درجات الحرارة اليوم الخميس 31 ديسمبر 2026.. الصغرى بالقاهرة 9 درجات"
+  },
+  {
+   "t": "ipswich town vs chelsea",
+   "n": "200+",
+   "why": "Ipswich 0-4 Chelsea: Moises Caicedo scores twice as Chelsea win first Premier League game at Portman Road"
+  },
+  {
+   "t": "ترتيب الدوري الانجليزي",
+   "n": "500+",
+   "why": "صورة: الجدل التحكيمي يزداد في البريميرليج.. هل يستحق هالاند الطرد أمام إيفرتون؟"
   },
   {
    "t": "aston villa vs liverpool",
-   "n": "200+",
-   "why": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa"
+   "n": "2000+",
+   "why": "Aston Villa vs Liverpool: Visitors storm back to win 5-2"
   },
   {
-   "t": "premier league",
-   "n": "200+",
-   "why": "EPL-FREE**Chelsea vs Ipswich Town LIVE On FREE English Premier League 30th Dec. 2026"
+   "t": "اعدام صدام حسين",
+   "n": "500+",
+   "why": "ساعات صدام الأخيرة.. لأول مرة أحد منفذي الإعدام يكشف أسرار ليلة التنفيذ"
   },
   {
    "t": "أستون فيلا ضد ليفربول",
-   "n": "2000+",
-   "why": "مباريات اليوم.. أستون فيلا وليفربول في قمة مرتقبة"
-  },
-  {
-   "t": "إيبسويتش تاون ضد تشيلسي",
-   "n": "1000+",
-   "why": "مباراة تشيلسي ضد إبسويتش تاون في الجولة 18 من الدوري الإنجليزي"
-  },
-  {
-   "t": "كريستال بالاس ضد بورنموث",
-   "n": "500+",
-   "why": "الدوري الإنجليزي الممتاز: بورنموث بلا خسارة في آخر 6 مواجهات أمام كريستال بالاس"
-  },
-  {
-   "t": "man utd vs sunderland",
-   "n": "1000+",
-   "why": "Manchester United vs Sunderland: Premier League preview, team news, stats & head-to-head"
-  },
-  {
-   "t": "fulham vs arsenal",
-   "n": "1000+",
-   "why": "~+~(ESPN@TV)FREE!* Arsenal vs Fulham Premier League Football live fRee ON Tv Channel 30 Dec, 2026"
-  },
-  {
-   "t": "نيوكاسل يونايتد ضد نوتينغهام فورست",
-   "n": "1000+",
-   "why": "مانشستر يونايتد يتنفس الصعداء بفوز ثمين يخرجه من منطقة الهبوط (فيديو)"
-  },
-  {
-   "t": "فولهام ضد آرسنال",
-   "n": "10000+",
-   "why": "جدول مباريات اليوم الأربعاء 30 ديسمبر 2026 .. القنوات الناقلة والمعلقين"
+   "n": "5000+",
+   "why": "بالفيديو: هذا ما جناه مينجز.. ليفربول ينتفض ليسحق أستون فيلا بخماسية"
   }
  ],
  "trends SA": [
   {
-   "t": "premier league standings",
-   "n": "100+",
-   "why": "Premier League: Seven games with Arsenal, Man Utd, Chelsea & Liverpool in action"
-  },
-  {
-   "t": "ترتيب الدوري الانجليزي",
-   "n": "1000+",
-   "why": "مانشستر سيتي يتعثر أمام إيفرتون في سباق الصدارة"
-  },
-  {
-   "t": "سد النهضة",
-   "n": "200+",
-   "why": "في ذروة خلاف مصر وإثيوبيا.. الأقمار الصناعية ترصد تراجع مخزون بحيرتين على النيل"
-  },
-  {
-   "t": "إيبسويتش تاون ضد تشيلسي",
-   "n": "1000+",
-   "why": "تشابي ألونسو يكشف موقف ثلاثي تشيلسي"
-  },
-  {
-   "t": "صحيفة اليوم",
-   "n": "200+",
-   "why": "رحلة تنتهي بفاجعة.. اختفاء حارس سانتوس ووفاة والدته ونجله"
-  },
-  {
-   "t": "saudi arabia houthis",
-   "n": "100+",
-   "why": "Coalition: Projectile Launched by Terrorist Houthi Militia Toward Al-Mawsim in Jazan Region Falls"
-  },
-  {
-   "t": "aston villa vs liverpool",
-   "n": "2000+",
-   "why": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head"
-  },
-  {
-   "t": "أستون فيلا ضد ليفربول",
-   "n": "2000+",
-   "why": "تغطية مباشرة لمباراة أستون فيلا وليفربول في الدوري الإنجليزي الممتاز"
-  },
-  {
-   "t": "ipswich town vs chelsea",
-   "n": "2000+",
-   "why": "EPL-FREE**Chelsea vs Ipswich Town LIVE On FREE English Premier League 30th Dec. 2026"
-  },
-  {
-   "t": "coventry vs brentford",
+   "t": "البحرين",
    "n": "500+",
-   "why": "Coventry City vs Brentford: Premier League preview, team news, stats & head-to-head"
+   "why": "مراسي جاليريا تستقبل عام 2027 بعرض ألعاب نارية موسيقي مدته 10 دقائق فوق سماء شاطئ مراسي"
+  },
+  {
+   "t": "honor",
+   "n": "200+",
+   "why": "Harold Fannin Jr., Carson Schwesinger and Denzel Ward earn Pro Bowl honors"
+  },
+  {
+   "t": "أمير الكويت",
+   "n": "100+",
+   "why": "خادم الحرمين يبعث دعوة لأمير الكويت للمشاركة في اجتماع الدورة العادية الـ 47 للمجلس الأعلى لمجلس التعاون"
+  },
+  {
+   "t": "جامعة القصيم",
+   "n": "500+",
+   "why": "علوم وتقنيات / أمير منطقة القصيم يثمّن تميّز جامعة القصيم في مؤشر التحول الرقمي للعام الخامس على التوالي"
+  },
+  {
+   "t": "lottery",
+   "n": "100+",
+   "why": "Lotto Texas Winning Numbers Dec 30: 6-11-41-42-43-44, $6M Jackpot"
+  },
+  {
+   "t": "صابرين",
+   "n": "200+",
+   "why": "الفنانة صابرين تتلقى العزاء فى والدتها بمسجد المشير طنطاوى الأحد المقبل"
+  },
+  {
+   "t": "happy new year",
+   "n": "100+",
+   "why": "Happy New Year, and… go fishin’ more in 2027"
+  },
+  {
+   "t": "مايكروسوفت",
+   "n": "100+",
+   "why": "15 توقعاً لمستقبل البشرية من رئيس ذكاء \"مايكروسوفت\".. مفاجأة في أغسطس"
+  },
+  {
+   "t": "ai",
+   "n": "500+",
+   "why": "USG Follow-Up Joint Statement on Post-Quantum Cryptography"
+  },
+  {
+   "t": "مدرستي",
+   "n": "20000+",
+   "why": "«التعليم»: 10 أعذار مقبولة في «مدرستي» عند غياب الطالب"
   }
  ],
  "trends EG": [
   {
-   "t": "ترتيب الدوري الانجليزي",
-   "n": "1000+",
-   "why": "مانشستر سيتي يقترب من أرسنال.. ترتيب الدوري الإنجليزي قبل الجولة 18"
-  },
-  {
-   "t": "فانتازي",
-   "n": "100+",
-   "why": "تشلسي يتخذ قرارا ضد لعبة \"فانتازي\".. ويحذر لاعبيه"
-  },
-  {
-   "t": "دندي يونايتد ضد سيلتك",
+   "t": "فتوى",
    "n": "200+",
-   "why": "الظهور الأول بعد غياب 7 مباريات.. هيثم حسن على مقاعد بدلاء سيلتك أمام ديندي"
+   "why": "وحيد عبد الجواد: دار الإفتاء تعزز التعايش السلمي والمواطنة"
   },
   {
-   "t": "pl",
-   "n": "200+",
-   "why": "Kolej regionalna na rozdrożu: między skokiem rozwojowym a ostrym cięciem 2.0"
-  },
-  {
-   "t": "ipswich town vs chelsea",
-   "n": "2000+",
-   "why": "Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head"
-  },
-  {
-   "t": "إيبسويتش تاون ضد تشيلسي",
-   "n": "2000+",
-   "why": "التشكيل الرسمي لمواجهة إيبسويتش تاون ضد تشيلسي في الدوري الإنجليزي"
-  },
-  {
-   "t": "أستون فيلا ضد ليفربول",
-   "n": "10000+",
-   "why": "تغطية حية مباشر لمباراة فريقي توتنام هوتسبر و برايتون في بطولة الدوري الإنجليزي الممتاز - الأسبوع 18"
-  },
-  {
-   "t": "aston villa vs liverpool",
-   "n": "10000+",
-   "why": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head"
-  },
-  {
-   "t": "سد النهضة",
+   "t": "قرارات مجلس الوزراء اليوم",
    "n": "500+",
-   "why": "في ذروة خلاف مصر وإثيوبيا.. الأقمار الصناعية ترصد تراجع مخزون بحيرتين على النيل"
+   "why": "مجلس الوزراء: 7 مناطق حرة عامة جديدة باستثمارات تبلغ حوالي 7.2 مليار دولار"
   },
   {
-   "t": "newcastle vs nottm forest",
-   "n": "1000+",
-   "why": "Aston Villa vs. Liverpool (Dec 30, 2026) Team Stats"
+   "t": "سيارة",
+   "n": "100+",
+   "why": "حتى داخل أميركا.. \"قانون ترامب\" يلاحق السيارات الصينية"
+  },
+  {
+   "t": "السعودية",
+   "n": "500+",
+   "why": "سماع دوي انفجار في العاصمة السعودية بعد تحذير السلطات من تهديد جوي"
+  },
+  {
+   "t": "أحمد داش",
+   "n": "500+",
+   "why": "\"ماسك للتخفي\".. أحمد داش يكشف عن حيلة غريبة لجأ إليها لممارسة حياته"
+  },
+  {
+   "t": "القاهرة",
+   "n": "500+",
+   "why": "مواعيد قطارات القاهرة - الإسكندرية والعكس اليوم الخميس 31/ 12/ 2026"
+  },
+  {
+   "t": "meteo",
+   "n": "100+",
+   "why": "Météo : hausse des températures et vents plus forts en fin de journée !"
+  },
+  {
+   "t": "موت",
+   "n": "500+",
+   "why": "مصاعد الموت.. من المسؤول عند سقوط الأسانسير ومتى يصبح إهمال الصيانة جريمة؟"
+  },
+  {
+   "t": "صابرين",
+   "n": "2000+",
+   "why": "الفنانة صابرين تتلقى العزاء فى والدتها بمسجد المشير طنطاوى الأحد المقبل"
+  },
+  {
+   "t": "طائرة",
+   "n": "500+",
+   "why": "سلامة ركاب طائرة مصرية بعد إنذار بوجود متفجرات في نيويورك"
   }
  ],
  "trends US": [
   {
-   "t": "california vs unc",
+   "t": "surgeon",
    "n": "500+",
-   "why": "5 Keys for UNC to Beat Cal (and loads of info)"
+   "why": "What Plastic Surgeon Amir Karam Buys at the Drugstore"
   },
   {
-   "t": "manchester united standings",
+   "t": "lake tahoe snow storm",
    "n": "200+",
-   "why": "Supercomputer Predicts Final Premier League Standings on Christmas Day"
+   "why": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe"
   },
   {
-   "t": "jennifer mobilia",
+   "t": "bar",
    "n": "200+",
-   "why": "Local News Anchor Reaches Settlement After Alleging Her Male Co-Male Anchor Was Being Paid Thousands of Dollars More"
+   "why": "What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series"
   },
   {
-   "t": "turhan mildon",
-   "n": "200+",
-   "why": "Alina Habba ve Turhan Mildon’dan bebek müjdesi"
+   "t": "alix earle",
+   "n": "100+",
+   "why": "Alix Earle Teases ‘Fully’ Dissolving Her Lip Filler After First Session Left Her Feeling ‘So Good’"
   },
   {
-   "t": "kirby smart dallas cowboys rumor",
-   "n": "200+",
-   "why": "Jordan Rodgers: Cowboys should hire Kirby Smart as head coach"
-  },
-  {
-   "t": "nikita kucherov",
-   "n": "5000+",
-   "why": "Lightning To Suspend Nikita Kucherov"
-  },
-  {
-   "t": "stetson bennett",
+   "t": "hotel",
    "n": "2000+",
-   "why": "Stetson Bennett suspended for two games"
+   "why": "‘The last bonanza’: Trump strikes renew dreams of riches in post-Castro Cuba"
   },
   {
-   "t": "premier league table",
+   "t": "new year's eve 2027",
    "n": "1000+",
-   "why": "Pochettino: Playing for Man Utd is a privilege"
+   "why": "This country at the edge of tomorrow is the first to welcome the New Year"
   },
   {
-   "t": "temple basketball",
+   "t": "market",
    "n": "200+",
-   "why": "Temple vs Rice Prediction 12/30/2026 Today’s College Basketball Picks"
+   "why": "Trump signs ban on prediction market death bets"
   },
   {
-   "t": "nfl news",
-   "n": "500+",
-   "why": "Jets QB Geno Smith: 'No place' in NFL for hit by Patriots' Milton Williams"
+   "t": "ravens vs bengals",
+   "n": "100+",
+   "why": "Ravens vs. Bengals: Three must-know storylines for Thursday's Week 17 prime-time game"
+  },
+  {
+   "t": "aquaman",
+   "n": "100+",
+   "why": "Alan Ritchson Seemingly Pitches Himself as Thor, Jokes About Chris Hemsworth"
+  },
+  {
+   "t": "새해 전야",
+   "n": "100+",
+   "why": "새해 전야 시카고 도심에 수천 명 운집 예상… 경계 강화"
   }
  ],
  "wiki en": [
   {
-   "t": "National Payments Corporation of India",
-   "n": "324,263"
+   "t": "King (2026 film)",
+   "n": "270,276"
   },
   {
-   "t": "King (2026 film)",
-   "n": "310,490"
+   "t": "National Payments Corporation of India",
+   "n": "236,507"
   },
   {
    "t": "Werwulf",
-   "n": "205,728"
+   "n": "208,736"
+  },
+  {
+   "t": "Diógenes (footballer, born 2001)",
+   "n": "156,615"
   },
   {
    "t": "Harry Potter (TV series)",
-   "n": "205,443"
-  },
-  {
-   "t": "Cuba",
-   "n": "177,047"
-  },
-  {
-   "t": "Clint Eastwood",
-   "n": "164,781"
-  },
-  {
-   "t": "2026 United States attack on Cuba",
-   "n": "159,204"
+   "n": "155,740"
   },
   {
    "t": "Irandu Vaanam",
-   "n": "157,633"
-  },
-  {
-   "t": "Jarman Impey",
-   "n": "156,184"
-  },
-  {
-   "t": "Fidel Castro",
-   "n": "147,983"
+   "n": "146,739"
   },
   {
    "t": "Deaths in 2026",
-   "n": "145,929"
+   "n": "144,943"
   },
   {
    "t": "2027 PDC World Darts Championship",
-   "n": "133,870"
+   "n": "137,087"
   },
   {
-   "t": "Aakasamlo Oka Tara",
-   "n": "118,864"
+   "t": "Clint Eastwood",
+   "n": "114,666"
+  },
+  {
+   "t": "Alexandr Wang",
+   "n": "109,188"
   },
   {
    "t": "The Further Mis-Adventures of Cliff Booth",
-   "n": "116,880"
+   "n": "101,866"
   },
   {
-   "t": "Raúl Castro",
-   "n": "103,489"
+   "t": "Fidel Castro",
+   "n": "96,051"
   },
   {
-   "t": "Eve Brenner",
-   "n": "94,081"
-  },
-  {
-   "t": "Miguel Díaz-Canel",
-   "n": "89,447"
+   "t": "Aakasamlo Oka Tara",
+   "n": "90,792"
   },
   {
    "t": "Ansel Adams",
-   "n": "88,396"
+   "n": "88,984"
   },
   {
-   "t": "Marco Rubio",
-   "n": "76,402"
+   "t": "Cuba",
+   "n": "86,180"
   },
   {
-   "t": "Dominic McLaughlin",
-   "n": "75,679"
+   "t": "2026 United States attack on Cuba",
+   "n": "75,862"
+  },
+  {
+   "t": "Killing of JonBenét Ramsey",
+   "n": "64,567"
+  },
+  {
+   "t": "Elizabeth Holmes",
+   "n": "64,333"
+  },
+  {
+   "t": "Michael A. Hess",
+   "n": "63,356"
+  },
+  {
+   "t": "Philomena Lee",
+   "n": "63,296"
   }
  ],
  "sport IQ": [
@@ -295,40 +295,34 @@
    "t": "جماهير توتنهام تختار عمر مرموش أفضل لاعب في مباراة برايتون - اليوم السابع"
   },
   {
-   "t": "الزمالك في النهائي.. حسم نظام السوبر المصري بعد انسحاب الأهلي - Kooora"
-  },
-  {
-   "t": "العثور على جثمان حارس مرمى فريق سانتوس ديوجينيس فينيسيوس - beIN SPORTS"
+   "t": "هدايا بالجملة.. صلاح فقط يسبق فيرتز في تاريخ ليفربول بالبريميرليج - Kooora"
   },
   {
    "t": "سبورت: أياكس يبتعد عن حمزة عبد الكريم.. واهتمام فرنسي وبلجيكي - يلاكورة"
   },
   {
-   "t": "مصدر من أهلي طرابلس لـ في الجول: نجري محاولات لضم بيزيرا خلال الانتقالات الشتوية - FilGoal"
+   "t": "الراية القطرية: نهائي السوبر المصري يوم 27 يناير في الدوحة - FilGoal"
+  },
+  {
+   "t": "لجنة الحكام تحلل أداء الجولتين 12 و13 لتوحيد المعايير - FilGoal"
+  },
+  {
+   "t": "بتسجيل هدف وصناعة آخر.. راشفورد يقود يونايتد للفوز على سندرلاند والابتعاد عن مناطق الهبوط - FilGoal"
+  },
+  {
+   "t": "الأهلي ومنتخب السويس بتروجت في كأس مصر.. موعد المباراة والقناة الناقلة - اليوم السابع"
   },
   {
    "t": "موعد مباراة الزمالك والشرقية إنبي في كأس مصر - اليوم السابع"
   },
   {
-   "t": "عبد الحليم علي نجم الزمالك السابق يتعرض لحادث سير - اليوم السابع"
+   "t": "العثور على جثمان حارس مرمى فريق سانتوس ديوجينيس فينيسيوس - beIN SPORTS"
   },
   {
-   "t": "رمية لاجامي.. الحكاية التي قلبت ديربي الرياض - عكاظ"
-  },
-  {
-   "t": "على حساب فينيسيوس.. ريال مدريد يستهدف \"جالاكتيكوس\" في 2027 - يلاكورة"
-  },
-  {
-   "t": "بالفيديو.. رئيس طرابزون سبور يفجر مفاجأة بشأن راتب محمد صلاح - Kooora"
+   "t": "أرسنال يعود للانتصارات بالدوري الإنجليزي بإسقاط فولهام في ديربي لندن - يلاكورة"
   }
  ],
  "science": [
-  {
-   "t": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force - Phys.org"
-  },
-  {
-   "t": "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes - PBS"
-  },
   {
    "t": "Birds of a different feather photo of the day for Dec. 29, 2026 - Space"
   },
@@ -336,22 +330,28 @@
    "t": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system - The Guardian"
   },
   {
-   "t": "The year... in space: The best space stories of 2026 - WISN"
+   "t": "How life could survive Mars' harsh conditions - Phys.org"
+  },
+  {
+   "t": "These are the best space images of 2026 captured by photographers from across the globe - BBC Sky at Night Magazine"
+  },
+  {
+   "t": "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes - PBS"
   },
   {
    "t": "The moon and sun team up for another banner year of space spectaculars in 2027 - AP News"
   },
   {
-   "t": "2027 Will Kick Off With A 'Fireball' Shower Of 'Blue' Meteors - HuffPost UK"
-  },
-  {
-   "t": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy - Phys.org"
-  },
-  {
-   "t": "Scientists Spent Nearly 30 Years Chasing Dark Energy. It May Have Been Hiding in an Unlikely Place All Along. - Yahoo News Canada"
+   "t": "'Fireball' meteor shower to end the year and start 2027 - BBC"
   },
   {
    "t": "Black Holes Could Burrow Into The Bellies of Giant Stars And Form 'Black Hole Stars' - ScienceAlert"
+  },
+  {
+   "t": "NASA Says Its Moon Base Will Need Military Protection - Futurism"
+  },
+  {
+   "t": "Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere - Phys.org"
   }
  ],
  "holidays": [
@@ -372,16 +372,12 @@
    "n": "11 countries: AM BA BY CK GE KZ ME RS"
   },
   {
+   "t": "2027-01-07 Christmas Day (Orthodox)",
+   "n": "9 countries: BA BY EG ET GE MD ME MK"
+  },
+  {
    "t": "2027-01-02 St. Berchtold's Day",
    "n": "2 countries: CH LI"
-  },
-  {
-   "t": "2026-12-30 Government Holiday",
-   "n": "1 countries: FK"
-  },
-  {
-   "t": "2026-12-30 Rizal Day",
-   "n": "1 countries: PH"
   },
   {
    "t": "2026-12-31 Restoration Day",
@@ -402,6 +398,10 @@
   {
    "t": "2026-12-31 Last Day of The Year",
    "n": "1 countries: PH"
+  },
+  {
+   "t": "2027-01-01 Triumph of the Revolution",
+   "n": "1 countries: CU"
   }
  ]
 }
