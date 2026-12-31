@@ -1,5 +1,5 @@
 {
- "made": "2026-12-31 15:11",
+ "made": "2026-12-31 15:14",
  "films": [
   {
    "id": "f11",
@@ -41,7 +41,7 @@
    "date": "2026-12-31",
    "name": "راس السنة والچاي",
    "spare": "سباق كرات",
-   "ok": "2026-12-28",
+   "ok": "2026-12-31",
    "swipe": 26,
    "checked": {
     "first": "countdown 3, 2, 1 with fireworks at 0.0, Iraq stops it at 1.2",
@@ -53,7 +53,9 @@
     "end": "the question stays 1.8 s with birds and a tea glass; one word answers it (the time)",
     "money": "new: nobody gives anything back and nobody says sorry, a clock story for one evening; the last five were food, coffee, zero",
     "ours": "all drawn and mixed by our own code, voices built in, facts with two sources",
-    "stranger": "stays to the end; wanted more time for the last question (done), calls the joke: Iraqi minutes = my dad"
+    "stranger": "stays to the end; wanted more time for the last question (done), calls the joke: Iraqi minutes = my dad",
+    "pull": "the clock stops at 11:59:59 in second 1: when will the New Year come? It comes when Iraq has finished its tea, 00:00 is seen",
+    "moral": "last scene, New Zealand in its role: again? we did that last night; the world waits for one tea"
    },
    "files": 0,
    "done": [
@@ -61,14 +63,14 @@
     true,
     true,
     true,
-    false,
+    true,
     true
    ],
-   "n": 4,
+   "n": 6,
    "posted": false,
    "at": "16:07",
-   "due": "2026-12-30",
-   "mark": "late"
+   "due": null,
+   "mark": "ready"
   },
   {
    "id": "f10",
@@ -198,20 +200,20 @@
    "date": "2027-01-02",
    "name": "توفالو (الفيلم الطويل)",
    "long": 1,
-   "files": 10,
+   "files": 0,
    "done": [
     true,
     true,
-    false,
+    true,
     false,
     false,
     false
    ],
-   "n": 2,
+   "n": 3,
    "posted": false,
    "at": "18:37",
-   "due": "2026-12-31",
-   "mark": "today"
+   "due": "2027-01-01",
+   "mark": "fine"
   },
   {
    "id": "d09",
@@ -275,11 +277,11 @@
     true,
     true,
     true,
-    true,
+    false,
     false,
     false
    ],
-   "n": 4,
+   "n": 3,
    "posted": false,
    "at": "14:17",
    "due": "2027-01-04",
@@ -631,13 +633,6 @@
  ],
  "voice": [
   {
-   "id": "l01",
-   "name": "توفالو (الفيلم الطويل)",
-   "files": 10,
-   "day": "2026-12-31",
-   "in_time": true
-  },
-  {
    "id": "d09",
    "name": "منو يدفع الحساب؟ (الزيتونة)",
    "files": 6,
@@ -655,27 +650,27 @@
    "id": "l02",
    "name": "أنغيلا (.ai)، الفيلم الطويل الثاني",
    "files": 9,
-   "day": "2027-01-01",
+   "day": "2026-12-31",
    "in_time": true
   },
   {
    "id": "f09",
    "name": "أبو فرحان مدرب المنتخب (يوم لعبة العراق)",
    "files": 1,
-   "day": "2027-01-01",
+   "day": "2026-12-31",
    "in_time": true
   },
   {
    "id": "f07",
    "name": "إحنا بلد النفط",
    "files": 1,
-   "day": "2027-01-01",
+   "day": "2026-12-31",
    "in_time": true
   }
  ],
  "keep": {
   "whowins": {
-   "have": 0,
+   "have": 1,
    "want": 4
   },
   "altabiq": {
