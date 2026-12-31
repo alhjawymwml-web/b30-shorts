@@ -100,7 +100,7 @@
    "who": []
   },
   {
-   "at": "down+1.15",
+   "at": "down+1.15", "cap": 1190,
    "bg": "files",
    "blur": 2,
    "cam": [
@@ -154,7 +154,7 @@
    "who": []
   },
   {
-   "at": "tea",
+   "at": "tea", "cap": 1190,
    "bg": "files",
    "blur": 2,
    "cam": [
