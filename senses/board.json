@@ -1,5 +1,5 @@
 {
- "made": "2026-12-31 15:50",
+ "made": "2026-12-31 16:16",
  "films": [
   {
    "id": "f11",
@@ -67,10 +67,10 @@
     true
    ],
    "n": 6,
-   "posted": false,
+   "posted": true,
    "at": "16:07",
    "due": null,
-   "mark": "ready"
+   "mark": "posted"
   },
   {
    "id": "f10",
@@ -728,7 +728,7 @@
  ],
  "keep": {
   "whowins": {
-   "have": 3,
+   "have": 2,
    "want": 4
   },
   "altabiq": {
@@ -787,8 +787,8 @@
    2
   ],
   "المشاهد الغريب": [
-   15,
-   15
+   16,
+   16
   ]
  },
  "result": {
@@ -852,32 +852,7 @@
     "answered": true
    }
   ],
-  "lessons_missing": [
-   {
-    "id": "E2ICU0FCPsY",
-    "t": "They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts"
-   },
-   {
-    "id": "5iiomA_9X-o",
-    "t": "They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts"
-   },
-   {
-    "id": "wUtaLCEbSUM",
-    "t": "India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts"
-   },
-   {
-    "id": "qRE8I9VSLI8",
-    "t": "بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts"
-   },
-   {
-    "id": "qx4PrPbwSSU",
-    "t": "بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts"
-   },
-   {
-    "id": "AUVngQKWbnw",
-    "t": "أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #العراق #تحشيش #ضحك #shorts"
-   }
-  ],
+  "lessons_missing": [],
   "made7": 28
  },
  "asks": [
