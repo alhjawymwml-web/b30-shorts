@@ -1,5 +1,5 @@
 {
- "made": "2026-12-31 20:43",
+ "made": "2026-12-31 20:45",
  "films": [
   {
    "id": "d06",
@@ -44,21 +44,35 @@
    "date": "2027-01-01",
    "name": "غالب الشابندر ضد مها الدوري: الجولة 1",
    "files": 1,
-   "checked": {},
+   "checked": {
+    "first": "the announcer calls Ghalib like a wrestler, he enters under the light in the first second",
+    "pull": "who wins the round",
+    "moral": "the winner is the generator man: both talk, the light is still off",
+    "point": "two talkers fight, the light goes out",
+    "2d": "own code",
+    "music": "bell and crowd, gate -13.9 LUFS",
+    "voice": "two takes heard, words checked",
+    "face": "caricature drawn by own code",
+    "flag": "none",
+    "end": "who wins round 2?",
+    "money": "own drawing, voices and edit; short quoted lines",
+    "ours": "own idea of the owner",
+    "stranger": "seen and approved by the owner 31-12"
+   },
    "ok": "2026-12-31",
    "done": [
     true,
     true,
-    false,
     true,
-    false,
+    true,
+    true,
     true
    ],
-   "n": 2,
+   "n": 6,
    "posted": false,
    "at": "14:17",
-   "due": "2026-12-30",
-   "mark": "late"
+   "due": null,
+   "mark": "ready"
   },
   {
    "id": "d04",
@@ -660,13 +674,6 @@
  ],
  "voice": [
   {
-   "id": "f14",
-   "name": "غالب الشابندر ضد مها الدوري: الجولة 1",
-   "files": 1,
-   "day": "2026-12-31",
-   "in_time": true
-  },
-  {
    "id": "d10",
    "name": "المكسيك والهند: منو ياكل أحر؟",
    "files": 6,
@@ -719,7 +726,7 @@
    "want": 7
   },
   "abufarhan": {
-   "have": 2,
+   "have": 3,
    "want": 3
   }
  },
