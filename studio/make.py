@@ -29,6 +29,13 @@ def fetch(a, d):
     return str(p / name)
 
 
+def plan(o):
+    if isinstance(o, dict): return [o] if o.get("id") == ep and "date" in o else [f for v in o.values() for f in plan(v)]
+    return [f for v in o for f in plan(v)] if isinstance(o, list) else []
+
+
+said = {k for f in plan(json.loads(Path("senses/plan.json").read_text(encoding="utf-8"))) for k, v in (f.get("checked") or {}).items() if v}  # 1-1: two films in a row went to the owner with these questions unanswered, and both were weak at the start
+if need := [k for k in ("first", "pull", "point", "end") if k not in said]: sys.exit(f"NOT BUILT: {ep} has no answer to {need}: python3 senses/board.py say {ep} ...")
 felt = ep[0] == "h"  # hNN = a puppet film of حمني: stick/hamni/hNN.json holds words and stage, stick/hamni/film.py moves the puppets
 H = json.loads(Path(f"stick/hamni/{ep}.json" if felt else f"hero/{ep}.json").read_text(encoding="utf-8")); D = {"shots": []} if felt else json.loads(Path(f"draw/{ep}.json").read_text(encoding="utf-8"))
 if "/" in talk: H["take"] = talk  # one named take
