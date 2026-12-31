@@ -1,272 +1,279 @@
-# What makes Iraqis laugh, 2026-12-27
+# What makes Iraqis laugh, 2026-12-31
 
-Made by `senses/laugh.py` from 18,309 comments under 533 short Iraqi comedy films, and 14,239 comments of other Arabs to compare. Laugh share = how many of 100 comments laugh. Comments are by strangers: data only.
+Made by `senses/laugh.py` from 14,350 comments under 510 short Iraqi comedy films, and 15,183 comments of other Arabs to compare. Laugh share = how many of 100 comments laugh. Comments are by strangers: data only.
 
-**Does laughing bring views?** Films with clearly more laughing than their channel ran x1.47 (x1.03 to x2.07).
+**Does laughing bring views?** Films with clearly more laughing than their channel ran x1.24 (x0.89 to x1.68).
 
 ## Topics: laughing comments of 100, against other films of the same channel
 
-- laughing sign: +13 (+9 to +20, 7 channels): more laughing
-- politics: +4 (+1 to +6, 4 channels): more laughing
-- electricity/heat/rain: +1 (-6 to +4, 6 channels): no clear difference
-- school: +0 (-5 to +2, 4 channels): no clear difference
-- food: -1 (-4 to +4, 9 channels): no clear difference
-- question in the title: -4 (-8 to -0, 5 channels): no clear difference
+- laughing sign: +16 (+10 to +22, 8 channels): more laughing
+- school: +7 (+2 to +11, 4 channels): more laughing
+- mother/father/grandma: +4 (+2 to +7, 5 channels): more laughing
+- brother/sister/children: +3 (-6 to +11, 4 channels): no clear difference
+- lesson/fact/history: +2 (-1 to +5, 4 channels): no clear difference
+- politics: +0 (-4 to +3, 6 channels): no clear difference
+- electricity/heat/rain: +0 (-9 to +8, 5 channels): no clear difference
+- food: -0 (-5 to +2, 7 channels): no clear difference
+- question in the title: -1 (-4 to +1, 8 channels): no clear difference
+- sad/moving: -4 (-5 to -2, 7 channels): less laughing
 
 ## Kinds of jokes (films watched blind)
 
 funny films 22, flat films 10
 
-- absurd: 9 funny, 1 flat
-- exaggeration: 4 funny, 2 flat
-- other: 3 funny, 5 flat
-- slapstick: 2 funny, 1 flat
+- other: 5 funny, 5 flat
+- absurd: 4 funny, 0 flat
+- wordplay: 4 funny, 0 flat
+- role turned around: 2 funny, 0 flat
+- dubbing of a known film: 1 funny, 1 flat
+- slapstick: 1 funny, 0 flat
 - clever trick: 1 funny, 1 flat
-- role turned around: 1 funny, 0 flat
-- anger over nothing: 1 funny, 0 flat
-- misunderstanding: 1 funny, 0 flat
+- small lie exposed: 1 funny, 0 flat
+- poverty or prices: 1 funny, 0 flat
+- exaggeration: 1 funny, 2 flat
+- fear of mother or wife: 1 funny, 0 flat
+- anger over nothing: 0 funny, 1 flat
 
 ## The funny films
 
-- laugh 69, x233.9, 5,488,222 views, 28 s, laugh at 22 s, absurd: A donkey jumps out of a plane with a school bag instead of a parachute. Line: «هذه جنطة مدرس مو مظلة» Why: The donkey mistakes his school backpack for a parachute and jumps out of the airplane. (https://youtu.be/5-4NLGtHgrs)
-- laugh 67, x23.4, 774,505 views, 11 s, laugh at 5 s, exaggeration: A visitor asks if there is a wedding at the house, but the mother explains the young woman is just washing dishes with exaggerated happiness. Line: «هاي المدهوزه تغسل مواعين» Why: The mother uses a funny exaggerated slang word to mock the girl's unusual enthusiasm for washing dishes. (https://youtu.be/o-9hbCTOrYw)
-- laugh 66, x19.7, 296,629 views, 23 s, laugh at 7 s, absurd: Soldiers in traditional white dishdashas rush to board a helicopter during a military drill, provoking amusement from online viewers. Line: «None» Why: Trained military personnel wearing long white dishdashas running like civilians creates an incongruous and comical spectacle. (https://youtu.be/_wR_eidsk1g)
-- laugh 66, x7.9, 6,121,080 views, 16 s, laugh at 13 s, slapstick: Spiderman tries to kill a golden man with a guillotine and then a grinder in a VR game. Line: «فرمته ولك سويته طحين» Why: The player's over-the-top, cartoonish violence and frantic Arabic commentary while crushing the character make the VR antics hilarious. (https://youtu.be/X5hHsPp8UI8)
-- laugh 61, x48.2, 762,863 views, 10 s, laugh at 1 s, absurd: A high school student sets up his study desk on a rooftop overlooking a busy street, creating a humorous contrast between focus and distraction. Line: «None» Why: The absurdity of studying in a place where one is more likely to watch neighbors or contemplate jumping off due to exam stress. (https://youtu.be/kQWN_FohXeQ)
-- laugh 56, x7.8, 125,362 views, 6 s, laugh at 3 s, exaggeration: A man contrasts his confident anticipation of a perfect exam score with his grim realization of numerous mistakes after reviewing the questions. Line: «تعال نحل الأسئلة 😂» Why: The sudden transition from overconfident joy to regretful shock over exam answers highlights the gap between expectation and reality. (https://youtu.be/jVuSZTWTguY)
-- laugh 56, x64.0, 1,605,288 views, 32 s, laugh at 20 s, absurd: An animated cartoon where a donkey and a cat pilots an airplane lost in the clouds without instruments, planning to wander around until they spot the airport. Line: «بعتهن شفتهم زيادة بالطيارة» Why: The pilots sold the plane's GPS and radar as excess weight, leaving them completely lost in the clouds. (https://youtu.be/4fhmVopUgdM)
-- laugh 50, x40.2, 1,448,143 views, 21 s, laugh at 14 s, clever trick: A student offers his teacher a pen to escape homework, but the teacher uses it to assign 20 math problems instead. Line: «راح اكتب لكم عشرين مسألة واجب للبيت» Why: The student tries to bribe the teacher with a pen, but the teacher happily accepts it only to give them more homework. (https://youtu.be/IPzhIl5DGEQ)
-- laugh 49, x12.4, 1,946,155 views, 45 s, laugh at 37 s, absurd: students play a game where they must name only their department, but keep saying the whole university Line: «طبية» Why: participants repeatedly mess up the simple rule of naming just their specific department instead of the whole university (https://youtu.be/JOIUsf3Ih_E)
-- laugh 48, x1541.4, 2,152,610 views, 9 s, laugh at 2 s, absurd: A woman pretends to drive a car while holding a child's toy steering wheel glued to the dashboard. Line: «None» Why: The visual contrast between pretending to drive a real car and holding a small plastic toy wheel attached to the dashboard creates a funny surprise. (https://youtu.be/NRsIo6VFpZM)
-- laugh 44, x37.5, 1,670,957 views, 21 s, laugh at 5 s, slapstick: A man forces another man to drop to the pool table by pretending to shoot him with his finger. Line: «اثبت مكانك، شايف علامة الزائد دي؟» Why: The man pretends his finger is a gun and the other person dramatically drops as if shot. (https://youtu.be/h3c6MTzJqXY)
-- laugh 42, x27.9, 1,817,666 views, 23 s, laugh at 4 s, absurd: A man pretends to hold a gun and orders people on the street to follow his social media accounts. Line: «لأ» Why: People calmly refuse to obey a supposed gun threat, which creates an absurd comedy of non-compliance. (https://youtu.be/jWYIaMIUGVw)
-- laugh 40, x137.2, 8,404,754 views, 26 s, laugh at 24 s, exaggeration: Family prepares the house for winter because it starts to rain. Line: «واكو نفت لو لا» Why: The family panics over rain as if winter arrived. (https://youtu.be/AHeODLY8mFQ)
-- laugh 39, x407.3, 685,851 views, 6 s, laugh at 1 s, other: An upbeat song celebrating school grades. Line: «هلا بالماخذ عشرة وعشرة» Why: It expresses happy pride in school test marks. (https://youtu.be/ttIS2ulSgO0)
-- laugh 33, x42.8, 677,787 views, 7 s, laugh at 3 s, exaggeration: A man contrasts eagerly binge-watching ten one-hour drama episodes daily with struggling to get through a single fifty-minute study lecture. Line: «محاضرة وحدة باليوم أم ال 50 دقيقة» Why: It highlights the contrast between endless effortless entertainment and the painful drag of studying. (https://youtu.be/jNI7SeHle6U)
-- laugh 33, x317.4, 1,382,538 views, 14 s, laugh at 7 s, absurd: A parody of effeminate young men singing sweetly in a rural, harsh Iraqi environment. Line: «له صدر بيده وانا حويده وبرقبته قلادة» Why: The stark contrast between the rugged, bearded young man and his exaggerated, delicate gestures and falsetto singing creates a hilarious dissonance. (https://youtu.be/fnCQD5M7LPM)
-- laugh 32, x27.1, 2,073,148 views, 23 s, laugh at 16 s, anger over nothing: An older man criticizes wedding gifts and threatens to leave. Line: «ابو علاء فتحتواها علينا» Why: The man gets disproportionately upset about how gifts are handed out at a wedding, leading to amused pushback from others. (https://youtu.be/SXw8yqczi8s)
-- laugh 32, x22.0, 2,012,427 views, 18 s, laugh at 15 s, absurd: students look displeased while receiving graduation gifts Line: «None» Why: The recipients of graduation gifts look thoroughly unimpressed and ungrateful despite getting presents. (https://youtu.be/3EuOAweO3OY)
+- laugh 70, x219.8, 5,904,077 views, 28 s, laugh at 21 s, absurd: A donkey mistakenly jumps out of a plane with a school bag instead of a parachute. Line: «هاي جنطة مدرسة مو مظلة» Why: The absurdity of the donkey's mistake and his self-deprecating reaction makes it funny. (https://youtu.be/5-4NLGtHgrs)
+- laugh 67, x5.3, 740,323 views, 16 s, laugh at 9 s, wordplay: A man argues that the Iraqi insult 'anjab' (shut up) is actually a term of endearment. Line: «ترى كلمة انجب غزل بس بطريقة اخرى» Why: The speaker tries to reframe a common, rude insult as a romantic expression, which is absurd and ironic. (https://youtu.be/XwrL25InZtg)
+- laugh 67, x125.4, 473,123 views, 20 s, laugh at 17 s, exaggeration: A dentist jokingly tells her patient that she cannot speak for three weeks, and the patient's husband, who is watching, is delighted. Line: «لا بقولك مش هتتكلمي لمدة تلات اسابيع» Why: The husband's exaggerated reaction to the dentist's absurd medical advice highlights a common, playful trope about wanting a talkative spouse to be quiet. (https://youtu.be/iT_pQkkYEPc)
+- laugh 63, x39.1, 957,654 views, 14 s, laugh at 8 s, poverty or prices: A donkey host explains to his guests, a cat and a mouse, that he cannot serve them salad because the price of tomatoes is too high, leading to a humorous outburst. Line: «نريد طماطة» Why: The absurdity of a donkey, cat, and mouse having a formal dinner conversation about the high price of tomatoes creates a funny, relatable social commentary. (https://youtu.be/OO_-eb9N-e4)
+- laugh 62, x5.8, 655,123 views, 21 s, laugh at 15 s, wordplay: A man tells a classic joke about two brothers named 'Stupid' and 'Nobody' that relies on a misunderstanding of the name 'Nobody'. Line: «اني غبي بس محد غرق» Why: The humor comes from the confusion between the name 'Nobody' and the pronoun 'nobody', creating a circular and absurd dialogue. (https://youtu.be/5_vW0FKo_F8)
+- laugh 56, x13.5, 70,306 views, 13 s, laugh at 2 s, dubbing of a known film: A man records himself walking at night, then turns the camera to show a woman walking past him carrying a large speaker, making him look surprised. Line: «None» Why: The humor comes from the unexpected and absurd sight of a woman carrying a large speaker in the middle of the night, combined with the man's exaggerated reaction. (https://youtu.be/_EP8klj9-lo)
+- laugh 56, x52.7, 852,258 views, 8 s, laugh at 2 s, slapstick: A student sits on a school desk, it collapses, and he falls hard. Line: «None» Why: The sudden, unexpected collapse of the desk and the person's painful fall create a classic slapstick comedic effect. (https://youtu.be/ch4DsShGF_c)
+- laugh 52, x117.8, 2,888,687 views, 33 s, laugh at 26 s, absurd: A donkey and a cat are pilots of a passenger plane, but they have no idea how to fly it. Line: «نشمر العبرية من فوك ونفتر ونرجع» Why: The absurdity of the pilots suggesting they throw the passengers out of the plane to save weight is a classic dark comedy trope. (https://youtu.be/4fhmVopUgdM)
+- laugh 48, x39.4, 1,506,351 views, 20 s, laugh at 14 s, role turned around: A student gives his teacher a marker, hoping to get out of homework, but the teacher uses it to assign even more work. Line: «هسه ارتاحيت، راح اكتبلكم 20 مسألة واجب للبيت» Why: The student's attempt to bribe the teacher backfires, leading to an unexpected and overwhelming consequence. (https://youtu.be/IPzhIl5DGEQ)
+- laugh 47, x51.6, 416,101 views, 39 s, laugh at 27 s, fear of mother or wife: An elderly man flirts with three young women, but when an older woman offers her number, he panics and runs away. Line: «يابا اني طالب رقم مو طلب زواج» Why: The man's sudden shift from confident flirt to terrified victim when he realizes the woman is his age creates a humorous contrast. (https://youtu.be/BzyFp2y2mcw)
+- laugh 44, x430.5, 733,750 views, 6 s, laugh at 1 s, other: A cartoon character celebrates getting a perfect score on a math exam while dancing. Line: «هلا بالماخذ عشرة وعشرة» Why: The animation captures a relatable and joyful moment of a student celebrating a perfect grade, which resonates with the audience's own experiences. (https://youtu.be/ttIS2ulSgO0)
+- laugh 41, x31.3, 606,062 views, 18 s, laugh at 7 s, small lie exposed: A girl pretends her contact lenses fell out due to the evil eye, but her exaggerated reaction and obvious manipulation make it a joke. Line: «يما عدساتي» Why: The audience recognizes the girl is faking the situation for attention, making her dramatic reaction humorous. (https://youtu.be/JTVWKVPTM1Y)
+- laugh 36, x53.1, 1,176,068 views, 27 s, laugh at 12 s, other: A young woman flirts with a public figure, causing him to blush and laugh. Line: «ان شاء الله الجفيه بلون گلبج تصير» Why: The unexpected and charming flirtation catches the public figure off guard, leading to a genuine and shy reaction that the audience finds endearing. (https://youtu.be/UdtdH6zEuiY)
+- laugh 34, x167.7, 6,277,874 views, 5 s, laugh at 1 s, absurd: Three people argue over what shape they are drawing in the sand, which looks like a letter or a number. Line: «والله ثمانية» Why: The humor comes from the absurdity of the three characters intensely arguing over a meaningless, poorly drawn shape in the sand. (https://youtu.be/1mJlRq7loYU)
+- laugh 32, x26.7, 139,134 views, 17 s, laugh at 5 s, clever trick: A couple uses AI to create a video of them together in a house, but the audience quickly realizes it is fake. Line: «خلي يفكون بيدي» Why: The audience finds it amusing that the couple used AI to simulate a romantic moment together, which is a popular trend. (https://youtu.be/vtRpQpOsL50)
+- laugh 24, x45.9, 283,907 views, 20 s, laugh at 12 s, wordplay: A man recites a poetic verse about 'closing eyes' to change one's destination, which viewers then humorously adapt to complain about rising food prices. Line: «شد عين النواس لشواطي تروح» Why: The audience subverts the poetic, metaphorical meaning of the speaker's words by applying the same phrasing to the literal, mundane struggle of rising food prices. (https://youtu.be/r7w-mtKI8i4)
+- laugh 19, x31.3, 979,509 views, 17 s, laugh at 7 s, wordplay: Two women argue over a number drawn in the sand, but it is actually the Arabic letter 'dal'. Line: «والله اثنين» Why: The characters are so focused on their argument that they fail to realize the shape they are drawing is a letter, not a number. (https://youtu.be/nhueA0c1E5g)
+- laugh 8, x76.6, 102,813 views, 8 s, laugh at None s, other: A police officer adopts an abandoned baby he found on the street and names him 'Watan' (Homeland). Line: «None» Why: The video is not intended to be funny; it is a heartwarming news story about an act of kindness that has moved the audience. (https://youtu.be/5ty8CzOTZeo)
 
 ## Lines that people repeated under a film
 
-- «ابو علاء» 33 | «برد گلبي» 8 | «الي رد» 7 of 100 (x27.1, شيخ يعترض على توزيعات العرس: «لو ما كرايبي، جان عف)
-- «عدم رسوب» 8 | «سنه عدم» 3 of 27 (x5.9, عاجل الدور الثالث وسنة عدم رسوب 2026 )
-- «ممكن انا» 6 of 22 (x0.8, اسوي للبنات فقط💗✨✨ #ايقنت #اكسبلور #kpop #blackpin)
-- «يا بحر» 21 | «بنحبك يا» 15 of 100 (x27.9, كلو يسمع الكلام باحترام😂🔫❤️ #اكسبلور #ضحك #العراق )
-- «سيف سلمان» 4 of 8 (x4.9, جيب المصحف يحلف عليه.. سيف سلمان: يمكن حسين مهدي ص)
-- «كلمة المرور» 4 of 18 (x7.6, نسيت كلمة السر في مبادرة وطن؟ الحل النهائي لاسترجا)
-- «شهر اول» 8 | «اكو امل» 6 | «امل اعفاء» 5 of 46 (x14.7, طلاب العراق 🥺 #سادسيون #طلاب_العراق #اكسبلور #تحفي)
-- «وين راسة» 17 | «راسه وين» 6 | «احلام العصر» 6 of 100 (x2.5, مجودي يكدر يوكف على ايده 🙌😂#مجودي #جودي #نت_iraq)
-- «حظرتك تشارك بمظاهرات غذا مع الاستاذ» 4 | «تكدر حظرتك تشارك بمظاهرات غذا مع» 4 | «تشارك بمظاهرات غذا مع الاستاذ حيدر» 4 of 25 (x1.3, عاجل التحميل ب ٣ مواد #سادسيون #طلاب_العراق)
-- «تحشيش تحشيش عراقي» 3 | «فيديوهات مضحكة» 3 of 16 (x59.7, توم وجيري تحشيش #ريلز #اكسبلور #shorts #reels #توم)
-- «مليون دولار» 3 of 7 (x0.8, العبودي: العراق خسر أكثر من 700 مليون دولار خلال أ)
-- «الدوام في» 3 of 9 (x4.3, عاجل 🔴 تعطيل الدوام الرسمي للطلاب بسبب الأمطار الغ)
-- «يا بطل» 3 of 20 (x0.3, تشرين ثورة الاحرار #العراق)
-- «تريد تنجح» 3 | «تم يروحا» 3 of 13 (x1.2, اكتبو#اكسبلور#ستوريات#ستوريات_انستا#ستوريات_حزينه#)
-- «يصير عمر» 14 | «عمر البنيه» 10 | «عمرها سنه» 5 of 100 (x5.1, سؤال #اكسبلور #ضحك #تيك_توك #كوميديات #تحشيش #هتضح)
-- «امسح منشورك» 4 of 30 (x2.0, إطلاق نار بمظاهرة لميليشيا الكتـ ـائب بالقرب من جر)
-- «احلى لايك» 3 of 23 (x1.2, سعر مثقال الذهب اليوم في العراق بالدينار العراقي)
-- «اسم اللعبه» 6 | «اسم لعبة» 3 | «شو اسم» 3 of 47 (x8.3, #foryou #العراق #vrchat #السعودية #fyp حرامي سعره )
+- «ابو عطوان» 10 of 28 (x1.0, #الشعب_الصيني_ماله_حل #اكسبلور #ابو_عطوان #pov #مي)
+- «كل عام» 33 | «عام وانتَ» 21 | «وانتَ بداية» 9 of 100 (x1.3, سمعتوا 🤨؟.  #foryou #اكسبلور #العراق #ضحك #كوميديا)
+- «حجي حسن» 5 of 13 (x7.8, #الشعب_الصيني_ماله_حل. الشغله مشكوك بيها عبوسي 🙂)
+- «أستاذ سيف» 15 | «منك أستاذ» 4 | «قرارنا عراقي» 4 of 68 (x7.5, بسبب عبارة "سيف باراك" .. مشادة كلامية بين سيف رعد)
+- «أم فهد» 4 | «منو أم» 3 of 8 (x2.8, 🥲💔كرومة عراقية تصميم شاشة سوداء شعر عراقي بدون حقو)
+- «الف تحيه» 4 of 15 (x1.3, مو زين، مضربتج راجدي؟ رغد نعمة لأم قصي: كفشتيني خا)
+- «كأس العالم» 4 of 19 (x2.8, اسبانيا فازو على ميسي ورونالدو#اكسبلور #fypシ゚ #اهم)
+- «مع الزيدي» 4 of 13 (x13.2, الكــتائب تعلن انتهاء الوساطة مع الزيدي | #بوضوح م)
+- «جي بي تي» 10 | «شات جي بي» 4 of 58 (x0.9, هل تعلم 😱 ان الشات جي بي تي مسلم سني)
+- «حوت أزرق» 15 | «الحوت القاتل» 6 | «الحوت الازرق» 5 of 90 (x1.3, الجزء ٢ | أخطبوط عملاق مدرّع 🐙 ضد ١٠٬٠٠٠ قرش… بس ط)
+- «ابو عطوان» 8 of 52 (x7.7, #الشعب_الصيني_ماله_حل. ولايكعد راحه)
+- «تنين البحر» 13 | «بحجم جبل» 5 | «سلطعون بحجم» 3 of 86 (x2.3, ٣ | حوت أزرق 🐋 ضد ملك القروش… والتاج صحّى وحش العم)
+- «سبايدر مان» 8 | «مان خرب» 3 of 53 (x16.9, #الشعب_الصيني_ماله_حل #اكسبلور #اشتراك #ميمز #المد)
+- «تحشيش تحشيش عراقي» 3 | «فيديوهات مضحكة» 3 of 17 (x51.3, توم وجيري تحشيش #ريلز #اكسبلور #shorts #reels #توم)
+- «يصير عمر» 15 | «عمر البنيه» 12 | «عمر أخته» 3 of 100 (x5.1, سؤال #اكسبلور #ضحك #تيك_توك #كوميديات #تحشيش #هتضح)
+- «تسلل بليل» 3 of 10 (x0.3, الجزء ٣ | صواريخ وحيوانات 🚀 ضد جيش الدبابير… بس خط)
+- «فخ عسل» 3 of 17 (x0.2, ١٠٬٠٠٠ دبور ضد نحلة صغيرة وحدة 🐝 تحتاج جيشك! #shor)
+- «صالح الأزرق» 12 | «استاذ صالح» 7 | «كل الاحترام» 4 of 80 (x5.9, كنت اظن هذا الرجل معادي للرئيس السوري ولكن بعد هذا)
+- «جمهورية دولة العراق» 3 of 16 (x2.9, الإعلامي الإيراني حكم أمهز: الزيدي في عين والفصائل)
+- «هؤلاء خونه» 3 of 16 (x2.6, بغداد تعتقل شورى الكتائب.. والاعترافات تكشف أسرار )
+- «احمد الشريفي» 3 of 15 (x1.9, "حكومة الزيدي قد تكون الفرصة الأخيرة" .. أحمد الشر)
+- «وين راسه» 14 | «وين جماعة الي عادو» 4 | «احلام العصر» 5 of 100 (x2.4, مجودي يكدر يوكف على ايده 🙌😂#مجودي #جودي #نت_iraq)
+- «ابو جنة» 14 | «ابو سعديه» 10 | «أبو صگر» 9 of 100 (x0.8, تابعني وخذلك فره بلقنا اذا تريد تضحك#shortvideo #ا)
+- «صوتك حلو» 14 | «خان الذهب» 10 | «صوته حلو» 8 of 100 (x10.1, ضلمه ودرب عاثور😂 #foryou #اكسبلور #العراق #ضحك)
+- «اني مواليد» 14 | «مواليد وينكم» 8 | «أنا مواليد» 6 of 100 (x0.4, يمعودين وينكم🫣💔 #foryou #اكسبلور #العراق)
+- «جنت نايم» 3 of 22 (x0.4, #الشعب_الصيني_ماله_حل #اكسبلور #اشتراك #رعب #حقوقي)
+- «المركز الاول» 3 of 22 (x0.6, وشاركت بالمسابقه🤍  #اكسبلور #kpop #viral #shorts #)
+- «الصداع العنقودي» 3 of 23 (x1.4, كان راح يقلع سنه السليم الساعة ٢ بالليل.. والمفاجأ)
+- «اخر سنه» 13 | «مقداد نجح» 6 | «بل سادس» 3 of 100 (x5.8, تابعني وخذلك فره بلقنا اذا تريد تضحك#shortvideo #ا)
 - «ابو الصوف وين راح» 3 of 24 (x1.9, فصوع زعل صبريه ورجعها لبيت اهلها شوفو ابو صابر شسو)
-- «ترد اخي انا طالب مدرسه ومنتظر» 7 | «بس الان تحولت خارجي اذا اجه» 7 | «تحولت خارجي اذا اجه قرار التحميل» 7 of 57 (x0.6, أخبار مفرحه التحميل ب ٣ مواد قريبا ؟ )
-- «هاي الرايه» 12 | «هذه الراية» 8 | «علم العراق» 7 of 99 (x8.8, رجل مرور لميليشيا الكتـ ـائب: "ارفع علم العراق")
-- «بنحبك يا» 12 | «يا بحراوي» 11 of 100 (x3.5, اثبت مكانك🔫😂❤️ #اكسبلور #كوميديات #السعودية #العرا)
-- «نور عيني» 3 of 26 (x0.6, الشرير وصل نفذو التعليمات🔫❤️😂 #اكسبلور #العراق #ضح)
-- «العمالة المصرية» 3 of 26 (x5.7, رفع التاشيرة بين العراق ومصر #العراق #مصر #القاهرة)
-- «استاذ نجحت» 5 | «التحميل ثلاث مواد» 3 of 44 (x1.0, عاجل تم اعلان نتائج الثالث متوسط #ثالث_متوسط #طلاب)
-- «يشمر روحه» 11 | «حتى من» 6 | «من يضوج» 6 of 100 (x48.2, طالب السادس من يريد يقرأ 😂🫢 #سادسيون #طلاب_العراق )
+- «احنه نحبك» 12 | «بس احنه» 6 | «ليش مو» 4 of 100 (x2.1, فيديو مهم لسنة 2027: #foryou #اكسبلور #العراق)
+- «الشيخ وليد» 12 | «وليد اسماعيل» 8 | «سيادة الرئيس» 5 of 100 (x7.2, لماذا الشيخ وليد اسماعيل اختار الرئيس السوري #الشر)
 - «من لا من» 10 | «لا من مو» 6 | «لا مو» 7 of 92 (x25.6, امسميه #اكسبلور #ضحك #تيك_توك #كوميديات #تحشيش #مس)
-- «ام قصي» 4 of 37 (x1.4, أم قصي: رحت لأمريكا وعفتها... مثل طيبة العراق ما ن)
 - «من لا من» 9 | «لا مو» 9 | «من لا ها» 6 of 84 (x12.7, اله اكتلج اليوم #اكسبلور #تحشيش #كوميديات #تيك_توك)
-- «حوري جايبة» 10 | «جايبه العشيرة» 7 | «اهل حوري» 5 of 96 (x12.6, التشجيع الي يحتاجة كل طالب✨🎓#تخرج #اكسبلور #ترند #)
-- «انت طيب» 4 | «ماكو زعل» 3 | «ربي يحفظك» 3 of 39 (x2.0, سعر الذهب اليوم في العراق صباح اليوم الخميس 2026/1)
-- «بلد النفط» 3 of 30 (x4.4, «الثلج جاي والنفط ما جاي».. نفط التدفئة في كردستان)
-- «مش عامل» 3 of 31 (x12.6, لايك واشتراك احسنلك😂🔫❤️ #اكسبلور #ضحك #العراق #الس)
-- «وزير التربيه» 4 of 42 (x0.8, انهيار جزء من سقف مدرسة ابتدائية في بغداد)
-- «شهاب ريال» 9 | «صدك ريال» 5 | «صدك شهاب» 5 of 96 (x4.9, حبيتت😭✨ #اكسبلور #ايقنت #ترند #اهميه #اعتني #لايك )
-- «ممكن تثبيت» 3 of 32 (x0.4, #العراق #اكسبلور #المغرب #السعودية #طبخ)
-- «اخويا بحر» 9 of 99 (x21.0, ادي اخرة ال مينفذش التعليمات🔫😂بحبكم كلكم❤️ #اكسبلو)
-- «القوات الامنيه» 9 | «عاش العراق» 8 | «علم العراق» 6 of 100 (x2.3, القوات الأمنية تصادر أعلام ميليشيا الكتـ ـائب في ب)
-- «اني معدلي» 9 | «معدلي شنو» 6 | «استاذ معدلي» 5 of 100 (x3.1, طالب سادس اكتب معدلك 🫡 #سادسيون #طلاب_العراق)
-- «اني اخذت» 3 of 37 (x64.4, مدرسي | تعلّم بذكاء مع منصتك التعليمية العراقية #م)
-- «مدارس المتفوقين» 7 | «المدارس العادية» 5 | «المتفوقين و» 4 of 95 (x7.9, وزارة التربية ترفع كلمة المتفوقين من أسماء المدارس)
-- «هاي الفلوس» 3 | «مو حرامية» 3 of 42 (x10.9, ماجد المهندس يعاتب جمهوره: «تره إحنا مو حرامية»)
-- «كلش يستحي» 7 | «الارهاب الاجتماعي» 5 | «كلش خجول» 5 of 99 (x0.8, مجودي ليش خجول 🤔😅#مجودي#جودي#نت_iraq)
-- «انااا بليز» 6 | «انا مشتركة» 4 | «ممكن انا» 3 of 85 (x1.6, انتضرو بارت4 يلي ما طلعتهم ☕✨ #ايقنت #اكسبلور #lif)
-- «سفن مع» 4 | «كيف سفن» 3 of 58 (x2.3, #السعودية #اكسبلور #العراق #عشاءلذيذ #طبخ)
+- «جاكيت ليسا» 9 of 85 (x91.1, معقول جونكوك حط سترة ليسا؟! 😧#ليسا #جونكوك #Shorts)
+- «مره بلعت» 9 | «اني بلعت» 3 | «بس ما» 3 of 88 (x12.7, إذا الطفل بلع دگمة… الصمونة والإصبع ممكن تحوّل حال)
+- «درع عملاق» 3 of 31 (x0.3, الجزء ٢ | قنبلة عسل نووية 💣 ضد ١٠٬٠٠٠ دبور… بس الم)
+- «و افتخر» 3 of 31 (x1.8, فكـ@رتي قبل أن تقارن أقرأ التاريخ🔥 #اهميه #viral #)
+- «من امريكا» 3 of 31 (x16.3, بغداد تغلق معبرين مع إيران وسوريا وتتحدى أربيل في )
+- «سلطنه عمان» 8 | «جيش عمان» 3 of 85 (x0.4, فرق 7 أصوات بس! 😱🏆 كأس العرب للمشتركين | الجزء الث)
+- «الاخطبوط العملاق» 9 | «نجيب الاخطبوط» 6 | «الحوت الازرق» 5 of 99 (x2.1, ١٠٬٠٠٠ قرش ضد سلحفاة صغيرة وحدة 🐢 تحتاج جيشك! #sho)
+- «سلطنة عمان» 9 | «عمان عمان عمان» 6 | «يا عمان» 5 of 99 (x0.8, العراق ضد عُمان! 🇮🇶🔥🇴🇲 نهائي كأس العرب للمشتركين 🏆)
+- «كمال الحيدري» 9 | «كل الصحابه» 5 | «ليس كل» 3 of 99 (x9.3, اجمل كلام من المرجع الشيعي كمال الحيدري)
+- «شبيك ما شايف» 9 | «ضحكت مجودي» 5 | «شبيك ماشايف» 5 of 100 (x1.1, منو أخت مجودي الحقيقية؟🤔😂#مجودي #جودي #نت_iraq)
+- «لو درجاتي» 9 | «اني لو» 6 | «أنته كافييييييييي» 6 of 100 (x4.4, تابعني وخذلك فره بلقنا اذا تريد تضحك#shortvideo #ا)
 
 ## What Iraqis write under many films
 
-ونعم الوكيل (32)، ما شاء (19)، ان شاء (16)، الحمد لله (11)، مجودي وجود (11)، الشعب العراقي (10)، ولا قوة (10)، قوة الا (10)، ليش ما (9)، في العراق (9)، من كل (8)، الخير والعافية (7)، ابو صابر (6)، توم وجيري (6)، شنو اسم (6)، صباح الخير (6)، لا اله (5)، اله الا (5)، جبس مجودي (5)، بس ما (5)، كل من (5)، جرف الصخر (5)، لا حول (5)، الدور الثالث (5)، عاشت ايدك (5)، تحميل مواد (5)، تسلم يدك (5)، الجزء الثاني (4)، في السعوديه (4)، مجود وجود (4)، يا عمري (4)، اكثر من (4)، مع الاسف (4)، عاشت ايدج (4)، يارب العالمين (4)، استاذ اني (4)، بثلاث مواد (4)، تسلم ايدك (4)، الف عافيه (4)، عليه وسلم (3)، ضحك عراقي (3)، عراقي ضحك (3)، بس انا (3)، الف مبروك (3)، اول مره (3)، من الضحك (3)، شيبس مجودي (3)، انا ما (3)، السلام عليكم (3)، كل شي (3)، من لا (3)، لا من (3)، دو لا (3)، بحبك يا (3)، انا بحبك (3)، اني اسمي (3)، عن العراق (3)، من العراق (3)، وانا اليه (3)، اليه راجعون (3)
+الحمد لله (17)، يارب العالمين (17)، ان شاء (16)، انا من (15)، ما شاء (14)، ونعم الوكيل (14)، من العراق (10)، من كل (9)، لا اله (8)، اله الا (8)، مشتركة جديدة (8)، ابو صابر (7)، وسلم وبارك (7)، ليش ما (7)، من الضحك (7)، الف مبروك (7)، مجودي وجود (7)، اول مره (7)، من سوريا (7)، عليه وسلم (7)، تحيا الجزائر (7)، توم وجيري (6)، اكثر من (6)، فسيح جناته (6)، ابو عدي (6)، من اليمن (6)، يا رب (6)، امين يارب (6)، ذكاء اصطناعي (6)، صل وسلم (5)، الشعب السوري (5)، ما عندي (5)، اني من (5)، ابو عداي (5)، عليك يا (5)، الف رحمه (5)، عاش العراق (5)، عليه السلام (5)، احمد الشرع (5)، انا مشترك (4)، مشترك جديد (4)، الجزء الثاني (4)، كوميديا عراقية (4)، جبس مجودي (4)، العراق العظيم (4)، كل شي (4)، الرحمن الرحيم (4)، حتى لو (4)، كل خير (4)، نعمة الإسلام (4)، الصلاة والسلام (4)، العراق العراق (4)، الجزائر تحيا (4)، صح لسانك (4)، السلام عليك (4)، ولا قوة الا (4)، مع الاسف (4)، يا شيخ (4)، هذا الكلام (4)، الرئيس احمد (4)
 
 ## Dictionary (sure ones)
 
-- **العراق** (633 Iraqi, 23 other): جمهورية العراق، بلد الرافدين والوطن [neutral, all] العراق كله يدور على شاحنة وما لكوا!
-- **بس** (803 Iraqi, 202 other): لكن، أو فقط وحسب [neutral, all] ردت أشتري لفة بس ما عندي فلوس!
-- **اني** (485 Iraqi, 72 other): أنا (ضمير المتكلم) [neutral, all] اني شعليه، هو وكّع الماعون وحده!
-- **مو** (452 Iraqi, 72 other): أداة نفي بمعنى ليس، أو للاستفهام التقريري [neutral, all] مو كتلك عوف البزونة بحالها؟
-- **هاي** (418 Iraqi, 23 other): هذه (اسم إشارة للمؤنث أو للحادثة) [neutral, all] هاي شسويت بالمطبخ ولك؟
-- **ليش** (348 Iraqi, 42 other): لماذا، لأي سبب [neutral, all] ليش ما تكعد راحة فد دقيقة؟
-- **شنو** (333 Iraqi, 21 other): ماذا أو ما هو (للاستفهام والتعجب) [neutral, all] شنو هذا الكائن الغريب الغاط بالطين؟
-- **من** (1747 Iraqi, 874 other): حرف جر للابتداء أو التبعيض (مِن) [neutral, all] اطلع من الغرفة لا اشمرك بالنعال!
-- **ما** (992 Iraqi, 432 other): أداة نفي بمعنى لا أو لم [neutral, all] ما أدري وين راحت المفاتيح مالت الباب!
-- **لان** (233 Iraqi, 24 other): لأنّ، لبيان التعليل والسبب [neutral, all] ما أكلت لان طعمه مثل الصابون!
-- **وين** (249 Iraqi, 36 other): أين (للسؤال عن المكان) [neutral, all] وين ضام الچبس عني طلعه هسة!
-- **اي** (318 Iraqi, 74 other): نعم (للموافقة) أو أداة استفهام وتحديد [neutral, all] اي، هسة افتهمت السالفة كلها!
-- **اذا** (280 Iraqi, 59 other): إذا، أداة شرط بمعنى لو أو إن [neutral, all] اذا تضحك بعد مرة أطردك برة!
-- **هذا** (501 Iraqi, 176 other): اسم إشارة للمفرد المذكر القريب [neutral, all] هذا شديسوي بنص الشارع من الصبح؟
-- **الي** (555 Iraqi, 212 other): الذي/التي (اسم موصول) أو كتابة لـ(إلى) [neutral, all] الولد الي واكف هناك أخذ قوطيتي!
-- **يعني** (295 Iraqi, 73 other): يُقصد به، وتستعمل للربط والتفسير [neutral, all] يعني ما تگدر تسكت خمس دقايق؟
-- **هم** (197 Iraqi, 15 other): أيضاً، كذلك [neutral, all] اني هم اريد لفة وياكم شباب!
-- **لو** (372 Iraqi, 122 other): أو (للتخيير) أو لو الشرطية [neutral, all] تريد جاي لو شربت برتقال؟
-- **بل** (168 Iraqi, 23 other): في الـ (رسم صوتي لحرف الجر مع التعريف) [neutral, all] شفتك بل سوق تركض ورا الطلي!
-- **لا** (617 Iraqi, 277 other): أداة نهي أو نفي (لا/كلا) [neutral, all] لا تشرب الجاي حار يحرك لسانك!
-- **الوكيل** (153 Iraqi, 19 other): الله المتكفل بالأمور في عبارة حسبي الله [angry, all] نعم الوكيل بيك، حرگت الگيمر كله!
-- **راح** (196 Iraqi, 44 other): سوف (للاستقبال) أو ذهب وغادر [neutral, all] راح اوگع من الضحك على شكلك!
-- **عن** (227 Iraqi, 63 other): حرف جر للمجاوزة أو بمعنى بخصوص وحول [neutral, all] احجيلي عن الفلم شصار بنهايته؟
-- **استاذ** (167 Iraqi, 36 other): لقب احترام للمعلم أو لمخاطبة أي شخص بلباقة [friendly, all] استاذ فدوة نجحني حتى لو بحافة الخمسين!
-- **بعد** (227 Iraqi, 67 other): مزيداً، أو بعد ذلك، وتأتي تحبباً (يا بعد روحي) [friendly, all] يا بعد روحي جيبلي مي وياك!
-- **ابو** (180 Iraqi, 43 other): صاحب كذا، أو كنية لمناداة الرجل [friendly, all] هلا بأبو جاسم، شوكت ناكل باچة؟
-- **هسه** (139 Iraqi, 5 other): الآن، في هذا الوقت الحاضر [neutral, all] هسه تجيب الصمون لو اروح اني؟
-- **هيج** (179 Iraqi, 3 other): هكذا، بهذا الشكل أو المقدار [teasing, all] ليش تسوي بوجهك هيج مثل المخبل؟
-- **ونعم** (156 Iraqi, 33 other): كلمة مدح وثناء أو ضمن الاسترجاع والدعاء [friendly, all] والله ونعم منك ومن أصلك الطيب!
-- **اريد** (117 Iraqi, 10 other): أُريد، أرغب في الحصول على شيء [neutral, all] اريد انام، كافي هوسة وطقطقة!
-- **مثل** (132 Iraqi, 22 other): شبيه بـ، كـ (أداة تشبيه ومقارنة) [neutral, all] طالع كشخة اليوم مثل العريس!
-- **الف** (153 Iraqi, 33 other): العدد ١٠٠٠، ويستعمل للتكثير والتهنئة [friendly, all] الف عافية على گلبك يا طيب!
-- **يصير** (129 Iraqi, 21 other): يحدث ويقع، أو يُصبح [neutral, all] شديصير هنا؟ شنو هاي الهوسة كلها؟
-- **شلون** (134 Iraqi, 4 other): كيف، للسؤال عن الحال أو الطريقة [neutral, all] شلون سويت هاي الدگة الناقصة بيا؟
-- **حتى** (300 Iraqi, 116 other): لكي، أو بمعنى أيضاً وتفيد الشمول [neutral, all] حتى البزونة مالتنا طفرت من الخوف!
-- **كلش** (113 Iraqi, 5 other): جداً أو كثيراً للغاية [friendly, all] الأكل جان كلش طيب، مسحت الصينية!
-- **يا** (739 Iraqi, 387 other): أداة نداء للمخاطب أو للدعاء [friendly, all] يا معود وين عايفنا ورايح؟
-- **سنه** (118 Iraqi, 21 other): عام أو مدة زمنية محددة [neutral, all] صار لي مية سنة منتظرك تنزل!
-- **صحيح** (98 Iraqi, 8 other): حق وصواب لا ريب فيه [friendly, all] صحيح حظي فكر بس كلبي طيب!
-- **اكو** (124 Iraqi, 3 other): يوجد أو يتوفر [neutral, all] اكو لفة كباب زايدة لو أنام؟
-- **امريكا** (98 Iraqi, 12 other): دولة الولايات المتحدة الأمريكية [neutral, all] عبالك عايش بأمريكا ومحد يكدر يحاجيك!
-- **مال** (110 Iraqi, 3 other): خاص بـ أو تابع لشيء معين [neutral, all] هاي السوالف مال دروب بعد ماتمشي!
-- **كله** (99 Iraqi, 16 other): جميعه وبأكمله دون استثناء [neutral, all] الصحن كله طار برمشة عين!
-- **صار** (114 Iraqi, 24 other): أصبح، أو مضى عليه وقت [neutral, all] صار شكلك يضحك من الخرعة!
-- **تم** (104 Iraqi, 19 other): حَصَل وأُنجز الأمر بنجاح [friendly, all] تم القصف بنجاح وبدون خساير!
-- **الشعب** (150 Iraqi, 44 other): عامة الناس والمواطنون في الدولة [neutral, all] الشعب كله طالع يتونس وإحنا كاعدين!
-- **زين** (83 Iraqi, 5 other): جيّد، وتأتي لبدء الحديث بمعنى حسناً [friendly, all] زين وإذا ما لكينا صمون شنسوي؟
-- **مواد** (107 Iraqi, 2 other): المقررات والمناهج الدراسية [neutral, young] شايل ثلاث مواد وعباله طالع الأول!
-- **عاشت** (81 Iraqi, 4 other): سَلِمت، وهي عبارة شكر وثناء [friendly, all] عاشت إيدك على هالطبخة الماحروكة!
-- **حسبنا** (81 Iraqi, 4 other): كافينا ومعتمدنا ومغنينا [neutral, all] حسبنا الله، وكعت الماعون من إيدك!
-- **بيه** (76 Iraqi, 7 other): فيه أو بداخله [neutral, all] جيب الجدر خاف بعد بيه حكاكة!
-- **كل** (502 Iraqi, 258 other): جميع، وتفيد العموم والشمول [neutral, all] كل ما نطلع تطلع لنا سالفة!
-- **دولة** (74 Iraqi, 5 other): الحكومة أو الكيان والنظام السياسي [neutral, all] مسوي روحه دولة وهو يضيع بالدربونة!
-- **احنه** (96 Iraqi, 2 other): نحن، ضمير المتكلمين لجماعة المتحدثين [friendly, all] إحنه العراقيين نضحك حتى بالمصايب!
-- **جاي** (78 Iraqi, 11 other): قادم، وتفيد الاستمرار في الفعل المضارع [neutral, all] جاي أباوع عليك ولا تسوي بريء!
-- **ماكو** (146 Iraqi, 1 other): لا يوجد أو غير متوفر بتاتاً [neutral, all] فتحت الثلاجة وماكو غير الماي البارد!
-- **هل** (112 Iraqi, 29 other): هذا أو هذه، وتأتي أحياناً للاستفهام [neutral, all] شنو هل ورطة اللي وكعنا بيها!
-- **بي** (74 Iraqi, 9 other): فيه أو بداخله (مخفف بيه) [neutral, all] تلفوني طفى وما بي شحن بعد!
-- **عراقي** (78 Iraqi, 3 other): منسوب إلى دولة العراق وأهله [friendly, all] ماكو غير العراقي يفهم هاي السالفة!
-- **يمه** (73 Iraqi, 10 other): يا أمي، وتفيد التعجب والدهشة والخوف [joking, all] يمه الحكي لي، البزونة تباع صفح!
-- **فدوه** (73 Iraqi, 3 other): فداء لك، وتفيد المحبة والتودد والاستعطاف [friendly, all] فدوة لعمرك جيب صمون وياك!
-- **فقط** (70 Iraqi, 9 other): فحسب ودون زيادة، وتفيد الحصر [neutral, all] انطيني خمس دقايق فقط وأكون يمك!
-- **عمي** (73 Iraqi, 11 other): شقيق الأب، وتستعمل لجذب الانتباه والتعجب [friendly, all] عمي إنت بطران، صدك تحجي؟
-- **سادس** (71 Iraqi, 3 other): المرحلة الدراسية السادسة، خاصة البكالوريا [neutral, young] بعدك بالسادس لو شيب راسك مثلي؟
-- **اكل** (66 Iraqi, 4 other): طعام ومأكولات [friendly, all] أهم شي بالطلعة كلها هو الأكل!
-- **المفروض** (69 Iraqi, 3 other): الواجب حدوثه أو المتوقع منطقياً [neutral, all] المفروض إنت تداوم مكاني وتخلصني!
-- **صدك** (115 Iraqi, 1 other): حقاً وبجدية تامة دون كذب [neutral, all] صدك تحجي لو بس تشاقى وياي؟
-- **بيها** (64 Iraqi, 4 other): فيها أو حدث لها شيء [neutral, all] السالفة شكل بيها إنّ مو طبيعية!
-- **شوكت** (76 Iraqi, 2 other): متى [neutral, all] شوكت تخلص هالخبصة ونستريح؟
-- **شكد** (74 Iraqi, 2 other): كم أو كم هو كبيراً [friendly, all] شكد تحب السوالف والضحك يا معود!
-- **ان** (328 Iraqi, 159 other): أن المصدرية [neutral, all] اريد أن أفتهم شنو الصار بالضبط.
-- **هذه** (138 Iraqi, 47 other): هذا أو هذه [neutral, all] هذه الولد كل يوم يسويلنا سالفة!
-- **اكبر** (157 Iraqi, 58 other): الأكبر حجماً أو مقداماً [joking, all] انت أكبر جذاب شفته بحياتي!
-- **شو** (109 Iraqi, 32 other): لماذا أو كيف أو كأنما [joking, all] شو كاعد من الوكت اليوم خير؟
-- **جان** (99 Iraqi, 1 other): كان أو فجأة [friendly, all] جان كعدت عاقل بدل هالمشاكل!
-- **ايدك** (69 Iraqi, 12 other): يدُك [friendly, all] عاشت ايدك على هالطبخة المعتبرة!
-- **خطيه** (94 Iraqi, 1 other): مسكين أو يثير الشفقة [friendly, all] خطية انكسر خاطره وسكت.
-- **الاكل** (78 Iraqi, 17 other): الطعام [friendly, all] الاكل اليوم يجنن عاشت الأيادي!
-- **الدولة** (91 Iraqi, 1 other): الحكومة والنظام العام [neutral, all] لو الدولة تهتم بينا جان ارتاحنا.
-- **ينزل** (57 Iraqi, 3 other): ينزل مكان أو يصدر المقطع [neutral, all] شوكت ينزل المقطع الجديد بالقناة؟
-- **حسبي** (76 Iraqi, 17 other): كفايتي من الله لرد الحق [angry, all] حسبي الله ونعم الوكيل بكل ظالم!
-- **انتم** (72 Iraqi, 15 other): أنتم للجمع [neutral, all] انتم وين جنتوا من صارات الخبصة؟
-- **الفساد** (55 Iraqi, 5 other): استغلال السلطة والسرقة [angry, all] شوكت نخلص من هالفساد ونعيش براحة؟
-- **بحبك** (95 Iraqi, 27 other): أحبك [friendly, young] ولك بحبك يا غالي شنو هالحلاوة!
-- **ومن** (77 Iraqi, 18 other): وَمنْ أو وَمِنْ [neutral, all] طلعت من البيت ومن بعدها ما شفته.
-- **فلوس** (61 Iraqi, 10 other): أموال [neutral, all] الفلوس طارت وما ندري وين راحت!
-- **الا** (198 Iraqi, 86 other): إلا باستثناء [neutral, all] ما اروح لأي مكان الا وياك.
-- **الحكومة** (77 Iraqi, 1 other): السلطة التنفيذية [angry, all] لازم الحكومة تشوف حل لهالمهزلة!
-- **يرحمه** (73 Iraqi, 1 other): يتغمده الله برحمته [neutral, all] الله يرحمه كان زلمة طيب.
-- **محد** (55 Iraqi, 2 other): لا أحد [neutral, all] محد يقدر يغلبني بهاللعبه!
-- **استمر** (72 Iraqi, 17 other): واصل عملك الرائع [friendly, young] عاشت ايدك بطل، استمر وما عليك!
-- **تسلم** (52 Iraqi, 7 other): شكراً لك وحفظك الله [friendly, all] تسلم يا الوردة ما تقصر أبد.
-- **منو** (73 Iraqi, 18 other): مَن [neutral, all] منو هذا اللي يدق الباب هسع؟
-- **هيه** (49 Iraqi, 3 other): هيَ [neutral, all] هيه السالفة كذابة من الأساس!
-- **مبين** (49 Iraqi, 5 other): واضح وظاهر [neutral, all] مبين عليك تعبان ومحتاج نوم.
-- **عراق** (68 Iraqi, 1 other): العراق الوطن [friendly, all] أهل العراق أهل الجود والكرم!
-- **عليهم** (84 Iraqi, 24 other): عليهم [neutral, all] حرام عليهم يسوون بالفقير هيج!
-- **كلامك** (64 Iraqi, 1 other): حديثك وقولك [friendly, all] كلامك صحيح وما بيه أي شك.
-- **نطالب** (52 Iraqi, 8 other): نطلب ونلتمس حقاً [neutral, young] نطالب بقرار ينصف الطلاب هالسنة!
-- **يريد** (47 Iraqi, 5 other): يرغب ويشاء [neutral, all] هو شنو يريد بالضبط خل يفهمنا!
-- **البنيه** (47 Iraqi, 5 other): الفتاة الشابة [neutral, all] هاي البنية شاطرة وتعرف تتصرف.
-- **نريد** (49 Iraqi, 2 other): نطلب أو نتمنى [neutral, all] نريد فيديو جديد عن الأكل العراقي.
-- **هوه** (53 Iraqi, 9 other): هو (ضمير الغائب) [neutral, all] هوه هذا اللي يضحك بالفيديو.
-- **صورة** (46 Iraqi, 5 other): صورة فوتوغرافية أو مشهد [neutral, all] هاي الصورة مو واضحة كلش.
-- **وجود** (59 Iraqi, 1 other): اسم شخصية أو ماركة [friendly, young] وين وجود اليوم ما طالع وياكم؟
-- **صباح** (44 Iraqi, 3 other): وقت الصباح [friendly, all] صباح الخير على كل المتابعين.
-- **البلد** (44 Iraqi, 3 other): الوطن أو العراق [angry, all] هذا البلد مخلصها بس ضحك وقهر.
-- **القانون** (44 Iraqi, 3 other): القوانين والأنظمة [angry, all] لازم نطبق القانون على الكل بدون استثناء.
-- **قبل** (140 Iraqi, 57 other): في وقت سابق [neutral, all] قبل جانت الفيديوهات أحلى وأبسط.
-- **مجودي** (213 Iraqi, 0 other): اسم دلع (ماجد) [joking, young] مجودي بطل السوالف مالتك هاي.
-- **بكل** (55 Iraqi, 11 other): بجميع أو بمنتهى [friendly, all] أوافقك بكل كلمة كلتها بالفيديو.
-- **التي** (51 Iraqi, 9 other): اسم موصول للمؤنث [neutral, all] هاي القناة التي أحب أتابعها دائماً.
-- **العظيم** (137 Iraqi, 56 other): الكبير أو المهيب [neutral, all] عاش العراق العظيم وشعبه الطيب.
-- **عفيه** (43 Iraqi, 2 other): أحسنت أو طلب بلطف [friendly, all] عفيه عليك خوش سويت هذا المقطع.
-- **السلام** (75 Iraqi, 22 other): التحية أو الأمان [friendly, all] السلام عليكم، شلونكم شباب اليوم؟
-- **تره** (41 Iraqi, 3 other): تنبيه (انتبه/ترى) [teasing, all] تره الشغلة مو هيج، افهمها زين.
-- **العراقيين** (52 Iraqi, 1 other): الشعب العراقي [friendly, all] العراقيين أهل غيرة وضحكة حلوة.
-- **رئيس** (52 Iraqi, 1 other): حاكم أو مسؤول [angry, all] هذا مسوي نفسه رئيس علينا بالتعليقات.
-- **واني** (52 Iraqi, 1 other): وأنا [friendly, all] واني هم صار وياي نفس الموقف.
-- **او** (199 Iraqi, 94 other): للتخيير [neutral, all] تريد شاي أو عصير وأنت تباوع؟
-- **طالب** (42 Iraqi, 2 other): تلميذ [joking, young] خطية هذا الطالب هلك من الدراسة.
-- **انتو** (47 Iraqi, 8 other): أنتم [friendly, all] انتو أحلى متابعين عندي بالقناة.
-- **السادس** (41 Iraqi, 2 other): الصف السادس الإعدادي [joking, young] جماعة السادس الله يساعدكم على القراية.
-- **وهم** (43 Iraqi, 6 other): و هم (ضمير) أو خيال [neutral, all] وهم شمدريهم بالسالفة الحقيقية؟
-- **اين** (43 Iraqi, 6 other): أين (للسؤال) [angry, all] أين الوعود اللي كلتوها قبل سنة؟
-- **سنوات** (43 Iraqi, 6 other): أعوام [neutral, all] صارلي سنوات أتابعكم وما مليت.
-- **الزيدي** (164 Iraqi, 0 other): اسم شخصية أو ناشط [neutral, all] الزيدي دائماً يحجي الصدك وما يخاف.
-- **السنه** (40 Iraqi, 2 other): العام أو الطائفة السنية [neutral, all] هاي السنة كلش صعبة على الطلاب.
-- **راسه** (39 Iraqi, 2 other): رأسه [joking, all] شوف راسه شلون طالع بالفيديو يضحك.
-- **طلاب** (39 Iraqi, 2 other): تلاميذ [friendly, young] الطلاب مخلصيها بس نوم وضحك.
-- **عاش** (40 Iraqi, 5 other): يحيى أو أحسنت [friendly, all] عاش ايدك على هذا المقطع الرهيب.
-- **العراقي** (147 Iraqi, 0 other): منسوب للعراق [neutral, all] الأكل العراقي أطيب أكل بالعالم.
-- **مليون** (59 Iraqi, 15 other): عدد مليون [neutral, all] ان شاء الله توصل مليون مشترك قريباً.
-- **حبيبي** (51 Iraqi, 11 other): عزيزي [friendly, all] حبيبي الغالي منور الفيديو بوجودك.
-- **يحفظك** (47 Iraqi, 9 other): يدعو له بالحفظ [friendly, all] الله يحفظك ويوفقك يا بطل.
-- **هواي** (45 Iraqi, 1 other): كثير جداً [neutral, all] هواي ضحكت على هذا المقطع اليوم.
-- **السيد** (43 Iraqi, 1 other): لقب لرجل دين أو سياسي [neutral, all] السيد كال لازم نصلح وضع البلد.
-- **اموت** (44 Iraqi, 8 other): أفقد الحياة (تستخدم للمبالغة) [joking, young] راح أموت من الضحك على حركاته.
-- **نفس** (109 Iraqi, 43 other): مطابق أو مشابه [neutral, all] هذا الولد نفس شكل أخوه بالضبط.
-- **علم** (37 Iraqi, 4 other): راية البلاد أو معرفة [neutral, all] علم العراق يرفرف بكل مكان بالبصرة.
-- **مليار** (37 Iraqi, 4 other): رقم ألف مليون [angry, all] باقوا مليار دولار وانهزموا خارج العراق.
-- **سوي** (42 Iraqi, 7 other): افعل أو اصنع [friendly, young] سوي لنا جزء ثاني من هذا التحدي.
-- **طيب** (80 Iraqi, 27 other): لذيذ أو حسناً [friendly, all] هذا الأكل كلش طيب، عاشت إيدك.
-- **منه** (65 Iraqi, 19 other): من هذا الشخص أو الشيء [neutral, all] أخذت الفلوس منه البارحة بالليل.
-- **عادي** (63 Iraqi, 18 other): طبيعي أو مسموح به [neutral, all] عادي إذا جيت وياكم للسينما اليوم؟
-- **واحد** (209 Iraqi, 104 other): شخص ما أو الرقم واحد [neutral, all] أكو واحد بالباب يريد يشوفك ضروري.
-- **اليوم** (74 Iraqi, 24 other): هذا اليوم أو الزمن الحالي [neutral, all] اليوم الجو كلش حار ببغداد.
-- **منهم** (53 Iraqi, 13 other): من هؤلاء الأشخاص [angry, all] ما شفت أي خير منهم من زمان.
-- **ال** (72 Iraqi, 23 other): أداة تعريف أو بمعنى الذي [neutral, all] هذا الولد الـ شفته بالسوق البارحة.
-- **النفط** (114 Iraqi, 0 other): البترول أو ثروة البلاد [angry, all] إحنا بلد النفط بس الكهرباء ماكو.
-- **الك** (34 Iraqi, 3 other): لك (للمخاطب) [friendly, all] جبت لك هدية وياي من السفر.
-- **الان** (54 Iraqi, 14 other): في هذا الوقت [neutral, all] الآن بدت المباراة، تعال تفرج وياي.
-- **بطل** (35 Iraqi, 4 other): شجاع أو توقف عن العمل [friendly, all] عاشت إيدك يا بطل، خوش شغل سويت.
-- **ثالث** (35 Iraqi, 4 other): الترتيب الثالث أو الصف التاسع [neutral, young] أخويا الصغير بصف ثالث متوسط.
-- **روحي** (35 Iraqi, 4 other): نفسي أو اذهبي (للمؤنث) [friendly, all] روحي للسوق واشتري غراض للبيت.
-- **ويا** (34 Iraqi, 2 other): مع [neutral, all] راح أروح ويا أصدقائي للملعب.
-- **ويه** (34 Iraqi, 2 other): مع (لهجة مختلفة) [neutral, all] العب ويه أخوك الصغير ولا تضوجة.
-- **يطلع** (40 Iraqi, 7 other): يخرج أو يظهر [neutral, all] شوكت يطلع الفلم الجديد بالسينما؟
-- **الامنيه** (38 Iraqi, 1 other): القوات العسكرية والشرطة [neutral, all] القوات الأمنية منتشرة بكل الشوارع اليوم.
-- **الدول** (36 Iraqi, 5 other): البلدان الأخرى [neutral, all] باقي الدول تطورت وإحنا بعدنا نتفرج.
-- **احسنت** (33 Iraqi, 2 other): أجدت القول أو الفعل [friendly, all] أحسنت، هذا الكلام الصحيح اللي لازم ينكال.
-- **انته** (33 Iraqi, 3 other): أنت (للمذكر) [neutral, all] انته خوش ولد ومحترم، استمر.
-- **لم** (57 Iraqi, 16 other): أداة نفي أو لماذا [neutral, all] لم أكن أتوقع هذا الشيء منك.
-- **ترا** (53 Iraqi, 14 other): انتبه أو في الحقيقة [teasing, young] ترا السالفة مو هيج، افتهم الموضوع زين.
-- **سؤال** (39 Iraqi, 7 other): استفسار [neutral, all] عندي سؤال، شوكت ينزل المقطع الجاي؟
-- **حيل** (36 Iraqi, 1 other): كثيراً أو بقوة [friendly, all] تعبت حيل من الشغل اليوم بالمحل.
-- **واضح** (64 Iraqi, 20 other): بين وجلي [teasing, all] واضح إنك جاي تشذب علينا بهذا المقطع.
-- **واذا** (32 Iraqi, 3 other): وإن حدث ذلك [neutral, all] وإذا ما جيت، راح أزعل منك حيل.
-- **جود** (91 Iraqi, 0 other): اسم علم لشخص [friendly, young] جود ولد كلش حباب وذكي بالتصوير.
+- **اني** (521 Iraqi, 76 other): أنا [neutral, all] اني راح اروح للسوق
+- **هاي** (350 Iraqi, 25 other): هذه [neutral, all] هاي شنو هاي؟
+- **مو** (332 Iraqi, 73 other): ليس [neutral, all] مو كلتلك لا تسوي هيج؟
+- **العراق** (248 Iraqi, 27 other): دولة العراق [neutral, all] عاش العراق العظيم
+- **ليش** (249 Iraqi, 45 other): لماذا [neutral, all] ليش هيج سويت؟
+- **شنو** (220 Iraqi, 26 other): ماذا [neutral, all] شنو هذا الكلام؟
+- **ابو** (197 Iraqi, 44 other): صاحب أو والد [neutral, all] وين راح ابو صوف؟
+- **اي** (246 Iraqi, 78 other): نعم [neutral, all] اي والله صدك
+- **اذا** (220 Iraqi, 62 other): لو أو في حال [neutral, all] اذا رحت كلي
+- **لان** (180 Iraqi, 35 other): بسبب [neutral, all] سويت هيج لان ردت افرحك
+- **بل** (161 Iraqi, 25 other): في [neutral, all] شفتك بل شارع
+- **راح** (182 Iraqi, 44 other): ذهب أو سوف [neutral, all] راح اروح انام
+- **يمه** (148 Iraqi, 12 other): يا أمي [joking, young] يمه متت من الضحك
+- **هم** (144 Iraqi, 15 other): أيضاً [neutral, all] اني هم اريد
+- **يعني** (220 Iraqi, 74 other): بمعنى [neutral, all] يعني شنو قصدك؟
+- **مثل** (128 Iraqi, 23 other): كـ أو شبيه بـ [neutral, all] صاير مثل المجنون
+- **هسه** (131 Iraqi, 7 other): الآن [neutral, all] هسه اجيت
+- **يصير** (114 Iraqi, 17 other): يحدث أو يمكن [neutral, all] يصير ادخل؟
+- **وين** (149 Iraqi, 45 other): أين [neutral, all] وين رحت؟
+- **شلون** (118 Iraqi, 6 other): كيف [neutral, all] شلونك اليوم؟
+- **عندي** (136 Iraqi, 37 other): أملك [neutral, all] عندي سؤال الك
+- **سنه** (114 Iraqi, 24 other): عام [neutral, all] عمري عشرين سنه
+- **كلش** (101 Iraqi, 10 other): جداً [neutral, all] هذا كلش حلو
+- **هيج** (150 Iraqi, 3 other): هكذا [neutral, all] ليش سويت هيج؟
+- **الف** (128 Iraqi, 36 other): ألف [neutral, all] الف مبروك
+- **اريد** (86 Iraqi, 13 other): أرغب [neutral, all] اريد اكل
+- **صحيح** (80 Iraqi, 10 other): حقيقي [neutral, all] كلامك صحيح
+- **فاطمه** (102 Iraqi, 3 other): اسم علم [neutral, all] فاطمه وينج؟
+- **فدوه** (89 Iraqi, 4 other): تضحية [friendly, all] فدوه لعمرك
+- **بيه** (76 Iraqi, 8 other): بي [neutral, all] ما بيه حيل
+- **اخوي** (90 Iraqi, 21 other): أخي [neutral, all] اخوي وياي
+- **خطيه** (121 Iraqi, 2 other): مسكين [friendly, all] خطيه هذا الولد
+- **بي** (72 Iraqi, 10 other): به [neutral, all] ما مقتنع بي
+- **زين** (70 Iraqi, 5 other): جيد أو حسن [neutral, all] هذا الفيلم كلش زين
+- **البنيه** (69 Iraqi, 5 other): الفتاة [neutral, all] البنيه كلش حبابة
+- **منو** (77 Iraqi, 19 other): من [neutral, all] منو هذا اللي جاي يضحك؟
+- **مال** (73 Iraqi, 3 other): لـ / خاص بـ [neutral, all] هذا مالتي مو مالك
+- **عام** (62 Iraqi, 6 other): سنة [friendly, all] كل عام وانت بخير
+- **عمي** (62 Iraqi, 10 other): يا رجل / يا أخي [teasing, all] عمي عوفني بحالي
+- **عراقي** (59 Iraqi, 4 other): من العراق [friendly, all] اني عراقي وافتخر
+- **احنه** (71 Iraqi, 2 other): نحن [neutral, all] احنه نحبكم هواية
+- **انته** (59 Iraqi, 3 other): أنت [neutral, all] انته شجاي تسوي؟
+- **اكو** (69 Iraqi, 2 other): يوجد [neutral, all] اكو واحد هنا؟
+- **تره** (58 Iraqi, 3 other): في الحقيقة / ترى [teasing, young] تره هذا تمثيل مو حقيقة
+- **صدك** (103 Iraqi, 1 other): حقيقة / فعلاً [neutral, all] صدك تحجي؟
+- **هوه** (57 Iraqi, 3 other): هو [neutral, all] هوه هذا اللي صار
+- **ماكو** (94 Iraqi, 1 other): لا يوجد [neutral, all] ماكو شي يستاهل
+- **بطل** (50 Iraqi, 4 other): شجاع أو زجاجة [friendly, all] عاشت ايدك يا بطل
+- **شكد** (49 Iraqi, 3 other): كم [friendly, all] شكد احبك يا غالي
+- **جاي** (56 Iraqi, 14 other): أقوم بـ / شاي [neutral, all] جاي اشرب جاي
+- **ولك** (44 Iraqi, 3 other): يا هذا [teasing, young] ولك شسويت؟
+- **هيه** (42 Iraqi, 4 other): هي [neutral, all] هيه وين راحت؟
+- **جان** (65 Iraqi, 1 other): كان [neutral, all] جان يوم حلو
+- **عبالي** (45 Iraqi, 2 other): ظننت [joking, all] عبالي صدك
+- **عمري** (55 Iraqi, 16 other): سني [friendly, all] يا عمري انت
+- **صارت** (52 Iraqi, 14 other): حدثت [neutral, all] صارت سالفة غريبة
+- **احس** (52 Iraqi, 14 other): أشعر [neutral, young] احس هذا الفيديو يضحك
+- **علاء** (59 Iraqi, 1 other): اسم علم [neutral, all] وين علاء؟
+- **رئيس** (44 Iraqi, 2 other): قائد [joking, all] صاير رئيس علينا
+- **كله** (53 Iraqi, 15 other): جميعه [neutral, all] كله كذب
+- **يمكن** (47 Iraqi, 11 other): ربما [neutral, all] يمكن يجي اليوم
+- **راسه** (43 Iraqi, 2 other): رأسه [neutral, all] راسه يابس
+- **حيل** (39 Iraqi, 3 other): جداً [neutral, all] احبه حيل
+- **تصير** (39 Iraqi, 3 other): تحدث [neutral, all] تصير بكل مكان
+- **ال** (59 Iraqi, 20 other): أداة التعريف [neutral, all] الولد راح
+- **مجودي** (225 Iraqi, 0 other): اسم علم (تصغير مجد) [friendly, young] مجودي وينك؟
+- **العراقي** (51 Iraqi, 1 other): الخاص بالعراق [neutral, all] هذا الشعب العراقي
+- **دولة** (38 Iraqi, 6 other): دولة أو وصف للشخص بأنه عظيم أو فخم [friendly, young] عاشت ايدك يا بطل، انت دولة!
+- **واني** (50 Iraqi, 1 other): وأنا [neutral, all] واني كاعد اكل، اجاني اتصال
+- **يريد** (36 Iraqi, 5 other): يرغب أو يحتاج [neutral, all] هذا الولد يريد يضحكنا
+- **احمد** (41 Iraqi, 9 other): اسم علم [neutral, all] احمد وين راح؟
+- **السنه** (35 Iraqi, 4 other): العام أو السنة الدراسية [neutral, all] هاي السنة كلش صعبة
+- **وجود** (46 Iraqi, 1 other): اسم علم أو الحضور [friendly, young] وينك يا وجود؟
+- **بيها** (35 Iraqi, 5 other): فيها [neutral, all] السيارة بيها عطل
+- **هواي** (45 Iraqi, 1 other): كثير [neutral, all] اكلت هواي اليوم
+- **صديقتي** (34 Iraqi, 3 other): رفيقتي [friendly, all] صديقتي دزتلي رسالة
+- **عاشت** (34 Iraqi, 4 other): بارك الله فيك [friendly, all] عاشت ايدك على هذا الفيديو
+- **جنه** (37 Iraqi, 7 other): اسم علم أو تشبيه بالجمال [neutral, all] جنه كاعد يصور
+- **سوي** (39 Iraqi, 9 other): افعل [neutral, all] سوي جاي بسرعة
+- **خوش** (34 Iraqi, 2 other): جيد أو حسن [friendly, all] هذا خوش رجال
+- **سادس** (34 Iraqi, 2 other): الصف السادس الإعدادي [neutral, young] السادس دمرني بالدراسة
+- **هاذا** (49 Iraqi, 16 other): هذا [neutral, all] هاذا الولد شجاي يسوي؟
+- **ايدك** (43 Iraqi, 12 other): يدك [friendly, all] عاشت ايدك على الشرح
+- **شايف** (32 Iraqi, 3 other): رأيت [teasing, young] شبيك ما شايف؟
+- **نريد** (31 Iraqi, 3 other): نطلب أو نرغب [neutral, all] نريد جزء ثاني من الفيديو
+- **الزيدي** (136 Iraqi, 0 other): اسم شخصية مشهورة [neutral, all] الزيدي اليوم طلع بالفيديو
+- **تاج** (32 Iraqi, 2 other): تاج الرأس (للاحترام) [friendly, all] انت تاج راسي
+- **كلام** (39 Iraqi, 10 other): حديث [neutral, all] كلامك صحيح مية بالمية
+- **يطلع** (32 Iraqi, 5 other): يخرج أو يظهر [neutral, all] شوكت يطلع الفيديو؟
+- **حبيبي** (41 Iraqi, 12 other): عزيزي [friendly, all] حبيبي، ركز وياي
+- **جديد** (42 Iraqi, 13 other): حديث [neutral, all] نزل فيديو جديد بالقناة
+- **ترى** (36 Iraqi, 9 other): انظر أو اعلم [neutral, all] ترى الموضوع مو هيج
+- **كال** (34 Iraqi, 1 other): قال [neutral, all] هو كال هيج قبل شوية
+- **يحفظه** (31 Iraqi, 6 other): يحرسه الله [friendly, all] الله يحفظه من كل شر
+- **يكول** (33 Iraqi, 1 other): يقول [neutral, all] شيكول هذا الشخص؟
+- **يم** (28 Iraqi, 2 other): بجانب [neutral, all] كاعد يم صديقي
+- **تكول** (28 Iraqi, 2 other): تقول [neutral, all] هي تكول ما ادري
+- **يرحمه** (32 Iraqi, 1 other): يغفر له الله [neutral, all] الله يرحمه ويغفر له
+- **دكتور** (32 Iraqi, 1 other): طبيب أو لقب علمي [neutral, all] دكتور، عندي سؤال
+- **واذا** (28 Iraqi, 4 other): وماذا لو [teasing, young] واذا سافرت؟ شصار يعني؟
+- **مبين** (28 Iraqi, 4 other): واضح [neutral, all] مبين عليه تعبان
+- **شوف** (33 Iraqi, 8 other): انظر [friendly, all] شوف هذا شديسوي هههه
+- **جود** (90 Iraqi, 0 other): اسم علم مذكر [friendly, young] جود وين راح؟
+- **صور** (27 Iraqi, 4 other): لقطات أو رسوم [neutral, all] صورني صورة حلوة
+- **محد** (26 Iraqi, 3 other): لا أحد [neutral, all] محد يحس بيا غيرك
+- **اكول** (26 Iraqi, 2 other): أقول [friendly, all] اكول، شوكت نطلع؟
+- **عطله** (26 Iraqi, 2 other): يوم إجازة [joking, young] باجر عطله لو دوام؟
+- **رحمه** (32 Iraqi, 8 other): طلب الرحمة أو التوسل [friendly, all] رحمه لوالديك اسكت
+- **توم** (29 Iraqi, 1 other): اسم شخصية كرتونية [joking, young] صاير توم وجيري بالبيت
+- **شوكت** (29 Iraqi, 1 other): متى [neutral, all] شوكت يخلص الفلم؟
+- **كلبي** (29 Iraqi, 1 other): قلبي [friendly, all] كلبي وكع من الخوف
+- **عفيه** (25 Iraqi, 2 other): أحسنت أو تعبير عن الإعجاب [teasing, all] عفيه عليك بطل!
+- **مدري** (25 Iraqi, 3 other): لا أدري [neutral, all] مدري شسوي هسه
+- **احسنت** (28 Iraqi, 6 other): أحسنت [friendly, all] احسنت يا بطل
+- **سنوات** (28 Iraqi, 6 other): أعوام [neutral, all] صارلي سنوات هنا
+- **ويه** (24 Iraqi, 2 other): مع [neutral, all] تعال ويه صديقك
+- **ينزل** (24 Iraqi, 3 other): يصدر أو يهبط [neutral, young] شوكت ينزل المقطع؟
+- **العراقيين** (26 Iraqi, 1 other): أهل العراق [friendly, all] العراقيين يحبون الضحك
+- **شني** (26 Iraqi, 1 other): ماذا [teasing, all] شني هاي السالفة؟
+- **ادري** (26 Iraqi, 5 other): أعرف [neutral, all] ادري بيك كذاب
+- **السادس** (23 Iraqi, 2 other): الصف السادس الإعدادي [joking, young] السادس دمرني
+- **فقط** (30 Iraqi, 8 other): بس [neutral, all] اريد هذا فقط
+- **يابه** (25 Iraqi, 1 other): يا أبي أو أداة نداء [friendly, all] يابه شكد تحجي!
+- **وليس** (23 Iraqi, 3 other): لا [neutral, all] هذا ابيض وليس اسود
+- **ترند** (24 Iraqi, 4 other): مشهور حالياً [joking, young] هذا الفيديو صار ترند
+- **تشبه** (24 Iraqi, 4 other): تماثل [neutral, all] تشبه صديقي
+- **سيارة** (24 Iraqi, 4 other): مركبة [neutral, all] اشتريت سيارة جديدة
+- **به** (31 Iraqi, 9 other): فيه [neutral, all] شنو به هذا الصندوق؟
+- **عراق** (24 Iraqi, 1 other): اسم البلد [friendly, all] عراقنا هو الأجمل
+- **عراقية** (24 Iraqi, 1 other): من العراق [friendly, all] أكلة عراقية طيبة
+- **البطل** (22 Iraqi, 2 other): الشجاع [teasing, all] عفية بالبطل
+- **امريكا** (32 Iraqi, 10 other): الولايات المتحدة [neutral, all] امريكا تدخلت بكلشي
+- **ويا** (22 Iraqi, 3 other): مع [neutral, all] أني وياك بالرأي
+- **فهمت** (23 Iraqi, 4 other): استوعبت [neutral, all] هسه فهمت القصة
+- **لن** (23 Iraqi, 4 other): أداة نفي للمستقبل [neutral, all] لن أقبل بهذا
+- **المفروض** (23 Iraqi, 4 other): ينبغي أو كان يجب [neutral, all] المفروض تضحك مو تبجي!
+- **عله** (21 Iraqi, 2 other): على [neutral, all] شمرت المي عله راسي
+- **بعده** (21 Iraqi, 2 other): لا يزال [neutral, all] بعده ما خلص الفلم
+- **اصير** (21 Iraqi, 2 other): أصبح [neutral, all] اريد اصير مشهور
+- **الصوت** (27 Iraqi, 7 other): الصوت [joking, young] الصوت يفلش!
+- **جانت** (22 Iraqi, 1 other): كانت [neutral, all] جانت حلوة قبل
+- **الرئيس** (49 Iraqi, 0 other): الحاكم أو القائد [neutral, all] الرئيس طلع بالتلفزيون
+- **خالي** (21 Iraqi, 3 other): أخو الأم [neutral, all] رحت لبيت خالي
+- **صوره** (21 Iraqi, 3 other): صورة [neutral, all] صورة تجنن
+- **خرب** (22 Iraqi, 4 other): تلف أو تعبير عن الصدمة/الضحك [joking, young] خرب يومك متت ضحك
+- **مي** (22 Iraqi, 4 other): ماء [neutral, all] انطيني كلاص مي
+- **باجر** (21 Iraqi, 1 other): غداً [neutral, all] باجر نطلع سوة
+- **حقه** (21 Iraqi, 1 other): من حقه أو يستحق [neutral, all] حقه يزعل من الموقف
+- **علمود** (21 Iraqi, 1 other): من أجل [neutral, all] سويته علمودك
+- **السيد** (21 Iraqi, 1 other): لقب احترام أو رجل دين [neutral, all] السيد حجة كلام صح
+- **شبيك** (44 Iraqi, 0 other): ما بك [teasing, young] شبيك صافن؟
+- **اتمنى** (29 Iraqi, 9 other): أرجو [neutral, all] اتمنى تنجح
+- **غلط** (29 Iraqi, 9 other): خطأ [neutral, all] هذا الحجي غلط
+- **التي** (26 Iraqi, 7 other): التي [neutral, all] البنت التي شفتها
+- **اخذ** (23 Iraqi, 5 other): أخذ [neutral, all] اخذ الكتاب وروح
+- **تعرف** (23 Iraqi, 5 other): تعرف [neutral, all] تعرف هذا منو؟
+- **عدي** (20 Iraqi, 1 other): عندي [neutral, all] عدي امتحان باجر
+- **اخوية** (20 Iraqi, 1 other): أخي [friendly, all] هذا اخوية وصديقي
+- **حموت** (20 Iraqi, 1 other): سأموت [joking, young] حموت من الضحك
+- **السوري** (20 Iraqi, 3 other): من سوريا [neutral, all] الممثل السوري مبدع
+- **بنيه** (20 Iraqi, 3 other): فتاة [neutral, all] هاي بنيه شاطرة
+- **ابداع** (19 Iraqi, 2 other): إبداع [friendly, all] هذا الفلم ابداع
+- **شريف** (19 Iraqi, 2 other): نزيه [neutral, all] هذا انسان شريف
+- **لمن** (30 Iraqi, 10 other): عندما [neutral, all] لمن اشوفك افرح
+- **عود** (39 Iraqi, 0 other): على أساس [teasing, young] عود هو ذكي
+- **جنت** (39 Iraqi, 0 other): كنت [neutral, all] جنت نايم
+- **وهسه** (19 Iraqi, 1 other): والآن [neutral, all] جنت صغير وهسه كبرت
+- **جذب** (19 Iraqi, 1 other): كذب [teasing, young] جذب ما اصدكك
