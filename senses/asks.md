@@ -1,6 +1,6 @@
 # What the owner asked for (loaded in every session, made by senses/asks.py)
 
-83 asks since 2026-12-25: 35 done with proof, 28 still owed, 16 standing rules, 2 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
+84 asks since 2026-12-25: 35 done with proof, 29 still owed, 16 standing rules, 2 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
 - **2027-01-01** `a061` فيديو للقاء عزت الشابندر ومها الدوري: نفس كلامهم بالضبط بس مرسوم 2D، لأن العراقيين يرجعون يشوفونه ويتونسون عليه | now: انرسم من جديد 31-12 بعد مشاهدين اثنين (6.5 و6)، وانصلحت ملاحظاتهم. ينزل 1-1 الساعة 14:17 بعد ما يندز للمالك
@@ -12,6 +12,7 @@
 - **2027-01-02** `a009` قصص غموض 2D قصيرة من تأليفنا: القصة الأولى «لا تفتح الباب» | now: جاهزة وبالطابور
 - **2027-01-02** `a073` گول شنو ناقصك من أدوات: تقلل صرف التوكنز، تسهل الشغل، تتذكر كلشي، حتى ما نبقى بنفس الدائرة يومية وتصير شركة واستوديو ناجح | now: written down
 - **2027-01-02** `a074` دز رابط الذوق اللي يريده: يوميات كارتونية (بيت أبو حمودي). نتعلم منه الروح والمستوى بدون نسخ: شخصيات بسيطة، عائلة وحارة، قصة | now: written down
+- **2027-01-02** `a084` نص يدزه المالك حتى تبقى الأفلام دائماً قوية: ينكتب إله، ومن يدزه يصير قاعدة ثابتة بكل محادثة | now: written down
 - **2027-01-04** `a010` القصة الثانية (المصعد وگف بالسابع)، گال عجبتني | now: چانت ضايعة بآخر الطابور وما راح تنزل قبل تبديل الاسم. هسه عدها يوم
 - **2027-01-04** `a028` تحكم كامل بالقنوات: قراءة أرقام وتعليقات كل القنوات بدون اشتراك ينتهي | now: الأرقام مال القناة الأولى تنتهي 5-1 ويا تجربة Zapier. البديل بعده ما انعمل
 - **2027-01-04** `a047` أداة تتعلم الرسم والتحريك والإنتاج | now: تركّب الفيلم بزر واحد، بس عينها ضعيفة: 9 من 18 صح
