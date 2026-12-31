@@ -34,112 +34,275 @@
    "who": "f",
    "say": "لا تخافون! أني مسيطر!",
    "act": "flying over the roofs on the water boiler, he shouts it like a pilot who has lost control",
-   "see": "He rides the boiler like a rocket over the quarter, water jet behind, washing lines torn"
+   "see": "He rides the boiler like a rocket over the quarter, water jet behind, washing lines torn",
+   "after": 0.5,
+   "fx": [
+    [
+     "wind",
+     0,
+     1.0
+    ],
+    [
+     "kettle",
+     0.2,
+     0.5
+    ]
+   ],
+   "vol": 3
   },
   {
    "scene": "drip",
    "who": "m",
    "say": "أبو فرحان! السخان ينگط. جيب المصلّح، عشرة آلاف.",
    "act": "tired and practical",
-   "see": "Title card: قبل خمس دقايق. Bathroom roof, boiler drips into a pot"
+   "see": "Title card: قبل خمس دقايق. Bathroom roof, boiler drips into a pot",
+   "after": 0.2,
+   "fx": [
+    [
+     "flash",
+     0,
+     0.8
+    ],
+    [
+     "pop",
+     1.0,
+     0.4
+    ]
+   ],
+   "vol": 0
   },
   {
    "scene": "free",
    "who": "f",
    "say": "عشرة آلاف؟! أني أصلّحه ببلاش!",
    "act": "insulted, then very proud",
-   "see": "He rolls up his sleeves"
+   "see": "He rolls up his sleeves",
+   "after": 0.12,
+   "vol": 2
   },
   {
    "scene": "wall",
    "who": "n",
    "say": "بالتوفيق! آخر مرة صلّح التلفزيون، صار يطلّع بس الجيران.",
    "act": "dry, he enjoys it",
-   "see": "Abu Salman's head over the wall with his tea; small picture: he himself inside the television"
+   "see": "Abu Salman's head over the wall with his tea; small picture: he himself inside the television",
+   "after": 0.12,
+   "fx": [
+    [
+     "boing",
+     0.05,
+     0.5
+    ]
+   ],
+   "vol": 0
   },
   {
    "scene": "tool",
    "who": "f",
    "say": "فرحان! ناوشني الاسپانة!",
    "act": "a surgeon in the theatre",
-   "see": "Hand stretched back without looking"
+   "see": "Hand stretched back without looking",
+   "after": 0.12,
+   "vol": 2
   },
   {
    "scene": "cucumber",
    "who": "s",
    "say": "هاك.",
    "act": "bored, never looks up",
-   "see": "Farhan, eyes on the phone, puts a cucumber into the hand"
+   "see": "Farhan, eyes on the phone, puts a cucumber into the hand",
+   "after": 0.75,
+   "fx": [
+    [
+     "pop",
+     0.1,
+     0.8
+    ]
+   ],
+   "vol": -1
   },
   {
    "scene": "works",
    "who": "f",
    "say": "شفتوا؟ ولا نگطة!",
    "act": "triumph",
-   "see": "He turned the screw with the cucumber; the dripping stops"
+   "see": "He turned the screw with the cucumber; the dripping stops",
+   "after": 0.12,
+   "fx": [
+    [
+     "rattle",
+     0,
+     0.6
+    ]
+   ],
+   "vol": 2
   },
   {
    "scene": "nowater",
    "who": "m",
    "say": "ولا نگطة بالبيت كله!",
    "act": "dry anger",
-   "see": "Every tap in the house open and empty"
+   "see": "Every tap in the house open and empty",
+   "after": 0.7,
+   "fx": [
+    [
+     "cricket",
+     "e+0.05",
+     0.6
+    ]
+   ],
+   "vol": 0
   },
   {
    "scene": "press",
    "who": "f",
    "say": "يرادله شوية ضغط..",
    "act": "sure of himself",
-   "see": "He turns a big red wheel; the boiler grows round like a balloon"
+   "see": "He turns a big red wheel; the boiler grows round like a balloon",
+   "after": 0.12,
+   "fx": [
+    [
+     "rattle",
+     0,
+     0.7
+    ],
+    [
+     "kettle",
+     0.3,
+     0.7
+    ]
+   ],
+   "vol": 0
   },
   {
    "scene": "swell",
    "who": "n",
    "say": "أبو فرحان، السخان دا ينتفخ!",
    "act": "first fear",
-   "see": "The boiler is as big as the wall"
+   "see": "The boiler is as big as the wall",
+   "after": 0.12,
+   "fx": [
+    [
+     "kettle",
+     0,
+     0.9
+    ]
+   ],
+   "vol": 3
   },
   {
    "scene": "happy",
    "who": "f",
    "say": "هذا فرحان بشغلي!",
    "act": "pats it kindly",
-   "see": "pun: farhan = happy"
+   "see": "pun: farhan = happy",
+   "after": 0.12,
+   "fx": [
+    [
+     "kettle",
+     0,
+     1.1
+    ],
+    [
+     "hum",
+     0,
+     0.8
+    ]
+   ],
+   "vol": 0
   },
   {
    "scene": "notme",
    "who": "s",
    "say": "يابا، هذا مو آني.",
    "act": "bored, eyes on the phone",
-   "see": "BOOM right after his word: the boiler shoots through the roof with him"
+   "see": "BOOM right after his word: the boiler shoots through the roof with him",
+   "after": 0.3,
+   "fx": [
+    [
+     "kettle",
+     0,
+     1.2
+    ],
+    [
+     "thud",
+     "e+0.12",
+     2.2
+    ],
+    [
+     "off",
+     "e+0.12",
+     1.0
+    ]
+   ],
+   "vol": -1
   },
   {
    "scene": "fly2",
    "who": "f",
    "say": "أني مسيطر!",
    "act": "from far away, getting smaller",
-   "see": "A hole in the roof in the shape of Abu Farhan"
+   "see": "A hole in the roof in the shape of Abu Farhan",
+   "after": 0.6,
+   "fx": [
+    [
+     "whistle",
+     0.2,
+     1.0
+    ]
+   ],
+   "vol": 0
   },
   {
    "scene": "free2",
    "who": "n",
    "say": "ببلاش، ها؟",
    "act": "to the hole in the sky",
-   "see": "He sips his tea"
+   "see": "He sips his tea",
+   "after": 0.5,
+   "vol": 0
   },
   {
    "scene": "bill",
    "who": "m",
    "say": "وفّرت عشرة، ودفعت ثلثمية.",
    "act": "slow, every word a stamp",
-   "see": "He sits burnt and wet, hair standing up; the bill unrolls to the door"
+   "see": "He sits burnt and wet, hair standing up; the bill unrolls to the door",
+   "after": 1.0,
+   "fx": [
+    [
+     "wah",
+     "e+0.1",
+     0.8
+    ]
+   ],
+   "vol": 0
   },
   {
    "scene": "fridge",
    "who": "f",
    "say": "الثلاجة تصوصي.. أني أصلّحها!",
    "act": "quiet, then the old light in his eyes",
-   "see": "A noise from the kitchen, he turns his head slowly. All three run away in one second, only the glass of tea still hangs in the air"
+   "see": "A noise from the kitchen, he turns his head slowly. All three run away in one second, only the glass of tea still hangs in the air",
+   "after": 2.6,
+   "fx": [
+    [
+     "zap",
+     0,
+     0.5
+    ],
+    [
+     "hum",
+     0,
+     0.8
+    ],
+    [
+     "zap",
+     "e+0.6",
+     0.5
+    ]
+   ],
+   "vol": -1
   }
  ]
 }
