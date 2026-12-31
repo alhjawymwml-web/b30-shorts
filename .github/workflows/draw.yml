@@ -61,6 +61,6 @@ jobs:
       - run: sudo apt-get install -y -qq ffmpeg > /dev/null; cd r && python3 studio/studio.py look x ../d || true  # the eye marks the pictures before I look (studio/studio.py)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      - run: ls -la d; gh release upload draw-${{ github.run_number }} d/* -R ${{ github.repository }} --clobber
+      - run: ls -la d; T=draw-${{ github.run_number }}; R=${{ github.repository }}; for k in 1 2 3 4; do gh release view $T -R $R --json assets --jq ".assets[].name" > have || true; M=0; for f in d/*; do grep -qxF "$(basename "$f")" have || { M=1; gh release upload $T "$f" -R $R --clobber || true; }; done; [ $M = 0 ] && exit 0; sleep 15; done; exit 1  # only what is missing: writing over everything lost a picture of the poem when GitHub answered 500 (31-12)
         env:
           GH_TOKEN: ${{ github.token }}
