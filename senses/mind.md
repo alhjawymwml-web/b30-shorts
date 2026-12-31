@@ -91,7 +91,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (114 conclusions)
+## What we know (115 conclusions)
 
 - **all-2d** (the owner said it, 2026-12-28): The owner wants every drawing on every channel in 2D (28-12). No new 3D film. Abu Farhan: the simple 2D look of f03. Hamni: warm 2D. Who Wins: flat balls, the 3D race of 6-1 is out of the plan. Channel 1: flat icons; a new floor only in 2D. A finished 3D film may go out only when its 2D version is not ready.. Proof: the owner, 28-12: make all drawings in 2D, it is better
 - **pay-ai-label** (official, 2026-12-28): A drawn film that is clearly not real needs no AI label. A realistic scene, or a real person who seems to say something, needs it. The label costs neither viewers nor money. An AI figure that gives advice on health, money, law or politics as an expert earns nothing.. Proof: support.google.com/youtube/answer/14328491 and 1311392, read 28-12-2026
@@ -106,6 +106,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **iq-title** (measured, 2026-12-28): Four or more hashtags x1.7, a laughing sign x1.4. A question in the title, prices, politics, food and school have no clear effect. It goes together, it proves no cause. Proof: 2,900 films of 46 Iraqi channels
 - **iq-trick** (seen, not measured, 2026-12-28): Hits are a small human trick or lie from home, school or work that turns against its owner, told in one sentence. Proof: 14 pairs of a hit and a flop of the same channel
 - **cal-cup** (seen, not measured, 2026-12-28): Asian Cup opens 7-1-2027. Tajikistan and Iraq: Sunday 10-1, 16:30 Baghdad time (Al-Shabab stadium, Riyadh); Iraq and Australia 14-1. Films about the match must be out before 16:30: Abu Farhan 14:17 is fine, channel 1 is started by hand at 13:00 (17:47 would be during the match).. Proof: search of 28-12: schedule of soccergraph.com (16:30, Saudi time = Baghdad time), a ticket page says the same day and stadium; one page says 19:00 but names a stadium in Dushanbe. Check the hour once more on 9-1.
+- **farhan-fourth-account** (official, 2026-12-31): The free Buffer takes 3 channels, so for أبو فرحان it is full with YouTube, Instagram and TikTok. Facebook must go through the second free place of Zernio (plan covers 2 accounts, one is Who Wins?); not tried yet.. Proof: https://buffer.com/pricing read 31-12; Zernio: web search 24-12
 - **cal-mourn** (seen, not measured, 2026-12-28): Nothing funny in Arabic on 2, 3 and 4-1 (25 Rajab). Proof: moon calendar, one day more or less
 - **cal-ramadan** (seen, not measured, 2026-12-28): Ramadan begins about 8-2, the feast about 9-3: the biggest weeks for Arabic video. A series must be ready by 5-2. Proof: moon calendar
 - **comment-none** (measured, 2026-12-27): Four films without a question had no comment at all. Every film ends with one easy question that all can answer. Proof: channel 1, 27-12
