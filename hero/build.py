@@ -61,6 +61,8 @@ for l in ep["lines"]:
         q = min(1.2, max(0.82, len(a) / SR / l["beat"])); b = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"atempo={q:.4f}", "-f", "f32le", "-"], input=a.astype(np.float32).tobytes(), check=True, capture_output=True).stdout
         k = len(a); a = np.frombuffer(b, dtype=np.float32).astype(float); k = len(a) / k; ws = [[w, s * k, d * k] for w, s, d in ws]; print("BEAT", l["scene"], "was", round(len(a) / SR / k, 2), "now", round(len(a) / SR, 2))
     dur = len(a) / SR; gap = l.get("after", 0.1)
+    if len(ws) > 1 and max(s for _, s, _ in ws) - min(s for _, s, _ in ws) < 0.12:  # the ear did not find the words (a shout): shared out by their letters, else the caption comes too late
+        q = [len(w) + 1 + 3 * (w[-1] in "!؟.") for w, _, _ in ws]; b = np.r_[0, np.cumsum(q)] / sum(q) * dur; ws = [[w, float(b[i]), float(b[i + 1] - b[i]) * 0.9] for i, (w, _, _) in enumerate(ws)]; print("SHARED", l["scene"])
     s = {"name": l["scene"], "who": l["who"], "t": round(t, 3), "len": round(dur + gap, 3), "end": round(dur, 3)}
     n = 0
     for w, b, d in ws:
