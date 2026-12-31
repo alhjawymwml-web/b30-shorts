@@ -1,58 +1,58 @@
-# Eye, 2026-12-31 10:54 Baghdad
+# Eye, 2026-12-31 19:20 Baghdad
 
 Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.
 
 ## Searched today in Iraq (Google)
 
-- جوز (100+): لصحة الدماغ.. توقيت تناول الجوز قد يصنع الفارق
-- شركة نفط الشمال (200+): النزاهة: الحبس خمس سنوات لمسؤول في شركة نفط الشمال عن جريمة تضخم الأموال والكسب غير المشروع
-- ترتيبات الدوري الإنجليزي (200+): الدوري الإنجليزي.. 140 عامًا من المنافسة
-- new year's eve (5000+): Licensable picture: People camp to secure prime viewing spots for the New Year's Eve fireworks in Sydney
-- ليلة رأس السنة (10000+): درجات الحرارة اليوم الخميس 31 ديسمبر 2026.. الصغرى بالقاهرة 9 درجات
-- ipswich town vs chelsea (200+): Ipswich 0-4 Chelsea: Moises Caicedo scores twice as Chelsea win first Premier League game at Portman Road
-- ترتيب الدوري الانجليزي (500+): صورة: الجدل التحكيمي يزداد في البريميرليج.. هل يستحق هالاند الطرد أمام إيفرتون؟
-- aston villa vs liverpool (2000+): Aston Villa vs Liverpool: Visitors storm back to win 5-2
-- اعدام صدام حسين (500+): ساعات صدام الأخيرة.. لأول مرة أحد منفذي الإعدام يكشف أسرار ليلة التنفيذ
-- أستون فيلا ضد ليفربول (5000+): بالفيديو: هذا ما جناه مينجز.. ليفربول ينتفض ليسحق أستون فيلا بخماسية
+- تيبو كورتوا (200+): كورتوا يخرج برسالة لجماهير ريال مدريد بعد الإصابة.. ويعلن موعد العودة
+- الخلود ضد الحزم (200+): متابعة مباشرة.. مباراة الخلود ضد الحزم بث مباشر في دوري روشن السعودي إحصائيات لحظية
+- ⚠ بنيامين نتنياهو (100+): شقة نتنياهو تفجر عاصفة سياسية وسخرية في إسرائيل
+- ⚠ محمد جميل المياحي (100+): المياحي في أول بيان بعد إطلاق سراحه: سألتقي أهالي واسط بعد الزيارة الرجبية
+- فيروز (200+): فيروز في أحدث ظهور.. صورة جديدة مع ابنتها ورسالة مؤثرة
+- قمح (200+): القمح يتجه لتحقيق أول مكاسب سنوية منذ 2022 بفعل اضطرابات الحروب
+- طاقة كهربائية (500+): الكهرباء تعلن دخول 800 ميغاواط من الطاقة الشمسية إلى الخدمة خلال 2027...
+- هديه (500+): متحور أوميكرون أم إنفلونزا؟ حقيقة دور البرد المنتشر في مصر وأعراضه
+- صابرين (200+): صابرين تنهار في جنازة والدتها.. وترفض نظارة بوسي شلبي
+- game (100+): NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more
 
 ## Searched today in Saudi Arabia
 
-- البحرين (500+): مراسي جاليريا تستقبل عام 2027 بعرض ألعاب نارية موسيقي مدته 10 دقائق فوق سماء شاطئ مراسي
-- honor (200+): Harold Fannin Jr., Carson Schwesinger and Denzel Ward earn Pro Bowl honors
-- أمير الكويت (100+): خادم الحرمين يبعث دعوة لأمير الكويت للمشاركة في اجتماع الدورة العادية الـ 47 للمجلس الأعلى لمجلس التعاون
-- جامعة القصيم (500+): علوم وتقنيات / أمير منطقة القصيم يثمّن تميّز جامعة القصيم في مؤشر التحول الرقمي للعام الخامس على التوالي
-- lottery (100+): Lotto Texas Winning Numbers Dec 30: 6-11-41-42-43-44, $6M Jackpot
-- ⚠ صابرين (200+): الفنانة صابرين تتلقى العزاء فى والدتها بمسجد المشير طنطاوى الأحد المقبل
-- happy new year (100+): Happy New Year, and… go fishin’ more in 2027
-- ⚠ مايكروسوفت (100+): 15 توقعاً لمستقبل البشرية من رئيس ذكاء "مايكروسوفت".. مفاجأة في أغسطس
-- ai (500+): USG Follow-Up Joint Statement on Post-Quantum Cryptography
-- مدرستي (20000+): «التعليم»: 10 أعذار مقبولة في «مدرستي» عند غياب الطالب
+- ⚠ houthis attack saudi arabia (1000+): Coalition: Air Defense Intercepts and Destroys Ballistic Missile Launched by the Terrorist Houthi Militia toward Riyadh Region
+- 2026 (100+): The Current staff reflects on 2026
+- الاتحاد ضد التعاون (1000+): رياضي / مدرب الاتحاد يؤكد جاهزية فريقه لمواجهة التعاون في الدوري السعودي
+- وقود (100+): «يقين» ينفي شائعات ازدحام محطات الوقود وانقطاع المواد البترولية
+- العربية (200+): ارتفاع طلبات إعانة البطالة الأسبوعية في أميركا
+- egypt cup (100+): Elkhashab strike knocks Zamalek out of the Egypt Cup
+- الاتفاق (200+): الاتفاق يستهل الجولة الـ17 بانتصار على الفيحاء
+- في الجول (200+): السوبر المصري.. بيراميدز يواجه المصري في الإسماعيلية والزمالك ينتظر الفائز بالدوحة
+- বাংলাদেশ ব্যাংক (100+): প্রথমবারের মতো একটি ব্যাংক বন্ধের সিদ্ধান্ত হয়েছে: গভর্নর
+- الخلود ضد الحزم (5000+): دومينغيز يقود هجوم الخلود أمام الحزم في الرس بحثًا عن أول فوز في 5 مواجهات مباشرة
 
 ## Searched today in Egypt
 
-- فتوى (200+): وحيد عبد الجواد: دار الإفتاء تعزز التعايش السلمي والمواطنة
-- قرارات مجلس الوزراء اليوم (500+): مجلس الوزراء: 7 مناطق حرة عامة جديدة باستثمارات تبلغ حوالي 7.2 مليار دولار
-- سيارة (100+): حتى داخل أميركا.. "قانون ترامب" يلاحق السيارات الصينية
-- ⚠ السعودية (500+): سماع دوي انفجار في العاصمة السعودية بعد تحذير السلطات من تهديد جوي
-- أحمد داش (500+): "ماسك للتخفي".. أحمد داش يكشف عن حيلة غريبة لجأ إليها لممارسة حياته
-- القاهرة (500+): مواعيد قطارات القاهرة - الإسكندرية والعكس اليوم الخميس 31/ 12/ 2026
-- meteo (100+): Météo : hausse des températures et vents plus forts en fin de journée !
-- موت (500+): مصاعد الموت.. من المسؤول عند سقوط الأسانسير ومتى يصبح إهمال الصيانة جريمة؟
-- ⚠ صابرين (2000+): الفنانة صابرين تتلقى العزاء فى والدتها بمسجد المشير طنطاوى الأحد المقبل
-- طائرة (500+): سلامة ركاب طائرة مصرية بعد إنذار بوجود متفجرات في نيويورك
+- مباراة الأهلي القادمة (200+): من اليابان إلى استاد السلام.. سر احتفال زيزو على طريقة "لوفي"
+- عدي دباغ (200+): عقوبات الدوري.. إيقاف الشيبي وكهربا وثنائي الزمالك.. وتغريم عدي الدباغ
+- العربية (200+): قائمة «سيدتي» لعام 2026: أبرز صُنّاع الكوميديا العربية
+- موعد أذان المغرب (200+): موعد أذان العشاء اليوم الخميس 22 رجب في القاهرة والمحافظات
+- الخلود ضد الحزم (200+): تغطية مباشرة لمباراة الخلود والحزم في دوري روشن السعودي
+- محمد عبد الناصر (1000+): الأهلي يعلن التعاقد مع محمد عبد الناصر لمدة 5 مواسم
+- سلمان بن عبد العزيز آل سعود (100+): السعودية.. الملك سلمان الابن الـ25 للملك عبدالعزيز من البدايات للمناصب بذكرى ميلاده الـ91
+- تردد ام بي سي مصر كوميدي (100+): تحت شعار قناة كل المصريين.. إكسترا نيوز تنطلق بثوبها الجديد السبت
+- نتائج مباريات اليوم (200+): بعد وداع كأس مصر.. موعد مباراة الزمالك المقبلة
+- في الجول (2000+): موعد ونظام السوبر.. في الجول يكشف تفاصيل اجتماع اتحاد الكرة والرابطة ومسؤولي الأندية
 
 ## Searched today in the USA
 
-- surgeon (500+): What Plastic Surgeon Amir Karam Buys at the Drugstore
-- lake tahoe snow storm (200+): ‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe
-- bar (200+): What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series
-- alix earle (100+): Alix Earle Teases ‘Fully’ Dissolving Her Lip Filler After First Session Left Her Feeling ‘So Good’
-- ⚠ hotel (2000+): ‘The last bonanza’: Trump strikes renew dreams of riches in post-Castro Cuba
-- new year's eve 2027 (1000+): This country at the edge of tomorrow is the first to welcome the New Year
-- ⚠ market (200+): Trump signs ban on prediction market death bets
-- ravens vs bengals (100+): Ravens vs. Bengals: Three must-know storylines for Thursday's Week 17 prime-time game
-- aquaman (100+): Alan Ritchson Seemingly Pitches Himself as Thor, Jokes About Chris Hemsworth
-- 새해 전야 (100+): 새해 전야 시카고 도심에 수천 명 운집 예상… 경계 강화
+- january social security payment schedule (500+): January 2027 Social Security schedule: Early SSI dates
+- stock (500+): S&P 500 slides for a fourth day as final session kicks off, cutting 2026's gain to less than 7%: Live updates
+- ⚠ appetizers for new years eve (200+): 3 recipes for a casual New Year’s Eve party
+- jj gabriel (500+): JJ Gabriel deal agreed by Real Madrid and Man United - sources
+- upcoming green card changes 2027 (1000+): Green Card Update: Four Major Changes Coming in January
+- ⚠ collision (2000+): Aviation bill stemming from 2025 midair crash over Potomac River signed into law
+- covid news today (2000+): Maps Show How COVID, Flu, RSV Outbreaks Compare as Perijove Wave Peaks
+- jay leno (1000+): Jay Leno Drives the Ultra-Rare 1964 Studebaker Avanti R3, One of Only 9 Ever Made
+- al-kholood club - al-hazm (500+): Al Kholood vs Al Hazem Preview & Prediction
+- miniseries (1000+): Netflix's 8-Part Thriller Miniseries Based On A Bestseller Is Impossible To Stop Watching
 
 ## Most read, English Wikipedia
 
@@ -79,29 +79,29 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 
 ## Sport, Iraq
 
-- جماهير توتنهام تختار عمر مرموش أفضل لاعب في مباراة برايتون - اليوم السابع
-- هدايا بالجملة.. صلاح فقط يسبق فيرتز في تاريخ ليفربول بالبريميرليج - Kooora
-- سبورت: أياكس يبتعد عن حمزة عبد الكريم.. واهتمام فرنسي وبلجيكي - يلاكورة
-- الراية القطرية: نهائي السوبر المصري يوم 27 يناير في الدوحة - FilGoal
-- لجنة الحكام تحلل أداء الجولتين 12 و13 لتوحيد المعايير - FilGoal
-- بتسجيل هدف وصناعة آخر.. راشفورد يقود يونايتد للفوز على سندرلاند والابتعاد عن مناطق الهبوط - FilGoal
-- الأهلي ومنتخب السويس بتروجت في كأس مصر.. موعد المباراة والقناة الناقلة - اليوم السابع
-- موعد مباراة الزمالك والشرقية إنبي في كأس مصر - اليوم السابع
+- إنبي يصعق الزمالك في كأس مصر.. ركلة جزاء ضائعة وهدف قاتل يُنهي أحلام الأبيض - اليوم السابع
+- تشكيل منتخب الشباب - محمد هيثم يقود الهجوم أمام السودان وديا.. وصفوت بديل - FilGoal
+- الصفقة الشتوية الأولى.. الأهلي يعلن ضم محمد عبد الناصر - FilGoal
+- لجنة المسابقات توقف كهربا 3 مباريات وتغرم الزمالك 100 ألف جنيه - اليوم السابع
+- كأس مصر.. ناصر ماهر يقود تشكيل بيراميدز وعودة أسامة فيصل لهجوم البنك الأهلي - يلاكورة
+- ريال مدريد يكشف طبيعة إصابة كورتوا - FilGoal
+- 3 دوريات أوروبية واهتمام خليجي.. هل يغادر بقرار الأهلي في يناير؟ - Kooora
+- موعد مباراة الأهلى ومنتخب السويس بتروجيت بكأس مصر والقنوات الناقلة - اليوم السابع
+- الأهلي يعوّض غيابه عن السوبر المصري بعرض مالي ضخم .. ما التفاصيل؟ - صدى البلد
 - العثور على جثمان حارس مرمى فريق سانتوس ديوجينيس فينيسيوس - beIN SPORTS
-- أرسنال يعود للانتصارات بالدوري الإنجليزي بإسقاط فولهام في ديربي لندن - يلاكورة
 
 ## Science, world
 
 - Birds of a different feather photo of the day for Dec. 29, 2026 - Space
-- Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system - The Guardian
-- How life could survive Mars' harsh conditions - Phys.org
+- Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force - Phys.org
+- Successful spacewalk complete; replacement coolant pump up and running - Spaceflight Now
 - These are the best space images of 2026 captured by photographers from across the globe - BBC Sky at Night Magazine
+- All the eclipses, supermoons, meteor showers and planets to spot in 2027 - CNN
+- How life could survive Mars' harsh conditions - Phys.org
 - Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes - PBS
-- The moon and sun team up for another banner year of space spectaculars in 2027 - AP News
-- 'Fireball' meteor shower to end the year and start 2027 - BBC
-- Black Holes Could Burrow Into The Bellies of Giant Stars And Form 'Black Hole Stars' - ScienceAlert
-- NASA Says Its Moon Base Will Need Military Protection - Futurism
-- Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere - Phys.org
+- Mysterious Objects Spotted by JWST Could Be 'Black Hole Stars' - ScienceAlert
+- One of the year’s strongest meteor showers will kick off 2027 under nearly moonless skies - Cleveland.com
+- ⚠ Michigan expert says tiny 'snow fleas' make natural antifreeze and recycle dead plants - Yahoo
 
 ## Public holidays of the next 7 days
 

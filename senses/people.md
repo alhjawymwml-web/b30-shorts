@@ -1,37 +1,38 @@
-# What Iraq passes around, 2026-12-31 10:54 Baghdad
+# What Iraq passes around, 2026-12-31 19:20 Baghdad
 
 Made by `senses/people.py`: the films were watched with picture, sound and comments. Ideas only: the manager decides, checks facts and the rules in senses/brain.md.
 
 ## They talk about
 
-- مصاريف رأس السنة وتجهيزات العشاء والعزائم اللي تدمر الميزانية.
-- أبو التوصيل اللي يگول 'أني بالفرع' وهو بعده يلعب دومينو بالمقهى.
-- الشراء أونلاين والصدمة من الحجم الحقيقي للبضاعة لما توصل.
-- الهدوء الصعب بالبيت أول ما تطفى الوطنية ويرجع الهدوء المفاجئ.
+- الولد يطلب من أبوه فلوس والمولدة صايرة تطفى كل ساعة.
+- العروس تريد أكل بالليل والعريس صار يركض بالشارع.
+- الكهرباء تخبرنا دخلت طاقة شمسية والبيت بعده على الماطور.
+- الناس تدور خردة بالأسواق وماكو واحد عنده فكة.
 
 ## Why things run
 
-- القصص اليومية البسيطة من البيت أو السوق تضرب أضعاف قصص التاريخ المعقدة.
-- الكذبة البسيطة اللي كلنا نسويها (مثل 'أني بالطريق') تعمل تفاعل وتظليل للناس بالتعليقات.
-- الصدمة السريعة في أول ثانيتين تمنع المشاهد من التمرير.
-- إعادة صياغة الفكاهة بلغة الشارع العراقي بدون تكلف تجعل الفيديوهات قابلة للمشاركة فوراً.
+- أفضل الفيديوهات قصيرة تحت 12 ثانية أو تعتمد على مقالب الزواج والعائلة.
+- الكوميديا تنجح عندما تمس مشكلة يومية مثل الطباخ أو الفكة أو الكهرباء.
+- الجمهور يشارك الفيديو عندما ينتهي بسؤال بسيط أو موقف محرج ومفاجئ.
+- القصص القريبة من البيت العراقي تضمن تفاعلاً أسرع من السياسة والتاريخ.
 
 ## Ideas (of 15)
 
-- **15 abufarhan: أني برأس الفرع**. أبو التوصيل يگولك أني واگف بالباب وهو بعده ما طالع من منطقته. Start: أبو فرحان يخابر مندوب التوصيل بغضب: وين الصينية؟ المندوب: برأس فرعكم حجي! Turn: أبو فرحان يباوع من الشباك يلقى المندوب قاعد قباله بالمقهى يلعب دومينو ويدخن أرگيلة. End: أبو فرحان يصرخ: هو الفرع صار يم القهوة وأني ما أدري؟! Question: شگد أطول مدة انتظرتم بيها دليفري وقالكم 'أني بالشارع'؟ Now because: الناس كلها تطلب توصيل الأيام دي والكل عاش هالخدعة.
-- **15 abufarhan: تجربة العطر المجاني**. ترش عطر غالي من السوگ وتكتشف إن ريحته تنقلب ورد وتفضحك بالبيت. Start: زبون يرش عطر على دشداشة أبو فرحان: حجي هذا فرنسي أصلي يجذب القلوب! Turn: أبو فرحان يرجع للبيت، أم فرحان تكمشه من رقبته: منين جاي بريحة الورد والياسمين يا خاين؟ End: أم فرحان تطرده للشارع وأبو فرحان يصرخ: ولج هذا مجاني بس تجربة! Question: صايرة وياك تنرش عليك ريحة وتتورط بالبيت؟ Now because: انتشار محلات العطور والرش بالأسواق ومقالب الهدايا.
-- **15 altabiq: طابق المجهر**. الصورة على الإنترنت تخدعك بالحجم وتوصلك بضاعة للمطبخ تنفع للعابيات. Start: بالطابق الـ 12، كل الأثاث بالصور يبين فخم وكبير.. بس الصدمة بالواقع! Turn: واحد يشتري قنفة بـ 150 دولار، يجيه طرد بكبر علبة الكبريت بيه قنفة لبيت باربي. End: صاحب الموقع يگول: القوانين تكول الصورة للعرض فقط! Question: منو أكل خدعة الحجم بالتسوق أونلاين قبل؟ منو وسويتوا شنو؟ Now because: التسوق الإلكتروني زاد والأغلاط بالحجم تضحك الكل.
-- **14 altabiq: أهدأ غرفة بالعالم**. غرفة الهدوء المطلق تسبب الهلوسة للبشر، بس العراقي ينام فيها فوراً. Start: بالطابق الرابع، أكو أهدأ غرفة بالعالم.. الصوت فيها بالسالب وتسمع دقات قلبك! Turn: العلماء يتوقعون الزائر ينهار من الهدوء بعد 30 دقيقة، بس العراقي يقعد ينام 8 ساعات متواصلة لأن المولدة طافية. End: العلماء حاروا: شلون نام والهدوء يخبّل؟ Question: تقدر تقعد ساعة كاملة بطفية كهرباء وهدوء تام بدون موبايل؟ Now because: الناس تشكي من ضوضاء الشارع والمولدات وتدور هدوء.
-- **14 whowins: The Friendly Army**. Liechtenstein sent 80 soldiers to war and came back with 81. Start: Liechtenstein sent its total army of 80 soldiers to guard a peaceful mountain border. Turn: They saw zero enemies, drank wine with Italian guards, and marched back home with a new Italian friend! End: Liechtenstein: We had zero casualties and gained one buddy! Question: Tag a friend who would join the enemy side just for food! Now because: Wholesome countryball history trends globally.
-- **14 whowins: The War of the Bucket**. Two Italian city-states started a massive war over a stolen wooden bucket. Start: Modena snuck into Bologna and stole an old wooden well bucket. Turn: Bologna raised an army of 30,000 soldiers to get it back... and lost the battle completely! End: Modena still keeps that bucket locked in their tower 700 years later. Question: What is the pettiest thing you've ever fought over? Now because: Absurd micro-history performs very well on YouTube Shorts.
+- **14 abufarhan: أبو فرحان والفكة**. أبو فرحان يرفض يبيع علبة جلي لأن الزبون ما عنده فكة. Start: زبون ينطي أبو فرحان ورقة أبو الخمسين ألف. Turn: أبو فرحان يطلع صندوق بي بيض مسگوف ويگله جيب غيرها. End: روح جيب فكة وتعال. Question: منو صار وياكم نفس الموقف ودار ربع العراق؟ Now because: أزمة الفكة والفلوس الصغيرة موجودة بكل دكان عراقي اليوم.
+- **14 altabiq: الطابق العاشر**. بالطابق العاشر، الموبايل يشحن وحده بس البطارية تخلص بعشر دقايق. Start: شاب يباوع على شاشة جهازه وهي تصعد للمية بالمية. Turn: وفجأة يطفى الجهاز ويطلع صوت طفل يبچي. End: جهازك أخذ عشر سنين من عمرك. Question: شكد تبقى ضام موبايلك بإيدك باليوم؟ Now because: الناس كلها اليوم لازكة بالموبايل وناسية البيت.
+- **14 abufarhan: أبو فرحان والماطور**. أبو فرحان يطفي المولدة بوكت الماتش ويحرك دم الحارة. Start: تلفزيون الدكان يقطع بنص طوبة. Turn: أبو فرحان يطلع يشرب جلاس ليمون ويگله الطافي ينام. End: الكهرباء عدنا إيجار. Question: بيا دقيقة طفت المولدة يمكم اليوم؟ Now because: أزمة الكهرباء والمولدات مستمرة ويانا بكل موسم.
+- **14 altabiq: الطابق الحادي عشر**. بالطابق الحادي عشر، كل أكلة تطلبها توصل بس بعد ما تبرد. Start: صينية دولمة حارة تدور بالممر. Turn: تفتح القبر وتلقاها تمن وتبريد. End: أكل أمك يضل أطيب شي. Question: شنو أكتر أكلة تحبها وتطلبها بالليل؟ Now because: كل البيوت العراقية تحكي عن أكل الليل والطلبات السريعة.
+- **13 whowins: The Missing Zero**. Countryball Iraq tries to buy bread with a huge bill and nobody accepts it. Start: Iraq ball holds a giant note at the bakery. Turn: The baker ball gives him a single tiny coin back. End: Where did the zero go? Question: What is the smallest coin in your country? Now because: Cash and small change issues happen everywhere.
+- **13 whowins: Coffee Wars**. Two countryballs fight over who invented the morning coffee. Start: A steaming cup of coffee between two balls. Turn: A third tiny ball drinks it all and runs away. End: Coffee is gone, war is over. Question: How many cups do you drink before noon? Now because: Coffee trends and morning routines are universal.
 
 ## Change in our coming films
 
+- farhan-f14-2: النقاش السياسي طويل وما يهم الطفل أو الشاب العراقي البسيط. -> نغير الحوار إلى مشادة بين أبو فرحان وزبون يريد يشترى طماطم بالتقسيط الممل.
 
 ## Watched
 
-- 370,713: 😭 العروس تريد أباها! 🚜 وأبوها جاب جرافة 😂 #مقالب_الأعراس #عراقي #short (https://youtu.be/JA-UDcPfWzc): A bride crying inconsolably for her father at her wedding is cheered up when he arrives driving an excavator carrying a massive pot of rice and qeema. Why: The sudden transition from melodrama to the absurd spectacle of an excavator serving wedding food makes viewers laugh. People: People find the ridiculous scenario and craving for qeema hilarious.
-- 331,821: العبيد اللي هزموا جيوش العباسيين بالعراق ثورة الزنج (https://youtu.be/0WghAqAv6cc): An animated historical explainer tells the story of the Zanj Rebellion, when enslaved African laborers revolted against the Abbasid Caliphate and ruled Basra for fourteen years. Why: It tells a dramatic, rarely discussed chapter of Iraqi history using engaging visuals and accessible narration. People: Viewers debate the morality of the rebellion, reflect on slavery and racism, and express surprise at learning about this part of their history.
-- 453,603: المتسابقين العرب الذين خرجوا من مسابقة مستر بيست؟!..#مستر_بيست #العراق (https://youtu.be/JrvtvjGp7lM): A narrator recaps which Arab contestants were eliminated from MrBeast's competition and highlights the three who remain. Why: People want to see how their home country's contestant fared and who still has a chance to win. People: Viewers rally behind their respective country's contestants while lamenting favorite participants being knocked out.
-- 446,250: 😲 Baghdad Ke Bazaar Mein Yahoodi Aur Musalman Ka Hairat Angaiz Waqiya  (https://youtu.be/UY0YhiYNlCs): An Islamic scholar recounts a historical tale of a Baghdad shopkeeper whose selflessness inspired a customer to embrace faith. Why: People are touched by the powerful reminder of how good moral character reflects true faith. People: Viewers praise the story's moral lesson and lament that such selfless integrity is rare today. ⚠ faith
-- 408,823: عاجل 300 مليار دولار.. الزيدي يتعهد بتوزيع مزارع متكاملة لكل عائلة ويط (https://youtu.be/S8AJa711dho): A news-style graphic presents an Iraqi politician's grand campaign promise to spend $300 billion building a desert state and distributing farms to families. Why: People share it to mock extravagant political claims while basic living needs remain unresolved. People: Commenters express disbelief and anger, contrasting grand desert development claims with everyday struggles like food prices and low welfare support.
+- 732,893: 😭 العروس تريد حماتها! 🛺 والعريس انصدم 😂 #مقالب_الأعراس #عراقي #shorts (https://youtu.be/2cpvKZHhjx4): A crying bride at her wedding insists on getting soup from her mother-in-law, who arrives immediately in a golf cart. Why: It plays on classic family humor and exaggeration that everyone recognizes. People: Viewers laugh at the dramatic joke and send laughing emojis.
+- 637,404: طفل بلع دگمة حديد… والأم سوّت أخطر غلطتين يسوّيهن كل بيت عراقي! ⚠️👶 (https://youtu.be/lzTNfI796yg): An animated medical public service video explains what to do and what not to do when a child swallows a button. Why: Parents share it because it combines entertaining cartoon animation with crucial, potentially life-saving first-aid instructions for toddlers. People: Viewers share personal childhood stories of swallowing objects, ask medical questions, and praise the helpful animation style.
+- 461,115: قطة الشارع😂 #ضحك #السعودية #العراق #دويتو #fun #اكسبلور #الامارات #ببج (https://youtu.be/HenPcli1NMo): People in spider masks and an orange kitten looking in a mirror. Why: It mixes cute animals with playful kids in masks. People: They talk about the characters and send heart emojis.
+- 341,345: اغلبكم شاف هذا الفيديو؟ #foryou #اكسبلور #ضحك #العراق (https://youtu.be/-JVAALVpaJE): A man recites rhymes mocking an Iraqi official's quote about closing eyes. Why: People use humor to talk about bad economic conditions and empty promises. People: People add their own funny rhymes about tomatoes, prices, and days off.
+- 341,422: كريتوس و ازمة الخردة #gaming #godofwar #العراق (https://youtu.be/sfNmUhXG7No): Kratos visits various places in Iraq and complains that nobody has small change (khurda), eventually confronting the Central Bank governor. Why: It cleverly pairs a famous video game warrior with a very real, frustrating local economic nuisance in Iraq. People: Viewers are laughing at Kratos's struggles with petty cash and the absurdity of putting him in a typical Iraqi market and bus.

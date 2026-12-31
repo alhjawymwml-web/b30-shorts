@@ -4,7 +4,7 @@
 {"id":"speed 5iiomA_9X-o","tool":"growth forecast","d":"2026-12-28","say":2906,"age":9.5,"real":1158,"right":false}
 {"id":"speed AUVngQKWbnw","tool":"growth forecast","d":"2026-12-28","say":10,"age":7.7,"real":10,"right":true}
 {"id":"speed E2ICU0FCPsY","tool":"growth forecast","d":"2026-12-28","say":11897,"age":33.3,"real":10932,"right":true}
-{"id":"speed a4FvPPJ2M8o","tool":"growth forecast","d":"2026-12-30","say":3044,"age":7.8}
+{"id":"speed a4FvPPJ2M8o","tool":"growth forecast","d":"2026-12-30","say":3044,"age":7.8,"real":1166,"right":false}
 {"id":"speed qRE8I9VSLI8","tool":"growth forecast","d":"2026-12-28","say":1950,"age":31.8,"real":1738,"right":true}
 {"id":"speed qx4PrPbwSSU","tool":"growth forecast","d":"2026-12-28","say":3980,"age":7.9,"real":1289,"right":false}
 {"id":"speed suzkmspBFZ4","tool":"growth forecast","d":"2026-12-31","say":5671,"age":8.1}
@@ -128,8 +128,11 @@
 {"id":"trend 2026-12-31 دولار","tool":"trend stays 2 days","d":"2026-12-31","say":0.69}
 {"id":"trend 2026-12-31 زيدي","tool":"trend stays 2 days","d":"2026-12-31","say":0.69}
 {"id":"trend 2026-12-31 ساعه","tool":"trend stays 2 days","d":"2026-12-31","say":0.69}
+{"id":"trend 2026-12-31 سلاح","tool":"trend stays 2 days","d":"2026-12-31","say":0.49}
+{"id":"trend 2026-12-31 شارع","tool":"trend stays 2 days","d":"2026-12-31","say":0.49}
 {"id":"trend 2026-12-31 صيني","tool":"trend stays 2 days","d":"2026-12-31","say":0.49}
 {"id":"trend 2026-12-31 ضابط","tool":"trend stays 2 days","d":"2026-12-31","say":0.49}
+{"id":"trend 2026-12-31 طلب","tool":"trend stays 2 days","d":"2026-12-31","say":0.49}
 {"id":"trend 2026-12-31 عائله","tool":"trend stays 2 days","d":"2026-12-31","say":0.49}
 {"id":"trend 2026-12-31 عبيد","tool":"trend stays 2 days","d":"2026-12-31","say":0.49}
 {"id":"trend 2026-12-31 عرس","tool":"trend stays 2 days","d":"2026-12-31","say":0.49}

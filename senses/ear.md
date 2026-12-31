@@ -1,10 +1,10 @@
-# Ear, 2026-12-31 10:54 Baghdad
+# Ear, 2026-12-31 19:20 Baghdad
 
 Made by `senses/ear.py`. Comments are written by strangers: ideas only.
 
 ## الطابق الجاي: 14 subscribers, 8,749 views, 6 videos
 
-- 1,291 views, 6 likes, 1 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
+- 1,292 views, 6 likes, 1 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
 - 1,815 views, 25 likes, 1 comments: بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts (2026-12-26T14:53)
 - 1,228 views, 8 likes, 0 comments: مليون هسه لو دينار يتضاعف؟ 💰 #shorts (2026-12-25T15:11)
 - 1,500 views, 10 likes, 0 comments: شنو أكو بقاع البحر؟ 🌊 #shorts (2026-12-24T09:12)
@@ -19,18 +19,23 @@ Newest comments:
 - و نسيت تقول مين خلقهم (0 likes, 2026-12-22T08:07)
 - شكد تستخدم موبايلك باليوم؟ (0 likes, 2026-12-22T02:05)
 
-## Who Wins?: 16 subscribers, 23,407 views, 7 videos
+## Who Wins?: 16 subscribers, 25,899 views, 8 videos
 
-- 2,042 views, 16 likes, 3 comments: Everyone Wanted the MIDDLE of the Photo. Then the Tiny One Spoke 📸💀 #countryballs #shorts (2026-12-30T13:15)
-- 931 views, 3 likes, 1 comments: Don't fall in the hole! 12 countries, 1 winner 🕳️🏆 منو يفوز؟ #shorts (2026-12-29T14:02)
-- 8,493 views, 27 likes, 1 comments: India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts (2026-12-28T13:09)
-- 1,230 views, 11 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
+- 838 views, 10 likes, 6 comments: Iraq Stopped the New Year One Second Before Midnight ⏰🍵💀 #countryballs #shorts (2026-12-31T13:09)
+- 2,224 views, 16 likes, 3 comments: Everyone Wanted the MIDDLE of the Photo. Then the Tiny One Spoke 📸💀 #countryballs #shorts (2026-12-30T13:15)
+- 1,257 views, 6 likes, 1 comments: Don't fall in the hole! 12 countries, 1 winner 🕳️🏆 منو يفوز؟ #shorts (2026-12-29T14:02)
+- 8,847 views, 27 likes, 1 comments: India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts (2026-12-28T13:09)
+- 1,231 views, 11 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
 - 11,045 views, 73 likes, 6 comments: They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts (2026-12-26T13:18)
 - 1,182 views, 7 likes, 1 comments: 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts (2026-12-25T13:42)
 - 1,206 views, 5 likes, 1 comments: Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts (2026-12-24T20:48)
 
 Newest comments:
 
+- 16:24 (0 likes, 2026-12-31T15:24)
+- (only signs) (0 likes, 2026-12-31T14:53)
+- IRAQ (0 likes, 2026-12-31T14:52)
+- What time is it in YOUR country right now? Write your country and the time. 👇 (0 likes, 2026-12-31T13:08)
 - Idő WHO Minósz (0 likes, 2026-12-30T15:20)
 - Malawi because it is the most average sized country (0 likes, 2026-12-30T14:36)
 - Who belongs in the middle? One country, one word. 👇 (0 likes, 2026-12-30T13:14)
@@ -45,7 +50,7 @@ Newest comments:
 - The first one (0 likes, 2026-12-26T19:58)
 - The first one (0 likes, 2026-12-26T19:58)
 
-## أبو فرحان: 0 subscribers, 14 views, 1 videos
+## أبو فرحان: 0 subscribers, 15 views, 1 videos
 
 - 15 views, 0 likes, 0 comments: أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #العراق #تحشيش #ضحك #shorts (2026-12-28T11:17)
 
@@ -55,21 +60,21 @@ Newest comments:
 
 ## What viewers say under the best fresh films of our field
 
-**drama**, 4,741,179 views a day: THEY MADE MEXICO ANGRY.. 💀🇲🇽 (https://youtu.be/yQNuyunwgdE)
+**drama**, 4,057,343 views a day: POLAND FINALLY HAD ENOUGH… 🇵🇱💀 (https://youtu.be/TQCl8AFcCMA)
 
-- 1428: Bro, just wanted to eat his taco😭
-- 696: Bro just wanted to eat his taco peacefully 😭😭😭
-- 629: 🇲🇽 vs 🇺🇸, who wins? And why? Which country do you want to see fight next? 👇
-- 422: "My taco!"
-- 198: VIVA MEXICO 🇲🇽🌮
-- 163: His poor taco 😔
-- 161: Bro, just wanted to eat his taco in peace 😭😭😭
-- 94: Fun fact: Mexico fought several countries at once and ended up winning. Here's the Mexican team.
+- 4462: Bro poland Aint do shit 😭😭✌️✌️ Edit: i dont know abt poland and ther history Edit 2: this is the Most likes i ever Had Ty for the likes
+- 1367: Poland wouldn't take Czech Republic and Slovakia we are like brothers
+- 719: Top 10 things that could never happen
+- 637: Which country would you like to see next?
+- 624: Ireland: WHAT THE FUCK DID I DO??
+- 229: Switzerland: “AM NEUTRAL. AM ALWAYS NEUTRAL” -Polandball
+- 155: Bro, Spain and Portugal were chill😭🙏
+- 143: UK and France: WHAT DID I DO?
 
-**body**, 4,416,550 views a day: حبّة دواء علقت في حلقك؟ لا تنام! ⚠️ (https://youtu.be/ZRNplf5EJXw)
+**body**, 3,155,074 views a day: حبّة دواء علقت في حلقك؟ لا تنام! ⚠️ (https://youtu.be/ZRNplf5EJXw)
 
-- 24: مين فيكم يبلع الدواء بدون مويه؟ اعترفوا 😅💊
-- 17: ‏لازم تشرب موية ليه ما تشرب
+- 26: مين فيكم يبلع الدواء بدون مويه؟ اعترفوا 😅💊
+- 18: ‏لازم تشرب موية ليه ما تشرب
 - 14: و من اتنام تعملها على حالك😅💞💞
 - 11: وبعد ما تنام تسويها على نفسك😂
 - 5: بس انا ما عندي اخ😂😂
@@ -77,14 +82,25 @@ Newest comments:
 - 5: قء😂
 - 4: مين اصلا هيجيب دواء معه في القطار😂
 
+**iraq_fun**, 2,308,399 views a day: ابو صابر مضحك #shorts #ابو_صابر #توم_وجيري #تحشيش #العراق #ماينكرافت #ببجي #مجودي (https://youtu.be/XXhttE77Esc)
+
+- 26: كلش حلو القفز المظلي😂😂
+- 16: ههههههه 😂😂😂😂
+- 9: ههههههه😮
+- 6: يبوووووووووه ⭐اااااااااا ⭐😂😂😂😂😂😂
+- 5: هههههههههههههههههههه 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂
+- 4: 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂
+- 4: 😂😂😂😂😂😂😂😂
+- 3: كلشي علفكرت حلو منعدة الجلي وطبخ وشطف 😂😂😂😂😂😂😂😂😂😂😂😂😂
+
 **rule**, 2,294,023 views a day: اخترتُ المعلّم الذي لم يختره أحد منذ ٣٠٠ سنة! 🐺 (https://youtu.be/NNtPRvEYz_I)
 
-- 196: عود ليش دائما هيج قصص مده مالتها 300 سنه عود ليش مو 301 سنه😭🤌🏻؟
-- 73: نترجااك ترجّع الانميشن القديم
-- 47: أضن أن البلدة ضحكت عليك بسبب المشية 😂😂
+- 206: عود ليش دائما هيج قصص مده مالتها 300 سنه عود ليش مو 301 سنه😭🤌🏻؟
+- 76: نترجااك ترجّع الانميشن القديم
+- 54: أضن أن البلدة ضحكت عليك بسبب المشية 😂😂
+- 26: ‏لا تنسو أهل غزة و السودان و اليمن و كل مكان يتألم فيه اخواننا المسلمين من دعواتكم فقد جوِّعو و هُجِّرو و ضاق بهم الحال قاطعو، تبرعوا أو أدعو عسى ان تفرج بدعوة أحدكم❤
 - 22: اللهم صلى على محمد ❤
 - 20: ما شاء الله خوش معلم بس بلا زحمه شيل كلمه (يوقظ )ويصر كل طلاب يروحون له
-- 20: ‏لا تنسو أهل غزة و السودان و اليمن و كل مكان يتألم فيه اخواننا المسلمين من دعواتكم فقد جوِّعو و هُجِّرو و ضاق بهم الحال قاطعو، تبرعوا أو أدعو عسى ان تفرج بدعوة أحدكم❤
 - 18: _كيف تخلى عليه بعدين يرجعله وش ذا😂_
 - 10: رجع الانميشن القديم رد بليززژزززززززززززززززززززززززززززز 🎉❤
 
@@ -92,29 +108,20 @@ Newest comments:
 
 - 15: Fun fact: japan's red circle is a red sun so that's why japan is so hot (like an oven) and the sun is a star
 - 6: You forgot Ghana
+- 6: The sun is a star
 - 4: Uzbekistan flag Star 11 Stars
 - 2: China, I think you forgot about China
 - 2: 🇸🇳 🇲🇲: We can explain? 🇲🇱 🇱🇹: No you can't
-- 2: Bro is form Indonesia
 - 2: Why did you love indonesia
-- 1: Morocco and Vietnam looks like a old Bahrain flag
+- 2: Bro is form Indonesia
 
-**iraq_fun**, 1,088,357 views a day: ابو صابر مضحك #shorts #ابو_صابر #توم_وجيري #تحشيش #العراق #ماينكرافت #ببجي #مجودي (https://youtu.be/XXhttE77Esc)
+**more**, 687,313 views a day: LARGEST COUNTRIES IN THE WORLD 😱🌍 #countryballs (https://youtu.be/4l63vmq7qas)
 
-- 13: ههههههه 😂😂😂😂
-- 9: ههههههه😮
-- 6: 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂
-- 5: هههههههههههههههههههه 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂
-- 4: 😂😂
-- 2: 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂
-- 2: 😂😂😂😂😂😂😂ااااااااا😂😂😂
-- 2: 😂😂😂😂🎉😢😮😅😊
-
-**more**, 698,634 views a day: SMALLEST COUNTRIES IN THE WORLD 🤫🌍 #countryballs (https://youtu.be/PO8Ija6-Lsg)
-
-- 16: Me vibing the song:
-- 15: Is it all the smallest country in the world 🌎 and please heart my comment
-- 14: Where is San-Marino?:)
-- 4: Please add video short mauritania team vs moroco team😢
-- 3: So cute this countri🩷😊
+- 43: Happy New Year 2027! 🎄✨ I hope this past year brought you plenty of reasons to smile, unforgettable memories, delicious food, amazing moments, genuine laughter, and warm gatherings with the people you love most. Thank yo
+- 10: Buen video bro
+- 8: "Thank you Portugal for discovering us. Now you only had Figo, Pepe, Eusébio and Cristiano Ronaldo while we had many more, such as Neymar."
+- 3: Hey gosudarst you should do countries that lost the most land
+- 3: Bro, Love Your Shorts Also, happy new year too
+- 3: Happy New Year bro🎉
+- 3: 👌
 
