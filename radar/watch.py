@@ -1,5 +1,5 @@
 """Watches public YouTube Shorts with the free Gemini API and writes down how they are built (hook, cuts, sound, ending).
-Input: radar/watch.txt, one line for each video: ID note (a note that starts with "long" = a long video, story questions; "words" = the exact words of a public talk show, "poem" = how a poem is recited). Output: one JSON line for each video in the log and radar/watched.jsonl.
+Input: radar/watch.txt, one line for each video: ID note (a note that starts with "long" = a long video, story questions; "words" = the exact words of a public talk show, "poem" = how a poem is recited, "comic" = how a comedy character is funny). Output: one JSON line for each video in the log and radar/watched.jsonl.
 We learn how a video is built. We never copy its pictures, words or sound. The key is the GitHub secret GEMINI_API_KEY."""
 import json, os, re, sys, time, urllib.error, urllib.request
 from pathlib import Path
@@ -65,6 +65,18 @@ after: what is said or happens after it;
 coach: six short commands to an actor so that he recites a new line in exactly this manner."""
 
 
+COMIC = """This is an Iraqi comedy sketch in a southern Iraqi dialect, made of acted scenes. A writer must learn HOW the main character is funny, to invent another character with other words (never to copy). Use only what you see and hear; if you cannot hear something, write "?".
+Answer only with JSON, in English, only spoken words in Arabic letters:
+character: {wants: what this person wants in every scene, belief: what the person thinks of herself or himself, flaw: the bad habit, how_speaks: speed, loudness, melody, favourite kinds of words, body: hands, face, way of sitting and walking};
+scenes: list of at most 10 {t: m:ss, situation, joke: what exactly makes it funny, words: the funniest short line as you hear it, who_reacts: how the others react};
+engine: in two sentences the pattern that repeats in all scenes;
+runs: what comes back again and grows;
+others: the other people and what each one is there for;
+best3: the three funniest moments with time and why;
+ending: how it ends;
+religion_or_insults: list of {t, what} that a careful channel must leave out."""
+
+
 def cut(note):  # "words 31:26-34:40 ..." = only this part of a long video
     m = re.search(r"\b([\d:]+)-([\d:]+)\b", " ".join(note)); sec = lambda v: sum(int(q) * 60 ** i for i, q in enumerate(reversed(v.split(":"))))
     return {"videoMetadata": {"startOffset": f"{sec(m[1])}s", "endOffset": f"{sec(m[2])}s"}} if m and ":" in m[1] else {}
@@ -98,7 +110,7 @@ def main():
     names, out = models(), HERE / "watched.jsonl"
     rows = [l.split(None, 1) for l in (HERE / "watch.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith(("#", "viewer "))]
     for vid, *note in rows:
-        body = {"contents": [{"parts": [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + vid, "mimeType": "video/mp4"}, **cut(note)}, {"text": LONG if note and note[0].startswith("long") else WORDS if note and note[0].startswith("words") else POEM if note and note[0].startswith("poem") else ASK}]}],
+        body = {"contents": [{"parts": [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + vid, "mimeType": "video/mp4"}, **cut(note)}, {"text": LONG if note and note[0].startswith("long") else WORDS if note and note[0].startswith("words") else COMIC if note and note[0].startswith("comic") else POEM if note and note[0].startswith("poem") else ASK}]}],
                 "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2, **({"mediaResolution": "MEDIA_RESOLUTION_LOW"} if note and note[0].startswith("long") else {})}}
         for k in range(8):
             if not names:

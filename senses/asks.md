@@ -1,6 +1,6 @@
 # What the owner asked for (loaded in every session, made by senses/asks.py)
 
-80 asks since 2026-12-25: 34 done with proof, 27 still owed, 16 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
+81 asks since 2026-12-25: 34 done with proof, 28 still owed, 16 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
 - **2027-01-01** `a061` فيديو للقاء عزت الشابندر ومها الدوري: نفس كلامهم بالضبط بس مرسوم 2D، لأن العراقيين يرجعون يشوفونه ويتونسون عليه | now: انرسم من جديد 31-12 بعد مشاهدين اثنين (6.5 و6)، وانصلحت ملاحظاتهم. ينزل 1-1 الساعة 14:17 بعد ما يندز للمالك
@@ -18,6 +18,7 @@
 - **2027-01-05** `a044` حمني شخصية مرسومة 2D، بمواضيع الشارع والجامعات والسياسة وبجرأة | now: فيلم 2 «السستم واگع» ينزل 1-1 الساعة 17:47، وفيلم 3 يوم 5-1. الباقي يحتاج نهايات جديدة وصوت ومشاهد جديد
 - **2027-01-05** `a079` إلغاء فيلم حمني «رقم المرشح»، وبداله فيلم عن إلغاء نظام بولونيا بالجامعات | now: written down
 - **2027-01-05** `a080` شخصية حمني تصير مثل أبو خنجر ومثل أبو نمر | now: written down
+- **2027-01-05** `a081` طبع أبو فرحان: مثل أم نعيم بس رجّال | now: written down
 - **2027-01-08** `a054` الشركة تطور نفسها: كشاف، اختيار، فيلم، مشاهد غريب، نشر، أرقام | now: أول فيلم بهالطريقة «المية والخمسين»، الرسم يخلص اليوم
 - **2027-01-09** `a025` صفحة فيسبوك أبو فرحان تنربط بالنشر | now: يحتاج دخوله هو، فتنضاف ليوم تبديل اسم حمني حتى يسويهن مرة وحدة
 - **2027-01-09** `a043` اسم شعبي للقناة الأولى: حمني، بكل المنصات | now: كلشي جاهز، يوتيوب يفتح تغيير الاسم حوالي 8-1. تيك توك وياهم
