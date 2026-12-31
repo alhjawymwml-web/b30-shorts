@@ -1,6 +1,6 @@
 # What the owner asked for (loaded in every session, made by senses/asks.py)
 
-74 asks since 2026-12-25: 32 done with proof, 23 still owed, 16 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
+76 asks since 2026-12-25: 33 done with proof, 24 still owed, 16 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
 - **2026-12-30** `a044` حمني شخصية مرسومة 2D، بمواضيع الشارع والجامعات والسياسة وبجرأة | now: فيلم 2 «السستم واگع» ينزل 1-1 الساعة 17:47، وفيلم 3 يوم 5-1. الباقي يحتاج نهايات جديدة وصوت ومشاهد جديد
@@ -9,6 +9,7 @@
 - **2026-12-31** `a067` سوي شخصية أبو فرحان قريبة على أبو نعال | now: الروح بس (شعبي، يحچي وجع الناس)، بدون اسمه ولا صوته ولا جمله. أول فيلم بهالروح هو الشعر
 - **2027-01-01** `a061` فيديو للقاء عزت الشابندر ومها الدوري: نفس كلامهم بالضبط بس مرسوم 2D، لأن العراقيين يرجعون يشوفونه ويتونسون عليه | now: انرسم من جديد 31-12 بعد مشاهدين اثنين (6.5 و6)، وانصلحت ملاحظاتهم. ينزل 1-1 الساعة 14:17 بعد ما يندز للمالك
 - **2027-01-01** `a070` فيلم الشعر 3 من 10 بعين المالك: ماكو هوك قوي بالبداية، والرد لازم يكون نفس الشعر اللي رد بي الشاعر على الزيدي (يكدر يدزه) | now: written down
+- **2027-01-01** `a076` اللقاء من جديد: بداية مثل تقديم المصارعين (غالب الشابندر VS مها الدوري)، بس اللقطات المضحكة والقوية، وعدة أجزاء، مو فيديو ممل | now: written down
 - **2027-01-02** `a009` قصص غموض 2D قصيرة من تأليفنا: القصة الأولى «لا تفتح الباب» | now: جاهزة وبالطابور
 - **2027-01-02** `a073` گول شنو ناقصك من أدوات: تقلل صرف التوكنز، تسهل الشغل، تتذكر كلشي، حتى ما نبقى بنفس الدائرة يومية وتصير شركة واستوديو ناجح | now: written down
 - **2027-01-02** `a074` دز رابط الذوق اللي يريده: يوميات كارتونية (بيت أبو حمودي). نتعلم منه الروح والمستوى بدون نسخ: شخصيات بسيطة، عائلة وحارة، قصة | now: written down

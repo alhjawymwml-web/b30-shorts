@@ -1,0 +1,60 @@
+{
+ "id": "f14r",
+ "fps": 24,
+ "real": 1,
+ "music": false,
+ "title": "ring",
+ "voices": {
+  "a": [
+   "Alnilam",
+   ""
+  ],
+  "f": [
+   "Fenrir",
+   ""
+  ]
+ },
+ "acts": {
+  "a": "He is the legendary Iraqi ring announcer of a wrestling night: a huge deep stadium voice that rolls the names.",
+  "f": "He is an old Baghdad shopkeeper with a rough, deep, cracked voice who thinks he is the greatest folk poet of Iraq. "
+ },
+ "tempo": 1.0,
+ "end": [
+  "",
+  ""
+ ],
+ "lines": [
+  {
+   "scene": "in1",
+   "who": "a",
+   "say": "غالِبْ الشّاااابَنْدَررر!",
+   "after": 0.3,
+   "vol": 2,
+   "act": "shouts like the ring announcer of a great wrestling night: enormous, slow, every name stretched, the crowd goes wild"
+  },
+  {
+   "scene": "in2",
+   "who": "a",
+   "say": "ضِدْ! مَها الدّووورييي!",
+   "after": 0.3,
+   "vol": 2,
+   "act": "shouts like the ring announcer of a great wrestling night: enormous, slow, every name stretched, the crowd goes wild; the first word a short hard blow"
+  },
+  {
+   "scene": "round",
+   "who": "a",
+   "say": "الجولة الأولى!",
+   "after": 0.3,
+   "vol": 2,
+   "act": "short, sharp, like the start of a fighting game"
+  },
+  {
+   "scene": "win",
+   "who": "f",
+   "say": "الفايز بالجولة الأولى.. أبو المولدة!",
+   "after": 0.5,
+   "vol": 1,
+   "act": "a tired referee in the dark: solemn and slow, a pause that builds the tension, then the last two words dry and bitter like the only truth in this country"
+  }
+ ]
+}

@@ -1,0 +1,337 @@
+{
+ "id": "f13",
+ "shots": [
+  {
+   "n": 1,
+   "at": "fly",
+   "set": "fly",
+   "push": 0.1,
+   "own": "draw/home.js"
+  },
+  {
+   "n": 2,
+   "at": "drip",
+   "set": "bath",
+   "boiler": [
+    760,
+    520,
+    1.0
+   ],
+   "drip": 1,
+   "cast": [
+    [
+     "mother",
+     330,
+     1980,
+     1.75,
+     {
+      "look": 0.5
+     }
+    ]
+   ],
+   "own": "draw/home.js"
+  },
+  {
+   "n": 3,
+   "at": "free",
+   "set": "bath",
+   "cast": [
+    [
+     "father",
+     540,
+     2050,
+     1.7,
+     {
+      "brow": 8
+     }
+    ]
+   ],
+   "push": 0.14,
+   "own": "draw/home.js"
+  },
+  {
+   "n": 4,
+   "at": "wall",
+   "set": "wall",
+   "tv": 1.6,
+   "cast": [
+    [
+     "neighbour",
+     330,
+     1900,
+     1.55,
+     {
+      "look": 0.6
+     }
+    ]
+   ],
+   "own": "draw/home.js"
+  },
+  {
+   "n": 5,
+   "at": "tool",
+   "set": "bath",
+   "boiler": [
+    820,
+    520,
+    1.0
+   ],
+   "drip": 1,
+   "cast": [
+    [
+     "father",
+     440,
+     2050,
+     1.7,
+     {
+      "look": 1,
+      "arm": [
+       132,
+       -384,
+       280,
+       -420,
+       330,
+       -520
+      ],
+      "fist": 1
+     }
+    ]
+   ],
+   "own": "draw/home.js"
+  },
+  {
+   "n": 6,
+   "at": "cucumber",
+   "set": "bath",
+   "cast": [
+    [
+     "son",
+     470,
+     1980,
+     2.2,
+     {}
+    ]
+   ],
+   "cuke": [
+    800,
+    900,
+    0.5,
+    500,
+    1.8
+   ],
+   "own": "draw/home.js"
+  },
+  {
+   "n": 7,
+   "at": "works",
+   "set": "bath",
+   "boiler": [
+    800,
+    520,
+    1.0
+   ],
+   "cast": [
+    [
+     "father",
+     400,
+     2050,
+     1.7,
+     {
+      "look": 0.4
+     }
+    ]
+   ],
+   "cuke": [
+    830,
+    960,
+    0.9,
+    0,
+    1.3
+   ],
+   "turn": 1,
+   "own": "draw/home.js"
+  },
+  {
+   "n": 8,
+   "at": "nowater",
+   "set": "taps",
+   "own": "draw/home.js"
+  },
+  {
+   "n": 9,
+   "at": "press",
+   "set": "bath",
+   "boiler": [
+    780,
+    540,
+    1.0
+   ],
+   "fat": [
+    0,
+    0.5
+   ],
+   "cast": [
+    [
+     "father",
+     330,
+     2050,
+     1.7,
+     {
+      "look": 1,
+      "arm": [
+       132,
+       -384,
+       250,
+       -400,
+       230,
+       -500
+      ],
+      "fist": 1
+     }
+    ]
+   ],
+   "own": "draw/home.js"
+  },
+  {
+   "n": 10,
+   "at": "swell",
+   "set": "bath",
+   "boiler": [
+    700,
+    620,
+    1.3
+   ],
+   "fat": [
+    0.5,
+    0.85
+   ],
+   "cast": [
+    [
+     "neighbour",
+     240,
+     1980,
+     1.75,
+     {
+      "look": 1,
+      "talk": 20
+     }
+    ]
+   ],
+   "own": "draw/home.js"
+  },
+  {
+   "n": 11,
+   "at": "happy",
+   "set": "bath",
+   "boiler": [
+    770,
+    640,
+    1.4
+   ],
+   "fat": [
+    0.85,
+    1.0
+   ],
+   "cast": [
+    [
+     "father",
+     330,
+     2050,
+     1.7,
+     {
+      "look": 1,
+      "arm": [
+       132,
+       -384,
+       230,
+       -470,
+       190,
+       -560
+      ],
+      "fist": 1
+     }
+    ]
+   ],
+   "own": "draw/home.js"
+  },
+  {
+   "n": 12,
+   "at": "notme",
+   "set": "bath",
+   "cast": [
+    [
+     "son",
+     540,
+     1980,
+     2.3,
+     {}
+    ]
+   ],
+   "boom": 1,
+   "push": 0.2,
+   "own": "draw/home.js"
+  },
+  {
+   "n": 13,
+   "at": "fly2",
+   "set": "hole",
+   "up": 1,
+   "own": "draw/home.js"
+  },
+  {
+   "n": 14,
+   "at": "free2",
+   "set": "hole",
+   "cast": [
+    [
+     "neighbour",
+     540,
+     2330,
+     1.75,
+     {
+      "look": 0,
+      "up": -1
+     }
+    ]
+   ],
+   "own": "draw/home.js"
+  },
+  {
+   "n": 15,
+   "at": "bill",
+   "set": "bill",
+   "cast": [
+    [
+     "mother",
+     850,
+     1960,
+     1.5,
+     {
+      "look": -1
+     }
+    ]
+   ],
+   "own": "draw/home.js"
+  },
+  {
+   "n": 16,
+   "at": "fridge",
+   "set": "fridge",
+   "run": 1.6,
+   "cast": [
+    [
+     "father",
+     400,
+     2050,
+     1.6,
+     {
+      "look": 1,
+      "brow": -6
+     }
+    ]
+   ],
+   "own": "draw/home.js"
+  }
+ ],
+ "board": {}
+}

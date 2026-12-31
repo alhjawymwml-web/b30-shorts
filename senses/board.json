@@ -1,5 +1,5 @@
 {
- "made": "2026-12-31 17:49",
+ "made": "2026-12-31 17:55",
  "films": [
   {
    "id": "d06",
@@ -68,13 +68,13 @@
     true,
     true,
     true,
-    true
+    false
    ],
-   "n": 6,
+   "n": 5,
    "posted": false,
    "at": "14:17",
-   "due": null,
-   "mark": "ready"
+   "due": "2026-12-31",
+   "mark": "today"
   },
   {
    "id": "d04",
@@ -109,43 +109,6 @@
    "n": 6,
    "posted": false,
    "at": "16:07",
-   "due": null,
-   "mark": "ready"
-  },
-  {
-   "id": "h02",
-   "c": "altabiq",
-   "date": "2027-01-01",
-   "name": "حمني: السستم واگع",
-   "art": 1,
-   "files": 1,
-   "checked": {
-    "first": "hamni-h02-4b looked at in 18 big pictures, gate PASS 15.0 s",
-    "point": "the clerk says the system has fallen, come tomorrow; Hamni drops the tea pot and says the same back (stranger said it alone)",
-    "2d": "all drawn, flat, ink lines",
-    "music": "no music, -14.1 LUFS",
-    "face": "film hamni-h02-3 looked at at 4 pictures a second: same curls, moustache, orange jacket; closed eyes in skin colour",
-    "voice": "Google take 2 of talk-h02-8, chosen by the listener (11.7 against 11.1), Iraqi 10, no wrong word",
-    "flag": "none",
-    "end": "the shocked clerk with open mouth; how many times were you told to come tomorrow: one number",
-    "money": "new: a sick computer in an office; own person, own ending",
-    "ours": "picture, words and sounds ours, Google voice, no real person or office",
-    "stranger": "second new viewer, on the finished film 31-12: stayed to the end, 7/10, post it; captions taken off the hand after him",
-    "moral": "new last line in his role: from now on the pot gets up when the system does; heard and seen in hamni-h02-4b",
-    "pull": "a computer in a hospital bed: what is wrong with it, and will he get his paper? He gives the clerk his own sentence back"
-   },
-   "ok": "2026-12-31",
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": false,
-   "at": "17:47",
    "due": null,
    "mark": "ready"
   },
@@ -279,13 +242,13 @@
    "files": 1,
    "done": [
     true,
-    false,
+    true,
     false,
     false,
     false,
     false
    ],
-   "n": 1,
+   "n": 2,
    "posted": false,
    "at": "14:17",
    "due": "2027-01-03",
@@ -768,7 +731,7 @@
    "want": 4
   },
   "altabiq": {
-   "have": 4,
+   "have": 3,
    "want": 7
   },
   "abufarhan": {
@@ -1512,6 +1475,24 @@
    "ask": "دز رابط الذوق اللي يريده: يوميات كارتونية (بيت أبو حمودي). نتعلم منه الروح والمستوى بدون نسخ: شخصيات بسيطة، عائلة وحارة، قصة",
    "state": "open",
    "due": "2027-01-02",
+   "now": "written down"
+  },
+  {
+   "id": "a075",
+   "day": "2026-12-31",
+   "ask": "احذف فيلم السستم واگع نهائياً",
+   "state": "done",
+   "due": "2026-12-31",
+   "now": "written down",
+   "proof": "طلع من الخطة والطابور والنصوص 31-12، وما نزل بأي منصة",
+   "closed": "2026-12-31"
+  },
+  {
+   "id": "a076",
+   "day": "2026-12-31",
+   "ask": "اللقاء من جديد: بداية مثل تقديم المصارعين (غالب الشابندر VS مها الدوري)، بس اللقطات المضحكة والقوية، وعدة أجزاء، مو فيديو ممل",
+   "state": "open",
+   "due": "2027-01-01",
    "now": "written down"
   }
  ]
