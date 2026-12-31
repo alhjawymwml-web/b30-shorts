@@ -23,6 +23,9 @@ function hand(X, Y, r, kind, who, z = 1) {
   D([[-68, 90], [-82, 0, -64, -44], [0, -66, 66, -42], [84, 10, 62, 90], [0, 104, -68, 90]], G(74), 3, () => { soft(-8, 20, 52, 44, "255,240,230", 0.35); line([[-40, 74], [0, 44, 46, 56]], 12, "120,56,34", 0.35); line([[-46, 20], [-20, 40, -24, 88]], 10, "120,56,34", 0.3); }); if (kind === "point") for (const q of [-18, 14, 44]) D([[q - 17, 8], [q - 19, -52, q, -58], [q + 19, -52, q + 17, 8], [q, 20, q - 17, 8]], lin(q - 17, 0, q + 17, 0, [[0, sk[0]], [0.4, sk[1]], [1, sk[2]]]), 2.5); D([[-72, 46], [-112, 8, -96, -34], [-78, -52, -62, -26], [-52, 4, -44, 34]], lin(-108, 0, -50, 0, [[0, sk[0]], [0.4, sk[1]], [1, sk[2]]]), 3);
   x.restore();
 }
+function sleeve(k, X, Y, C = ["#4a4558", "#1d1b25", "#0b0a0f", "#050407"]) {  // the elbow rests behind the desk, wide cloth that gets narrow at the wrist
+  const X0 = 540 + k * 400, Y0 = 1700, m = [(X0 + X) / 2 + k * 60, (Y0 + Y) / 2 + 30]; D([[X0 - 150, Y0], [m[0] - 130, m[1], X - 66, Y + 10], [X, Y - 14, X + 66, Y + 10], [m[0] + 130, m[1], X0 + 150, Y0]], lin(X - 90, 0, X + 90, 0, [[0, C[0]], [0.35, C[1]], [1, C[2]]]), 4, () => { line([[X - 30, Y + 30], [m[0] - 50, m[1], X0 - 60, Y0]], 16, "170,160,205", 0.16); line([[X + 26, Y + 40], [m[0] + 40, m[1], X0 + 40, Y0]], 22, "0,0,0", 0.55); }, C[3]); L([[X - 62, Y + 22], [X, Y + 2, X + 62, Y + 22]], 5, "rgba(170,160,205,0.4)");
+}
 function arm(X0, Y0, X, Y, w = 74, C = ["#3a3645", "#1b1922", "#08070b", "#050407"]) { const dx = X - X0, dy = Y - Y0, l = Math.hypot(dx, dy) || 1, p = -dy / l, q = dx / l; D([[X0 - p * w * 1.7, Y0 - q * w * 1.7], [X - p * w, Y - q * w], [X + p * w, Y + q * w], [X0 + p * w * 1.7, Y0 + q * w * 1.7]], lin(X - p * w, Y - q * w, X + p * w, Y + q * w, [[0, C[0]], [0.3, C[1]], [1, C[2]]]), 3, null, C[3]); }
 
 // ---- she: black cloth low on the forehead, a pale face, glasses far down on the nose
@@ -52,7 +55,7 @@ function woman(t, m, o = {}) {
   x.restore();
 }
 function womanHands(t, v, T, o = {}) {  // v = how hard she talks (0 to 1): every two seconds one more pair of hands
-  const pairs = o.pairs || 1; for (let i = pairs - 1; i >= 0; i--) for (const k of [-1, 1]) { const w = 7.2 + i * 1.7, ph = i * 1.9 + (k > 0 ? 1.1 : 0), up = 0.5 + 0.5 * Math.sin(t * w + ph), X = 540 + k * (330 + i * 74 + 40 * Math.sin(t * w * 0.6 + ph)), Y = 1330 - (o.lift || 0) - i * 210 - (90 + 190 * up) * v; arm(540 + k * 330, 2260, X, Y + 62, 58); hand(X, Y, k * (0.15 + 0.35 * up) * v, i % 2 ? "point" : "open", "w", k * (1.02 - 0.1 * i)); }
+  const pairs = o.pairs || 1; for (let i = pairs - 1; i >= 0; i--) for (const k of [-1, 1]) { const w = 7.2 + i * 1.7, ph = i * 1.9 + (k > 0 ? 1.1 : 0), up = 0.5 + 0.5 * Math.sin(t * w + ph), X = 540 + k * (330 + i * 74 + 40 * Math.sin(t * w * 0.6 + ph)), Y = 1240 - (o.lift || 0) - i * 210 - (60 + 130 * up) * v; sleeve(k, X, Y + 78); hand(X, Y, k * (0.15 + 0.35 * up) * v, i % 2 ? "point" : "open", "w", k * (1.2 - 0.1 * i)); }
 }
 
 // ---- he: a long thin face, silver hair cut short, a short white beard, thin metal glasses with a violet tint, a grey-green jacket
@@ -88,7 +91,7 @@ function man(t, m, o = {}) {
   const h = m > 0.08 ? 10 + 52 * m : 0, my = 918, sm = o.smile || 0; if (h) D([[476, my], [540, my - 12, 604, my], [606, my + h * 0.6, 584, my + h * 0.9], [540, my + h * 1.1, 496, my + h * 0.9], [474, my + h * 0.6, 476, my]], "#32090f", 2.5, () => { soft(540, my + h, 46, h * 0.45, "196,84,92", 0.9); x.fillStyle = "#efe8dc"; x.beginPath(); x.roundRect(492, my - 10, 96, 16, 6); x.fill(); });
   D([[482, my + h * 0.7 - 6 * sm], [510, my + h * 0.96 + 2 + 6 * sm, 540, my + h + 2 + 6 * sm], [570, my + h * 0.96 + 2 + 6 * sm, 598, my + h * 0.7 - 6 * sm], [582, my + h + 20, 540, my + h + 21], [498, my + h + 20, 482, my + h * 0.7 - 6 * sm]], lin(0, my + h, 0, my + h + 20, [[0, "#a2594c"], [0.5, "#c07c6a"], [1, "#96513f"]]), 1.5, null, "#6b3024");
   x.save(); x.translate(540, 876 - 2 * m - 3 * sm); x.drawImage(tashML, -200, -80, tashML.width / K.Q, tashML.height / K.Q); x.restore(); x.restore();
-  if (o.pen) { const q = Math.sin(t * 2) * 6; x.save(); x.translate(300, 1470 + q); x.rotate(-0.5); D([[-9, -150], [9, -150], [9, 60], [0, 86], [-9, 60]], lin(-9, 0, 9, 0, [[0, "#a9c4d8"], [0.4, "#ffffff"], [1, "#7f9db5"]]), 2.5); x.restore(); arm(150, 2260, 292, 1562 + q, 62, ["#8fa39d", "#71857f", "#4f605c", "#2c3835"]); hand(300, 1500 + q, 0.5, "point", "m", 1.05); }
+  if (o.pen) { const q = Math.sin(t * 5) * 14 * m; sleeve(-1, 196, 1200 + q, ["#84938f", "#6f7f7a", "#52625e", "#2c3835"]); hand(196, 1122 + q, -0.16 + 0.10 * Math.sin(t * 5), "open", "m", -1.2); }
   x.restore();
 }
 function book(X, Y, z, r, title, sub, col = "#b3243c", col2 = "#7e1428", ink = "#ffd65a", bolt = 0) {  // a book as thick as its joke
@@ -104,11 +107,11 @@ function draw(i) {
   x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = "#000"; x.fillRect(0, 0, W, H);
   if (s.view === "w") {
     const jump = 1 - ease(t / 0.18); cam(0.92 + 0.10 * ease(p) + 0.25 * jump, 540, 760, 540 + (v > 0.5 ? 5 * Math.sin(t * 60) * v : 0), 800); studio(t); woman(t, W1, { glass: s.glass, brow: 1, look: s.look ?? 0.4 });
-    desk(); if (g === "book") { const q = ease((T - (s.show || s.from + 0.2)) / 0.22); book(846, 1216 + 1300 * (1 - q), 0.70, 0.09 + 0.02 * Math.sin(t * 9), "750", "صفحة"); if (s.show2) { const q2 = ease((T - s.show2) / 0.2); if (q2 > 0) book(838, 1212 - 1000 * (1 - q2), 0.74, -0.06 + 0.02 * Math.sin(t * 9), "750", "", "#ffc928", "#d99a00", "#1b1210", 1); } arm(190, 2260, 300, 1180 - 60 * v, 58); hand(300, 1118 - 60 * v, -0.2 + 0.3 * Math.sin(t * 7), "point", "w", -1.05); } else womanHands(t, v, t, { pairs: s.pairs || 1 });
+    if (g !== "book") womanHands(t, v, t, { pairs: s.pairs || 1 }); else { const r = -0.12 + 0.22 * Math.sin(t * 7) * (0.3 + 0.7 * v); sleeve(-1, 236, 1166 - 50 * v); hand(236, 1088 - 50 * v, r, "point", "w", -1.25); } if (g === "book") { const q = ease((T - (s.show || s.from + 0.2)) / 0.22); book(880, 1070 + 1300 * (1 - q), 0.58, 0.09 + 0.02 * Math.sin(t * 9), "750", "صفحة"); if (s.show2) { const q2 = ease((T - s.show2) / 0.2); if (q2 > 0) book(874, 1064 - 1000 * (1 - q2), 0.62, -0.06 + 0.02 * Math.sin(t * 9), "750", "", "#ffc928", "#d99a00", "#1b1210", 1); } } desk();
   } else if (s.view === "m") {
     cam(0.94 + 0.08 * ease(p), 540, 760, 540, 800); studio(t + 9, 0); man(t, M1, { sink: s.sink || 0, look: s.look ?? -0.3, brow: s.brow ? ease((t - 0.15) / 0.25) : 0, smile: s.smile, pen: s.pen, shutEyes: s.shut }); desk();
   } else if (s.view === "two") {  // the picture everybody knows from the show: both of them, she above, he below
-    x.save(); x.beginPath(); x.rect(0, 0, W, 930); x.clip(); x.translate(0, -40); x.save(); cam(0.80, 540, 700, 540, 560); studio(t); woman(t, W1, { glass: s.glass, brow: s.shut ? 0 : 1, look: -0.2, live: W1 > 0.03 || !s.shut ? 1 : 0.1, shut: s.shut }); desk(); womanHands(t, s.shut ? 0 : v, t, { pairs: s.pairs || 1, lift: s.shut ? -120 : 230 }); x.restore(); x.restore();
+    x.save(); x.beginPath(); x.rect(0, 0, W, 930); x.clip(); x.translate(0, -40); x.save(); cam(0.80, 540, 700, 540, 560); studio(t); woman(t, W1, { glass: s.glass, brow: s.shut ? 0 : 1, look: -0.2, live: W1 > 0.03 || !s.shut ? 1 : 0.1, shut: s.shut }); if (!s.shut) womanHands(t, v, t, { pairs: s.pairs || 1, lift: 90 }); desk(); x.restore(); x.restore();
     x.save(); x.beginPath(); x.rect(0, 942, W, H); x.clip(); x.translate(0, 820); cam(0.74, 540, 700, 540, 560); studio(t + 9, 0); man(t, M1, { sink: (s.sink || 0) + (s.slide || 0) * ease(p), look: 0, brow: s.brow || 0, smile: s.smile, pen: s.pen }); desk(); x.restore(); x.fillStyle = INK; x.fillRect(0, 926, W, 18);
   } else if (s.view === "glow") {  // no light any more: two pairs of eyes, and between them a face so red that it is the lamp
     const up = ease((t - (s.delay ?? 0.5)) / 0.7), sh = up > 0.9 ? 1 : 0; x.fillStyle = "#05030d"; x.fillRect(0, 0, W, H); x.save(); cam(1 + 0.10 * ease(p), 540, 1150, 540 + sh * 6 * Math.sin(t * 70), 1150 + sh * 4 * Math.cos(t * 83));
