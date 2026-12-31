@@ -1,4 +1,4 @@
-# لوحة الشركة، 2027-01-01 02:31
+# لوحة الشركة، 2027-01-01 02:33
 
 تنكتب وحدها من `senses/board.py`. القواعد بـ `senses/system.md`، والخطة بـ `senses/plan.json`.
 
@@ -48,12 +48,12 @@
 
 | القناة | المتابعين | الوسط لآخر 5 أفلام | أعلى فيلم |
 |---|---|---|---|
-| Who Wins? | 16 من 100 | 1256 من 5000 | 11049 |
+| Who Wins? | 16 من 100 | 1260 من 5000 | 11049 |
 | الطابق الجاي ← حمني | 14 من 100 | 1500 من 3000 | 1992 |
 | أبو فرحان | 0 من 100 | 15 من 3000 | 15 |
 
 أفلام خلصت بآخر 7 أيام: 32
 - 🔥 They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts: 11049 مشاهدة، 9.3 أضعاف الوسط. وراه فيلم
-- 🔥 India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts: 8974 مشاهدة، 7.4 أضعاف الوسط. وراه فيلم
+- 🔥 India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts: 9024 مشاهدة، 7.4 أضعاف الوسط. وراه فيلم
 - 🔴 يريد درس بعد 48 ساعة: Don't fall in the hole! 12 countries, 1 winner 🕳️🏆 منو يفوز؟ #shorts
 - الأخطاء بآخر 7 أيام: 41، المالك لگه منها 13 قبلنا، و16 چنا نعرف درسها وتكررت (الهدف صفر للاثنين)
