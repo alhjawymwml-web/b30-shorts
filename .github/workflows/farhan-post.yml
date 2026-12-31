@@ -49,3 +49,11 @@ jobs:
           STATE: farhan/state.json
           QUEUE: farhan/queue.json
           MODE: ${{ (github.event_name == 'schedule' || inputs.mode == 'wait') && 'daily' || inputs.mode || 'test' }}
+      - name: Numbers of the last posts
+        if: always()
+        continue-on-error: true
+        run: python3 b30/stats.py
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY_FARHAN }}
+          STATE: farhan/state.json
+          STATS: farhan/stats.json

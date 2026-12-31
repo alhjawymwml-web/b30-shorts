@@ -5,8 +5,8 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 ## Which way of deciding is right how often
 
 - opinion: 0 of 11
-- test: 4.5 of 6
-- numbers: 3 of 5
+- test: 4.5 of 7
+- numbers: 3 of 7
 - owner: 0 of 1
 
 (15 of these were filled in on 28-12 from memory, and mistakes are remembered better: only the later ones are a fair count.)
@@ -26,7 +26,10 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **Shorter holds better in percent, yet views and followers did not follow. Length alone lifts nothing.** (2026-12-27, floor-short)
 - **Neither format carries channel 1. A new figure and a new kind of film is right; do not make more of either.** (2026-12-27, floor-facts)
 - **Films with the same two voices are recorded together, at most four short ones; a film whose shout must be strong is recorded alone or gets the full order for a shout** (2026-12-28, voice-more)
+- **a hot subject needs a film finished the same night, or it is not taken** (2026-12-28, pupils-100-50)
 - **Get the figure and the joke settled before drawing a whole film.** (2026-12-28, f04-2d)
+- **ask the owner about the source (the real poem) before writing, not after nine renders** (2026-12-28, poem-first)
+- **marks of a simulated viewer (7.5) do not stand for the owner's eye** (2026-12-28, hamni-opens-with-system)
 - **A new channel with no history gives no signal after 3 days: do not judge the story from it and do not count on it alone.** (2026-12-28, pass-pictures-trend)
 - **A reference keeps face and clothes; small dark parts and hands must still be checked and are quicker to draw by code (drawn/lip.py) than to order again** (2026-12-28, reference-for-side-people)
 - **Draw several looks first, then a film.** (2026-12-28, farhan-look-40)
@@ -38,12 +41,9 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 ## Still running
 
 - 2027-01-01 photo-early: 30-12, Peru moves to 3-1. Expected: more than the middle of the last five Who Wins? films at 48 h
-- 2027-01-01 pupils-100-50: pupils, on 30-12 at 14:17; the dollar film moves to 1-1, the electricity film to 5-1. Expected: more comments than f03 and f04, because everybody can answer yes or no; over 5K views at 48 h
-- 2027-01-01 poem-first: 30-12, three couplets in the same metre and rhyme (tomatoes, salary, generator), the last joke is that he really loses his voice; the film of the marks moves to 1-1, the five minutes to 8-1. Expected: more views in 48 h than the middle of the first films of the channel, and people write their own line below
 - 2027-01-02 ww-drama: stories. Expected: middle of the first five over 5,000 at 48 h
 - 2027-01-02 talkshow-2d: our own voices, their exact words in the real order with the minute on a sign, faces drawn by our own code, 5 moments of 25 seconds. Expected: over 5,000 views at 48 hours, more comments than f03 and f04
 - 2027-01-03 hamni-early: from 30-12: h01 30-12, h02 31-12, h03 1-1, h04 5-1, h05 6-1 (nothing funny on 2, 3 and 4-1); daily from 9-1. Expected: the middle of the first three is twice the last six films of the channel at 48 h
-- 2027-01-03 hamni-opens-with-system: h02 first (30-12), h03 (31-12), h01 (1-1, with the boss saying the salary). Expected: h02 more views after 48 h than the middle of the last five of channel 1 (1498) and more than h01
 - 2027-01-04 films-not-tools: results of our own audience: finish and publish more films, no new tool until 4-1 except to mend something broken. Expected: by 4-1 at least six new drawn films (Hamni or أبو فرحان) are finished with sound and at least 20 of our films are measured
 - 2027-01-05 mexico-vs-india: Mexico vs India: who eats hotter, on 3-1. Expected: over 5,000 views at 48 h and more comments than India
 - 2027-01-08 hamni-12s: about 12 s. Expected: watched over 70% of its length
@@ -51,6 +51,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-09 long-first: the long film. Expected: 2,000 views after 7 days, 35% watched
 - 2027-01-10 one-a-day: one. Expected: followers grow each week
 - 2027-01-10 one-round: one round of mending, then post on its day, real viewers decide. Expected: 3 films of the third channel posted by 8-1, each with one round, at least one over 1000 views
+- 2027-01-10 farhan-by-platform: judge by Instagram and TikTok first, YouTube after 5 films. Expected: round 1 and the boiler story over 1,900 on Instagram at 48 h; YouTube over 500 on at least one of the first 5
 - 2027-01-11 firm: twelve posts: ten tools we already have, scored from their own data, and two agents hired only for a task. Expected: by 11-1 the hired writer or stranger changed at least 3 of 4 films, and one suspended judge passed an exam or was let go
 - 2027-01-11 community-post: only answers on our own films now (already part of the 17:58 and 20:52 rounds); stories of the day's film when an account has about 100 followers; never messages, likes or comments to strangers. Expected: no loss of growth: new viewers come from the films
 - 2027-01-11 system-board: one plan and one board that reads the real files, six stages with a last day, a spare for every film. Expected: at least 9 of 10 planned films go out on their day, no empty day, reserve full by 5-1
@@ -70,7 +71,10 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-28 | How does the forty-year-old Abu Farhan look? | green striped polo shirt, stubble | test | WRONG: The polo shirt look was dropped; on 28-12 the owner asked for the spirit of a poor simple man, four looks were drawn and number 3 (sky blue dishdasha, checked scarf) is used |
 | 2026-12-28 | Do side people keep their face when their first picture is given as reference? | one reference picture | test | partly right: Seller, friend, sister and clerk keep their face with a reference picture (seller in 6 of 6 pictures). Hamni himself loses the moustache in every picture with the thieves (3 of 3) and seen from the side, and hands go wrong (a third hand) |
 | 2026-12-28 | Make a film tonight from the trend pictures leave the streets (481K)? | no | numbers | WRONG: The tomato film has 15 views on YouTube after three days instead of 1,500 |
+| 2026-12-28 | which Hamni film goes out first on 30-12 | h02 first (30-12), h03 (31-12), h01 (1-1, with the boss saying the salary) | test | WRONG: not posted: the owner did not like it and had it deleted on 31-12 |
+| 2026-12-28 | The owner wants Abu Farhan to answer the prime minister in verse. When does it go out, and what kind of answer? | 30-12, three couplets in the same metre and rhyme (tomatoes, salary, generator), the last joke is that he really loses his voice; the film of the marks moves to 1-1, the five minutes to 8-1 | numbers | WRONG: not posted on 30-12: built nine times, the owner gave 3 of 10 for the version we thought ready |
 | 2026-12-28 | The film of 29-12 is 3D and the owner wants 2D: how, with the same recording and one day left? | our own code draws the guest (draw/guest.js), the model only Abu Farhan; two lines are left out | owner | WRONG: The film never went out: the owner changed the joke (no anger) and the figure, and then three days were lost |
+| 2026-12-28 | Which hot topic of 28-12 becomes the next film of Abu Farhan? | pupils, on 30-12 at 14:17; the dollar film moves to 1-1, the electricity film to 5-1 | numbers | WRONG: never posted: the drawing was mended again and again and 30-12 passed |
 | 2026-12-28 | How do we get more free voices and finish films faster? | several films with the same two voices in one Google recording; the open models are tried now for the English channel first | numbers | right: 28-12: four Hamni films in one recording, 2 takes = 2 requests in place of 8; all lines of h01, h02, h03, h05 cut at the right place, films hamni-h01-1, h02-2, h03-2, h05-1 made from them. Same day: 8 films recorded instead of 3 or 4 |
 | 2026-12-28 | First 2D film of أبو فرحان: tomatoes | tomatoes | numbers | WRONG: middle 11 views at 48 h (1 films), hoped for 5,000 |
 | 2026-12-27 | Channel 1: floor stories or facts? | floors | opinion | WRONG: Views on 31-12: floors 1,782 and 1,294, facts 1,992, 1,500, 1,212 and 923. No format of channel 1 leaves the 900 to 2,000 band; floors brought 7 followers from 2 films, facts 8 from 4 |
@@ -91,11 +95,12 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (115 conclusions)
+## What we know (117 conclusions)
 
 - **all-2d** (the owner said it, 2026-12-28): The owner wants every drawing on every channel in 2D (28-12). No new 3D film. Abu Farhan: the simple 2D look of f03. Hamni: warm 2D. Who Wins: flat balls, the 3D race of 6-1 is out of the plan. Channel 1: flat icons; a new floor only in 2D. A finished 3D film may go out only when its 2D version is not ready.. Proof: the owner, 28-12: make all drawings in 2D, it is better
 - **pay-ai-label** (official, 2026-12-28): A drawn film that is clearly not real needs no AI label. A realistic scene, or a real person who seems to say something, needs it. The label costs neither viewers nor money. An AI figure that gives advice on health, money, law or politics as an expert earns nothing.. Proof: support.google.com/youtube/answer/14328491 and 1311392, read 28-12-2026
 - **interview-ring** (the owner said it, 2026-12-31): The owner found the interview boring as a plain talk (31-12) and gave the shape himself: open like a night of wrestling (Ghalib is announced, VS, Maha is announced), then only the funny and strong shots, in several parts. Shape of the series: entrance 6 s, strength bars with a hit on every strong word, round number, the winner is never one of the two.. Proof: his message of 31-12, 18:00
+- **farhan-ig-not-yt** (measured, 2026-12-31): The same tomato film: about 1,900 plays and 12 likes on Instagram, 15 views on YouTube after 77 hours. Every other Short of our two older channels got 900 or more. So the film was seen where it was shown; YouTube has not begun to show the new channel. The reason is not known (one film only).. Proof: Instagram page and YouTube API read 31-12
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
 - **floor-watch** (measured, 2026-12-27): Floor 9 with 47 s was watched 24.6 s (52%), floor 8 with 82 s 29.4 s (36%). Proof: Instagram 27-12, first hours
 - **iq-absurd** (measured, 2026-12-28): One absurd picture is the strongest kind of joke: 9 of 22 films that made people laugh, 1 of 10 cold ones. Films that make people laugh have x1.47 views. Proof: 18,309 Iraqi comments
@@ -192,6 +197,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **voice-limit** (measured, 2026-12-28): About 10 free voice files a day for each of two models, new at 11:00 Baghdad. One file = one person of one film. Proof: many runs
 - **voice-owner** (the owner said it, 2026-12-26): Voices the owner chose: Puck for channel 1, Fenrir for أبو فرحان. The older Microsoft voice is refused: it sounded Egyptian. Proof: the owner 24-12 and 26-12
 - **owner-taste-yawmiyat** (measured, 2026-12-31): The owner sent an 11 minute film of the Iraqi cartoon channel Yawmiyat Cartooniya (5.14M subscribers, 377 films, 1.5 billion views) as the taste he wants. Seen there: very simple flat faces (dots for eyes, thick line, plain clothes) in front of rich detailed places; a fixed group of people from one family and quarter who tease each other, not one man who talks to the camera; a story with a danger and a cliffhanger; titles from daily life. Its old hits were short: cheating pupil 2:44 (19.1M), genius child 1:44 (13.1M), woman who wants a diet 2:09 (10.0M). No Shorts in the list. Its viewers praise that the AI does not show.. Proof: https://youtu.be/E4FgF4LFIiw, picture, transcript, 40 comments and the 50 most seen films, read 31-12
+- **took-back-pairs** (measured, 2026-12-31): Views so far: Mexico 11,045, India 8,897, photo 2,255 at 28 h, Ethiopia 1,231; games 1,182 to 1,257. Two of four older dramas are far above every game, two are near them. 25,899 views brought only 16 subscribers.. Proof: YouTube API 31-12
 - **ball-form** (measured, 2026-12-26): Ball dramas: first words insult somebody, one absurd object, the quiet one gets strong at 40 to 50% of the time, 20 to 36 s. Middle of the field 505K against 31K for marble races. Proof: 73 channels, 14 days
 - **ball-people** (seen, not measured, 2026-12-28): People defend their own country and write its name. So choose countries with many viewers, end with a question for the viewer's country, take the next country from the comments. Proof: comments under hits and under Mexico
 - **ball-shape** (official, 2026-12-27): d01 to d05 all go: you gave nothing, take back, sorry. From d06 every drama has another shape, and nobody says sorry twice in a row. Proof: YouTube's rule on repeated stories

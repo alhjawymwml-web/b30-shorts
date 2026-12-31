@@ -1,5 +1,15 @@
 # Publishing log and automatic posting (newest notes; where other notes differ, this file is right)
 
+## 31-12-2026, 20:45: the week in numbers, and what changes
+
+- Subscribers and all views: Who Wins? 16 and 25,899 (8 films); الطابق الجاي 14 and 8,749 (6); أبو فرحان 0 and 15 (1) on YouTube.
+- At about 48 h: Mexico 10,915, India 8,138, photo 2,224 (27 h), games 1,257, Ethiopia 1,206; floors 8 and 9: 1,752 and 1,291 on YouTube, about 2,000 and 1,860 on Instagram, 1,370 and 1,016 on TikTok. The older facts films: 100 or less on Instagram, TikTok 0 to 123. So stories travel to all platforms, bare facts do not.
+- أبو فرحان, tomato film: 15 on YouTube, about 1,900 on Instagram. Decision `farhan-by-platform`: Instagram and TikTok judge him first, YouTube after 5 films. His numbers are read by farhan-post.yml into `farhan/stats.json` from now on.
+- Posting: Who Wins? every day; channel 1 nothing since 27-12, أبو فرحان nothing since 28-12: our own fault (mending without end), not the timers. `one-round` is the answer.
+- Ready for the next 7 days: f14 1-1 (owner said yes), l01 and s01 2-1, s02 4-1. Waiting for his word: f13 5-1, h03 5-1, f11 6-1. To be made: d10 3-1 (voice on 1-1), d09 4-1, d08 6-1, h04 6-1, f04 7-1.
+- Decisions right so far: numbers 3 of 8, tests 4.5 of 6, opinion 0 of 11. Guessing the better of two Iraqi films: 4 of 10 today, 47 of 70 in all.
+- Ideas of the week. Who Wins?: Turkey takes back the bath; Egypt takes back paper (all homework is gone); Italy forbids pineapple and the ship of pineapples arrives; Japan arrives one second late; Iceland is not made of ice, Greenland is; the smallest country runs out of parking places. Hamni: group work done by one; the photocopy shop on the exam morning; the driver has no change; the pen that comes back broken; the guest and the wifi word; the queue with "only one question". House of Abu Farhan: the fridge (goes on from the boiler); the generator man comes for his money; the electric bill of the neighbour; the guest who does not go home; father learns the phone; mother throws away "the one box he needed". Next to be written: the fridge, Egypt, group work.
+
 ## 31-12-2026, 15:30 Baghdad: three silent days, then work again
 
 - 28-12 evening to 31-12 15:09 nothing was done: the queues of أبو فرحان and الطابق الجاي were empty, so both channels stood still; Who Wins? went on alone (28, 29, 30-12). Rule: a film leaves a queue only when its better version is already in a release.

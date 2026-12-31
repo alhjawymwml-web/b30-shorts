@@ -7,7 +7,7 @@ import json, os, subprocess, sys, time
 from datetime import datetime
 import post as P
 
-FILE = "b30/stats.json"
+FILE = os.environ.get("STATS", "b30/stats.json")  # farhan-post.yml: farhan/stats.json
 Q = "query Ps($first: Int, $input: PostsInput!) { posts(first: $first, input: $input) { edges { node { id text sentAt externalLink metricsUpdatedAt metrics { name value } } } } }"
 
 
