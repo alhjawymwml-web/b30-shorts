@@ -4,7 +4,7 @@
 - **Bologna film (h12): NO**, far from the Iraqi street. Not posted; 5-1 on channel 1 is a quiet day. Hamni waits until Abu Farhan has one film that works.
 - **Voice of Abu Farhan from now on: 3 = Charon** with the southern `base` of hero/v15.json, for the films after the poem.
 - Rule `street-first`: place, clothes, people from the Iraqi street, no studio, no suits.
-- Three two-line jokes sent (barber, minibus, guest); the number chosen becomes f15.
+- f15 = the owner's own joke («حلقت أباطي»), drawn with the family (draw/home.js: chair, door, pits, tea). `farhan-f15-2`, 13 s, sent to the owner. Yes -> farhan/queue.json with text and date 2027-01-05. No -> it does not go out.
 
 ## 1-1-2027, 00:50: sent to the owner (answered above)
 - `hamni-h12-2` (Bologna, 14 s, laugh of the host recorded: hero/laugh-host.wav, an fx name can now be a wav beside hero/build.py). Yes -> queue.json with date 2027-01-05. No -> it does not go out.
