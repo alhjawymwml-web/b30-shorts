@@ -1,5 +1,5 @@
 """f11, last picture: three men who smile and walk to an open hole (31-12: a new viewer waited for the fall, nobody fell). Cuts them out and paints the street behind them. Numbers in a 900 x 1600 grid.
-python3 draw/fall.py PICTURE-big.png  ->  draw/pic/f11-13-bg.jpg, f11-13-m1.png .. m3.png (draw/fall.js moves them)"""
+python3 draw/fall.py PICTURE-big.png  ->  draw/pic/f11-13-hole.jpg (then: node draw/street.js draw/pic/f11-13-hole.jpg draw/pic/f11-13-bg.jpg), f11-13-m1.png .. m3.png (draw/fall.js moves them)"""
 import sys
 import numpy as np, cv2
 im = cv2.imread(sys.argv[1]); H, W = im.shape[:2]; k = W / 900
@@ -28,5 +28,5 @@ walk, curb = c(60, 905), c(40, 962); poly([(0, 905), (0, 1012), (300, 742), (300
 poly([(0, 1016), (300, 742), (612, 738), (900, 996), (900, 1230), (0, 1230)], road)
 for a, b, wa, wb in ((1040, 1120, 20, 23), (900, 960, 13, 16), (800, 838, 8, 10)): poly([(453 - wa, a), (453 + wa, a), (453 + wb, b), (453 - wb, b)], c(452, 1192))
 a = cv2.GaussianBlur((gone * 255).astype(np.uint8), (0, 0), 1.5)[..., None] / 255.0; final = (im * (1 - a) + bg * a).astype(np.uint8); s = (1080, 1920)
-cv2.imwrite("draw/pic/f11-13-bg.jpg", cv2.resize(final, s, interpolation=cv2.INTER_AREA), [1, 93])
+cv2.imwrite("draw/pic/f11-13-hole.jpg", cv2.resize(final, s, interpolation=cv2.INTER_AREA), [1, 93])
 for i, m in enumerate(masks, 1): cv2.imwrite(f"draw/pic/f11-13-m{i}.png", cv2.resize(np.dstack([im, cv2.GaussianBlur(m * 255, (0, 0), 1.2)]), s, interpolation=cv2.INTER_AREA))
