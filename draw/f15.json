@@ -27,7 +27,8 @@
    "at": "pits",
    "set": "pits",
    "push": 0.08,
-   "own": "draw/home.js"
+   "own": "draw/home.js",
+   "cap": 1740
   },
   {
    "n": 4,
@@ -44,7 +45,8 @@
    "set": "tea",
    "sip": 1.5,
    "push": 0.1,
-   "own": "draw/home.js"
+   "own": "draw/home.js",
+   "cap": 1700
   }
  ]
 }
