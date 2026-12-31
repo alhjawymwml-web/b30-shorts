@@ -33,35 +33,60 @@
   {
    "scene": "chair",
    "who": "s",
-   "say": "رتبني حجي، عندي طلعة!",
-   "act": "young man full of himself, orders a haircut like a film star",
-   "after": 1.9,
-   "vol": 0,
+   "say": "حجي! سويني عريس!",
+   "act": "shouts it at once, full of energy and excitement, like a man on his wedding day, very fast, loud",
+   "after": 2.3,
+   "vol": 1,
    "fx": [
     [
      "snip",
-     "e+0.15",
+     0.0,
+     1.0
+    ],
+    [
+     "snip",
+     "e+0.1",
+     0.8
+    ],
+    [
+     "pop",
+     "e+0.1",
+     0.5
+    ],
+    [
+     "snip",
+     "e+0.45",
+     0.8
+    ],
+    [
+     "wind",
+     "e+0.45",
      0.7
     ],
     [
      "snip",
-     "e+0.5",
-     0.7
+     "e+0.85",
+     0.8
+    ],
+    [
+     "pop",
+     "e+0.85",
+     0.5
     ],
     [
      "snip",
-     "e+0.8",
-     0.7
+     "e+1.05",
+     0.8
     ],
     [
-     "snip",
-     "e+1.1",
-     0.7
+     "flutter",
+     "e+1.25",
+     0.6
     ],
     [
      "glint",
-     "e+1.5",
-     0.5
+     "e+1.7",
+     0.6
     ]
    ]
   },
@@ -69,7 +94,7 @@
    "scene": "home",
    "who": "m",
    "say": "جا شنو محلّق؟ شو شعرك باقي نفسه!",
-   "act": "a mother from Amara at her own door, long singing southern melody, she looks him up and down, honestly puzzled, the word jaa long, no shouting",
+   "act": "a village mother from Amara in the marshes, thick southern accent, starts with a very long singing 'jaaa', her voice climbs in shock on the word mhalliq, then falls laughing-angry on nafsa; big and alive, like calling over the roofs",
    "after": 0.45,
    "vol": 0,
    "fx": []
@@ -93,7 +118,7 @@
    "scene": "dad",
    "who": "f",
    "say": "نعيماً بويه.",
-   "act": "the father with his tea, deadly serious and full of respect, slow southern melody, the word boya long, he does not know that it is funny",
+   "act": "deep, slow, solemn like a sheikh who gives his blessing, absolutely no irony, no smile in the voice, the word boya long and warm",
    "after": 2.2,
    "vol": 0,
    "fx": [
