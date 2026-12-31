@@ -1,0 +1,108 @@
+{
+ "id": "f15",
+ "fps": 24,
+ "real": 1,
+ "music": false,
+ "title": "راح للحلاق ورجع بنفس الشعر 😂 #العراق #تحشيش #كارتون_عراقي #ابو_فرحان #shorts",
+ "idea": "The owner's own joke (1-1): the son comes back from the barber, his mother: what did he cut, your hair is the same. He: I shaved my armpits. Added by us: the order at the barber as a start, and the father who says only the blessing one says after a shave.",
+ "base": "Southern Iraqi Arabic, the rural dialect of Amara and Maysan province, not Baghdad: long singing vowels, the melody goes up and falls at the end of each sentence, quick and full of breath, as an old-style village storyteller in an Iraqi TV comedy. The letter kaf in 'chinna' is said ch, qaf is said g. Real acting, natural, never like reading. ",
+ "voices": {
+  "f": [
+   "Charon",
+   ""
+  ],
+  "m": [
+   "Gacrux",
+   ""
+  ],
+  "s": [
+   "Puck",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "Abu Farhan, 42, a popular father from Amara, sits with his tea, dead serious.",
+  "m": "Umm Farhan, about 45, a mother from Amara, warm, sharp, misses nothing.",
+  "s": "Farhan, 17, lazy cool voice of a teenager."
+ },
+ "end": [
+  "منو من ربعك هيچ؟",
+  "دزله الفيديو"
+ ],
+ "lines": [
+  {
+   "scene": "chair",
+   "who": "s",
+   "say": "رتبني حجي، عندي طلعة!",
+   "act": "young man full of himself, orders a haircut like a film star",
+   "after": 1.9,
+   "vol": 0,
+   "fx": [
+    [
+     "snip",
+     "e+0.15",
+     0.7
+    ],
+    [
+     "snip",
+     "e+0.5",
+     0.7
+    ],
+    [
+     "snip",
+     "e+0.8",
+     0.7
+    ],
+    [
+     "snip",
+     "e+1.1",
+     0.7
+    ],
+    [
+     "glint",
+     "e+1.5",
+     0.5
+    ]
+   ]
+  },
+  {
+   "scene": "home",
+   "who": "m",
+   "say": "جا شنو محلّق؟ شو شعرك باقي نفسه!",
+   "act": "a mother from Amara at her own door, long singing southern melody, she looks him up and down, honestly puzzled, the word jaa long, no shouting",
+   "after": 0.45,
+   "vol": 0,
+   "fx": []
+  },
+  {
+   "scene": "pits",
+   "who": "s",
+   "say": "حلقت أباطي.",
+   "act": "quiet, cool, completely serious, as if it was the most normal thing in the world",
+   "after": 1.5,
+   "vol": 0,
+   "fx": [
+    [
+     "cricket",
+     "e+0.15",
+     0.45
+    ]
+   ]
+  },
+  {
+   "scene": "dad",
+   "who": "f",
+   "say": "نعيماً بويه.",
+   "act": "the father with his tea, deadly serious and full of respect, slow southern melody, the word boya long, he does not know that it is funny",
+   "after": 2.2,
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     "e+0.35",
+     0.4
+    ]
+   ]
+  }
+ ]
+}
