@@ -85,6 +85,14 @@
 - Made from the people of the films. `brand/look.js` (الطابق الجاي, أبو فرحان) and `brand/who.js` make `next-floor-`, `farhan-`, `who-` + `avatar.png` (1080) and `banner.png` (2560x1440; phones show only the middle 1546x423); `brand/cut/` = people without background; `brand/sheet.js` = all in one picture.
 - الطابق الجاي: lift red #ff2f45 on steel #232a38, Alawi in the lift button. Who Wins?: purple #5a1fd1, yellow #ffd93b, the angry red ball with a crown. أبو فرحان: yellow #ffc414, red #e3201b, comic dots. Font: Alexandria 800.
 
+## 31-12-2026, 15:30 Baghdad: three silent days, then work again
+
+- 28-12 evening to 31-12 15:09 nothing was done: the queues of أبو فرحان and الطابق الجاي were empty, so both channels stood still; Who Wins? went on alone (28, 29, 30-12). Rule: a film leaves a queue only when its better version is already in a release.
+- Owner's rules of 28-12 now in force: few and strong films; every film has PULL, RESULT and a last line that stays; script read by the writer or a stranger BEFORE any voice; finished film seen by a new stranger, then by the owner, then posted. أبو فرحان = look 3 (sky blue dishdasha, checked head scarf), reference `draw/ref/F42.jpg` (head only: the old F41 with a raised finger gave him three and four arms).
+- The last line is said by the character in his role, as one more turn of the joke; no proverb glued on (stranger 31-12: h02 4/10, h03 2/10). h01, h04 to h11 still have such proverbs in `senses/morals.json`: rewrite them before their voices are recorded.
+- `hero/ends/EP.wav` = a last line recorded later; `studio/make.py` puts it behind the old take (f10, f11). This session may not write releases by hand: files go through the repository.
+- New dates: f11 (poem) as soon as it is ready, f10 1-1, h02 1-1, d10 Mexico vs India 3-1 (six voices still to record on 1-1 after 11:00: `voice 84 d10`), f04 and h03 5-1, f08 8-1.
+
 ## 28-12-2026, 07:10: the owner's asks are a data base now
 - **`senses/db/asks.jsonl`**: every ask since the first message (60 out of 194 messages), its day, and what can be opened as proof. `senses/asks.md` is made from it and CLAUDE.md loads it in every session. Rules 20 to 22 in `senses/system.md`.
 - Found lost and given their day back: the game "The hole" with the real Iraqi flag (29-12, made again: `race-2026-12-29`), the lift story (4-1), أبو فرحان as a football coach (f09, 10-1), the EffectCraft trial (28-12).
