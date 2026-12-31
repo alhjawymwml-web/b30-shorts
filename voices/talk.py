@@ -24,7 +24,7 @@ def join(eps):  # one talk out of several films: persons with the same voice are
 
 
 def body(e):
-    who = list(e["voices"]); parts = [{"text": l["say"], "speechMetadata": {"speaker": l["who"].upper(), "style": (POEM if l.get("poem") else BASE) + (l.get("style") or e.get("acts", {}).get(l["who"], "") + " NOW: " + l["act"])}} for l in e["lines"]]
+    who = list(e["voices"]); parts = [{"text": l["say"], "speechMetadata": {"speaker": l["who"].upper(), "style": (POEM if l.get("poem") else e.get("base") or BASE) + (l.get("style") or e.get("acts", {}).get(l["who"], "") + " NOW: " + l["act"])}} for l in e["lines"]]
     one = lambda w: {"prebuiltVoiceConfig": {"voiceName": e["voices"][w][0]}}
     cfg = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [{"speaker": w.upper(), "voiceConfig": one(w)} for w in who]}} if len(who) > 1 else {"voiceConfig": one(who[0])}
     return {"contents": [{"role": "user", "parts": parts}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": cfg}}

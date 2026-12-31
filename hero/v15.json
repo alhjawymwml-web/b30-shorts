@@ -1,0 +1,90 @@
+{
+ "id": "v15",
+ "fps": 24,
+ "title": "voice test",
+ "base": "Southern Iraqi Arabic, the rural dialect of Amara and Maysan province, not Baghdad: long singing vowels, the melody goes up and falls at the end of each sentence, quick and full of breath, as an old-style village storyteller in an Iraqi TV comedy. The letter kaf in 'chinna' is said ch, qaf is said g. Real acting, natural, never like reading. ",
+ "voices": {
+  "a": [
+   "Fenrir",
+   ""
+  ],
+  "b": [
+   "Algenib",
+   ""
+  ],
+  "c": [
+   "Charon",
+   ""
+  ]
+ },
+ "acts": {
+  "a": "He is a popular man of about 42 from Amara in the marshes of southern Iraq, sits at his door with tea.",
+  "b": "He is a popular man of about 42 from Amara in the marshes of southern Iraq, sits at his door with tea.",
+  "c": "He is a popular man of about 42 from Amara in the marshes of southern Iraq, sits at his door with tea."
+ },
+ "lines": [
+  {
+   "scene": "a0",
+   "who": "a",
+   "say": "وين رايح بويه؟",
+   "after": 0.25,
+   "act": "calls out to a passing neighbour, warm and nosy, the word boya long and singing"
+  },
+  {
+   "scene": "a1",
+   "who": "a",
+   "say": "شبيه وجهك، چنه صمونة محروگة؟",
+   "after": 0.25,
+   "act": "looks at him closely, completely serious, honestly worried, the comparison thrown out quickly"
+  },
+  {
+   "scene": "a2",
+   "who": "a",
+   "say": "تعال اگعد يم عمك، استكان چاي... والشكر عليك.",
+   "after": 1.2,
+   "act": "generous and singing, a small pause, then the last two words quick and sly"
+  },
+  {
+   "scene": "b0",
+   "who": "b",
+   "say": "وين رايح بويه؟",
+   "after": 0.25,
+   "act": "calls out to a passing neighbour, warm and nosy, the word boya long and singing"
+  },
+  {
+   "scene": "b1",
+   "who": "b",
+   "say": "شبيه وجهك، چنه صمونة محروگة؟",
+   "after": 0.25,
+   "act": "looks at him closely, completely serious, honestly worried, the comparison thrown out quickly"
+  },
+  {
+   "scene": "b2",
+   "who": "b",
+   "say": "تعال اگعد يم عمك، استكان چاي... والشكر عليك.",
+   "after": 1.2,
+   "act": "generous and singing, a small pause, then the last two words quick and sly"
+  },
+  {
+   "scene": "c0",
+   "who": "c",
+   "say": "وين رايح بويه؟",
+   "after": 0.25,
+   "act": "calls out to a passing neighbour, warm and nosy, the word boya long and singing"
+  },
+  {
+   "scene": "c1",
+   "who": "c",
+   "say": "شبيه وجهك، چنه صمونة محروگة؟",
+   "after": 0.25,
+   "act": "looks at him closely, completely serious, honestly worried, the comparison thrown out quickly"
+  },
+  {
+   "scene": "c2",
+   "who": "c",
+   "say": "تعال اگعد يم عمك، استكان چاي... والشكر عليك.",
+   "after": 1.2,
+   "act": "generous and singing, a small pause, then the last two words quick and sly"
+  }
+ ]
+}
