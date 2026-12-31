@@ -1,0 +1,1 @@
+2026-12-31T23:23Z repo=there board=ok gh=ok tools=create_trigger,update_trigger,delete_trigger,list_triggers,send_later,create_session,Zapier,vidIQ,WebSearch (no direct WebFetch; web-fetch agent only)

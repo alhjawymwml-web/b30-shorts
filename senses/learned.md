@@ -13,7 +13,7 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - Our films, abufarhan (middle 10 at 48 h): x1.0 أبو فرحان يبيع الطماطة بالمثقال 😂🍅
 - Our films, altabiq (middle 1,738 at 48 h): x1.0 بالطابق الثامن، كل واحد فوگ راسه ر; x0.74 بالطابق التاسع، ممنوع تگول شبعت! 🍲
 - Judge marks better than a coin (14 pairs; under 30 pairs this is a guess): drawing 0.68 of 14, surprise 0.64 of 14, laughs 0.61 of 14, funny 0.61 of 14, comments 0.57 of 14, tags 0.54 of 14
-- Voices: 203 lines heard, middle 7.3 of 10; feelings that come out best: crying 8.8, spoken 8.5, mocking 8.3, child 8.2, bitter 8.2, rage 8.1; worst: after 5.7, small 5.7, loud 6.0, explodes 6.1
+- Voices: 203 lines heard, middle 7.3 of 10; feelings that come out best: crying 8.8, spoken 8.5, mocking 8.3, child 8.2, bitter 8.2, screams 8.1; worst: after 5.7, small 5.7, loud 6.0, explodes 6.1
 - Followers: Who Wins?: 16 (+2 in 5 days, 0.16 for 1,000 views); أبو فرحان: 0 (+0 in 5 days, 0.0 for 1,000 views); الطابق الجاي: 14 (+0 in 5 days, 0.0 for 1,000 views)
 - Drawings: 16 of 100 are used as they are (154 judged), 98 were corrected, 31 drawn again. One shot needs about 13 tries to be 90% sure.
 - Faults that come back: wrong thing 8x, wrong moustache 5x, double part 4x, weak face 3x (0% with our sentence against 40% without), moustache lost 2x, missing hand 2x, broken body 1x
@@ -27,7 +27,8 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - Try hamni-or-old: Does Hamni beat what the channel posted before? Hamni 0, facts and floors 3 films. TOO EARLY, decide nothing by it
 - Try hit-at-start: Does a hard hit in the first half second hold people? with hit 0, without 1 films. TOO EARLY, decide nothing by it
 - Try 2d-or-3d: Does the drawn 2D أبو فرحان beat the 3D one? 2D 0, 3D 0 films. TOO EARLY, decide nothing by it
-- Decisions: opinion right 0 of 11, test right 4.5 of 7, numbers right 3 of 7, owner right 0 of 1; 1 to look at today, 25 running, 120 conclusions kept (senses/mind.md)
+- Staff: manager 47 of 70 🟡, forecaster 52 of 100 ⛔, viewers 5.5 of 14 ⛔, scout 19.9 of 39 ⛔, artist 62 of 80 🟡, picture-check 9 of 18 ⛔, voice 37 of 60 🟡, mover 164 of 164 ⭐, builder 52 of 60 🟡, publisher 10 of 14 🟡, writer 2 of 2 🟡, stranger 16 of 16 ⭐
+- Decisions: opinion right 0 of 11, test right 4.5 of 7, numbers right 3 of 7, owner right 0 of 2; 1 to look at today, 24 running, 130 conclusions kept (senses/mind.md)
 
 ## School report
 
@@ -39,7 +40,7 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 ## Data bases
 
 - art: 489
-- asks: 81
+- asks: 90
 - board: 5
 - decisions: 52
 - dictionary: 169
@@ -51,11 +52,12 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 - ideas: 81
 - jokes: 32
 - judge: 14
-- knowledge: 120
+- knowledge: 130
 - laugh: 510
 - moves: 442
 - other-platforms: 121
 - ours: 15
+- pitches: 9
 - profiles: 5
 - speed: 1,072
 - staff: 18
@@ -74,4 +76,4 @@ Made by `senses/learn.py`. Every tool has a data base in `senses/db` that only g
 | 2026-12-29 | 4065 | 0.563 | 14 | 6,721 |
 | 2026-12-30 | 5029 | 0.555 | 14 | 8,049 |
 | 2026-12-31 | 6149 | 0.568 | 14 | 9,923 |
-| 2027-01-01 | 7595 | 0.56 | 14 | 12,226 |
+| 2027-01-01 | 7595 | 0.56 | 14 | 12,254 |
