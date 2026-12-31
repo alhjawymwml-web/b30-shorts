@@ -113,6 +113,7 @@
   {"id": "h04", "c": "altabiq", "date": "2027-01-06", "name": "حمني: ملزمة بالفلافل", "art": 1, "files": 1},
   {"id": "h05", "c": "altabiq", "date": "2027-01-12", "name": "حمني: خليها علينا", "art": 1, "files": 1},
   {"id": "d08", "c": "whowins", "date": "2027-01-06", "name": "كندا والدنمارك: أكثر حرب مؤدبة"},
+  {"id": "d10", "c": "whowins", "date": "2027-01-03", "name": "المكسيك والهند: منو ياكل أحر؟", "ok": null, "after": "wUtaLCEbSUM", "checked": {"pull": "First one to drink milk LOSES, with a score on top: who breaks first? Both do, the glass is empty", "moral": "Better than snake: said by the eagle in its role; the proud ones burn, the birds enjoy it", "2d": "seen in 23 stills, drawn balls only", "flag": "India and Mexico, the emblem is not moved; no holy text"}},
   {"id": "d09", "c": "whowins", "date": "2027-01-04", "name": "منو يدفع الحساب؟ (الزيتونة)"},
   {"id": "f07", "c": "abufarhan", "date": "2027-01-17", "name": "إحنا بلد النفط", "files": 1},
   {"id": "h07", "c": "altabiq", "date": "2027-01-10", "name": "حمني: اللعبة بالجيب (لعبة العراق 16:30: ينزل باليد 13:00، مو 17:47)", "art": 1, "files": 1},
