@@ -1,0 +1,999 @@
+{
+ "id": "f11-old",
+ "sound": "",
+ "model": "klein4",
+ "size": [
+  576,
+  1024
+ ],
+ "title": "شد عين النوارس.. وأبو فرحان يرد بنفس الوزن 😂 #العراق #شعر #تحشيش #ضحك #shorts",
+ "idea": "The owner's wish of 28-12: the prime minister recited one line of a poem on 25-12 (304K on one clip, 243K on another, and everybody writes his own version: 'blindfold the ..., he goes to the ...'). Abu Farhan answers in the same metre and the same rhyme, about tomatoes, the salary and the generator. The joke: the line says that everybody finds his way blindfolded; the Iraqi finds the tomatoes by nose, the lamps find the dark, and the generator is known by its voice. In the end Abu Farhan has lost his own voice: exactly his rhyme.",
+ "look": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags.",
+ "shop": "a small poetry evening on a stage: one plain dark blue curtain as background, warm light from above, a simple brown wooden lectern with one black microphone in front of him",
+ "refs": {
+  "F": "draw/ref/F42.jpg"
+ },
+ "people": {
+  "F": "Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves"
+ },
+ "shots": [
+  {
+   "n": 1,
+   "at": "z1",
+   "own": "draw/guest2.js",
+   "face": "poem",
+   "birds": 1
+  },
+  {
+   "n": 2,
+   "at": "reply",
+   "draw": "{F} stands behind the lectern in {shop}, one open palm raised towards the viewer like a stop sign, the other hand on his hip, sly self-assured smile, one eyebrow raised, mouth open. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ],
+   "pic": "draw/pic/f11-02.png",
+   "mend": {
+    "low": [
+     [
+      368,
+      735
+     ],
+     [
+      410,
+      705
+     ],
+     [
+      430,
+      692
+     ],
+     [
+      480,
+      684
+     ],
+     [
+      540,
+      686
+     ],
+     [
+      585,
+      694
+     ],
+     [
+      634,
+      698
+     ]
+    ],
+    "ink": [
+     [
+      474,
+      686
+     ],
+     [
+      488,
+      660
+     ],
+     [
+      514,
+      687
+     ]
+    ],
+    "gone": [
+     [
+      418,
+      670
+     ],
+     [
+      425,
+      715
+     ],
+     [
+      445,
+      745
+     ],
+     [
+      470,
+      768
+     ],
+     [
+      505,
+      772
+     ],
+     [
+      545,
+      765
+     ],
+     [
+      575,
+      745
+     ],
+     [
+      590,
+      715
+     ],
+     [
+      592,
+      670
+     ]
+    ],
+    "skin": [
+     422,
+     765
+    ],
+    "mouth": [
+     505,
+     697,
+     130,
+     62
+    ],
+    "eyes": [
+     [
+      423,
+      482,
+      52
+     ],
+     [
+      557,
+      482,
+      52
+     ]
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "at": "v1a",
+   "draw": "{F} stands behind the lectern in {shop} and recites a poem with great passion like a famous poet: eyes closed, one hand flat on his heart, the other arm stretched out high to the side with an open hand, head leaned back a little, mouth wide open. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ],
+   "pic": "draw-48/r-f11-03a-7.png",
+   "mend": {
+    "low": [
+     [
+      250,
+      795
+     ],
+     [
+      288,
+      748
+     ],
+     [
+      300,
+      738
+     ],
+     [
+      370,
+      738
+     ],
+     [
+      400,
+      750
+     ],
+     [
+      425,
+      765
+     ],
+     [
+      456,
+      778
+     ]
+    ],
+    "ink": [
+     [
+      299,
+      741
+     ],
+     [
+      322,
+      714
+     ],
+     [
+      372,
+      741
+     ]
+    ],
+    "gone": [
+     [
+      296,
+      725
+     ],
+     [
+      295,
+      800
+     ],
+     [
+      305,
+      830
+     ],
+     [
+      340,
+      843
+     ],
+     [
+      385,
+      840
+     ],
+     [
+      410,
+      825
+     ],
+     [
+      425,
+      795
+     ],
+     [
+      427,
+      750
+     ],
+     [
+      360,
+      715
+     ]
+    ],
+    "skin": [
+     288,
+     800
+    ],
+    "mouth": [
+     358,
+     745,
+     115,
+     75
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "at": "v1b",
+   "draw": "{F} with a folded white cloth tied over both his eyes as a blindfold, eyes completely covered by the white cloth, he bends forward over a wooden crate full of round red tomatoes and sniffs with his large nose at one big red tomato that he holds in front of his nose, happy smile, mouth closed. Plain warm yellow wall behind. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ],
+   "pic": "draw-48/r-f11-04a-7.png",
+   "quiet": 1,
+   "puppet": {
+    "zoom": [
+     1,
+     1.1,
+     190,
+     310
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "at": "v1b:انگطع-0.05",
+   "draw": "{F} with a folded white cloth tied over both his eyes as a blindfold, eyes completely covered by the white cloth, shocked: both hands on his own throat, mouth wide open without a sound, sweat drops on the forehead, one red tomato falls down in front of him. Plain warm yellow wall behind. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ],
+   "pic": "draw/pic/f11-05.png",
+   "mend": {
+    "low": [
+     [
+      335,
+      835
+     ],
+     [
+      385,
+      776
+     ],
+     [
+      430,
+      765
+     ],
+     [
+      500,
+      768
+     ],
+     [
+      560,
+      780
+     ],
+     [
+      580,
+      790
+     ],
+     [
+      645,
+      808
+     ]
+    ],
+    "ink": [
+     [
+      412,
+      762
+     ],
+     [
+      415,
+      745
+     ],
+     [
+      440,
+      728
+     ],
+     [
+      500,
+      735
+     ],
+     [
+      516,
+      760
+     ]
+    ],
+    "gone": [
+     [
+      380,
+      765
+     ],
+     [
+      385,
+      830
+     ],
+     [
+      398,
+      880
+     ],
+     [
+      430,
+      885
+     ],
+     [
+      480,
+      882
+     ],
+     [
+      530,
+      886
+     ],
+     [
+      565,
+      870
+     ],
+     [
+      578,
+      830
+     ],
+     [
+      580,
+      770
+     ]
+    ],
+    "skin": [
+     485,
+     893
+    ],
+    "mouth": [
+     485,
+     772,
+     140,
+     85
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "at": "v2a",
+   "draw": "{F} stands behind the lectern in {shop} and recites a poem: looks straight at the viewer, one finger raised beside his face, the other hand open in front of his chest, wise mocking smile, mouth open. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ],
+   "pic": "draw-48/r-f11-06a-7.png",
+   "mend": {
+    "low": [
+     [
+      378,
+      748
+     ],
+     [
+      430,
+      745
+     ],
+     [
+      443,
+      722
+     ],
+     [
+      470,
+      715
+     ],
+     [
+      500,
+      705
+     ],
+     [
+      535,
+      705
+     ],
+     [
+      570,
+      703
+     ],
+     [
+      590,
+      708
+     ],
+     [
+      640,
+      717
+     ]
+    ],
+    "gone": [
+     [
+      444,
+      735
+     ],
+     [
+      448,
+      700
+     ],
+     [
+      575,
+      690
+     ],
+     [
+      599,
+      700
+     ],
+     [
+      593,
+      740
+     ],
+     [
+      580,
+      775
+     ],
+     [
+      555,
+      800
+     ],
+     [
+      515,
+      808
+     ],
+     [
+      480,
+      798
+     ],
+     [
+      460,
+      765
+     ]
+    ],
+    "skin": [
+     515,
+     813
+    ],
+    "mouth": [
+     515,
+     712,
+     125,
+     60
+    ],
+    "eyes": [
+     [
+      425,
+      485,
+      52
+     ],
+     [
+      566,
+      478,
+      52
+     ]
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "at": "v2b",
+   "draw": "{F} opens an old brown leather wallet with both hands in front of his chest and shows it to the viewer, the wallet is completely empty, one small grey moth flies out of it, he looks down into it with big sad disbelieving eyes, mouth a little open. Plain warm yellow wall behind. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ],
+   "pic": "draw-48/r-f11-07a-7.png",
+   "moth": 1,
+   "mend": {
+    "low": [
+     [
+      380,
+      805
+     ],
+     [
+      425,
+      800
+     ],
+     [
+      435,
+      775
+     ],
+     [
+      470,
+      765
+     ],
+     [
+      500,
+      755
+     ],
+     [
+      530,
+      765
+     ],
+     [
+      560,
+      775
+     ],
+     [
+      585,
+      790
+     ],
+     [
+      640,
+      803
+     ]
+    ],
+    "gone": [
+     [
+      430,
+      832
+     ],
+     [
+      438,
+      795
+     ],
+     [
+      465,
+      765
+     ],
+     [
+      510,
+      758
+     ],
+     [
+      548,
+      766
+     ],
+     [
+      562,
+      795
+     ],
+     [
+      573,
+      830
+     ],
+     [
+      540,
+      836
+     ],
+     [
+      460,
+      834
+     ]
+    ],
+    "skin": [
+     510,
+     842
+    ],
+    "mouth": [
+     508,
+     775,
+     110,
+     48
+    ],
+    "eyes": [
+     [
+      412,
+      522,
+      55
+     ],
+     [
+      585,
+      522,
+      55
+     ]
+    ],
+    "lid": [
+     600,
+     640
+    ],
+    "wipe": [
+     [
+      385,
+      1172,
+      148,
+      87
+     ]
+    ]
+   }
+  },
+  {
+   "n": 9,
+   "at": "v3b",
+   "draw": "{F} with a folded white cloth tied over both his eyes as a blindfold, eyes completely covered by the white cloth, one hand cupped behind his ear to listen, the other arm stretched out and pointing with one finger to the side, big triumphant smile, mouth wide open. Behind him in the dark blue night stands a big old green diesel generator with a small cloud of grey smoke. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ],
+   "pic": "draw/pic/f11-09.png",
+   "mend": {
+    "low": [
+     [
+      284,
+      828
+     ],
+     [
+      318,
+      815
+     ],
+     [
+      335,
+      792
+     ],
+     [
+      400,
+      785
+     ],
+     [
+      470,
+      779
+     ],
+     [
+      500,
+      778
+     ],
+     [
+      530,
+      792
+     ]
+    ],
+    "ink": [
+     [
+      344,
+      788
+     ],
+     [
+      350,
+      770
+     ],
+     [
+      390,
+      752
+     ],
+     [
+      480,
+      762
+     ],
+     [
+      479,
+      783
+     ]
+    ],
+    "gone": [
+     [
+      332,
+      775
+     ],
+     [
+      338,
+      830
+     ],
+     [
+      355,
+      860
+     ],
+     [
+      390,
+      868
+     ],
+     [
+      430,
+      862
+     ],
+     [
+      465,
+      845
+     ],
+     [
+      490,
+      815
+     ],
+     [
+      502,
+      765
+     ]
+    ],
+    "skin": [
+     400,
+     874
+    ],
+    "mouth": [
+     418,
+     785,
+     128,
+     68
+    ]
+   }
+  },
+  {
+   "n": 10,
+   "at": "bravo",
+   "own": "draw/guest2.js",
+   "face": "bravo",
+   "birds": 1
+  },
+  {
+   "n": 11,
+   "at": "lost",
+   "draw": "{F} stands behind the lectern in {shop}, completely exhausted and hoarse: one hand holds his own throat, eyes wide open, eyebrows raised high, sweat drops on his forehead, mouth only a little open, he can only whisper. Medium shot from the front. He is alone in the picture.",
+   "seeds": [
+    7,
+    11,
+    23
+   ],
+   "pic": "draw-48/r-f11-11a-7.png",
+   "mend": {
+    "low": [
+     [
+      352,
+      835
+     ],
+     [
+      385,
+      790
+     ],
+     [
+      430,
+      765
+     ],
+     [
+      450,
+      757
+     ],
+     [
+      472,
+      743
+     ],
+     [
+      500,
+      738
+     ],
+     [
+      520,
+      745
+     ],
+     [
+      535,
+      757
+     ],
+     [
+      570,
+      775
+     ],
+     [
+      590,
+      790
+     ],
+     [
+      622,
+      822
+     ]
+    ],
+    "gone": [
+     [
+      415,
+      837
+     ],
+     [
+      418,
+      800
+     ],
+     [
+      438,
+      768
+     ],
+     [
+      475,
+      742
+     ],
+     [
+      500,
+      736
+     ],
+     [
+      537,
+      748
+     ],
+     [
+      562,
+      775
+     ],
+     [
+      577,
+      810
+     ],
+     [
+      572,
+      826
+     ],
+     [
+      520,
+      829
+     ],
+     [
+      440,
+      840
+     ]
+    ],
+    "skin": [
+     480,
+     842
+    ],
+    "mouth": [
+     500,
+     752,
+     120,
+     62
+    ],
+    "eyes": [
+     [
+      410,
+      511,
+      50
+     ],
+     [
+      550,
+      511,
+      50
+     ]
+    ]
+   }
+  },
+  {
+   "n": 12,
+   "at": "moral",
+   "draw": "{F} lifts his blindfold, behind him the people with blindfolds",
+   "seeds": [
+    7
+   ],
+   "pic": "draw-45/e-f11-12a-7.png",
+   "mend": {
+    "low": [
+     [
+      453,
+      703
+     ],
+     [
+      480,
+      655
+     ],
+     [
+      490,
+      650
+     ],
+     [
+      520,
+      657
+     ],
+     [
+      550,
+      668
+     ],
+     [
+      580,
+      695
+     ],
+     [
+      604,
+      708
+     ]
+    ],
+    "ink": [
+     [
+      493,
+      655
+     ],
+     [
+      498,
+      638
+     ],
+     [
+      525,
+      645
+     ],
+     [
+      552,
+      668
+     ],
+     [
+      525,
+      665
+     ]
+    ],
+    "gone": [
+     [
+      480,
+      650
+     ],
+     [
+      480,
+      700
+     ],
+     [
+      488,
+      728
+     ],
+     [
+      520,
+      739
+     ],
+     [
+      560,
+      739
+     ],
+     [
+      580,
+      726
+     ],
+     [
+      589,
+      700
+     ],
+     [
+      570,
+      645
+     ],
+     [
+      500,
+      635
+     ]
+    ],
+    "skin": [
+     562,
+     752
+    ],
+    "mouth": [
+     530,
+     668,
+     95,
+     62
+    ]
+   }
+  },
+  {
+   "n": 13,
+   "at": "moral:وهمّه-0.1",
+   "draw": "officials in suits with wide open eyes walk towards a hole",
+   "seeds": [
+    7
+   ],
+   "own": "draw/fall.js",
+   "word": "يشوفون",
+   "cap": 330
+  }
+ ],
+ "board": {
+  "low": {
+   "z1": "رئيس الوزراء علي الزيدي",
+   "z2": "رئيس الوزراء علي الزيدي",
+   "reply": "أبو فرحان، شاعر الطماطة"
+  },
+  "askY": [
+   250,
+   382
+  ],
+  "ask": 0.9
+ }
+}

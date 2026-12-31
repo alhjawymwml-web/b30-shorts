@@ -40,7 +40,19 @@
    "vol": 2,
    "act": "spoken, right into the face of the listener: a loud sharp order on the first two words, then a sly promise",
    "tight": 0.12,
-   "show": "شد عينك.. واسمع الرد!"
+   "show": "شد عينك.. واسمع الرد!",
+   "fx": [
+    [
+     "flash",
+     "w1",
+     1.2
+    ],
+    [
+     "thud",
+     "w1+0.3",
+     0.8
+    ]
+   ]
   },
   {
    "scene": "z1",
@@ -80,7 +92,19 @@
    "poem": 1,
    "hall": 0.16,
    "beat": 3.1,
-   "group": 3
+   "group": 3,
+   "fx": [
+    [
+     "boing",
+     0.1,
+     0.4
+    ],
+    [
+     "ta",
+     "w5+0.1",
+     0.8
+    ]
+   ]
   },
   {
    "scene": "v1b",
@@ -93,7 +117,19 @@
    "fake": 9,
    "poem": 1,
    "hall": 0.16,
-   "beat": 2.8
+   "beat": 2.8,
+   "fx": [
+    [
+     "rattle",
+     0.2,
+     0.4
+    ],
+    [
+     "thud",
+     "w3+0.1",
+     1.3
+    ]
+   ]
   },
   {
    "scene": "v2a",
@@ -107,7 +143,14 @@
    "poem": 1,
    "hall": 0.16,
    "beat": 3.1,
-   "group": 3
+   "group": 3,
+   "fx": [
+    [
+     "ta",
+     "w3+0.1",
+     0.8
+    ]
+   ]
   },
   {
    "scene": "v2b",
@@ -120,7 +163,19 @@
    "fake": 9,
    "poem": 1,
    "hall": 0.16,
-   "beat": 2.8
+   "beat": 2.8,
+   "fx": [
+    [
+     "flash",
+     "w1",
+     1.0
+    ],
+    [
+     "cricket",
+     "e+0.15",
+     0.6
+    ]
+   ]
   },
   {
    "scene": "moral",
@@ -133,5 +188,6 @@
  ],
  "tempo": 1.0,
  "measured": "Three hearings of the public recital: first half line 3.0 to 3.6 s, voice rises, last word held 0.6 to 0.9 s, silence 0.8 to 1.15 s, second half line 2.5 to 2.6 s, voice falls, last word 0.7 to 0.8 s, listeners clap at once.",
- "words": "The poet was heard on 31-12: captions of two clips and one hearing of each by the model; all agree on the four half lines used (na-gil-lak, not na-guul-lak). He pauses 0.8 to 1.0 s after each half, last word held 0.5 to 0.6 s."
+ "words": "The poet was heard on 31-12: captions of two clips and one hearing of each by the model; all agree on the four half lines used (na-gil-lak, not na-guul-lak). He pauses 0.8 to 1.0 s after each half, last word held 0.5 to 0.6 s.",
+ "limit": 0.55
 }
