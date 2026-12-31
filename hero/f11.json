@@ -112,11 +112,11 @@
   {
    "scene": "v2b",
    "who": "f",
-   "say": "وشِدْ حَلْگِ الفَقيرْ وما نْگُولْ لَكْ جاااع",
+   "say": "وشِدْ حَلْگِ الفَقيرْ وما نْگِلَّكْ جاااع",
    "after": 1.1,
    "vol": 0,
    "act": "SECOND HALF LINE: pitch and loudness FALL to the end, the last word is long, dark and closed. suddenly quiet and serious, no mockery left, close to the listener: he draws out fa-QIIR, the last word JAA' almost breaks",
-   "show": "وشد حلگ الفقير وما نگول لك جاع",
+   "show": "وشد حلگ الفقير وما نگلّك جاع",
    "fake": 9,
    "poem": 1,
    "hall": 0.16,
@@ -132,5 +132,6 @@
   }
  ],
  "tempo": 1.0,
- "measured": "Three hearings of the public recital: first half line 3.0 to 3.6 s, voice rises, last word held 0.6 to 0.9 s, silence 0.8 to 1.15 s, second half line 2.5 to 2.6 s, voice falls, last word 0.7 to 0.8 s, listeners clap at once."
+ "measured": "Three hearings of the public recital: first half line 3.0 to 3.6 s, voice rises, last word held 0.6 to 0.9 s, silence 0.8 to 1.15 s, second half line 2.5 to 2.6 s, voice falls, last word 0.7 to 0.8 s, listeners clap at once.",
+ "words": "The poet was heard on 31-12: captions of two clips and one hearing of each by the model; all agree on the four half lines used (na-gil-lak, not na-guul-lak). He pauses 0.8 to 1.0 s after each half, last word held 0.5 to 0.6 s."
 }
