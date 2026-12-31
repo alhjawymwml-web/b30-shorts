@@ -53,6 +53,8 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-10 one-a-day: one. Expected: followers grow each week
 - 2027-01-10 one-round: one round of mending, then post on its day, real viewers decide. Expected: 3 films of the third channel posted by 8-1, each with one round, at least one over 1000 views
 - 2027-01-10 farhan-by-platform: judge by Instagram and TikTok first, YouTube after 5 films. Expected: round 1 and the boiler story over 1,900 on Instagram at 48 h; YouTube over 500 on at least one of the first 5
+- 2027-01-10 owner-joke-armpits: the owner's joke of the barber («حلقت أباطي») in his words. Expected: over 1000 views on one platform in 5 days
+- 2027-01-10 plan-90-gates: promises counted by a program, with gates that change the course by themselves. Expected: first gate: one Arabic film over 1000 views on one platform by 10-1
 - 2027-01-11 firm: twelve posts: ten tools we already have, scored from their own data, and two agents hired only for a task. Expected: by 11-1 the hired writer or stranger changed at least 3 of 4 films, and one suspended judge passed an exam or was let go
 - 2027-01-11 community-post: only answers on our own films now (already part of the 17:58 and 20:52 rounds); stories of the day's film when an account has about 100 followers; never messages, likes or comments to strangers. Expected: no loss of growth: new viewers come from the films
 - 2027-01-11 system-board: one plan and one board that reads the real files, six stages with a last day, a spare for every film. Expected: at least 9 of 10 planned films go out on their day, no empty day, reserve full by 5-1

@@ -34,6 +34,9 @@ Chance by the numbers of 7,595 films of small Iraqi channels: one over 10,000 ab
 3. **Facebook page**: invitation only, so the page starts early.
 4. **YouTube**: after the 90 days. TikTok does not pay in Iraq, it brings people.
 
+## People and the figures
+Every film ends with one question about the viewer's own life (measured: without a question no comments at all). Ordinary comments get an answer in the voice of the figure. From 17-1 the best story that a viewer writes becomes a film every second week, without his name. A sentence that people write back to us is used again: that is how a figure becomes loved.
+
 ## The studio: what runs alone
 | Step | Now | Next |
 |---|---|---|
@@ -48,3 +51,5 @@ Chance by the numbers of 7,595 films of small Iraqi channels: one over 10,000 ab
 ## The week
 Thursday 20:41 report: promised and done, numbers, gate, what failed and why, seven jokes in two lines. The owner answers with numbers. Friday to Sunday words, voices, drawing. Films are finished two days before their day. A finished film still goes to him before posting until he says otherwise.
 Accounts, every Thursday: same name, picture, one line, links to each other, best films on top, no old notes in the descriptions.
+`python3 senses/face.py` checks them every night (senses/profile.md). Still wrong on 1-1: the YouTube description of أبو فرحان says «أني مو عصبي» (only the owner can change it: on 9-1 together with the new name).
+The owner's page of this plan: https://claude.ai/artifact/R6m1SpnvqnPMqNfBQHv5sw (slug c3292ad9-ae4a-4807-acc8-ab3339965f42; changed with edit_version).
