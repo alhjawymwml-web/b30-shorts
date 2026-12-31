@@ -4,9 +4,10 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 ## Which way of deciding is right how often
 
-- opinion: 0 of 10
-- test: 4.5 of 5
-- numbers: 2 of 3
+- opinion: 0 of 11
+- test: 4.5 of 6
+- numbers: 3 of 5
+- owner: 0 of 1
 
 (15 of these were filled in on 28-12 from memory, and mistakes are remembered better: only the later ones are a fair count.)
 
@@ -22,16 +23,17 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **Never recommend a look before the same sentence was moved in both. The test took half an hour, the wrong opinion took a night.** (2026-12-28, hamni-felt)
 - **Before a number goes to the owner, look it up in our own base (mind.py about WORD). Count with the watch time people really give.** (2026-12-28, long-hours)
 - **Answer with something finished to look at. Ask for one thing at most, only if there is no other way.** (2026-12-28, owner-list)
+- **Shorter holds better in percent, yet views and followers did not follow. Length alone lifts nothing.** (2026-12-27, floor-short)
+- **Neither format carries channel 1. A new figure and a new kind of film is right; do not make more of either.** (2026-12-27, floor-facts)
 - **Films with the same two voices are recorded together, at most four short ones; a film whose shout must be strong is recorded alone or gets the full order for a shout** (2026-12-28, voice-more)
+- **Get the figure and the joke settled before drawing a whole film.** (2026-12-28, f04-2d)
+- **A new channel with no history gives no signal after 3 days: do not judge the story from it and do not count on it alone.** (2026-12-28, pass-pictures-trend)
 - **A reference keeps face and clothes; small dark parts and hands must still be checked and are quicker to draw by code (drawn/lip.py) than to order again** (2026-12-28, reference-for-side-people)
+- **Draw several looks first, then a film.** (2026-12-28, farhan-look-40)
 
 ## Look today
 
-- floor-short: How long is a floor story? We chose: 47 s. Expected: floor 9 watched longer than floor 8 (36%)
-- floor-facts: Channel 1: floor stories or facts? We chose: floors. Expected: floors beat facts at 48 h
-- f04-2d: The film of 29-12 is 3D and the owner wants 2D: how, with the same recording and one day left? We chose: our own code draws the guest (draw/guest.js), the model only Abu Farhan; two lines are left out. Expected: looks like f03, no fault in the gate, over 5K at 48 h
-- pass-pictures-trend: Make a film tonight from the trend pictures leave the streets (481K)? We chose: no. Expected: tomato film of today over 1,500 views in 48 hours without a new trend film
-- farhan-look-40: How does the forty-year-old Abu Farhan look? We chose: green striped polo shirt, stubble. Expected: the owner says yes; f04 with him holds as well as the tomato film
+- nothing
 
 ## Still running
 
@@ -63,9 +65,14 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 | Day | Question | Choice | How | Result |
 |---|---|---|---|---|
+| 2026-12-28 | How does the forty-year-old Abu Farhan look? | green striped polo shirt, stubble | test | WRONG: The polo shirt look was dropped; on 28-12 the owner asked for the spirit of a poor simple man, four looks were drawn and number 3 (sky blue dishdasha, checked scarf) is used |
 | 2026-12-28 | Do side people keep their face when their first picture is given as reference? | one reference picture | test | partly right: Seller, friend, sister and clerk keep their face with a reference picture (seller in 6 of 6 pictures). Hamni himself loses the moustache in every picture with the thieves (3 of 3) and seen from the side, and hands go wrong (a third hand) |
+| 2026-12-28 | Make a film tonight from the trend pictures leave the streets (481K)? | no | numbers | WRONG: The tomato film has 15 views on YouTube after three days instead of 1,500 |
+| 2026-12-28 | The film of 29-12 is 3D and the owner wants 2D: how, with the same recording and one day left? | our own code draws the guest (draw/guest.js), the model only Abu Farhan; two lines are left out | owner | WRONG: The film never went out: the owner changed the joke (no anger) and the figure, and then three days were lost |
 | 2026-12-28 | How do we get more free voices and finish films faster? | several films with the same two voices in one Google recording; the open models are tried now for the English channel first | numbers | right: 28-12: four Hamni films in one recording, 2 takes = 2 requests in place of 8; all lines of h01, h02, h03, h05 cut at the right place, films hamni-h01-1, h02-2, h03-2, h05-1 made from them. Same day: 8 films recorded instead of 3 or 4 |
 | 2026-12-28 | First 2D film of أبو فرحان: tomatoes | tomatoes | numbers | WRONG: middle 11 views at 48 h (1 films), hoped for 5,000 |
+| 2026-12-27 | Channel 1: floor stories or facts? | floors | opinion | WRONG: Views on 31-12: floors 1,782 and 1,294, facts 1,992, 1,500, 1,212 and 923. No format of channel 1 leaves the 900 to 2,000 band; floors brought 7 followers from 2 films, facts 8 from 4 |
+| 2026-12-27 | How long is a floor story? | 47 s | numbers | right: floor 9 was watched 58% (28 s) against 53% (44 s) of floor 8; but it got 1,294 views against 1,782 and 1 follower against 6 |
 | 2026-12-28 | Can our puppet engine move a drawn 2D person? | our own code | test | right: clean in 27 of 27 pictures looked at, free and without a daily limit |
 | 2026-12-28 | The owner asks what we need | a list of tasks for him | opinion | WRONG: the owner felt left alone with the work |
 | 2026-12-28 | How many long views give 4,000 hours? | 48,000 (5 minutes each) | opinion | WRONG: wrong twice: nobody watches 5 of 7 minutes, and from 2027-02-01 the goal is 8,000 hours, not 4,000 (it stood in brain.md since 27-12). About 160,000 views of 3 minutes |
@@ -82,7 +89,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (108 conclusions)
+## What we know (109 conclusions)
 
 - **all-2d** (the owner said it, 2026-12-28): The owner wants every drawing on every channel in 2D (28-12). No new 3D film. Abu Farhan: the simple 2D look of f03. Hamni: warm 2D. Who Wins: flat balls, the 3D race of 6-1 is out of the plan. Channel 1: flat icons; a new floor only in 2D. A finished 3D film may go out only when its 2D version is not ready.. Proof: the owner, 28-12: make all drawings in 2D, it is better
 - **pay-ai-label** (official, 2026-12-28): A drawn film that is clearly not real needs no AI label. A realistic scene, or a real person who seems to say something, needs it. The label costs neither viewers nor money. An AI figure that gives advice on health, money, law or politics as an expert earns nothing.. Proof: support.google.com/youtube/answer/14328491 and 1311392, read 28-12-2026
@@ -181,6 +188,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **ball-people** (seen, not measured, 2026-12-28): People defend their own country and write its name. So choose countries with many viewers, end with a question for the viewer's country, take the next country from the comments. Proof: comments under hits and under Mexico
 - **ball-shape** (official, 2026-12-27): d01 to d05 all go: you gave nothing, take back, sorry. From d06 every drama has another shape, and nobody says sorry twice in a row. Proof: YouTube's rule on repeated stories
 - **question-everybody** (only a guess, 2026-12-28): The question at the end must be answerable by somebody whose country is NOT in the film (which row is your country in?), not only by the fans of the countries shown (who should stand in the middle?). And every small country gets its name on the picture when it is important: Luxembourg looks like the Netherlands, Ecuador like Colombia.. Proof: stranger on drama 7, 28-12; not measured yet: compare comments of d07 with d01 to d05
+- **ww-hits-31-12** (measured, 2026-12-31): On Who Wins? big countries with many viewers and a thing they are proud of carry a film: Mexico 11,045 and India 8,591 against Ethiopia 1,230 and the self-made game 1,173. The next films: the pride of a large nation that watches Shorts, not a small one. Proof: YouTube numbers of 31-12, seven films, six of them older than 48 h; small sample
 - **farhan-forty** (the owner said it, 2026-12-28): Abu Farhan is 42, not an old man, from 28-12 on. The line «أني مو عصبي» and the joke of the angry old man are over. He is the man who knows everything better and is caught out by his wife, the pupils, the clerk. Nobody calls him «حجي».. Proof: owner, 28-12: عوف شغله انا مو عصبي بقناة ابو فرحان وخلي اربعيني مو شايب
 - **abu-naal** (seen, not measured, 2026-12-28): Behind the cartoon stands a real poor old man from the south who was mocked and hurt with this nickname and died in 2011. So never his name, face, voice, sentences, insults or a slipper as a joke. What people loved in the cartoons and what we take: a poor simple man without power who speaks to the greatest powers as if they heard him, blames something huge and far away for a small trouble at home, and lands in absurd big places. We laugh WITH him, he is never beaten or humiliated.. Proof: 28-12: transcript RJFY9HQRMQs (49,668 views), KEpO-0OBknA (100,336 views, he becomes president), web search
 - **quality-before-date** (the owner said it, 2026-12-28): The owner, 28-12: what matters now is strong films that rise: drawing right, characters right, a moral and a result that make people react. So quality goes before the date: a film that misses one of the four (drawing, character, pull and result, moral) moves, and the owner is told; it is never posted to fill a day.. Proof: owner, 28-12 about 15:50
