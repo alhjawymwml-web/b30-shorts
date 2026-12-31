@@ -1,5 +1,5 @@
 {
- "made": "2027-01-01 01:49",
+ "made": "2027-01-01 02:13",
  "films": [
   {
    "id": "f11",
@@ -237,6 +237,13 @@
    "c": "abufarhan",
    "date": "2027-01-05",
    "name": "أبو فرحان بالطبع الجديد (ينتظر كلمة المالك)",
+   "checked": {
+    "first": "0.0 s: he screams into the camera between two snapping giant scissors",
+    "pull": "how will the haircut look? five quick cuts hide his head, the answer comes only at the door at about 3.6 s",
+    "point": "two hours at the barber and the hair is the same: he shaved his armpits",
+    "end": "the father blesses him dead seriously and drinks; question: who of your friends is so?",
+    "2d": "all drawn by our code"
+   },
    "done": [
     true,
     true,
@@ -1436,7 +1443,13 @@
    "ask": "گول شنو ناقصك من أدوات: تقلل صرف التوكنز، تسهل الشغل، تتذكر كلشي، حتى ما نبقى بنفس الدائرة يومية وتصير شركة واستوديو ناجح",
    "state": "open",
    "due": "2027-01-02",
-   "now": "written down"
+   "now": "written down",
+   "moved": [
+    [
+     "2027-01-02",
+     "صفحة بداية وحدة senses/start.md بدل 3 ملفات طويلة (170 ألف حرف صارت 6 آلاف). باقي فتح المحادثة الجديدة ونقل المهام"
+    ]
+   ]
   },
   {
    "id": "a074",
@@ -1583,6 +1596,10 @@
     [
      "2027-01-05",
      "فيلم «حلقت أباطي» (farhan-f15-2) اندز للمالك. ينزل 5-1 الساعة 14:17 بس إذا گال نعم"
+    ],
+    [
+     "2027-01-05",
+     "المالك 1-1: تعديلين على «حلقت أباطي»: بداية تشد من أول ثانية، وشعر الشاب يخف. جولة تعديل وحدة ويرجعله"
     ]
    ]
   },
@@ -1602,6 +1619,14 @@
    "ask": "بمرور الوقت نصير استوديو متكامل: يدير القنوات، يربح منهن، وياخذ إعلانات من البيجات",
    "state": "open",
    "due": "2027-01-31",
+   "now": "written down"
+  },
+  {
+   "id": "a084",
+   "day": "2027-01-01",
+   "ask": "نص يدزه المالك حتى تبقى الأفلام دائماً قوية: ينكتب إله، ومن يدزه يصير قاعدة ثابتة بكل محادثة",
+   "state": "open",
+   "due": "2027-01-02",
    "now": "written down"
   }
  ]

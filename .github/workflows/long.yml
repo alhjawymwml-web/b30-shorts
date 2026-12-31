@@ -7,14 +7,23 @@ on:
       id: {description: "Film for test, like l01", default: ""}
   schedule:
     # 18:37 Baghdad = 10:37 New York. Early and late timers: see race.yml. A posted film is never posted again.
-    - cron: "21 8 * * *"
-    - cron: "21 11 * * *"
+    # Measured 28 to 31-12: GitHub starts these timers 5 to 11 hours late. Nine early ones: whatever the delay, one or two land in the last 5.5 hours, and .github/wait.sh waits for the real minute. The last ones finish a day when a platform refuses.
+    - cron: "37 23 * * *"
+    - cron: "37 1 * * *"
+    - cron: "7 3 * * *"
+    - cron: "37 4 * * *"
+    - cron: "7 6 * * *"
+    - cron: "37 7 * * *"
+    - cron: "7 9 * * *"
+    - cron: "7 11 * * *"
+    - cron: "7 13 * * *"
     - cron: "37 15 * * *"
     - cron: "7 18 * * *"
 permissions:
   contents: write
 jobs:
   look:
+    concurrency: {group: "wait-long-${{ github.event_name == 'schedule' && 'timer' || github.run_id }}", cancel-in-progress: false}  # one timer waits, one stands behind it, the others leave: free machines are few
     runs-on: ubuntu-latest
     timeout-minutes: 350
     outputs:
@@ -27,8 +36,8 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" != schedule ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; exit; fi
           python3 - <<'P' && bash .github/wait.sh 15:37 || echo "No long film for today"
           import json, sys, datetime as d
-          s = json.load(open("race/long.json")); t = (d.datetime.now(d.timezone.utc) + d.timedelta(hours=3)).strftime("%Y-%m-%d")
-          sys.exit(not any(p.get("ok") and p["date"] <= t and p["id"] not in {q["id"] for q in s["posted"]} for p in s["plan"]))
+          s = json.load(open("race/long.json")); n = d.datetime.now(d.timezone.utc) + d.timedelta(hours=3); t = n.strftime("%Y-%m-%d")
+          sys.exit(n.hour < 7 or not any(p.get("ok") and p["date"] <= t and p["id"] not in {q["id"] for q in s["posted"]} for p in s["plan"]))
           P
   film:
     needs: look
