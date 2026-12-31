@@ -32,8 +32,8 @@ def look(f, R, S):
     i, d = f["id"], f["date"]; new = lambda pre: max((v[0] for k, v in R.items() if k.startswith(pre)), default="")
     if f.get("auto"): return [True] * 6, d in S["race"]
     if i[0] == "f" and i[1:].isdigit():
-        dr = J(f"draw/{i}.json", {}).get("shots", []); v = new(f"talk-{i}-"); m = max((v[0] for k, v in R.items() if re.match(rf"farhan-{i}-2[a-z]", k)), default="")
-        return [bool(J(f"hero/{i}.json")), bool(dr) and all(s.get("pic") or s.get("own") for s in dr), bool(v), bool(m) and m > v, good(f), any(re.match(rf"farhan-{i}-2[a-z]", t) for t in S["fq"] + S["fp"])], any(t.startswith(f"farhan-{i}-") for t in S["fp"])
+        dr = J(f"draw/{i}.json", {}).get("shots", []); v = new(f"talk-{i}-"); m = max((v[0] for k, v in R.items() if re.match(rf"farhan-{i}-\d+[a-z]?$", k)), default="")
+        return [bool(J(f"hero/{i}.json")), bool(dr) and all(s.get("pic") or s.get("own") for s in dr), bool(v), bool(m) and m > v, good(f), any(re.match(rf"farhan-{i}-\d+[a-z]?$", t) for t in S["fq"] + S["fp"])], any(t.startswith(f"farhan-{i}-") for t in S["fp"])
     if i[0] == "h" and i[1:].isdigit():
         v = new(f"talk-{i}-"); m = new(f"hamni-{i}"); return [bool(J(f"stick/hamni/{i}.json")), bool(f.get("art")), bool(v), bool(m) and m > v, good(f), any(t.startswith(f"hamni-{i}") for t in S["bq"] + S["bp"])], any(t.startswith(f"hamni-{i}") for t in S["bp"])
     if i[0] in "dl" and i[1:].isdigit():

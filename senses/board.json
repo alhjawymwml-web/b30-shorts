@@ -28,11 +28,11 @@
     true,
     true,
     true,
-    false,
+    true,
     true,
     false
    ],
-   "n": 3,
+   "n": 5,
    "posted": false,
    "at": "14:17",
    "due": "2026-12-30",
@@ -90,7 +90,7 @@
     "end": "blackout with white eyes, then a candle between paper stacks and a one-word question",
     "money": "new: a real talk retold as our own cartoon with our own ending",
     "ours": "words from the talk on Dijlah TV of 27-6-2021 without faith, party or accusation, source in the text; drawing ours, voices synthetic and said so",
-    "stranger": "four new viewers 31-12: 6.5, 6, 6.5 and all stay to the end; each fault mended the same hour (cuffs, faces, who speaks, captions), last version looked at by the manager only",
+    "stranger": "three new viewers 31-12: 6.5, 6, 6.5 and all stay to the end; each fault mended the same hour (cuffs, faces, who speaks, captions), last version looked at by the manager only",
     "music": "no music, one hum in the dark; -14.5 LUFS, peak -3.6",
     "face": "looked at all pictures: both keep face, glasses, two hands; the book no longer covers her mouth",
     "voice": "take 1 of talk-f10-12 by measure: last line ends at 274 to 302 Hz, his four times very good at 82 Hz",
@@ -103,11 +103,11 @@
     true,
     true,
     true,
-    false,
+    true,
     true,
     false
    ],
-   "n": 3,
+   "n": 5,
    "posted": false,
    "at": "14:17",
    "due": "2026-12-31",
@@ -334,11 +334,11 @@
     true,
     true,
     true,
-    false,
+    true,
     true,
     false
    ],
-   "n": 3,
+   "n": 5,
    "posted": false,
    "at": "14:17",
    "due": "2027-01-04",
@@ -745,7 +745,7 @@
    "want": 7
   },
   "abufarhan": {
-   "have": 0,
+   "have": 3,
    "want": 3
   }
  },
