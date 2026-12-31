@@ -1,5 +1,5 @@
 {
- "made": "2026-12-31 17:55",
+ "made": "2026-12-31 18:10",
  "films": [
   {
    "id": "d06",
@@ -39,42 +39,24 @@
    "mark": "posted"
   },
   {
-   "id": "f10",
+   "id": "f14",
    "c": "abufarhan",
    "date": "2027-01-01",
-   "name": "الشابندر ومها الدوري: 750 صفحة عن الكهرباء (طلب المالك)",
-   "art": 1,
+   "name": "غالب الشابندر ضد مها الدوري: الجولة 1",
    "files": 1,
-   "checked": {
-    "first": "she accuses from second 0 with her finger up, the book of 750 pages falls in",
-    "point": "he writes 750 pages about Shakira, she wants 750 about electricity, the light goes out",
-    "2d": "drawn by our own code, ink lines",
-    "flag": "none",
-    "end": "blackout with white eyes, then a candle between paper stacks and a one-word question",
-    "money": "new: a real talk retold as our own cartoon with our own ending",
-    "ours": "words from the talk on Dijlah TV of 27-6-2021 without faith, party or accusation, source in the text; drawing ours, voices synthetic and said so",
-    "stranger": "three new viewers 31-12: 6.5, 6, 6.5 and all stay to the end; each fault mended the same hour (cuffs, faces, who speaks, captions), last version looked at by the manager only",
-    "music": "no music, one hum in the dark; -14.5 LUFS, peak -3.6",
-    "face": "looked at all pictures: both keep face, glasses, two hands; the book no longer covers her mouth",
-    "voice": "take 1 of talk-f10-12 by measure: last line ends at 274 to 302 Hz, his four times very good at 82 Hz",
-    "pull": "how does he answer the 750 pages; then the light goes out on her word electricity",
-    "moral": "talk fills books and lights no bulb"
-   },
-   "swipe": 27,
-   "ok": "2026-12-31",
    "done": [
     true,
     true,
+    false,
     true,
-    true,
-    true,
+    false,
     false
    ],
-   "n": 5,
+   "n": 2,
    "posted": false,
    "at": "14:17",
-   "due": "2026-12-31",
-   "mark": "today"
+   "due": "2026-12-30",
+   "mark": "late"
   },
   {
    "id": "d04",
@@ -243,15 +225,15 @@
    "done": [
     true,
     true,
-    false,
-    false,
+    true,
+    true,
     false,
     false
    ],
-   "n": 2,
+   "n": 4,
    "posted": false,
    "at": "14:17",
-   "due": "2027-01-03",
+   "due": "2027-01-04",
    "mark": "fine"
   },
   {
@@ -676,6 +658,13 @@
  ],
  "voice": [
   {
+   "id": "f14",
+   "name": "غالب الشابندر ضد مها الدوري: الجولة 1",
+   "files": 1,
+   "day": "2026-12-31",
+   "in_time": true
+  },
+  {
    "id": "d10",
    "name": "المكسيك والهند: منو ياكل أحر؟",
    "files": 6,
@@ -686,13 +675,6 @@
    "id": "d09",
    "name": "منو يدفع الحساب؟ (الزيتونة)",
    "files": 6,
-   "day": "2026-12-31",
-   "in_time": true
-  },
-  {
-   "id": "f13",
-   "name": "أبو فرحان يصلّح السخان ببلاش (أول قصة من البيت)",
-   "files": 1,
    "day": "2026-12-31",
    "in_time": true
   },
@@ -735,7 +717,7 @@
    "want": 7
   },
   "abufarhan": {
-   "have": 2,
+   "have": 1,
    "want": 3
   }
  },
@@ -857,7 +839,7 @@
     "t": "Don't fall in the hole! 12 countries, 1 winner 🕳️🏆 منو يفوز؟ #shorts"
    }
   ],
-  "made7": 28
+  "made7": 30
  },
  "asks": [
   {
