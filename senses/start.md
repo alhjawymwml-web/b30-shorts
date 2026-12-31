@@ -1,0 +1,39 @@
+# Start page: read only this at the beginning of a conversation (1-1-2027)
+
+The owner is tired of repeating; tokens are limited. This page + `senses/asks.md` (loaded alone) are enough to begin. The long files (`HANDOFF-publish.md`, `senses/mind.md`, `senses/brain.md`) are searched, never read whole: `python3 senses/mind.py about WORD`, `grep -n WORD HANDOFF-publish.md | cut -c1-300`.
+Keep this page under 7,000 letters. Whoever changes a state below changes the line, and adds none for history.
+
+## The three channels
+| | Who | Goes out (Baghdad) | How |
+|---|---|---|---|
+| Who Wins? `@whowin121` | English, countryballs, foreigners | daily 16:07; long film 18:37 | race.yml (`race/themes.json`), long.yml (`race/long.json`) |
+| الطابق الجاي `@altabiq.aljay1` | becomes «حمني» on 9-1 | 17:47 on planned days | b30.yml, `queue.json` |
+| أبو فرحان `@abufarhan.t`, insta `abufarhan.iq` | Iraqi satire, drawn family | 14:17 on planned days | farhan-post.yml, `farhan/queue.json` |
+
+GitHub timers come hours late: on the day start the workflow with `mode=wait` (waits for the hour, never posts twice) or `mode=daily` (now). `gh api -X POST repos/alhjawymwml-web/b30-shorts/actions/workflows/NAME.yml/dispatches -f ref=main -f 'inputs[mode]=wait'`. After it: check every platform "sent", give the owner the links.
+Plan and what is late: `python3 senses/board.py` (long: `| head -20`).
+
+## How a film is made (owner's rules, all learned the hard way)
+1. First to the owner, in text: the joke in two lines, the first 3 seconds, the end. No voice, no drawing before his yes.
+2. Second 0 is a shock or a question, never calm. Something in the film makes one wait for the end.
+3. One sentence that people repeat. The person is dead serious. Place, clothes and talk from the Iraqi street: no studio, no suit. Five questions: `senses/iraqis.md`.
+4. His own jokes are better than ours: use his words as they are.
+5. The finished film goes to him before posting. No = it does not go out. One round of mending, no more.
+6. `senses/board.py say ID '{"checked":{...}}'`: without first, pull, point, end `studio/make.py` builds nothing.
+Everything 2D. أبو فرحان: forty, moustache, dishdasha, voice Charon with the southern `base` of `hero/f15.json`, says «عمك», `draw/house.js` (family), `draw/home.js` (scenes). Hamni waits until أبو فرحان has one film that works; then serious guest, no studio.
+
+## The machine
+- words `hero/fNN.json` + shots `draw/fNN.json` -> voices: `voices/talk.txt` "hero/fNN.json 2" -> release talk-fNN-RUN (listen.json) -> film: `studio/make.txt` "fNN talk-fNN-RUN/fNN-takeK.wav farhan-fNN-NEWNUMBER code" -> release. Each starts by a push. Try the pictures first: `STILLS=0.5 node draw/home.js ...`.
+- Ball dramas `drama/dNN.js/json`, voices by root `run.txt` "voice N dNN" (N one higher each time).
+- Save: `bash .github/save.sh "message"`. Free Google voices start again about 11:00.
+- Never: payment, keys in files, flags with holy text (Iraq = plain ball), match footage, photo or copied voice of a real person, swearing, sect, party, war, death.
+
+## State now
+- Ready: f14 round 1 (1-1 14:17), d04 (1-1 16:07), f11 poem (1-1 21:00: set its date to 1-1 after round 1 is out, `mode=daily`, `gap=5`), s01 and l01 (2-1), s02 (4-1).
+- Voice missing: d10 (3-1), d09 (4-1), d08 (6-1). `voice 84 d10` after 11:00.
+- f15 «حلقت أباطي» (joke of the owner), 5-1 14:17: `farhan-f15-3` has the new start; goes to him, then queue only after yes.
+- Numbers of channel 1 through Zapier end 5-1. Name change 9-1. Reckoning with the owner 10-1: at least one film over 1,000 views, else the idea of that channel changes.
+- He opens TikTok and Facebook for أبو فرحان; at his «تم» check Buffer and add it to `services` in `farhan/state.json`.
+
+## Only once, in the first conversation after 1-1
+The scheduled tasks still wake the old, long conversation. The owner agreed that they move: list_triggers; every enabled task whose persistent_session_id is session_013DXcH85K1LxVuABDVNwcdX is made again in the new conversation (same time, prompt cut to what this page does not say), then the old one is deleted. Leave "Morning brief" and "Heartbeat" alone. Then delete this part.

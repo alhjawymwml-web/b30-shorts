@@ -4,7 +4,7 @@ This repository runs three video channels (الطابق الجاي, Who Wins?, �
 
 0. **What the owner asked for is loaded right here, every session:** @senses/asks.md
    He must never have to remind. A new ask: `python3 senses/asks.py add '{...}'` in the same turn, before the work. Before saying "done": `asks.py done ID "proof"`. A film or promise that loses its day: `asks.py move` and tell him in the same hour. Before the end of every turn: `python3 senses/asks.py` (late asks, and messages nobody wrote down).
-1. **Before anything else:** `git pull origin main`, then read `senses/mind.md` (what we know, what we decided, what came out) and the top of `HANDOFF-publish.md`. `senses/brain.md` holds the daily order of work. Then `python3 senses/board.py`: it shows every planned film, its stage, who has it and what is late (rules: `senses/system.md`, plan: `senses/plan.json`). Red first, then today, then new things.
+1. **Before anything else:** `git pull origin main`, then read `senses/start.md`: one page with the channels, how a film is made, and the state now. Do not read the long files whole (`senses/mind.md`, `senses/brain.md`, `HANDOFF-publish.md`): search them when a question needs it. Then `python3 senses/board.py | head -20`: what is late (rules: `senses/system.md`). Red first, then today, then new things. When a state on the start page changes, change its line in the same hour.
 2. **Before every decision, and before a number goes to the owner:** `python3 senses/mind.py about WORD` (Arabic or English). Do not find out again what is already there, and do not repeat a choice that failed.
 3. **Write it down the same hour:**
    - a decision, before its result is known: `python3 senses/mind.py new '{...}'` (with something to measure and a day to look)
