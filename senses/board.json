@@ -1,5 +1,5 @@
 {
- "made": "2026-12-31 17:45",
+ "made": "2026-12-31 17:49",
  "films": [
   {
    "id": "d06",
@@ -68,13 +68,13 @@
     true,
     true,
     true,
-    false
+    true
    ],
-   "n": 5,
+   "n": 6,
    "posted": false,
    "at": "14:17",
-   "due": "2026-12-31",
-   "mark": "today"
+   "due": null,
+   "mark": "ready"
   },
   {
    "id": "d04",
