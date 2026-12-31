@@ -1,5 +1,9 @@
 # Publishing log and automatic posting (newest notes; where other notes differ, this file is right)
 
+## 1-1-2027, 00:15: Hamni changes, the candidate film is cancelled (the owner)
+- h03 is out of queue.json and the plan. In its place on 5-1: h12, the end of the Bologna system in the universities (ministry, 30-12-2026; read in search results only, the ministry page is blocked here: read it before a fact goes into the film).
+- Hamni becomes the serious guest of an interview (`python3 senses/mind.py about hamni-straight-face`). h04 to h11 were written for the old Hamni: rewrite the joke, two lines to the owner, before voice and drawing.
+
 ## 31-12-2026, 20:45: the week in numbers, and what changes
 
 - Subscribers and all views: Who Wins? 16 and 25,899 (8 films); الطابق الجاي 14 and 8,749 (6); أبو فرحان 0 and 15 (1) on YouTube.

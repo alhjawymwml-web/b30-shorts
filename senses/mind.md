@@ -1,4 +1,4 @@
-# How the manager thinks, 2026-12-31
+# How the manager thinks, 2027-01-01
 
 Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every decision (`mind.py about WORD`), write the decision down before the result is known.
 
@@ -36,11 +36,10 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 ## Look today
 
-- nothing
+- photo-early: Post the group photo drama (d07) on 30-12 instead of 3-1? We chose: 30-12, Peru moves to 3-1. Expected: more than the middle of the last five Who Wins? films at 48 h
 
 ## Still running
 
-- 2027-01-01 photo-early: 30-12, Peru moves to 3-1. Expected: more than the middle of the last five Who Wins? films at 48 h
 - 2027-01-02 ww-drama: stories. Expected: middle of the first five over 5,000 at 48 h
 - 2027-01-02 talkshow-2d: our own voices, their exact words in the real order with the minute on a sign, faces drawn by our own code, 5 moments of 25 seconds. Expected: over 5,000 views at 48 hours, more comments than f03 and f04
 - 2027-01-03 hamni-early: from 30-12: h01 30-12, h02 31-12, h03 1-1, h04 5-1, h05 6-1 (nothing funny on 2, 3 and 4-1); daily from 9-1. Expected: the middle of the first three is twice the last six films of the channel at 48 h
@@ -97,13 +96,14 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (118 conclusions)
+## What we know (119 conclusions)
 
 - **all-2d** (the owner said it, 2026-12-28): The owner wants every drawing on every channel in 2D (28-12). No new 3D film. Abu Farhan: the simple 2D look of f03. Hamni: warm 2D. Who Wins: flat balls, the 3D race of 6-1 is out of the plan. Channel 1: flat icons; a new floor only in 2D. A finished 3D film may go out only when its 2D version is not ready.. Proof: the owner, 28-12: make all drawings in 2D, it is better
 - **pay-ai-label** (official, 2026-12-28): A drawn film that is clearly not real needs no AI label. A realistic scene, or a real person who seems to say something, needs it. The label costs neither viewers nor money. An AI figure that gives advice on health, money, law or politics as an expert earns nothing.. Proof: support.google.com/youtube/answer/14328491 and 1311392, read 28-12-2026
 - **interview-ring** (the owner said it, 2026-12-31): The owner found the interview boring as a plain talk (31-12) and gave the shape himself: open like a night of wrestling (Ghalib is announced, VS, Maha is announced), then only the funny and strong shots, in several parts. Shape of the series: entrance 6 s, strength bars with a hit on every strong word, round number, the winner is never one of the two.. Proof: his message of 31-12, 18:00
 - **boiler-failed** (the owner said it, 2026-12-31): The owner on the boiler story (f13, 38 s, 16 scenes, our own invented house story): the story is not funny, and all of it failed. Not posted. The same evening they said yes to round 1 and wanted the poem sooner: both stand on something Iraqis already know.. Proof: owner, 31-12 evening
 - **farhan-ig-not-yt** (measured, 2026-12-31): The same tomato film: about 1,900 plays and 12 likes on Instagram, 15 views on YouTube after 77 hours. Every other Short of our two older channels got 900 or more. So the film was seen where it was shown; YouTube has not begun to show the new channel. The reason is not known (one film only).. Proof: Instagram page and YouTube API read 31-12
+- **hamni-straight-face** (seen, not measured, 2027-01-01): Why Iraqis love the two comedians the owner wants Hamni to be like (36 min talk, 1.47M views, 61K likes): the guest is completely serious and sure of himself, answers a normal question with simple word-for-word logic, the punch is one short last sentence, and the host who asks is the one who breaks down laughing. The most liked comments praise simplicity over pretending, and that the guest beats the host. For Hamni: an interview, he never laughs, never knows that he is funny, a host asks. Take only this way of joking: never their names, faces, voices or sentences.. Proof: 4 clips and 2 talks heard by the watcher (weak model, words not exact), 58 top comments read, 31-12
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
 - **floor-watch** (measured, 2026-12-27): Floor 9 with 47 s was watched 24.6 s (52%), floor 8 with 82 s 29.4 s (36%). Proof: Instagram 27-12, first hours
 - **iq-absurd** (measured, 2026-12-28): One absurd picture is the strongest kind of joke: 9 of 22 films that made people laugh, 1 of 10 cold ones. Films that make people laugh have x1.47 views. Proof: 18,309 Iraqi comments

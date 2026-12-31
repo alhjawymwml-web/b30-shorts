@@ -1,43 +1,6 @@
 {
- "made": "2026-12-31 23:57",
+ "made": "2027-01-01 00:01",
  "films": [
-  {
-   "id": "d06",
-   "c": "whowins",
-   "date": "2026-12-31",
-   "name": "راس السنة والچاي",
-   "spare": "سباق كرات",
-   "ok": "2026-12-31",
-   "swipe": 26,
-   "checked": {
-    "first": "countdown 3, 2, 1 with fireworks at 0.0, Iraq stops it at 1.2",
-    "point": "Iraq invented the 60, so the New Year waits until its tea is finished (stranger said it alone)",
-    "2d": "drawn balls, no 3D object",
-    "music": "-14.1 LUFS, words clearer than the music in the gate",
-    "voice": "Gemini voices of 27-12, loudness in the gate; a viewer with sound hears them once more on 28-12 after 11:00",
-    "flag": "Iraq plain green ball, no holy text, no country outlines",
-    "end": "the question stays 1.8 s with birds and a tea glass; one word answers it (the time)",
-    "money": "new: nobody gives anything back and nobody says sorry, a clock story for one evening; the last five were food, coffee, zero",
-    "ours": "all drawn and mixed by our own code, voices built in, facts with two sources",
-    "stranger": "stays to the end; wanted more time for the last question (done), calls the joke: Iraqi minutes = my dad",
-    "pull": "the clock stops at 11:59:59 in second 1: when will the New Year come? It comes when Iraq has finished its tea, 00:00 is seen",
-    "moral": "last scene, New Zealand in its role: again? we did that last night; the world waits for one tea"
-   },
-   "files": 0,
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": true,
-   "at": "16:07",
-   "due": null,
-   "mark": "posted"
-  },
   {
    "id": "f11",
    "c": "abufarhan",
@@ -228,7 +191,7 @@
    "posted": false,
    "at": "16:07",
    "due": "2027-01-01",
-   "mark": "fine"
+   "mark": "today"
   },
   {
    "id": "d09",
@@ -288,6 +251,25 @@
    "at": "16:07",
    "due": null,
    "mark": "ready"
+  },
+  {
+   "id": "h12",
+   "c": "altabiq",
+   "date": "2027-01-05",
+   "name": "حمني: بولونيا انلغت (لقاء، النكتة ينتظر كلمة المالك)",
+   "done": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "n": 0,
+   "posted": false,
+   "at": "17:47",
+   "due": "2027-01-02",
+   "mark": "fine"
   },
   {
    "id": "d08",
@@ -620,42 +602,42 @@
    "id": "d10",
    "name": "المكسيك والهند: منو ياكل أحر؟",
    "files": 6,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "in_time": true
   },
   {
    "id": "d09",
    "name": "منو يدفع الحساب؟ (الزيتونة)",
    "files": 6,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "in_time": true
   },
   {
    "id": "d08",
    "name": "كندا والدنمارك: أكثر حرب مؤدبة",
    "files": 3,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "in_time": true
   },
   {
    "id": "l02",
    "name": "أنغيلا (.ai)، الفيلم الطويل الثاني",
    "files": 9,
-   "day": "2027-01-01",
+   "day": "2027-01-02",
    "in_time": true
   },
   {
    "id": "f09",
    "name": "أبو فرحان مدرب المنتخب (يوم لعبة العراق)",
    "files": 1,
-   "day": "2027-01-01",
+   "day": "2027-01-02",
    "in_time": true
   },
   {
    "id": "f07",
    "name": "إحنا بلد النفط",
    "files": 1,
-   "day": "2027-01-01",
+   "day": "2027-01-02",
    "in_time": true
   }
  ],
@@ -718,8 +700,8 @@
    60
   ],
   "الناشر": [
-   9,
-   12
+   10,
+   14
   ],
   "كاتب النكات": [
    2,
@@ -1122,6 +1104,10 @@
     [
      "2026-12-30",
      "«السستم واگع» انشال بكلمة المالك. حمني 3 ينزل 5-1، والنكات الجاية تندز إله بسطرين قبل الرسم"
+    ],
+    [
+     "2027-01-05",
+     "رقم المرشح انلغى بكلمة المالك، بداله فيلم بولونيا يوم 5-1"
     ]
    ]
   },
@@ -1509,7 +1495,13 @@
    "ask": "إلغاء فيلم حمني «رقم المرشح»، وبداله فيلم عن إلغاء نظام بولونيا بالجامعات",
    "state": "open",
    "due": "2027-01-05",
-   "now": "written down"
+   "now": "written down",
+   "moved": [
+    [
+     "2027-01-05",
+     "رقم المرشح انشال من الطابور والخطة. ثلاث نكات عن بولونيا اندزت للمالك، ينتظر رقم حتى ينرسم"
+    ]
+   ]
   },
   {
    "id": "a080",
@@ -1517,7 +1509,13 @@
    "ask": "شخصية حمني تصير مثل أبو خنجر ومثل أبو نمر",
    "state": "open",
    "due": "2027-01-05",
-   "now": "written down"
+   "now": "written down",
+   "moved": [
+    [
+     "2027-01-05",
+     "حمني يصير ضيف بلقاء: جدي كلش، يجاوب بمنطقه، وما يضحك. ينبين بفيلم بولونيا"
+    ]
+   ]
   }
  ]
 }
