@@ -27,7 +27,7 @@
   {
    "scene": "vote",
    "who": "g",
-   "say": "انتخبني، وأعيّنك أول يوم! هذا رقمي.",
+   "say": "انطيني صوتك، وأعيّنك أول يوم! هذا رقمي.",
    "after": 0.12,
    "act": "big warm promise, very friendly, fast and sure",
    "vol": 0,
@@ -65,9 +65,9 @@
   {
    "scene": "show",
    "who": "f",
-   "say": "مغلق.",
+   "say": "مغلق... بعد الانتخابات.",
    "after": 2.4,
-   "act": "dead calm, one short word, turns the telephone round",
+   "act": "dead calm, turns the telephone round, a tiny pause in the middle",
    "vol": -1,
    "fx": [
     [
@@ -80,9 +80,9 @@
   {
    "scene": "moral",
    "who": "f",
-   "say": "لا تخزّن الوعد. خزّن الفعل.",
+   "say": "لا تزعل، بعد أربع سنين يفتح.",
    "after": 2.2,
-   "act": "quiet and warm, straight to the listener, like an old proverb that he has just understood himself; every word clear, a small smile at the end",
+   "act": "sleepy and dead calm, still completely in his role, says it by the way while he is already leaving, no lesson in the voice",
    "vol": 0
   }
  ],

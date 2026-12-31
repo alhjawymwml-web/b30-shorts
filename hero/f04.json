@@ -29,7 +29,7 @@
   {
    "scene": "ask",
    "who": "g",
-   "say": "أبو فرحان، عندي ثلاث أخبار.",
+   "say": "أبو فرحان، عندي ثلث أخبار.",
    "after": 0.12,
    "act": "calm, official and completely flat like a news reader, friendly",
    "vol": 0
@@ -69,9 +69,9 @@
   {
    "scene": "pay2",
    "who": "f",
-   "say": "ماشي... أدفع الفرق.",
+   "say": "ماشي... المحفظة خفّت، أحسن للظهر.",
    "after": 0.25,
-   "act": "the smile is getting stiff, he swallows, counts the last notes",
+   "act": "tries to joke, the smile is getting stiff, he swallows while he counts the last notes",
    "vol": 0
   },
   {
@@ -85,7 +85,7 @@
   {
    "scene": "boom",
    "who": "f",
-   "say": "الطماااااطة؟!! هم أني؟!!",
+   "say": "الطماااااطة؟!! هم عليّ؟!!",
    "after": 0.9,
    "act": "A HUGE EXPLOSION OF DISBELIEF, screams as loud as a human can, voice breaks, high pitched, every vowel dragged out",
    "vol": 4
