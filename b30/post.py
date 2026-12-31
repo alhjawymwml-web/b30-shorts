@@ -13,7 +13,7 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "alhjawymwml-web/b30-shorts")
 SERVICES = ["youtube", "tiktok", "instagram"]
 # Another channel uses the same program: STATE and QUEUE say where its files are, "services" in its state says where it posts.
 STATE, QUEUE = os.environ.get("STATE") or "b30/state.json", os.environ.get("QUEUE") or "queue.json"
-WAIT_HOURS = 16      # at most one video in this time
+WAIT_HOURS = int(os.environ.get("GAP") or 16)      # at most one video in this time
 GIVE_UP_HOURS = 20   # after this, a platform that keeps failing is left out and the next video may go
 POLL_SECONDS, POLL_TIMES = 20, 30
 AI_LINE = "الصوت مولّد بالذكاء الاصطناعي."
@@ -201,7 +201,7 @@ def daily(now=time.time):
         return
     if not cur:
         if now() - q.get("last", 0) < WAIT_HOURS * 3600:
-            print("ALREADY_POSTED: a video was posted less than 16 hours ago")
+            print("ALREADY_POSTED: a video was posted less than", WAIT_HOURS, "hours ago")
             commit()
             return
         if not q["queue"]:

@@ -8,6 +8,9 @@ on:
         type: choice
         options: [test, daily, wait]
         default: test
+      gap:
+        description: "hours since the last video; less than 16 only when two films go out on one day on purpose"
+        default: "16"
   schedule:
     # 14:17 Baghdad. The first ones are early on purpose, .github/wait.sh waits for the real time.
     - cron: "33 3 * * *"
@@ -48,6 +51,7 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY_FARHAN }}
           STATE: farhan/state.json
           QUEUE: farhan/queue.json
+          GAP: ${{ inputs.gap }}
           MODE: ${{ (github.event_name == 'schedule' || inputs.mode == 'wait') && 'daily' || inputs.mode || 'test' }}
       - name: Numbers of the last posts
         if: always()
