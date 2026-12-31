@@ -28,7 +28,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: |
-          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null; python3 -m venv /tmp/v; /tmp/v/bin/pip install -q numpy fonttools==4.69.1 opencv-python-headless==5.1.0.* & 
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null; python3 -m venv /tmp/v; /tmp/v/bin/pip install -q numpy pillow fonttools==4.69.1 opencv-python-headless==5.1.0.* & 
           mkdir -p /tmp/n; (cd /tmp/n; npm init -y > /dev/null; npm install --no-audit --no-fund --loglevel=error @napi-rs/canvas@1.2.1); wait
           curl -sSfL --retry 5 "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria%5Bwght%5D.ttf" -o /tmp/var.ttf; /tmp/v/bin/python -m fontTools.varLib.instancer /tmp/var.ttf wght=800 -o /tmp/bold.ttf > /dev/null 2>&1
           NODE_PATH=/tmp/n/node_modules FONT=/tmp/bold.ttf /tmp/v/bin/python studio/make.py "$LINE" || echo "GATE_STOP" | tee stop

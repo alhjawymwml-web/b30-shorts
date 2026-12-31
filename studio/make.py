@@ -5,7 +5,7 @@ import json, os, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent; os.chdir(ROOT); sys.path[:0] = [str(ROOT / k) for k in ("studio", "senses", "radar")]
+ROOT = Path(__file__).resolve().parent.parent; os.chdir(ROOT); sys.path[:0] = [str(ROOT / k) for k in ("studio", "senses", "radar", "draw")]
 import studio
 ep, talk, out, *more = sys.argv[1].split(); code = "code" in more; W = Path("w"); O = W / "out"; IN = W / "in" / out; made = {"ep": ep, "tag": out, "steps": {}, "shots": {}, "notes": []}; t0 = time.time()
 for d in (O, IN, W / "f", Path("/tmp/flash")): d.mkdir(parents=True, exist_ok=True)
@@ -17,6 +17,9 @@ def run(*a, **k): return subprocess.run([str(x) for x in a], check=True, **k)
 def step(name):
     global t0
     made["steps"][name] = round(time.time() - t0, 1); print("STEP", name, made["steps"][name], "s", flush=True); t0 = time.time()
+
+
+from mend import mend
 
 
 def fetch(a, d):
@@ -48,6 +51,7 @@ def ready(s):
         except subprocess.CalledProcessError: pass
     s["pic"] = fetch(s["pic"], 0)
     if s.get("hd") and not os.path.exists(s["hd"]): s.pop("hd")
+    if s.get("mend"): s["pic"], s["hd"], s["puppet"] = mend(s["pic"], s.get("hd") or s["pic"], s["mend"], W / "in" / "mend")
     if not s.get("puppet"):
         try: s["puppet"] = studio.face(s["pic"])
         except Exception as x: s["puppet"] = None; made["notes"].append(f"shot {s['n']}: face {type(x).__name__}")

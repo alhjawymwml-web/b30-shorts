@@ -15,6 +15,7 @@ function name(t, s) {  // "low": {scene: "who this is"}: a news strip under the 
 }
 function board(t) {
   if (!BOARD.at) return;  // only name strips, no sign
+  if (BOARD.off && t >= tm.scenes.find((q) => q.name === BOARD.off).t) return;  // "off": from this scene on the sign is not true any more
   if (STEPS[0].t > .05 && t < STEPS[0].t) return; const dr = STEPS[0].t > .05 ? Math.min(1, (t - STEPS[0].t) / .3) - 1 : 0, IN = 1 + 2.7 * dr ** 3 + 1.7 * dr * dr;  // a first value later than second 0: the sign drops in there
   const i = Math.max(0, STEPS.findLastIndex((q) => q.t <= t)), a = STEPS[Math.max(0, i - 1)], b = STEPS[i], k = Math.min(1, (t - b.t) / .25), v = Math.round(a.v + (b.v - a.v) * k), end = STEPS.at(-1), h = (b.v - STEPS[0].v) / (end.v - STEPS[0].v || 1), col = BOARD.plain ? "#ffd65a" : !h ? "#3ecf5b" : h < .95 ? "#ffa51f" : "#ff4a3a", hit = i ? Math.max(0, 1 - (t - b.t) / .22) : 0, Y = (BOARD.y || 226) - 420 * (1 - IN), on = !(h >= .95 && t - b.t > .4 && t - b.t < 2.2 && Math.floor(t * 7) % 2);
   x.save(); x.translate(540 + Math.sin(t * 90) * 7 * hit, Y); { const z = (BOARD.z || 1) * (1 + .06 * hit); x.scale(z, z); } x.lineJoin = "round"; x.textAlign = "center"; x.textBaseline = "middle"; x.direction = "rtl"; x.fillStyle = "#6d4a35"; x.strokeStyle = "#17110f"; x.lineWidth = 8; x.beginPath(); x.roundRect(-290, -112, 580, 224, 26); x.fill(); x.stroke(); x.fillStyle = "#20211f"; x.lineWidth = 6; x.beginPath(); x.roundRect(-266, -90, 532, 180, 14); x.fill(); x.stroke();
@@ -35,7 +36,7 @@ async function frame(v) {
 }
 (async () => {
   if (process.env.STILLS) { for (const v of process.env.STILLS.split(",")) { await frame(+v); fs.writeFileSync(`st-${v.padStart(5, "0")}.jpg`, cv.toBuffer("image/jpeg", 88)); } return; }
-  const ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", `${W}x${H}`, "-r", FPS, "-i", "-", "-i", WAV, "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", OUT], { stdio: ["pipe", "inherit", "inherit"] });
+  const ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", `${W}x${H}`, "-r", FPS, "-i", "-", "-i", WAV, "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-aac_coder", "fast", "-b:a", "192k", "-shortest", "-movflags", "+faststart", OUT], { stdio: ["pipe", "inherit", "inherit"] });
   for (let v = 0; v < N; v++) { await frame(v); if (!ff.stdin.write(Buffer.from(cv.data()))) await new Promise((r) => ff.stdin.once("drain", r)); }
   ff.stdin.end(); await new Promise((r) => ff.on("close", r)); console.log("FILM_OK", tm.total.toFixed(1), "s", N, "pictures");
 })();
