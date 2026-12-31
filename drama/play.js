@@ -181,7 +181,7 @@ async function show(o) {
   S.talk = talk; S.u = 9; const frame = (i) => {
     const T = (S.T = i / FPS), s = scene(T), u = T - s.t, word = (w, d = 0) => { const q = s.w.find((e) => e[0].toLowerCase().startsWith(w)); return (q ? q[1] : 0) + d; }; S.capY = 0; S.u = u;
     x.setTransform(K, 0, 0, K, 0, 0); x.globalAlpha = 1; const f = o.shots[s.name]; if (!f) throw new Error("NO SHOT " + s.name); f(u, { ...s, word, at, T, talk });
-    screen(() => { x.drawImage(VIG, 0, 0, W, H); x.globalAlpha = 0.34; WIDE ? text("WHO WINS?", 1770, 60, 34, { line: 7 }) : text("WHO WINS?", 540, 1582, 36, { line: 7 }); x.globalAlpha = 1; if (o.over) o.over(T, { at, total: TL.total }); captions(T); });
+    screen(() => { x.drawImage(VIG, 0, 0, W, H); x.globalAlpha = 0.34; WIDE ? text("WHO WINS?", 1770, 1032, 34, { line: 7 }) : text("WHO WINS?", 540, 1582, 36, { line: 7 }); x.globalAlpha = 1; if (o.over) o.over(T, { at, total: TL.total }); captions(T); });
   };
   fs.writeFileSync(path.join(path.dirname(outf), "cast.json"), JSON.stringify({ flags: Object.values(o.cast).map((c) => c.flag || "").filter(Boolean) }));
   if (process.env.THUMB) { S.T = S.u = 2.3; S.talk = () => 0; x.setTransform(K, 0, 0, K, 0, 0); o.thumb[process.env.THUMB](); fs.writeFileSync(outf, C.toBuffer("image/jpeg", 92)); return; } // THUMB=a: the picture on the outside of the film
