@@ -1,5 +1,10 @@
 # Publishing log and automatic posting (newest notes; where other notes differ, this file is right)
 
+## 1-1-2027, 00:50: sent to the owner, waiting for a word
+- `hamni-h12-2` (Bologna, 14 s, laugh of the host recorded: hero/laugh-host.wav, an fx name can now be a wav beside hero/build.py). Yes -> queue.json with date 2027-01-05. No -> it does not go out.
+- `talk-v15-20`: three southern voices for Abu Farhan (1 Fenrir, 2 Algenib, 3 Charon). The number chosen -> two-line jokes for f15.
+- `senses/iraqis.md`: what fits Iraqi viewers, five questions before every joke.
+
 ## 1-1-2027, 00:15: Hamni changes, the candidate film is cancelled (the owner)
 - h03 is out of queue.json and the plan. In its place on 5-1: h12, the end of the Bologna system in the universities (ministry, 30-12-2026; read in search results only, the ministry page is blocked here: read it before a fact goes into the film).
 - Hamni becomes the serious guest of an interview (`python3 senses/mind.py about hamni-straight-face`). h04 to h11 were written for the old Hamni: rewrite the joke, two lines to the owner, before voice and drawing.
