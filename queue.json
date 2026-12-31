@@ -1,8 +1,7 @@
 {
  "queue": [
   "story-s01-74",
-  "story-s02-2m",
-  "hamni-h03-4"
+  "story-s02-2m"
  ],
  "posted": [
   "cosmos-test8",
@@ -75,7 +74,6 @@
  ],
  "dates": {
   "story-s01-74": "2027-01-02",
-  "story-s02-2m": "2027-01-04",
-  "hamni-h03-4": "2027-01-05"
+  "story-s02-2m": "2027-01-04"
  }
 }

@@ -1,5 +1,5 @@
 {
- "made": "2026-12-31 23:54",
+ "made": "2026-12-31 23:57",
  "films": [
   {
    "id": "d06",
@@ -286,43 +286,6 @@
    "n": 6,
    "posted": false,
    "at": "16:07",
-   "due": null,
-   "mark": "ready"
-  },
-  {
-   "id": "h03",
-   "c": "altabiq",
-   "date": "2027-01-05",
-   "name": "حمني: رقم المرشح",
-   "art": 1,
-   "files": 1,
-   "checked": {
-    "first": "a man in a suit kneels in the street and polishes the shoe of Hamni, with sound at 0.0",
-    "point": "phones of candidates are closed after the election (stranger said it alone)",
-    "2d": "all drawn, flat, ink lines",
-    "music": "-13.9 LUFS, no music, every line at the same loudness (measured)",
-    "face": "the candidate is shocked now, not laughing",
-    "voice": "Google take 1 of talk-h03-8 by measure: first line 235 to 127 Hz, his answers dry at 101 to 107 Hz; the words of all lines cut right",
-    "flag": "none",
-    "end": "the shocked candidate; what promise did you hear that never came",
-    "money": "new: a candidate, a telephone number and a name in the phone; own person, own ending",
-    "ours": "picture, words and sounds ours, Google voice, no real person or party",
-    "stranger": "new viewer on the finished film 31-12: stayed, 7.5/10; shocked face and free phone made after him",
-    "moral": "new last line in his role: do not be sad, after four years it opens",
-    "pull": "a candidate on his knees promises a job on the first day: under which name does Hamni save his number? Shown on the telephone"
-   },
-   "ok": "2026-12-31",
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": false,
-   "at": "17:47",
    "due": null,
    "mark": "ready"
   },
@@ -702,7 +665,7 @@
    "want": 4
   },
   "altabiq": {
-   "have": 3,
+   "have": 2,
    "want": 7
   },
   "abufarhan": {
@@ -1539,6 +1502,22 @@
    "now": "written down",
    "proof": "انشال من الخطة ومن نصوص النشر 31-12",
    "closed": "2026-12-31"
+  },
+  {
+   "id": "a079",
+   "day": "2026-12-31",
+   "ask": "إلغاء فيلم حمني «رقم المرشح»، وبداله فيلم عن إلغاء نظام بولونيا بالجامعات",
+   "state": "open",
+   "due": "2027-01-05",
+   "now": "written down"
+  },
+  {
+   "id": "a080",
+   "day": "2026-12-31",
+   "ask": "شخصية حمني تصير مثل أبو خنجر ومثل أبو نمر",
+   "state": "open",
+   "due": "2027-01-05",
+   "now": "written down"
   }
  ]
 }
