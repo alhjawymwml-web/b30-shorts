@@ -1,2 +1,2 @@
-f11 talk-f11-8/f11-take2.wav farhan-f11-7 code
-f04 talk-f04-14/f04-take1.wav farhan-f04-6 code
+f10 talk-f10-12/f10-take1.wav farhan-f10-8 code
+f04 talk-f04-14/f04-take1.wav farhan-f04-7 code

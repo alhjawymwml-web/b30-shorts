@@ -27,6 +27,7 @@
   "off": "power:الكهرباء",
   "skip": [
    "more",
+   "fine",
    "fine>"
   ]
  },
