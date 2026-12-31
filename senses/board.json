@@ -1,5 +1,5 @@
 {
- "made": "2026-12-31 16:37",
+ "made": "2026-12-31 16:49",
  "films": [
   {
    "id": "f11",
@@ -87,21 +87,24 @@
     "point": "he writes 750 pages about Shakira, she wants 750 about electricity, the light goes out",
     "2d": "drawn by our own code, ink lines",
     "flag": "none",
-    "end": "only eyes in the dark, then Abu Farhan with steam; which sentence do you like best",
+    "end": "blackout with white eyes, then a candle between paper stacks and a one-word question",
     "money": "new: a real talk retold as our own cartoon with our own ending",
     "ours": "words from the talk on Dijlah TV of 27-6-2021 without faith, party or accusation, source in the text; drawing ours, voices synthetic and said so",
-    "stranger": "5/10 before: four hands, covered mouth, small words, sign; all four mended in f10-3",
+    "stranger": "four new viewers 31-12: 6.5, 6, 6.5 and all stay to the end; each fault mended the same hour (cuffs, faces, who speaks, captions), last version looked at by the manager only",
     "music": "no music, one hum in the dark; -14.5 LUFS, peak -3.6",
     "face": "looked at all pictures: both keep face, glasses, two hands; the book no longer covers her mouth",
-    "voice": "take 1 of talk-f10-12 by measure: last line ends at 274 to 302 Hz, his four times very good at 82 Hz"
+    "voice": "take 1 of talk-f10-12 by measure: last line ends at 274 to 302 Hz, his four times very good at 82 Hz",
+    "pull": "how does he answer the 750 pages; then the light goes out on her word electricity",
+    "moral": "talk fills books and lights no bulb"
    },
    "swipe": 27,
+   "ok": "2026-12-31",
    "done": [
     true,
     true,
     true,
     false,
-    false,
+    true,
     false
    ],
    "n": 3,
@@ -322,14 +325,17 @@
     "end": "what makes you angry more: electricity, dollar or tomatoes",
     "money": "new: a test of calm with three news, a sign that counts the calm days, two persons, he fails his own lesson; f03 was a jewel shop with a customer",
     "ours": "drawings, voices and sounds ours; al-Zaidi an obvious caricature, his only real sentence is public and sourced, voice not his; the satire line stands in the text of the video (label in the picture taken off at the owner's wish 28-12)",
-    "stranger": "stays to the end; asked for a name in the picture (done) and a question about the viewer (done)"
+    "stranger": "new viewer 31-12: 6/10, mend first (moth on the face, caption on the wallet, nobody answers the last line); all three mended in farhan-f04-8, looked at by the manager",
+    "pull": "three bad news counted on his fingers, how long does the wallet last",
+    "moral": "you read the news and I pay for it"
    },
+   "ok": "2026-12-31",
    "done": [
     true,
     true,
     true,
     false,
-    false,
+    true,
     false
    ],
    "n": 3,
