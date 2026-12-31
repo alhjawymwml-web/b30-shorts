@@ -1,0 +1,145 @@
+{
+ "id": "f13",
+ "fps": 24,
+ "real": 1,
+ "music": false,
+ "title": "أبو فرحان يصلّح السخان ببلاش 😂🚿 #العراق #تحشيش #كارتون_عراقي #ابو_فرحان #shorts",
+ "idea": "First story from the house (owner said yes to the house on 31-12): who wants to save the repairman pays thirty times as much. It opens on the wildest picture and goes back five minutes; every joke is something that is seen; the last line starts the next disaster.",
+ "voices": {
+  "f": [
+   "Fenrir",
+   ""
+  ],
+  "m": [
+   "Kore",
+   ""
+  ],
+  "s": [
+   "Puck",
+   ""
+  ],
+  "n": [
+   "Charon",
+   ""
+  ]
+ },
+ "end": [
+  "شنو صلّح أبوك ببلاش؟",
+  "اكتبها 👇"
+ ],
+ "moral": "وفّرت عشرة، ودفعت ثلثمية",
+ "lines": [
+  {
+   "scene": "fly",
+   "who": "f",
+   "say": "لا تخافون! أني مسيطر!",
+   "act": "flying over the roofs on the water boiler, he shouts it like a pilot who has lost control",
+   "see": "He rides the boiler like a rocket over the quarter, water jet behind, washing lines torn"
+  },
+  {
+   "scene": "drip",
+   "who": "m",
+   "say": "أبو فرحان! السخان ينگط. جيب المصلّح، عشرة آلاف.",
+   "act": "tired and practical",
+   "see": "Title card: قبل خمس دقايق. Bathroom roof, boiler drips into a pot"
+  },
+  {
+   "scene": "free",
+   "who": "f",
+   "say": "عشرة آلاف؟! أني أصلّحه ببلاش!",
+   "act": "insulted, then very proud",
+   "see": "He rolls up his sleeves"
+  },
+  {
+   "scene": "wall",
+   "who": "n",
+   "say": "بالتوفيق! آخر مرة صلّح التلفزيون، صار يطلّع بس الجيران.",
+   "act": "dry, he enjoys it",
+   "see": "Abu Salman's head over the wall with his tea; small picture: he himself inside the television"
+  },
+  {
+   "scene": "tool",
+   "who": "f",
+   "say": "فرحان! ناوشني الاسپانة!",
+   "act": "a surgeon in the theatre",
+   "see": "Hand stretched back without looking"
+  },
+  {
+   "scene": "cucumber",
+   "who": "s",
+   "say": "هاك.",
+   "act": "bored, never looks up",
+   "see": "Farhan, eyes on the phone, puts a cucumber into the hand"
+  },
+  {
+   "scene": "works",
+   "who": "f",
+   "say": "شفتوا؟ ولا نگطة!",
+   "act": "triumph",
+   "see": "He turned the screw with the cucumber; the dripping stops"
+  },
+  {
+   "scene": "nowater",
+   "who": "m",
+   "say": "ولا نگطة بالبيت كله!",
+   "act": "dry anger",
+   "see": "Every tap in the house open and empty"
+  },
+  {
+   "scene": "press",
+   "who": "f",
+   "say": "يرادله شوية ضغط..",
+   "act": "sure of himself",
+   "see": "He turns a big red wheel; the boiler grows round like a balloon"
+  },
+  {
+   "scene": "swell",
+   "who": "n",
+   "say": "أبو فرحان، السخان دا ينتفخ!",
+   "act": "first fear",
+   "see": "The boiler is as big as the wall"
+  },
+  {
+   "scene": "happy",
+   "who": "f",
+   "say": "هذا فرحان بشغلي!",
+   "act": "pats it kindly",
+   "see": "pun: farhan = happy"
+  },
+  {
+   "scene": "notme",
+   "who": "s",
+   "say": "يابا، هذا مو آني.",
+   "act": "bored, eyes on the phone",
+   "see": "BOOM right after his word: the boiler shoots through the roof with him"
+  },
+  {
+   "scene": "fly2",
+   "who": "f",
+   "say": "أني مسيطر!",
+   "act": "from far away, getting smaller",
+   "see": "A hole in the roof in the shape of Abu Farhan"
+  },
+  {
+   "scene": "free2",
+   "who": "n",
+   "say": "ببلاش، ها؟",
+   "act": "to the hole in the sky",
+   "see": "He sips his tea"
+  },
+  {
+   "scene": "bill",
+   "who": "m",
+   "say": "وفّرت عشرة، ودفعت ثلثمية.",
+   "act": "slow, every word a stamp",
+   "see": "He sits burnt and wet, hair standing up; the bill unrolls to the door"
+  },
+  {
+   "scene": "fridge",
+   "who": "f",
+   "say": "الثلاجة تصوصي.. أني أصلّحها!",
+   "act": "quiet, then the old light in his eyes",
+   "see": "A noise from the kitchen, he turns his head slowly. All three run away in one second, only the glass of tea still hangs in the air"
+  }
+ ]
+}
