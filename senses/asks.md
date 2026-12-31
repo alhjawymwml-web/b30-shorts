@@ -1,6 +1,6 @@
 # What the owner asked for (loaded in every session, made by senses/asks.py)
 
-71 asks since 2026-12-25: 31 done with proof, 21 still owed, 16 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
+72 asks since 2026-12-25: 31 done with proof, 22 still owed, 16 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
 - **2026-12-30** `a044` حمني شخصية مرسومة 2D، بمواضيع الشارع والجامعات والسياسة وبجرأة | now: فيلم 2 «السستم واگع» ينزل 1-1 الساعة 17:47، وفيلم 3 يوم 5-1. الباقي يحتاج نهايات جديدة وصوت ومشاهد جديد
@@ -9,6 +9,7 @@
 - **2026-12-31** `a067` سوي شخصية أبو فرحان قريبة على أبو نعال | now: الروح بس (شعبي، يحچي وجع الناس)، بدون اسمه ولا صوته ولا جمله. أول فيلم بهالروح هو الشعر
 - **2027-01-01** `a061` فيديو للقاء عزت الشابندر ومها الدوري: نفس كلامهم بالضبط بس مرسوم 2D، لأن العراقيين يرجعون يشوفونه ويتونسون عليه | now: انرسم من جديد 31-12 بعد مشاهدين اثنين (6.5 و6)، وانصلحت ملاحظاتهم. ينزل 1-1 الساعة 14:17 بعد ما يندز للمالك
 - **2027-01-01** `a070` فيلم الشعر 3 من 10 بعين المالك: ماكو هوك قوي بالبداية، والرد لازم يكون نفس الشعر اللي رد بي الشاعر على الزيدي (يكدر يدزه) | now: written down
+- **2027-01-01** `a072` شكل أبو فرحان مو قريب على الشارع العراقي: نريد رجال يشبه الناس | now: written down
 - **2027-01-02** `a009` قصص غموض 2D قصيرة من تأليفنا: القصة الأولى «لا تفتح الباب» | now: جاهزة وبالطابور
 - **2027-01-04** `a010` القصة الثانية (المصعد وگف بالسابع)، گال عجبتني | now: چانت ضايعة بآخر الطابور وما راح تنزل قبل تبديل الاسم. هسه عدها يوم
 - **2027-01-04** `a028` تحكم كامل بالقنوات: قراءة أرقام وتعليقات كل القنوات بدون اشتراك ينتهي | now: الأرقام مال القناة الأولى تنتهي 5-1 ويا تجربة Zapier. البديل بعده ما انعمل

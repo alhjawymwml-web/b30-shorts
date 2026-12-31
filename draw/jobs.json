@@ -1,18 +1,50 @@
 [
  {
-  "id": "p-f11-02",
+  "id": "look-a",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves leans very close to the viewer and stretches a long folded white cloth between both raised hands straight towards the viewer, as if he wants to tie it over the eyes of the viewer, the cloth is large in the foreground below his face, one eyebrow raised, sly daring grin, mouth open and shouting. Plain dark red wall behind. Close medium shot from the front. He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
+  "prompt": "Modern 2D television cartoon for adults: clean dark outline, flat colours with one soft shadow tone, realistic human proportions with only a light caricature, no giant nose, no thin neck, not a pirate, not a villain. An Iraqi man of 42 from a popular quarter of Baghdad: warm brown skin, broad friendly tired face, thick black moustache, two days of black stubble, short black hair combed to the side and a little thin in front, dark circles under his eyes, solid build with a round belly. He wears a light grey dishdasha with an open collar and a red and white checked shemagh thrown over one shoulder, a string of amber worry beads in one hand. He raises the other hand as in an argument, eyebrows up, a mocking half smile. He stands in an ordinary poor Baghdad side street in daylight: yellow brick houses, water tank on a roof, tangled electric wires, a parked old white car, softly drawn. Nothing written anywhere, no flags, no signs. One man alone, front view, from the knees up, face clearly visible and large, exactly two arms and two hands.",
   "w": 432,
   "h": 768,
   "seeds": [
    7,
-   11,
    23
   ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
+  "up": 1
+ },
+ {
+  "id": "look-b",
+  "model": "klein4",
+  "prompt": "Modern 2D television cartoon for adults: clean dark outline, flat colours with one soft shadow tone, realistic human proportions with only a light caricature, no giant nose, no thin neck, not a pirate, not a villain. An Iraqi taxi driver of 42: warm brown skin, square face, thick black moustache, black stubble, thick black hair a little messy, strong eyebrows, a small belly. He wears a faded dark blue polo shirt and brown trousers with a belt, a small towel around his neck because of the heat, car keys in one hand, the other hand open as if he asks 'why?', tired but witty eyes. He stands in an ordinary poor Baghdad side street in daylight: yellow brick houses, water tank on a roof, tangled electric wires, a parked old white car, softly drawn. Nothing written anywhere, no flags, no signs. One man alone, front view, from the knees up, face clearly visible and large, exactly two arms and two hands.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7,
+   23
+  ],
+  "up": 1
+ },
+ {
+  "id": "look-c",
+  "model": "klein4",
+  "prompt": "Modern 2D television cartoon for adults: clean dark outline, flat colours with one soft shadow tone, realistic human proportions with only a light caricature, no giant nose, no thin neck, not a pirate, not a villain. An Iraqi father of 42 in front of his house: warm brown skin, round face, full black moustache, black stubble, short black hair standing up a little from sleep, heavy eyelids, a clear belly. He wears a white sleeveless cotton undershirt and dark striped pyjama trousers, a checked black and white shemagh around his neck, a small glass of dark tea in one hand, the other hand on his hip, an expression of 'what now?'. He stands in an ordinary poor Baghdad side street in daylight: yellow brick houses, water tank on a roof, tangled electric wires, a parked old white car, softly drawn. Nothing written anywhere, no flags, no signs. One man alone, front view, from the knees up, face clearly visible and large, exactly two arms and two hands.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7,
+   23
+  ],
+  "up": 1
+ },
+ {
+  "id": "look-d",
+  "model": "klein4",
+  "prompt": "Modern 2D television cartoon for adults: clean dark outline, flat colours with one soft shadow tone, realistic human proportions with only a light caricature, no giant nose, no thin neck, not a pirate, not a villain. An Iraqi market porter and small shopkeeper of 42: sunburnt brown skin, strong bony but normal face, thick black moustache, black stubble, a black and white checked shemagh wound loosely on his head the way Iraqi workers wear it, some black hair visible at the temples, broad shoulders. He wears a dusty beige dishdasha with rolled up sleeves and a dark old waistcoat over it, both hands show empty palms, a wise ironic smile. He stands in an ordinary poor Baghdad side street in daylight: yellow brick houses, water tank on a roof, tangled electric wires, a parked old white car, softly drawn. Nothing written anywhere, no flags, no signs. One man alone, front view, from the knees up, face clearly visible and large, exactly two arms and two hands.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7,
+   23
+  ],
+  "up": 1
  }
 ]
