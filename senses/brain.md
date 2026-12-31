@@ -1,5 +1,7 @@
 # The brain: how the manager decides (read every day before the work)
 
+**Before any Arabic joke or script: read `senses/iraqis.md` and answer its five questions; then the joke goes to the owner in two lines, before voice and drawing.**
+
 ## How we learn (28-12, the owner: "learn over time, what is the best thing to do for it?")
 1. **Tries, not feelings.** Every film stands on one side of an open question in `senses/tries.json`; `senses/tries.py` counts by itself and speaks only when it is more than luck. One film proves nothing (67 of 100, a coin is 50). The older rules "decide after 3 floors / 5 dramas" now mean: look, stop only what is clearly bad, and decide at 10, or earlier when tries.py says so.
 2. **One new thing at a time**, or we do not know what helped.
