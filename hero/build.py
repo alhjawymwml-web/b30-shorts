@@ -101,6 +101,7 @@ def wah():
     for k, f in enumerate((311, 294, 277, 247)):
         d = 0.3 if k < 3 else 0.75; x = tt(d); f0 = f * (1 + 0.012 * np.sin(x * (36 if k == 3 else 0))); y = sum(tone(x, f0 * q) / q for q in (1, 2, 3, 4, 5)); y = low(y, 14) * 0.17 * np.minimum(1, x * 40) * np.minimum(1, (d - x) * 12); i = int(k * 0.31 * SR); a[i:i + len(y)] += y
     return a
+def snip(): x = tt(0.2); return 0.35 * low(noise(x), 7000) * (np.exp(-x * 90) + (x > 0.09) * np.exp(-np.maximum(0, x - 0.09) * 60)) + 0.05 * tone(x, 5200) * np.exp(-x * 40)  # scissors
 def cricket(): x = tt(1.6); return 0.09 * tone(x, 4300) * (np.sin(x * 190) > 0) * ((x * 1.9) % 1 < 0.35)
 def ring(): x = tt(0.5); return 0.12 * (tone(x, 880) + tone(x, 1109)) * (np.sin(x * 130) > 0) * np.minimum(1, (0.5 - x) * 9)
 def rev(): x = tt(0.45); return low(noise(x), 6) * 0.7 * (x / 0.45) ** 2
@@ -131,7 +132,7 @@ def clip(f):  # a recorded sound of our own: the name of a wav beside this file,
     a = np.frombuffer(r, np.float32).astype(float); return a / max(1e-6, np.abs(a).max())
 
 
-kinds = dict(bell=bell, whistle=whistle, pop=pop, boing=boing, thud=thud, kick=kick, cheer=cheer, flutter=flutter, ta=ta, wah=wah, cricket=cricket, ring=ring, rev=rev, flash=flash, off=off, on=on, kettle=kettle, zap=zap, glint=glint, rattle=rattle, wind=wind, hum=hum)
+kinds = dict(bell=bell, whistle=whistle, pop=pop, boing=boing, thud=thud, kick=kick, cheer=cheer, flutter=flutter, ta=ta, wah=wah, cricket=cricket, snip=snip, ring=ring, rev=rev, flash=flash, off=off, on=on, kettle=kettle, zap=zap, glint=glint, rattle=rattle, wind=wind, hum=hum)
 field = {"hook", "hurt", "stamp", "six", "wall"}
 if not ep.get("music", True):  # a quiet room
     fx += low(noise(np.arange(N)), 200) * 0.10

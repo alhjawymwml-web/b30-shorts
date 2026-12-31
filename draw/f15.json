@@ -1,0 +1,50 @@
+{
+ "id": "f15",
+ "board": {},
+ "title": "راح للحلاق ورجع بنفس الشعر 😂 #العراق #تحشيش #كارتون_عراقي #ابو_فرحان #shorts",
+ "idea": "The owner's own joke (1-1): the son comes back from the barber, his mother: what did he cut, your hair is the same. He: I shaved my armpits. Added by us: the order at the barber as a start, and the father who says only the blessing one says after a shave.",
+ "size": [
+  576,
+  1024
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "at": "chair",
+   "set": "chair",
+   "push": 0.08,
+   "own": "draw/home.js"
+  },
+  {
+   "n": 2,
+   "at": "home",
+   "set": "door",
+   "push": 0.05,
+   "own": "draw/home.js"
+  },
+  {
+   "n": 3,
+   "at": "pits",
+   "set": "pits",
+   "push": 0.08,
+   "own": "draw/home.js"
+  },
+  {
+   "n": 4,
+   "at": "pits>+0.35",
+   "set": "door",
+   "stay": 1,
+   "froze": 1,
+   "push": 0.14,
+   "own": "draw/home.js"
+  },
+  {
+   "n": 5,
+   "at": "dad",
+   "set": "tea",
+   "sip": 1.5,
+   "push": 0.1,
+   "own": "draw/home.js"
+  }
+ ]
+}
