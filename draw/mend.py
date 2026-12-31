@@ -4,7 +4,7 @@ mend(pic, hd, spec, outdir) -> (small picture without the mouth, the big one, nu
 import sys, json
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter
-import numpy as np
+import numpy as np, cv2
 
 
 def mend(pic, hd, s, out):
@@ -16,6 +16,10 @@ def mend(pic, hd, s, out):
     dark = np.clip((150 - a.sum(2)) / 60, 0, 1); al = Image.fromarray((zone * dark * 255).astype("uint8")); over = im.convert("RGBA"); over.putalpha(al); f = str(out / f"{n}-over.png"); over.save(f)
     for x, y, bw, bh in s.get("wipe", []):  # a small thing on a plain sky: its box is filled with what lies left and right of it
         x, y, bw, bh = (int(v * k) for v in (x, y, bw, bh)); b = np.array(im).astype(float); u = np.linspace(0, 1, bw)[None, :, None]; b[y:y + bh, x:x + bw] = b[y:y + bh, x - 3:x - 2] * (1 - u) + b[y:y + bh, x + bw + 2:x + bw + 3] * u; im = Image.fromarray(b.astype("uint8"))
-    skin = im.getpixel((int(s["skin"][0] * k), int(s["skin"][1] * k))); im.paste(skin, (0, 0), shape(s["gone"], 3, 14)); b = str(out / f"{n}-m-big.png"); im.save(b); p = str(out / f"{n}-m.png"); im.resize((w, h), Image.LANCZOS).save(p)
+    skin = np.array(im.getpixel((int(s["skin"][0] * k), int(s["skin"][1] * k))), float); bb = np.array(im).astype(float); hole = np.array(shape(s["gone"], 1, 26)) / 255.0  # the light on the face goes on over the patch: every pixel takes the skin around it, near skin counts more
+    X0, X1, Y0, Y1 = int(min(x for x, _ in s["gone"]) * k) - 160, int(max(x for x, _ in s["gone"]) * k) + 160, int(min(y for _, y in s["gone"]) * k) - 160, int(max(y for _, y in s["gone"]) * k) + 160; q = bb[Y0:Y1, X0:X1]; good = ((np.abs(q - skin).sum(2) < 110) & (hole[Y0:Y1, X0:X1] < 0.02)).astype(float); num, den = skin * 1e-4, 1e-4
+    for r in (12, 30, 70):
+        blur = lambda a: cv2.GaussianBlur(a, (0, 0), r); wg = blur(good)[..., None]; num = num + np.dstack([blur(q[..., c] * good) for c in range(3)]) * (12 / r) ** 2; den = den + wg * (12 / r) ** 2
+    bb[Y0:Y1, X0:X1] = num / den; im.paste(Image.fromarray(np.clip(bb, 0, 255).astype("uint8")), (0, 0), shape(s["gone"], 3, 14)); b = str(out / f"{n}-m-big.png"); im.save(b); p = str(out / f"{n}-m.png"); im.resize((w, h), Image.LANCZOS).save(p)
     q = w / 1000; R = lambda v: [round(x * q, 1) for x in v]; X, Y, mw, mh = s["mouth"]
     return p, b, {"mouth": R(s["mouth"]), "cover": R([X, Y + 2, 2, 2]), "skin": [round(x * q) for x in s["skin"]], "eyes": [R(e) + ([[round(x * q) for x in s["lid"]]] if s.get("lid") else []) for e in s.get("eyes", [])], "over": f, "lw": round(8 * q, 1), "zoom": [1, 1.06, round(X * q), round(Y * q)]}

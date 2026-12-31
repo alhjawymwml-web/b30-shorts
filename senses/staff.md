@@ -15,10 +15,11 @@
 | المنتج | يركب الفيلم ويرندره | 54 من 60 | ⭐ يشتغل بدون فحص كل قطعة |
 | الناشر | ينشر بالوقت على كل المنصات | 9 من 12 | 🟡 أرقام قليلة، نفحص وراه |
 | كاتب النكات | يجيب أفكار ما تخطر على بال المدير | 2 من 2 | 🟡 بالتجربة |
-| المشاهد الغريب | يشوف الفيلم وما يعرف عنه شي، ويگول شنو ما افتهم | 15 من 15 | ⭐ ينطلب بكل فيلم |
+| المشاهد الغريب | يشوف الفيلم وما يعرف عنه شي، ويگول شنو ما افتهم | 16 من 16 | ⭐ ينطلب بكل فيلم |
 
 ## شغل الموظفين المؤقتين
 
+- 2026-12-31 المشاهد الغريب: 31-12 afternoon: three finished films of Abu Farhan; found that nobody falls into the hole, hands stuck on, no counting; all three mended the same hour (استخدمناه)
 - 2026-12-28 المشاهد الغريب: f04 f10 f11 as a student and as a father: the bulb couplet bores, nobody knows that the talk show is real, the open-eyed ones must be seen, f04 is foreseeable; all changed before the voices (استخدمناه)
 - 2026-12-28 كاتب النكات: f04 f10 f11: a new last line that is a proverb (talk fills books and lights no lamp), a new bet; saw that f04 still lived on the dropped anger joke (استخدمناه)
 - 2026-12-28 المشاهد الغريب: Hamni 1, 4, 5, 6, 7: found the friend with three hands, the shop that became a kitchen, a title that told the joke, a slow boss shot; all changed or drawn again (استخدمناه)
