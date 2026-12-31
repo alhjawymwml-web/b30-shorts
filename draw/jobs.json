@@ -1,12 +1,13 @@
 [
  {
-  "id": "r-f11-02a",
+  "id": "p-f11-01",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves stands behind the lectern in a small poetry evening on a stage: one plain dark blue curtain as background, warm light from above, a simple brown wooden lectern with one black microphone in front of him, one open palm raised towards the viewer like a stop sign, the other hand on his hip, sly self-assured smile, one eyebrow raised, mouth open. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves holds up in one hand, close to the viewer, a long green cucumber that wears an open yellow banana peel like a costume, with his other hand he points at it, he is shocked: eyes wide open, mouth wide open and shouting. Plain warm yellow wall behind. Medium shot from the front. He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
   "w": 432,
   "h": 768,
   "seeds": [
-   7
+   7,
+   11
   ],
   "up": 1,
   "refs": [
@@ -14,13 +15,50 @@
   ]
  },
  {
-  "id": "r-f11-03a",
+  "id": "p-f11-04",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves stands behind the lectern in a small poetry evening on a stage: one plain dark blue curtain as background, warm light from above, a simple brown wooden lectern with one black microphone in front of him and recites a poem with great passion like a famous poet: eyes closed, one hand flat on his heart, the other arm stretched out high to the side with an open hand, head leaned back a little, mouth wide open. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. A funny cartoon cucumber character: long dark green bumpy cucumber body with thin arms and legs, a folded white cloth tied over his eyes as a blindfold, he wears a bright yellow banana peel like a royal cloak that hangs down in four strips around him, one hand on his hip, chin up, very proud vain smile, he struts on a wooden market table. Behind him, small, a bunch of real yellow bananas. Exactly one character in the picture, full body in the middle, nothing written anywhere.",
   "w": 432,
   "h": 768,
   "seeds": [
-   7
+   7,
+   11
+  ],
+  "up": 1
+ },
+ {
+  "id": "p-f11-05",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. A funny cartoon character: a fat brown paper salary envelope full of green banknotes, with thin arms and legs, a folded white cloth tied over his eyes as a blindfold, a big pair of steel scissors cuts him in two halves across the middle, banknotes fly out, mouth wide open in panic. Plain warm orange wall behind. Exactly one character in the picture, full body in the middle, nothing written anywhere.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7,
+   11
+  ],
+  "up": 1
+ },
+ {
+  "id": "p-f11-06",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. Two funny cartoon characters stand next to each other on a winners' step: on the high step a very proud big round red tomato with thin arms and legs, a golden crown and a folded white cloth tied over the eyes as a blindfold, big vain smile; lower, beside it, a small red apple with a green leaf that looks up at the tomato, jealous and shocked, mouth open. Plain warm yellow wall behind. Exactly two characters, nothing written anywhere.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7,
+   11
+  ],
+  "up": 1
+ },
+ {
+  "id": "p-f11-07",
+  "model": "klein4",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves sits at a small poor wooden table, a folded white cloth is tied tightly over his mouth like a gag so that the mouth and the moustache are completely covered by the cloth, big round very sad eyes look straight at the viewer, both hands lie beside one completely empty white plate with a spoon in front of him. Dark blue evening wall behind, one small warm lamp from above. Medium shot from the front. He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
+  "w": 432,
+  "h": 768,
+  "seeds": [
+   7,
+   11
   ],
   "up": 1,
   "refs": [
@@ -28,237 +66,14 @@
   ]
  },
  {
-  "id": "r-f11-04a",
+  "id": "p-f11-08",
   "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves with a folded white cloth tied over both his eyes as a blindfold, eyes completely covered by the white cloth, he bends forward over a wooden crate full of round red tomatoes and sniffs with his large nose at one big red tomato that he holds in front of his nose, happy smile, mouth closed. Plain warm yellow wall behind. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
+  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves sits at a small poor wooden table with one completely empty white plate with a spoon, he has just pulled the white cloth down from his mouth, it hangs loose around his neck, he holds it with one hand, the other hand lies flat on his stomach, serious honest face, eyes straight at the viewer, mouth open and speaking. Dark blue evening wall behind, one small warm lamp from above. Medium shot from the front. He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
   "w": 432,
   "h": 768,
   "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f11-05a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves with a folded white cloth tied over both his eyes as a blindfold, eyes completely covered by the white cloth, shocked: both hands on his own throat, mouth wide open without a sound, sweat drops on the forehead, one red tomato falls down in front of him. Plain warm yellow wall behind. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f11-06a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves stands behind the lectern in a small poetry evening on a stage: one plain dark blue curtain as background, warm light from above, a simple brown wooden lectern with one black microphone in front of him and recites a poem: looks straight at the viewer, one finger raised beside his face, the other hand open in front of his chest, wise mocking smile, mouth open. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f11-07a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves opens an old brown leather wallet with both hands in front of his chest and shows it to the viewer, the wallet is completely empty, one small grey moth flies out of it, he looks down into it with big sad disbelieving eyes, mouth a little open. Plain warm yellow wall behind. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f11-09a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves with a folded white cloth tied over both his eyes as a blindfold, eyes completely covered by the white cloth, one hand cupped behind his ear to listen, the other arm stretched out and pointing with one finger to the side, big triumphant smile, mouth wide open. Behind him in the dark blue night stands a big old green diesel generator with a small cloud of grey smoke. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f11-11a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves stands behind the lectern in a small poetry evening on a stage: one plain dark blue curtain as background, warm light from above, a simple brown wooden lectern with one black microphone in front of him, completely exhausted and hoarse: one hand holds his own throat, eyes wide open, eyebrows raised high, sweat drops on his forehead, mouth only a little open, he can only whisper. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f10-06a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves sits behind a long dark blue television studio desk, purple evening studio behind him with soft round lights. Four small empty glasses of Iraqi tea stand in front of him on the desk. Both hands lie flat on the desk, sweat drops on his forehead, mouth firmly shut, eyes look nervously to the left. Medium shot from the front. He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f04-06a",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves stands in front of a plain warm yellow wall. In his right hand he holds a thin brown wallet, in his left hand one last single banknote without writing. Stiff forced smile with teeth, sweat drops on his forehead, wide worried eyes. Medium shot from the front. He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   7
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f11-02b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves stands behind the lectern in a small poetry evening on a stage: one plain dark blue curtain as background, warm light from above, a simple brown wooden lectern with one black microphone in front of him, one open palm raised towards the viewer like a stop sign, the other hand on his hip, sly self-assured smile, one eyebrow raised, mouth open. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f11-03b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves stands behind the lectern in a small poetry evening on a stage: one plain dark blue curtain as background, warm light from above, a simple brown wooden lectern with one black microphone in front of him and recites a poem with great passion like a famous poet: eyes closed, one hand flat on his heart, the other arm stretched out high to the side with an open hand, head leaned back a little, mouth wide open. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f11-04b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves with a folded white cloth tied over both his eyes as a blindfold, eyes completely covered by the white cloth, he bends forward over a wooden crate full of round red tomatoes and sniffs with his large nose at one big red tomato that he holds in front of his nose, happy smile, mouth closed. Plain warm yellow wall behind. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f11-05b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves with a folded white cloth tied over both his eyes as a blindfold, eyes completely covered by the white cloth, shocked: both hands on his own throat, mouth wide open without a sound, sweat drops on the forehead, one red tomato falls down in front of him. Plain warm yellow wall behind. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f11-06b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves stands behind the lectern in a small poetry evening on a stage: one plain dark blue curtain as background, warm light from above, a simple brown wooden lectern with one black microphone in front of him and recites a poem: looks straight at the viewer, one finger raised beside his face, the other hand open in front of his chest, wise mocking smile, mouth open. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f11-07b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves opens an old brown leather wallet with both hands in front of his chest and shows it to the viewer, the wallet is completely empty, one small grey moth flies out of it, he looks down into it with big sad disbelieving eyes, mouth a little open. Plain warm yellow wall behind. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f11-09b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves with a folded white cloth tied over both his eyes as a blindfold, eyes completely covered by the white cloth, one hand cupped behind his ear to listen, the other arm stretched out and pointing with one finger to the side, big triumphant smile, mouth wide open. Behind him in the dark blue night stands a big old green diesel generator with a small cloud of grey smoke. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f11-11b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves stands behind the lectern in a small poetry evening on a stage: one plain dark blue curtain as background, warm light from above, a simple brown wooden lectern with one black microphone in front of him, completely exhausted and hoarse: one hand holds his own throat, eyes wide open, eyebrows raised high, sweat drops on his forehead, mouth only a little open, he can only whisper. Medium shot from the front.  He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
-  ],
-  "up": 1,
-  "refs": [
-   "draw/ref/F42.jpg"
-  ]
- },
- {
-  "id": "r-f10-06b",
-  "model": "klein4",
-  "prompt": "Simple modern 2D television cartoon: even clean dark outline, flat colours with only one soft shadow tone, very few details, simple rounded shapes, no texture, no single hairs, calm uncluttered background in a few warm colours. No writing anywhere, no signs, no flags. the man of the reference picture (same face, same head scarf, same neck scarf; the reference shows only his head, his arms are free): Abu Farhan, an original funny Iraqi everyman of 42: thin and lanky, long neck, a big long drooping nose in normal skin colour, big round lively eyes, thick black eyebrows, a big black moustache, short black stubble, short jet-black hair under a black and white checked scarf that is tied tightly around his head with one end sticking up at the back, a second black and white checked scarf around his neck, a plain sky blue dishdasha with long sleeves sits behind a long dark blue television studio desk, purple evening studio behind him with soft round lights. Four small empty glasses of Iraqi tea stand in front of him on the desk. Both hands lie flat on the desk, sweat drops on his forehead, mouth firmly shut, eyes look nervously to the left. Medium shot from the front. He has exactly two arms and two hands, no other hands anywhere. He is alone in the picture.",
-  "w": 432,
-  "h": 768,
-  "seeds": [
-   21
+   7,
+   11
   ],
   "up": 1,
   "refs": [

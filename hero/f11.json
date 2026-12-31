@@ -4,14 +4,15 @@
  "real": 1,
  "music": false,
  "course": 1,
- "title": "شد عين النوارس.. وأبو فرحان يرد بنفس الوزن 😂 #العراق #شعر #تحشيش #ضحك #shorts",
- "idea": "The owner's wish of 28-12: the prime minister recited one line of a poem on 25-12 (304K on one clip, 243K on another, and everybody writes his own version: 'blindfold the ..., he goes to the ...'). Abu Farhan answers in the same metre and the same rhyme, about tomatoes, the salary and the generator. The joke: the line says that everybody finds his way blindfolded; the Iraqi finds the tomatoes by nose, the lamps find the dark, and the generator is known by its voice. In the end Abu Farhan has lost his own voice: exactly his rhyme.",
+ "title": "شد عين الخيار يعيش دور الموز 🍌🥒 أبو فرحان يرد على الزيدي بشعر سيف الحلفي #العراق #شعر #سيف_الحلفي #علي_الزيدي #shorts",
+ "idea": "Second build, wish of the owner of 31-12 (a070): the real answer that everybody heard, by the poet Saif al-Halfi (662K on one clip, 144K on another), recited by Abu Farhan and shown word for word in objects; it opens on the cucumber in a banana skin. Two verses are quoted, the poet is named in the picture, the title and the text. The verses about the martyrs and their pictures are left out (rule: no war, no death).",
  "source": [
   "https://youtu.be/8fgugQi4Z2s (public talk of 25-12-2026: he recites the line)",
-  "the line is by the poet Dr. Wissam al-Rubaie (named in the description of https://youtu.be/LUZ1yACVxBY); only this one line is quoted, the poet is named in our text"
+  "the line is by the poet Dr. Wissam al-Rubaie (named in the description of https://youtu.be/LUZ1yACVxBY); only this one line is quoted, the poet is named in our text",
+  "the answer: poet Saif al-Halfi, https://youtu.be/FVAdXBcS-Eg and https://youtu.be/9ZQEg9OkaOo (captions of both read on 31-12, same words)"
  ],
  "metre": "mafa'ilun x3, the first foot without its short syllable: shid 'e nin | na wa ris lish | sha wa ti truh // shid 'e nil | ghu ra buy ru | hil mo ta. Rhyme: -uh in the first half, -ota in the second. Ours: shid 'e nil | 'i ra qi lit | ta ma tat ruh // bas sham mis | si 'ir bi han | gi ta' so ta; shid 'e nil | mu waz zaf lir | ra wa tib truh // yi jir ra tib | yi sal lim win | khi fi so ta; shid 'e nil | gi lo bat liz | za lam it ruh // shid 'e nil | mu wal lid yin | 'i rif so ta.",
- "rules": "Drawn caricature by our own code, kind to him: he recites well and he applauds the answer. Our own voice, not like his. No party, no faith, no accusation; the crow and the dead are only heard, never drawn. Other channels already drew a gull and a crow with a blindfold: we do not.",
+ "rules": "Drawn caricature by our own code, kind to him. Our own voices, not like the prime minister and not like the poet. The poet is named. No party, no faith, no accusation.",
  "voices": {
   "f": [
    "Fenrir",
@@ -24,13 +25,22 @@
  },
  "end": [
   "كمّلها انت:",
-  "شِد عين منو؟ وين يروح؟"
+  "شد عين منو؟"
  ],
  "acts": {
   "f": "He is an old Baghdad shopkeeper with a rough, deep, cracked voice who thinks he is the greatest folk poet of Iraq. ",
   "g": "He is a serious statesman of forty with a deep, firm, warm voice who loves folk poetry."
  },
  "lines": [
+  {
+   "scene": "hook",
+   "who": "f",
+   "say": "ولك شوف! الخيار صاير موز!",
+   "after": 0.2,
+   "vol": 2,
+   "act": "spoken, a shout of real shock, fast, as if he had caught a thief in the act",
+   "tight": 0.12
+  },
   {
    "scene": "z1",
    "who": "g",
@@ -79,22 +89,13 @@
    ]
   },
   {
-   "scene": "reply",
-   "who": "f",
-   "say": "الله الله! بس اسمع الرد!",
-   "after": 0.35,
-   "vol": 0,
-   "act": "spoken, not recited: delighted and jealous at the same time, quick, he cannot wait to answer",
-   "tight": 0.15
-  },
-  {
    "scene": "v1a",
    "who": "f",
-   "say": "شِدْ عينِ العِراقي لِلطَّماطَة يْرووح",
-   "after": 0.5,
+   "say": "شِدْ عينِ الخيارْ يْعيش دورِ المووز",
+   "after": 0.45,
    "vol": 0,
-   "act": "FIRST HALF LINE: pitch and loudness RISE to the end, the last vowel hangs in the air. Too much passion, chest out, the same beat as the statesman: he draws out i-RAA-qi, then ta-MAA-ta as if it were the name of his beloved",
-   "show": "شد عين العراقي للطماطة يروح",
+   "act": "FIRST HALF LINE: pitch and loudness RISE to the end, the last vowel hangs in the air. He answers in the same beat, proud and mocking: he draws out khi-YAAR and the last word MOOZ",
+   "show": "شد عين الخيار يعيش دور الموز",
    "fake": 9,
    "poem": 1,
    "hall": 0.16,
@@ -104,11 +105,11 @@
   {
    "scene": "v1b",
    "who": "f",
-   "say": "بَسْ شَمِّ السِّعِرْ بيها.. اِنْگِطَعْ صووتَه",
+   "say": "وشِدْ عينِ الرَّواتِبْ تِنْگِطَعْ كِلْ ساااع",
    "after": 0.4,
-   "vol": 0,
-   "act": "SECOND HALF LINE: pitch and loudness FALL to the end, the last word is long, dark and closed. Sure of himself, then a short silence in the middle, and on the last word SOO-ta the voice breaks, as if somebody took his breath away",
-   "show": "بس شم السعر بيها.. انگطع صوته",
+   "vol": 1,
+   "act": "SECOND HALF LINE: pitch and loudness FALL to the end, the last word is long, dark and closed. bitter: he draws out ra-WAA-tib, a short cut on tin-gi-TA', the last word SAA' long and dark",
+   "show": "وشد عين الرواتب تنگطع كل ساع",
    "fake": 9,
    "poem": 1,
    "hall": 0.16,
@@ -117,11 +118,11 @@
   {
    "scene": "v2a",
    "who": "f",
-   "say": "شِدْ عينِ المُوَظَّفْ لِلرَّواتِبْ يْرووح",
+   "say": "شِدْ عينِ الطَّماطَة تْنافِسِ التُّفّاااح",
    "after": 0.5,
    "vol": 1,
-   "act": "FIRST HALF LINE: pitch and loudness RISE to the end, the last vowel hangs in the air. Louder and prouder, he feels the listeners: he draws out mu-WADH-dhaf and ra-WAA-tib",
-   "show": "شد عين الموظف للرواتب يروح",
+   "act": "FIRST HALF LINE: pitch and loudness RISE to the end, the last vowel hangs in the air. louder, a mocking crown for the tomato: he draws out ta-MAA-ta and tuf-FAAH",
+   "show": "شد عين الطماطة تنافس التفاح",
    "fake": 9,
    "poem": 1,
    "hall": 0.16,
@@ -131,109 +132,23 @@
   {
    "scene": "v2b",
    "who": "f",
-   "say": "يْعِدّ شْگَدْ بُقالَه.. ويْطووول سْكووتَه",
-   "after": 0.4,
-   "vol": 1,
-   "act": "SECOND HALF LINE: pitch and loudness FALL to the end, the last word is long, dark and closed. Bitter: he counts coins with the first three words, a short silence, then very slowly wi-TOOL sKOO-ta, until nothing is left of the voice",
-   "show": "يعد شگد بقاله.. ويطول سكوته",
-   "fake": 9,
-   "poem": 1,
-   "hall": 0.16,
-   "beat": 2.8,
-   "fx": [
-    [
-     "flutter",
-     "w0+0.25",
-     0.5
-    ],
-    [
-     "pop",
-     "w2",
-     0.5
-    ]
-   ]
-  },
-  {
-   "scene": "v3a",
-   "who": "f",
-   "say": "شِدْ عينِ الگُلوباتْ لِلظَّلامْ تْروووح",
-   "after": 0.5,
-   "vol": 2,
-   "act": "FIRST HALF LINE: pitch and loudness RISE to the end, the last vowel hangs in the air. The great final: almost shouting, carried away, he draws out glo-BAAT and dha-LAAM, the last vowel is the longest of all",
-   "show": "شد عين الگلوبات للظلام تروح",
-   "fake": 9,
-   "poem": 1,
-   "hall": 0.16,
-   "beat": 3.1,
-   "fx": [
-    [
-     "off",
-     "w3",
-     0.7
-    ]
-   ],
-   "group": 3,
-   "cut": 1
-  },
-  {
-   "scene": "v3b",
-   "who": "f",
-   "say": "شِدْ عيني.. المُوَلِّدْ يِنْعِرِفْ صووتَه!",
-   "after": 0.4,
-   "vol": 3,
-   "act": "THE LAST HALF LINE, the punch: the first two words like an order, a long silence, then slow and triumphant, louder with every word, the last word SOO-ta is thrown out with all his strength until his voice cracks",
-   "show": "شد عيني.. المولد ينعرف صوته!",
-   "fake": 9,
-   "poem": 1,
-   "hall": 0.16,
-   "beat": 3.0
-  },
-  {
-   "scene": "bravo",
-   "who": "g",
-   "say": "الله! أعِد!",
-   "after": 0.3,
+   "say": "وشِدْ حَلْگِ الفَقيرْ وما نْگُولْ لَكْ جاااع",
+   "after": 1.1,
    "vol": 0,
-   "act": "spoken: truly impressed, like a man in the first row of a poetry evening, warm and loud"
-  },
-  {
-   "scene": "lost",
-   "who": "f",
-   "say": "شلون أعيد؟ انگطع صوتي!",
-   "after": 0.35,
-   "vol": -3,
-   "act": "his voice is GONE: only a hoarse, broken whisper, almost no tone, desperate",
-   "beat": 2.9
+   "act": "SECOND HALF LINE: pitch and loudness FALL to the end, the last word is long, dark and closed. suddenly quiet and serious, no mockery left, close to the listener: he draws out fa-QIIR, the last word JAA' almost breaks",
+   "show": "وشد حلگ الفقير وما نگول لك جاع",
+   "fake": 9,
+   "poem": 1,
+   "hall": 0.16,
+   "beat": 2.8
   },
   {
    "scene": "moral",
    "who": "f",
-   "say": "إحنا نشوف وعيوننا مشدودة... وهمّه مفتّحين وما يشوفون!",
-   "after": 3.5,
-   "act": "his voice is hoarse and used up, almost a whisper, slow, very serious and wise, straight to the listener; a long pause in the middle; the second half a little stronger, bitter smile",
-   "vol": 1,
-   "fx": [
-    [
-     "whistle",
-     "w7+0.05",
-     0.22
-    ],
-    [
-     "thud",
-     "w7+0.62",
-     0.8
-    ],
-    [
-     "thud",
-     "w7+1.04",
-     0.7
-    ],
-    [
-     "thud",
-     "w7+1.46",
-     0.8
-    ]
-   ]
+   "say": "نگدر نشد العين.. ونشد الحلگ.. بس الجوع ما ينشد!",
+   "after": 0.3,
+   "vol": 0,
+   "act": "spoken, calm and true like a man who knows it from his own house; the last three words slow and firm"
   }
  ],
  "tempo": 1.0,
