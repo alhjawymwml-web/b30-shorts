@@ -189,3 +189,15 @@
 {"id":"talk-h05-8 h05-take2.wav 3","say":"تدلل.","act":"calm, short, obedient","dB":-14.3,"letters_s":9.0,"fits":8,"natural":9}
 {"id":"talk-h05-8 h05-take2.wav 4","say":"شدتسوي؟!","act":"under a heavy weight, breathless, shocked","dB":-17.5,"letters_s":10.4,"fits":4,"natural":8}
 {"id":"talk-h05-8 h05-take2.wav 5","say":"خليتها عليك. بعد أكو غسالة.","act":"very calm and helpful, no laughing","dB":-16.8,"letters_s":9.3,"fits":4,"natural":null}
+{"id":"talk-h12-19 h12-take1.wav 1","say":"فهمت نظام بولونيا؟","act":"quick, direct question, curious","dB":-12.4,"letters_s":12.5,"fits":8,"natural":8}
+{"id":"talk-h12-19 h12-take1.wav 2","say":"إي. سنتين أحاول.","act":"very serious, slow and dignified, a small pause after the first word","dB":-16.4,"letters_s":6.1,"fits":6,"natural":7}
+{"id":"talk-h12-19 h12-take1.wav 3","say":"فهمته البارحة.","act":"quiet deep pride, like a scientist after a great discovery","dB":-13.8,"letters_s":13.0,"fits":7,"natural":8}
+{"id":"talk-h12-19 h12-take1.wav 4","say":"واليوم لغوه.","act":"flat, dead calm, the pride is gone, no complaint","dB":-11.2,"letters_s":14.4,"fits":5,"natural":7}
+{"id":"talk-h12-19 h12-take1.wav 5","say":"والنظام الجديد؟","act":"careful, holds back a laugh","dB":-13.7,"letters_s":14.5,"fits":7,"natural":8}
+{"id":"talk-h12-19 h12-take1.wav 6","say":"ما أريد أفهمه... أخاف يلغوه.","act":"completely serious advice, a clear pause in the middle, then the last two words short and dry","dB":-16.8,"letters_s":8.8,"fits":8,"natural":null}
+{"id":"talk-h12-19 h12-take2.wav 1","say":"فهمت نظام بولونيا؟","act":"quick, direct question, curious","dB":-11.0,"letters_s":11.9,"fits":9,"natural":7}
+{"id":"talk-h12-19 h12-take2.wav 2","say":"إي. سنتين أحاول.","act":"very serious, slow and dignified, a small pause after the first word","dB":-17.8,"letters_s":4.8,"fits":8,"natural":8}
+{"id":"talk-h12-19 h12-take2.wav 3","say":"فهمته البارحة.","act":"quiet deep pride, like a scientist after a great discovery","dB":-13.4,"letters_s":10.1,"fits":5,"natural":6}
+{"id":"talk-h12-19 h12-take2.wav 4","say":"واليوم لغوه.","act":"flat, dead calm, the pride is gone, no complaint","dB":-13.8,"letters_s":8.7,"fits":6,"natural":8}
+{"id":"talk-h12-19 h12-take2.wav 5","say":"والنظام الجديد؟","act":"careful, holds back a laugh","dB":-12.4,"letters_s":12.7,"fits":9,"natural":7}
+{"id":"talk-h12-19 h12-take2.wav 6","say":"ما أريد أفهمه... أخاف يلغوه.","act":"completely serious advice, a clear pause in the middle, then the last two words short and dry","dB":-17.1,"letters_s":10.3,"fits":8,"natural":8}

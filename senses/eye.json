@@ -1,211 +1,211 @@
 {
- "at": "2026-12-31T16:20:06.138607+00:00",
+ "at": "2026-12-31T21:20:02.636103+00:00",
  "trends IQ": [
   {
-   "t": "تيبو كورتوا",
+   "t": "عيد رأس السنة",
    "n": "200+",
-   "why": "كورتوا يخرج برسالة لجماهير ريال مدريد بعد الإصابة.. ويعلن موعد العودة"
+   "why": "حملات تفتيشية.. مباحث الآداب تكثف انتشارها الأمني ليلة رأس السنة بالجيزة"
   },
   {
-   "t": "الخلود ضد الحزم",
+   "t": "قران",
    "n": "200+",
-   "why": "متابعة مباشرة.. مباراة الخلود ضد الحزم بث مباشر في دوري روشن السعودي إحصائيات لحظية"
+   "why": "«كلمتان خفيفتان على اللسان».. محمد كمال يكشف فضل التسبيح"
   },
   {
-   "t": "بنيامين نتنياهو",
+   "t": "قانون المالية",
+   "n": "200+",
+   "why": ""
+  },
+  {
+   "t": "منفذ زرباطية الحدودي",
    "n": "100+",
-   "why": "شقة نتنياهو تفجر عاصفة سياسية وسخرية في إسرائيل"
+   "why": "المنافذ تعلن ضبط عجلة محملة بمادة اللية الصناعية معدة للتهريب في زرباطية » وكالة الانباء العراقية (واع) اخبار العراق"
   },
   {
-   "t": "محمد جميل المياحي",
-   "n": "100+",
-   "why": "المياحي في أول بيان بعد إطلاق سراحه: سألتقي أهالي واسط بعد الزيارة الرجبية"
-  },
-  {
-   "t": "فيروز",
-   "n": "200+",
-   "why": "فيروز في أحدث ظهور.. صورة جديدة مع ابنتها ورسالة مؤثرة"
-  },
-  {
-   "t": "قمح",
-   "n": "200+",
-   "why": "القمح يتجه لتحقيق أول مكاسب سنوية منذ 2022 بفعل اضطرابات الحروب"
-  },
-  {
-   "t": "طاقة كهربائية",
-   "n": "500+",
-   "why": "الكهرباء تعلن دخول 800 ميغاواط من الطاقة الشمسية إلى الخدمة خلال 2027..."
-  },
-  {
-   "t": "هديه",
-   "n": "500+",
-   "why": "متحور أوميكرون أم إنفلونزا؟ حقيقة دور البرد المنتشر في مصر وأعراضه"
-  },
-  {
-   "t": "صابرين",
-   "n": "200+",
-   "why": "صابرين تنهار في جنازة والدتها.. وترفض نظارة بوسي شلبي"
-  },
-  {
-   "t": "game",
-   "n": "100+",
-   "why": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more"
-  }
- ],
- "trends SA": [
-  {
-   "t": "houthis attack saudi arabia",
+   "t": "جنازة",
    "n": "1000+",
-   "why": "Coalition: Air Defense Intercepts and Destroys Ballistic Missile Launched by the Terrorist Houthi Militia toward Riyadh Region"
-  },
-  {
-   "t": "2026",
-   "n": "100+",
-   "why": "The Current staff reflects on 2026"
+   "why": "صابرين تنهار في جنازة والدتها.. وترفض نظارة بوسي شلبي"
   },
   {
    "t": "الاتحاد ضد التعاون",
    "n": "1000+",
-   "why": "رياضي / مدرب الاتحاد يؤكد جاهزية فريقه لمواجهة التعاون في الدوري السعودي"
+   "why": "هدية جديدة للنصيري.. فيسينج يفتح النار على إلينيخينا: أنت لست ميسي!"
   },
   {
-   "t": "وقود",
-   "n": "100+",
-   "why": "«يقين» ينفي شائعات ازدحام محطات الوقود وانقطاع المواد البترولية"
-  },
-  {
-   "t": "العربية",
+   "t": "علي شمخاني",
    "n": "200+",
-   "why": "ارتفاع طلبات إعانة البطالة الأسبوعية في أميركا"
+   "why": "الخطة 110.. أسرار استعداد إيران لما بعد خامنئي وشبهات تجسس تلاحق شمخاني"
   },
   {
-   "t": "egypt cup",
+   "t": "معايده راس السنه",
+   "n": "1000+",
+   "why": "قبل بداية 2027.. أجمل رسائل التهنئة بمناسبة رأس السنة الجديدة"
+  },
+  {
+   "t": "نادي الكرمة",
    "n": "100+",
-   "why": "Elkhashab strike knocks Zamalek out of the Egypt Cup"
+   "why": "الكرمة بطل الشتاء في الدوري العراقي"
   },
   {
-   "t": "الاتفاق",
+   "t": "تيبو كورتوا",
+   "n": "2000+",
+   "why": "شاهد بالفيديو.. لحظة سقوط كورتوا وإصابته في تدريبات ريال مدريد"
+  }
+ ],
+ "trends SA": [
+  {
+   "t": "عيد رأس السنة",
+   "n": "1000+",
+   "why": "الشرطة المصرية تستنفر لتأمين احتفالات رأس السنة و«عيد الميلاد»"
+  },
+  {
+   "t": "اسعار البنزين",
    "n": "200+",
-   "why": "الاتفاق يستهل الجولة الـ17 بانتصار على الفيحاء"
+   "why": "تخفيض أسعار السولار والبنزين بنوعيه 90 و95 وتثبيت أسعار الكاز والغاز"
   },
   {
-   "t": "في الجول",
+   "t": "سبق",
    "n": "200+",
-   "why": "السوبر المصري.. بيراميدز يواجه المصري في الإسماعيلية والزمالك ينتظر الفائز بالدوحة"
+   "why": "عام / وزارة الخارجية: المملكة تعرب عن تعازيها ومواساتها لتركيا في ضحايا حادثة الحافلة في مدينة أرضروم شرقي البلاد"
   },
   {
-   "t": "বাংলাদেশ ব্যাংক",
+   "t": "countdown new year",
+   "n": "200+",
+   "why": "Licensable picture: Police intervene in anti-government protest in West Jerusalem"
+  },
+  {
+   "t": "starry",
+   "n": "200+",
+   "why": "These Two Seiko Astron GPS Solar Limited-Edition Watches Take Inspiration From a Newborn Star"
+  },
+  {
+   "t": "count down",
+   "n": "200+",
+   "why": "Will Netflix have a 2027 New Year’s Eve countdown? Free NYE countdowns for kids"
+  },
+  {
+   "t": "دعاء السنة الجديدة",
    "n": "100+",
-   "why": "প্রথমবারের মতো একটি ব্যাংক বন্ধের সিদ্ধান্ত হয়েছে: গভর্নর"
+   "why": "دعاء استقبال العام الجديد 2027 .. أدعية لطلب الرزق والمغفرة وتحقيق الأمنيات"
   },
   {
-   "t": "الخلود ضد الحزم",
+   "t": "سعر الدولار مقابل الجنيه المصري اليوم",
+   "n": "2000+",
+   "why": "سعر الدولار في مصر يسجل خسارة جديدة"
+  },
+  {
+   "t": "countdown",
    "n": "5000+",
-   "why": "دومينغيز يقود هجوم الخلود أمام الحزم في الرس بحثًا عن أول فوز في 5 مواجهات مباشرة"
+   "why": "'New Year's Rockin' Eve 2027’ to feature record 55 performances"
+  },
+  {
+   "t": "new year's day",
+   "n": "200+",
+   "why": "Is Costco closed on New Year’s Eve? The grocery chains open today and tomorrow"
   }
  ],
  "trends EG": [
   {
-   "t": "مباراة الأهلي القادمة",
+   "t": "فيلم حدوته",
    "n": "200+",
-   "why": "من اليابان إلى استاد السلام.. سر احتفال زيزو على طريقة \"لوفي\""
+   "why": "لأول مرة بعد 49 ليلة.. «حدوتة» يتنازل عن صدارة شباك تذاكر السينما فى مصر"
   },
   {
-   "t": "عدي دباغ",
-   "n": "200+",
-   "why": "عقوبات الدوري.. إيقاف الشيبي وكهربا وثنائي الزمالك.. وتغريم عدي الدباغ"
-  },
-  {
-   "t": "العربية",
-   "n": "200+",
-   "why": "قائمة «سيدتي» لعام 2026: أبرز صُنّاع الكوميديا العربية"
-  },
-  {
-   "t": "موعد أذان المغرب",
-   "n": "200+",
-   "why": "موعد أذان العشاء اليوم الخميس 22 رجب في القاهرة والمحافظات"
-  },
-  {
-   "t": "الخلود ضد الحزم",
-   "n": "200+",
-   "why": "تغطية مباشرة لمباراة الخلود والحزم في دوري روشن السعودي"
-  },
-  {
-   "t": "محمد عبد الناصر",
-   "n": "1000+",
-   "why": "الأهلي يعلن التعاقد مع محمد عبد الناصر لمدة 5 مواسم"
-  },
-  {
-   "t": "سلمان بن عبد العزيز آل سعود",
-   "n": "100+",
-   "why": "السعودية.. الملك سلمان الابن الـ25 للملك عبدالعزيز من البدايات للمناصب بذكرى ميلاده الـ91"
-  },
-  {
-   "t": "تردد ام بي سي مصر كوميدي",
-   "n": "100+",
-   "why": "تحت شعار قناة كل المصريين.. إكسترا نيوز تنطلق بثوبها الجديد السبت"
-  },
-  {
-   "t": "نتائج مباريات اليوم",
-   "n": "200+",
-   "why": "بعد وداع كأس مصر.. موعد مباراة الزمالك المقبلة"
-  },
-  {
-   "t": "في الجول",
+   "t": "مايا دياب",
    "n": "2000+",
-   "why": "موعد ونظام السوبر.. في الجول يكشف تفاصيل اجتماع اتحاد الكرة والرابطة ومسؤولي الأندية"
+   "why": "«بشوفه في حفلات كتير».. عمرو أديب ينتقد بوسي بسبب إمام عاشور"
+  },
+  {
+   "t": "هيفاء وهبي",
+   "n": "2000+",
+   "why": "سانت ليفانت من حفل رأس السنة بالعاصمة الجديدة: بحب مصر كتير"
+  },
+  {
+   "t": "district 5",
+   "n": "100+",
+   "why": "California’s most scenic highway is crumbling into the Pacific. Can it survive?"
+  },
+  {
+   "t": "واتساب",
+   "n": "2000+",
+   "why": "واتساب يختبر ميزة جديدة.. 3 أسئلة تحسم مصيرك"
+  },
+  {
+   "t": "spider man brand new day",
+   "n": "200+",
+   "why": "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days"
+  },
+  {
+   "t": "سيد معوض",
+   "n": "200+",
+   "why": "سيد معوض: الدوري ضاع من الزمالك.. ونتمنى إخراجه من الكأس للتفرغ لبطولة أفريقيا"
+  },
+  {
+   "t": "هشام يكن",
+   "n": "200+",
+   "why": "مصدر لـ يلا كورة: الأهلي يستقبل عروضا لمباريات ودية في قطر والإمارات"
+  },
+  {
+   "t": "تيبو كورتوا",
+   "n": "200+",
+   "why": "ضربة قوية لمورينيو.. 8 مباريات قد يغيب عنها كورتوا بعد إصابته مع ريال مدريد"
+  },
+  {
+   "t": "فيلم ممسوس",
+   "n": "500+",
+   "why": "«ممسوس» يكتسح شباك تذاكر السينما فى أول أيام عرضه.. بالأرقام"
   }
  ],
  "trends US": [
   {
-   "t": "january social security payment schedule",
-   "n": "500+",
-   "why": "January 2027 Social Security schedule: Early SSI dates"
+   "t": "william shatner",
+   "n": "1000+",
+   "why": "William Shatner & Ben Folds’ Award-Winning Movie Is Now Streaming for Free"
   },
   {
-   "t": "stock",
+   "t": "qatar",
    "n": "500+",
-   "why": "S&P 500 slides for a fourth day as final session kicks off, cutting 2026's gain to less than 7%: Live updates"
+   "why": "Qatar, Oman FMs discuss regional de-escalation"
   },
   {
-   "t": "appetizers for new years eve",
+   "t": "james madison basketball",
    "n": "200+",
-   "why": "3 recipes for a casual New Year’s Eve party"
+   "why": "Arkansas State vs James Madison Prediction 12/31/2026 Today’s College Basketball Picks"
   },
   {
-   "t": "jj gabriel",
-   "n": "500+",
-   "why": "JJ Gabriel deal agreed by Real Madrid and Man United - sources"
+   "t": "pascal siakam",
+   "n": "200+",
+   "why": "What I’m hearing on Pacers’ Pascal Siakam predicament and other NBA trade talk - The Athletic"
   },
   {
-   "t": "upcoming green card changes 2027",
+   "t": "five-star dl kellan hall",
+   "n": "200+",
+   "why": "Kentucky is finalist for blue-chip defensive tackle Kellan Hall"
+  },
+  {
+   "t": "miami fl vs nc state",
+   "n": "200+",
+   "why": "Justin Gainey on NC State's 85-75 loss to No. 18 Miami: 'We didn't protect the paint well enough'"
+  },
+  {
+   "t": "cyber threats emergency virginia",
    "n": "1000+",
-   "why": "Green Card Update: Four Major Changes Coming in January"
+   "why": "Virginia is the 5th state this month to declare a cyber emergency"
   },
   {
-   "t": "collision",
-   "n": "2000+",
-   "why": "Aviation bill stemming from 2025 midair crash over Potomac River signed into law"
+   "t": "big ten vs sec bowl games 2026",
+   "n": "200+",
+   "why": "Guide to Postseason Big Ten football"
   },
   {
-   "t": "covid news today",
-   "n": "2000+",
-   "why": "Maps Show How COVID, Flu, RSV Outbreaks Compare as Perijove Wave Peaks"
+   "t": "tyler herro",
+   "n": "200+",
+   "why": "Detroit could help Bucks solve their Tyler Herro dilemma"
   },
   {
-   "t": "jay leno",
-   "n": "1000+",
-   "why": "Jay Leno Drives the Ultra-Rare 1964 Studebaker Avanti R3, One of Only 9 Ever Made"
-  },
-  {
-   "t": "al-kholood club - al-hazm",
-   "n": "500+",
-   "why": "Al Kholood vs Al Hazem Preview & Prediction"
-  },
-  {
-   "t": "miniseries",
-   "n": "1000+",
-   "why": "Netflix's 8-Part Thriller Miniseries Based On A Bestseller Is Impossible To Stop Watching"
+   "t": "wisconsin football",
+   "n": "200+",
+   "why": "Live from Orlando: Citrus Bowl Coverage 12-31"
   }
  ],
  "wiki en": [
@@ -292,66 +292,66 @@
  ],
  "sport IQ": [
   {
-   "t": "إنبي يصعق الزمالك في كأس مصر.. ركلة جزاء ضائعة وهدف قاتل يُنهي أحلام الأبيض - اليوم السابع"
+   "t": "موعد مباراة النصر والهلال في الدوري السعودي والقنوات الناقلة - اليوم السابع"
+  },
+  {
+   "t": "ملخص وهدف مباراة الزمالك ضد الشرقية إنبي في كأس مصر - annahar.com"
+  },
+  {
+   "t": "وائل جمعة لـ في الجول: غياب أفشة وأقطاي أمام منتخب السويس بتروجت لأسباب فنية - FilGoal"
   },
   {
    "t": "تشكيل منتخب الشباب - محمد هيثم يقود الهجوم أمام السودان وديا.. وصفوت بديل - FilGoal"
   },
   {
-   "t": "الصفقة الشتوية الأولى.. الأهلي يعلن ضم محمد عبد الناصر - FilGoal"
+   "t": "موعد مباراة بيراميدز المقبلة بعد عبور عقبة البنك الأهلي في كأس مصر - يلاكورة"
   },
   {
-   "t": "لجنة المسابقات توقف كهربا 3 مباريات وتغرم الزمالك 100 ألف جنيه - اليوم السابع"
+   "t": "الأهلي المصري يزيح الستار عن أولى صفقاته الشتوية - Kooora"
   },
   {
-   "t": "كأس مصر.. ناصر ماهر يقود تشكيل بيراميدز وعودة أسامة فيصل لهجوم البنك الأهلي - يلاكورة"
+   "t": "رسميا.. ريال مدريد يضم \"موهبة مانشستر يونايتد\" - يلاكورة"
   },
   {
-   "t": "ريال مدريد يكشف طبيعة إصابة كورتوا - FilGoal"
+   "t": "جماهير توتنهام تختار عمر مرموش أفضل لاعب في مباراة برايتون - اليوم السابع"
   },
   {
-   "t": "3 دوريات أوروبية واهتمام خليجي.. هل يغادر بقرار الأهلي في يناير؟ - Kooora"
+   "t": "نبيل عماد لـ في الجول: أدرس عروضا مصرية وخليجية بعد فسخ عقدي مع النجمة - FilGoal"
   },
   {
-   "t": "موعد مباراة الأهلى ومنتخب السويس بتروجيت بكأس مصر والقنوات الناقلة - اليوم السابع"
-  },
-  {
-   "t": "الأهلي يعوّض غيابه عن السوبر المصري بعرض مالي ضخم .. ما التفاصيل؟ - صدى البلد"
-  },
-  {
-   "t": "العثور على جثمان حارس مرمى فريق سانتوس ديوجينيس فينيسيوس - beIN SPORTS"
+   "t": "تقرير يكشف مدة غياب كورتوا بعد إصابته في الكاحل - FilGoal"
   }
  ],
  "science": [
   {
+   "t": "From Hubble to Roman to Webb, 2026 was the year of the space telescope - Space"
+  },
+  {
    "t": "Birds of a different feather photo of the day for Dec. 29, 2026 - Space"
-  },
-  {
-   "t": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force - Phys.org"
-  },
-  {
-   "t": "Successful spacewalk complete; replacement coolant pump up and running - Spaceflight Now"
-  },
-  {
-   "t": "These are the best space images of 2026 captured by photographers from across the globe - BBC Sky at Night Magazine"
   },
   {
    "t": "All the eclipses, supermoons, meteor showers and planets to spot in 2027 - CNN"
   },
   {
-   "t": "How life could survive Mars' harsh conditions - Phys.org"
-  },
-  {
-   "t": "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes - PBS"
+   "t": "One of the year’s strongest meteor showers will kick off 2027 under nearly moonless skies - Cleveland.com"
   },
   {
    "t": "Mysterious Objects Spotted by JWST Could Be 'Black Hole Stars' - ScienceAlert"
   },
   {
-   "t": "One of the year’s strongest meteor showers will kick off 2027 under nearly moonless skies - Cleveland.com"
+   "t": "How life could survive Mars' harsh conditions - Phys.org"
   },
   {
-   "t": "Michigan expert says tiny 'snow fleas' make natural antifreeze and recycle dead plants - Yahoo"
+   "t": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force - Phys.org"
+  },
+  {
+   "t": "Counting Down to 2027: One - NASA Science (.gov)"
+  },
+  {
+   "t": "Everything everywhere not all at once: why scientists are working to redefine the second - The Guardian"
+  },
+  {
+   "t": "The first stunning visuals from NASA's Roman Space Telescope - Boing Boing"
   }
  ],
  "holidays": [
