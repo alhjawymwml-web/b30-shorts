@@ -31,7 +31,7 @@ Everything 2D. أبو فرحان: forty, moustache, dishdasha, voice Charon with
 ## State now
 - Ready: f14 round 1 (1-1 14:17), d04 (1-1 16:07), f11 poem (1-1 21:00: set its date to 1-1 after round 1 is out, `mode=daily`, `gap=5`), s01 and l01 (2-1), s02 (4-1).
 - Voice missing: d10 (3-1), d09 (4-1), d08 (6-1). `voice 84 d10` after 11:00.
-- f15 «حلقت أباطي» (joke of the owner), 5-1 14:17: `farhan-f15-3` has the new start; goes to him, then queue only after yes.
+- f15 «حلقت أباطي» (joke of the owner), 5-1 14:17: `farhan-f15-3` (new start, lighter hair) sent to him 1-1 about 02:30; queue with text and date 2027-01-05 only after his yes.
 - Numbers of channel 1 through Zapier end 5-1. Name change 9-1. Reckoning with the owner 10-1: at least one film over 1,000 views, else the idea of that channel changes.
 - He opens TikTok and Facebook for أبو فرحان; at his «تم» check Buffer and add it to `services` in `farhan/state.json`.
 
