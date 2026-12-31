@@ -35,3 +35,6 @@ Read before a joke is written or a picture is chosen. His words are the measure,
 ## What he wants every film to be (1-1)
 Black comedy, fun and bitter reality together; deep in the Iraqi person, never on the surface; a figure that people love and answer to.
 The line: we laugh at the situation and at the state of things, never at the one who suffers. No blood, real victims, faith, sect, army, parties. The mother can watch along.
+
+## Words that a listener caught (stranger, 1-1; ask the owner when in doubt)
+A mother who says «جا» says «جاي أشوف», not «دا أشوف»; an elder says «آنه», the boy may say «آني». «پردة» not «ستارة», «هول» not «صالة», «صاحب البيت» not «أبو الإيجار», «لايت الموبايل», «يطفي», «استريح». On paper: «نافذ لغاية», «صاحب العلاقة». Do not tell again in words what was just seen. Two films about the salary or the generator in one week feel like the same film.
