@@ -147,6 +147,7 @@ if __name__ == "__main__":
     for f in B["films"]:
         if f["mark"] in ("late", "today") and not f["posted"]: print(f["mark"].upper(), f["date"], f["id"], "waits for", STAGES[f["n"]][0], "due", f["due"], "| spare:", f.get("spare", "NONE"))
     for o in B["odd"]: print("ORDER", o["date"], "the plan says", o["plan"], "but the queue would post", o["queue"])
+    import ninety; ninety.show()  # the plan of 90 days (1-1): promised against done, next gate, late steps
     z = B["result"]["found"]; print("LEARN of", z["all"], "faults in 7 days the owner found", z["owner"], "first (goal 0), and", z["again"], "were known lessons (goal 0). Questions of a film: python3 senses/board.py check ID")
     for h in B["result"]["hits"]:
         if not h["answered"]: print("HIT", h["id"], h["views"], "views,", h["times"], "times the middle: give it a follower within 3 days (\"after\" in plan.json)")

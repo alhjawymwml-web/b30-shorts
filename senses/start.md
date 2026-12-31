@@ -1,6 +1,6 @@
 # Start page: read only this at the beginning of a conversation (1-1-2027)
 
-The owner is tired of repeating; tokens are limited. This page + `senses/asks.md` (loaded alone) are enough to begin. The long files (`HANDOFF-publish.md`, `senses/mind.md`, `senses/brain.md`) are searched, never read whole: `python3 senses/mind.py about WORD`, `grep -n WORD HANDOFF-publish.md | cut -c1-300`.
+The owner is tired of repeating; tokens are limited. This page + `senses/asks.md` (loaded alone) are enough to begin. Before words or pictures: `senses/taste.md` (what he liked and refused, in his words). **The plan of 90 days, 1-1 to 31-3: `senses/plan90.md`**, counted by `python3 senses/ninety.py` (the board prints it): promised against done, next gate, late steps. The long files (`HANDOFF-publish.md`, `senses/mind.md`, `senses/brain.md`) are searched, never read whole: `python3 senses/mind.py about WORD`, `grep -n WORD HANDOFF-publish.md | cut -c1-300`.
 Keep this page under 7,000 letters. Whoever changes a state below changes the line, and adds none for history.
 
 ## The three channels
@@ -10,7 +10,7 @@ Keep this page under 7,000 letters. Whoever changes a state below changes the li
 | الطابق الجاي `@altabiq.aljay1` | becomes «حمني» on 9-1 | 17:47 on planned days | b30.yml, `queue.json` |
 | أبو فرحان `@abufarhan.t`, insta `abufarhan.iq` | Iraqi satire, drawn family | 14:17 on planned days | farhan-post.yml, `farhan/queue.json` |
 
-GitHub timers come hours late: on the day start the workflow with `mode=wait` (waits for the hour, never posts twice) or `mode=daily` (now). `gh api -X POST repos/alhjawymwml-web/b30-shorts/actions/workflows/NAME.yml/dispatches -f ref=main -f 'inputs[mode]=wait'`. After it: check every platform "sent", give the owner the links.
+Posting runs alone since 1-1: GitHub timers come 5 to 11 hours late, so there are nine early ones and one waits for the minute. If at the hour nothing runs: `gh api -X POST repos/alhjawymwml-web/b30-shorts/actions/workflows/NAME.yml/dispatches -f ref=main -f 'inputs[mode]=daily'` (now) or `wait` (up to 5.5 h early); never posts twice. After it: every platform "sent", links to the owner.
 Plan and what is late: `python3 senses/board.py` (long: `| head -20`).
 
 ## How a film is made (owner's rules, all learned the hard way)
@@ -19,7 +19,9 @@ Plan and what is late: `python3 senses/board.py` (long: `| head -20`).
 3. One sentence that people repeat. The person is dead serious. Place, clothes and talk from the Iraqi street: no studio, no suit. Five questions: `senses/iraqis.md`.
 4. His own jokes are better than ours: use his words as they are.
 5. The finished film goes to him before posting. No = it does not go out. One round of mending, no more.
-6. `senses/board.py say ID '{"checked":{...}}'`: without first, pull, point, end `studio/make.py` builds nothing.
+6. Before it is sent, look at the whole film as a stranger and tell him honestly its weakest thing. A weak film is not sent: made anew or cancelled, the day stays empty.
+7. Black comedy, fun and bitter life together, one real pain with a number, for one group of people (`senses/plan90.md`). Every Thursday: seven jokes with numbers, he picks; what worked, what failed, why.
+8. `senses/board.py say ID '{"checked":{...}}'`: without first, pull, point, end `studio/make.py` builds nothing.
 Everything 2D. أبو فرحان: forty, moustache, dishdasha, voice Charon with the southern `base` of `hero/f15.json`, says «عمك», `draw/house.js` (family), `draw/home.js` (scenes). Hamni waits until أبو فرحان has one film that works; then serious guest, no studio.
 
 ## The machine
@@ -35,5 +37,5 @@ Everything 2D. أبو فرحان: forty, moustache, dishdasha, voice Charon with
 - Numbers of channel 1 through Zapier end 5-1. Name change 9-1. Reckoning with the owner 10-1: at least one film over 1,000 views, else the idea of that channel changes.
 - He opens TikTok and Facebook for أبو فرحان; at his «تم» check Buffer and add it to `services` in `farhan/state.json`.
 
-## Only once, in the first conversation after 1-1
-The scheduled tasks still wake the old, long conversation. The owner agreed that they move: list_triggers; every enabled task whose persistent_session_id is session_013DXcH85K1LxVuABDVNwcdX is made again in the new conversation (same time, prompt cut to what this page does not say), then the old one is deleted. Leave "Morning brief" and "Heartbeat" alone. Then delete this part.
+## Only once (due 2-1, `ninety.py` asks for it)
+The daily tasks still wake the old, long conversation: expensive. A new conversation needs nothing from the owner: `create_session` with `source_url` https://github.com/alhjawymwml-web/b30-shorts (tested 1-1: repository, saving, scheduled tasks, Zapier, vidIQ are there). Then list_triggers: every enabled task whose persistent_session_id is session_013DXcH85K1LxVuABDVNwcdX is made again for the new one (same time, short prompt: what this page does not say), then the old one is switched off (`enabled` false; deleting was blocked once). Leave "Morning brief" and "Heartbeat" alone. A task that opens a fresh conversation by itself has no repository: useless here. Then delete this part.

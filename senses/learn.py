@@ -65,7 +65,8 @@ def collect():
         if r.get("seen"): k = f"{r['on']} {r['handle']} {r.get('name')} {hash_of(r.get('bio'))}"; p.setdefault(k, {"id": k, "d": DAY, "on": r["on"], "handle": r["handle"], "name": r.get("name"), "bio": r.get("bio"), "followers": r.get("followers")})
     put("profiles", p)
     o = load("other-platforms")
-    for r in other("b30/stats.json") or []: k = f"{r['on']} {r['id']} {r['age_h'] // 6 * 6:.0f}"; o[k] = {"id": k, "on": r["on"], "post": r["id"], "title": r.get("title"), "age_h": r["age_h"], "n": r["n"]}
+    for c, f in (("altabiq", "b30/stats.json"), ("abufarhan", "farhan/stats.json")):  # the owner's third channel was missing here until 1-1
+        for r in other(f) or []: k = f"{r['on']} {r['id']} {r['age_h'] // 6 * 6:.0f}"; o[k] = {"id": k, "c": c, "on": r["on"], "post": r["id"], "title": r.get("title"), "age_h": r["age_h"], "read": r.get("read"), "n": r["n"]}
     put("other-platforms", o)
     sp = load("speed")
     for k, r in other("radar/data.json").items():
