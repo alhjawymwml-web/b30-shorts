@@ -73,10 +73,11 @@
   {
    "n": 6,
    "at": "fine>+0.1",
-   "own": "draw/debate.js",
-   "view": "host",
-   "mood": "sweat",
-   "tea": 4
+   "draw": "{F} is the silent host behind the television desk, sweating, four tea glasses",
+   "seeds": [
+    7
+   ],
+   "pic": "draw-48/r-f10-06a-7.png"
   },
   {
    "n": 7,

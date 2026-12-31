@@ -31,6 +31,9 @@ H = json.loads(Path(f"stick/hamni/{ep}.json" if felt else f"hero/{ep}.json").rea
 if "/" in talk: H["take"] = talk  # one named take
 elif talk != "-": L = json.loads(Path(fetch(talk + "/listen.json", 0)).read_text(encoding="utf-8")); H["take"] = f"{talk}/{L['best']}"; made["score"] = max(x["score"] for x in L["takes"])
 if H.get("take"): made["take"] = H["take"]; Path(f"/tmp/flash/voice-{ep}.wav").write_bytes(Path(fetch(H["take"], 0)).read_bytes())
+if H.get("take") and Path(f"hero/ends/{ep}.wav").exists():  # a last line that was recorded later is put behind the old take (same voice, already at its loudness, 0.9 s of silence in front)
+    import wave; q = f"/tmp/flash/voice-{ep}.wav"; a = wave.open(q); b = wave.open(f"hero/ends/{ep}.wav"); assert a.getparams()[:3] == b.getparams()[:3], "the two recordings differ"; WP, WD = a.getparams(), a.readframes(a.getnframes()) + b.readframes(b.getnframes()); a.close()
+    o = wave.open(q, "wb"); o.setparams(WP); o.writeframes(WD); o.close(); made["notes"].append("last line joined")
 hp, dp = W / f"{ep}.json", W / f"draw-{ep}.json"; hp.write_text(json.dumps(H, ensure_ascii=False), encoding="utf-8"); run(sys.executable, "hero/build.py", hp, IN); step("sound")
 if not felt: dp.write_text(json.dumps(D, ensure_ascii=False), encoding="utf-8"); run(sys.executable, "draw/times.py", dp, IN / "t.json", out); D = json.loads(dp.read_text(encoding="utf-8")); step("times")
 

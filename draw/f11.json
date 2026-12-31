@@ -33,8 +33,7 @@
     11,
     23
    ],
-   "pic": "draw/pic/f11-02.png",
-   "hd": "draw/pic/f11-02-hd.jpg"
+   "pic": "draw-48/r-f11-02a-7.png"
   },
   {
    "n": 3,
@@ -45,8 +44,7 @@
     11,
     23
    ],
-   "pic": "draw/pic/f11-03.png",
-   "hd": "draw/pic/f11-03-hd.jpg"
+   "pic": "draw-48/r-f11-03a-7.png"
   },
   {
    "n": 4,
@@ -57,16 +55,7 @@
     11,
     23
    ],
-   "pic": "draw/pic/f11-04.png",
-   "hd": "draw/pic/f11-04-hd.jpg",
-   "puppet": {
-    "zoom": [
-     1.0,
-     1.22,
-     250,
-     400
-    ]
-   },
+   "pic": "draw-48/r-f11-04a-7.png",
    "quiet": 1
   },
   {
@@ -78,8 +67,7 @@
     11,
     23
    ],
-   "pic": "draw/pic/f11-05.png",
-   "hd": "draw/pic/f11-05-hd.jpg"
+   "pic": "draw-48/r-f11-05a-7.png"
   },
   {
    "n": 6,
@@ -90,8 +78,7 @@
     11,
     23
    ],
-   "pic": "draw/pic/f11-06.png",
-   "hd": "draw/pic/f11-06-hd.jpg"
+   "pic": "draw-48/r-f11-06a-7.png"
   },
   {
    "n": 7,
@@ -102,8 +89,7 @@
     11,
     23
    ],
-   "pic": "draw/pic/f11-07.png",
-   "hd": "draw/pic/f11-07-hd.jpg",
+   "pic": "draw-48/r-f11-07a-7.png",
    "moth": 1
   },
   {
@@ -115,8 +101,7 @@
     11,
     23
    ],
-   "pic": "draw/pic/f11-09.png",
-   "hd": "draw/pic/f11-09-hd.jpg"
+   "pic": "draw-48/r-f11-09a-7.png"
   },
   {
    "n": 10,
@@ -134,8 +119,7 @@
     11,
     23
    ],
-   "pic": "draw/pic/f11-11.png",
-   "hd": "draw/pic/f11-11-hd.jpg"
+   "pic": "draw-48/r-f11-11a-7.png"
   },
   {
    "n": 12,
