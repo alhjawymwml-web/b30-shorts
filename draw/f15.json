@@ -11,19 +11,27 @@
   {
    "n": 1,
    "at": "chair",
-   "set": "chair",
-   "push": 0.08,
-   "own": "draw/home.js"
+   "set": "hook",
+   "push": 0.03,
+   "own": "draw/home.js",
+   "cap": 1660
   },
   {
    "n": 2,
+   "at": "chair>+0.1",
+   "set": "work",
+   "push": 0.04,
+   "own": "draw/home.js"
+  },
+  {
+   "n": 3,
    "at": "home",
    "set": "door",
    "push": 0.05,
    "own": "draw/home.js"
   },
   {
-   "n": 3,
+   "n": 4,
    "at": "pits",
    "set": "pits",
    "push": 0.08,
@@ -31,7 +39,7 @@
    "cap": 1740
   },
   {
-   "n": 4,
+   "n": 5,
    "at": "pits>+0.35",
    "set": "door",
    "stay": 1,
@@ -40,7 +48,7 @@
    "own": "draw/home.js"
   },
   {
-   "n": 5,
+   "n": 6,
    "at": "dad",
    "set": "tea",
    "sip": 1.5,

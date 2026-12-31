@@ -75,6 +75,18 @@ Object.assign(SET, {
     P("M250 1120 L250 2100 M830 1120 L830 2100", null, 30); rect(230, 1120, 620, 60, "#8a5a33", 10); person("father", 540, 2190, 2.15, t, { look: 0.1, up: 0, brow: 0, talk: 4 * (m <= 0.05 ? 0 : 1) + 32 * m, arm: [132, -384, 250, -300, lerp(170, 90, z), lerp(-330, -440, z)], arm2: [-118, -400, -240, -300, -130, -236], fist: 1 });
     x.save(); x.translate(540 + 2.15 * lerp(170, 90, z), 2190 - 2.15 * lerp(330, 440, z)); x.scale(1.15, 1.15); tea(0, 30, t); x.restore(); },
 });
+const puff = (X, Y, r, col = "#fff") => { for (const [a, b, k] of [[-0.8, 0.2, 0.62], [0.8, 0.2, 0.62], [-0.35, -0.5, 0.7], [0.45, -0.5, 0.66], [0, 0.35, 0.8]]) E(X + a * r, Y + b * r, k * r, k * r, col, 9); E(X, Y, r * 0.8, r * 0.8, col, 0); };
+Object.assign(SET, {
+  hook(t, T) { burst("#e2504a", "#ef6a5f", t * 3); const m = mouthOf(T, "s"), z = 2.9 + 0.35 * ease(t / 0.25); person("son", 540, 2560, z, t, { blink: false, up: 0, look: 0, wide: 1, talk: 6 + 34 * m, hands: () => {} });  // first picture: he shouts into the camera between two giant scissors
+    P("M420 1420 C250 1450 90 1600 40 2300 L1040 2300 C990 1600 830 1450 660 1420 Q540 1500 420 1420 Z", "#f7f7f2", 12); const o = 0.12 + 0.34 * Math.abs(Math.sin(t * 9)); scissors(120, 800, 3.5, 0.6, o); scissors(960, 800, 3.5, -0.6, o); },
+  work(t) { const k = Math.min(4, Math.floor(t / 0.36)), q = (t - k * 0.36) / 0.36, C = [["#2b9a73", "#38b387"], ["#3a6fc4", "#4d86dd"], ["#ffd95a", "#ffe88f"], ["#c2446a", "#d95f84"], ["#7cc4bd", "#8fd3cc"]][k]; burst(C[0], C[1], t * 4);  // five quick cuts; his head is hidden more and more, the result comes only at the door
+    if (k < 4) { person("son", 540, 2330, 2.5, t, { up: 0, look: k % 2 ? 1 : -1, wide: 1, talk: 0, hands: () => {} }); P("M430 1370 C280 1400 140 1560 100 2300 L980 2300 C940 1560 800 1400 650 1370 Q540 1440 430 1370 Z", "#f7f7f2", 12); }
+    if (k === 0) for (let i = 0; i < 4; i++) scissors(180 + i * 240, 620 + 60 * Math.sin(t * 40 + i * 2), 2.0, 2.6 + i * 0.35, 0.1 + 0.35 * Math.abs(Math.sin(t * 30 + i)));
+    if (k === 1) { x.save(); x.translate(20 + 14 * Math.sin(t * 60), 0); P("M-40 560 L250 600 L250 760 L-40 800 Z", "#d7443e", 10); P("M60 790 L60 1020 L150 1020 L150 790 Z", "#8f2c28", 10); x.restore(); for (let i = 0; i < 6; i++) { const X = 280 + 60 * q, Y = 590 + i * 34; P(`M${X} ${Y} Q${X + 70} ${Y - 26} ${X + 130} ${Y} Q${X + 190} ${Y + 26} ${X + 250} ${Y}`, null, 9); } }
+    if (k === 2) { rect(770, 640, 170, 300, "#3f77c9", 10); rect(800, 580, 110, 60, "#fff", 8); puff(540, 700, 150 + 130 * q); }
+    if (k === 3) { P("M880 420 L960 470 L760 760 L690 710 Z", "#8a5a33", 9); puff(500, 740, 260 + 60 * q, "#ffe9d6"); }
+    if (k === 4) { puff(540, 900, 520 + 40 * q); label("بعد ساعتين...", 540, 940, 130, INK); } },
+});
 function draw(i) { const t = i / F, T = s.from + t; x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = "#000"; x.fillRect(0, 0, W, H); cam(1 + (s.push ?? 0.06) * ease(i / n) + 0.05 * Math.exp(-t * 9), 540, 900); SET[s.set](t, T); }
 (async () => {
   if (process.env.FONT) require("@napi-rs/canvas").GlobalFonts.registerFromPath(process.env.FONT, "S");
