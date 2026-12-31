@@ -1,5 +1,5 @@
 {
- "made": "2026-12-31 18:10",
+ "made": "2026-12-31 18:13",
  "films": [
   {
    "id": "d06",
@@ -320,11 +320,11 @@
     true,
     true,
     true,
-    false,
+    true,
     true,
     false
    ],
-   "n": 3,
+   "n": 5,
    "posted": false,
    "at": "14:17",
    "due": "2027-01-05",
@@ -717,7 +717,7 @@
    "want": 7
   },
   "abufarhan": {
-   "have": 1,
+   "have": 2,
    "want": 3
   }
  },

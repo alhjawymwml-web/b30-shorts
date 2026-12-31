@@ -49,21 +49,23 @@
    "at": "v2a",
    "own": "draw/home.js",
    "set": "tomato",
-   "push": 0.05
+   "push": 0.05,
+   "cap": 1720
   },
   {
    "n": 24,
    "at": "v2b",
    "own": "draw/home.js",
    "set": "gag",
-   "push": 0.12
+   "push": 0.12,
+   "cap": 1800
   },
   {
    "n": 25,
    "at": "moral",
    "own": "draw/home.js",
    "set": "say",
-   "push": 0.12
+   "push": 0.05
   }
  ],
  "board": {
