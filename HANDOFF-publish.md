@@ -1,6 +1,12 @@
 # Publishing log and automatic posting (newest notes; where other notes differ, this file is right)
 
-## 1-1-2027, 00:50: sent to the owner, waiting for a word
+## 1-1-2027, 01:35: answers of the owner
+- **Bologna film (h12): NO**, far from the Iraqi street. Not posted; 5-1 on channel 1 is a quiet day. Hamni waits until Abu Farhan has one film that works.
+- **Voice of Abu Farhan from now on: 3 = Charon** with the southern `base` of hero/v15.json, for the films after the poem.
+- Rule `street-first`: place, clothes, people from the Iraqi street, no studio, no suits.
+- Three two-line jokes sent (barber, minibus, guest); the number chosen becomes f15.
+
+## 1-1-2027, 00:50: sent to the owner (answered above)
 - `hamni-h12-2` (Bologna, 14 s, laugh of the host recorded: hero/laugh-host.wav, an fx name can now be a wav beside hero/build.py). Yes -> queue.json with date 2027-01-05. No -> it does not go out.
 - `talk-v15-20`: three southern voices for Abu Farhan (1 Fenrir, 2 Algenib, 3 Charon). The number chosen -> two-line jokes for f15.
 - `senses/iraqis.md`: what fits Iraqi viewers, five questions before every joke.

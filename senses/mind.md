@@ -7,7 +7,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - opinion: 0 of 11
 - test: 4.5 of 7
 - numbers: 3 of 7
-- owner: 0 of 1
+- owner: 0 of 2
 
 (15 of these were filled in on 28-12 from memory, and mistakes are remembered better: only the later ones are a fair count.)
 
@@ -33,6 +33,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **A new channel with no history gives no signal after 3 days: do not judge the story from it and do not count on it alone.** (2026-12-28, pass-pictures-trend)
 - **A reference keeps face and clothes; small dark parts and hands must still be checked and are quicker to draw by code (drawn/lip.py) than to order again** (2026-12-28, reference-for-side-people)
 - **Draw several looks first, then a film.** (2026-12-28, farhan-look-40)
+- **a joke chosen on paper can die in the picture: suit, tie, teal studio, American cartoon face. The place, clothes, face and manner must be Iraqi before anything is built** (2027-01-01, bologna-joke-2)
 
 ## Look today
 
@@ -52,7 +53,6 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-10 one-a-day: one. Expected: followers grow each week
 - 2027-01-10 one-round: one round of mending, then post on its day, real viewers decide. Expected: 3 films of the third channel posted by 8-1, each with one round, at least one over 1000 views
 - 2027-01-10 farhan-by-platform: judge by Instagram and TikTok first, YouTube after 5 films. Expected: round 1 and the boiler story over 1,900 on Instagram at 48 h; YouTube over 500 on at least one of the first 5
-- 2027-01-10 bologna-joke-2: 2 understanding. Expected: over 1000 views on one platform in 5 days
 - 2027-01-11 firm: twelve posts: ten tools we already have, scored from their own data, and two agents hired only for a task. Expected: by 11-1 the hired writer or stranger changed at least 3 of 4 films, and one suspended judge passed an exam or was let go
 - 2027-01-11 community-post: only answers on our own films now (already part of the 17:58 and 20:52 rounds); stories of the day's film when an account has about 100 followers; never messages, likes or comments to strangers. Expected: no loss of growth: new viewers come from the films
 - 2027-01-11 system-board: one plan and one board that reads the real files, six stages with a last day, a spare for every film. Expected: at least 9 of 10 planned films go out on their day, no empty day, reserve full by 5-1
@@ -70,6 +70,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 | Day | Question | Choice | How | Result |
 |---|---|---|---|---|
+| 2027-01-01 | Which joke about the end of the Bologna system? | 2 understanding | owner | WRONG: owner, 1-1: the film failed, far from the Iraqi street. Never posted. |
 | 2026-12-28 | How does the forty-year-old Abu Farhan look? | green striped polo shirt, stubble | test | WRONG: The polo shirt look was dropped; on 28-12 the owner asked for the spirit of a poor simple man, four looks were drawn and number 3 (sky blue dishdasha, checked scarf) is used |
 | 2026-12-28 | Do side people keep their face when their first picture is given as reference? | one reference picture | test | partly right: Seller, friend, sister and clerk keep their face with a reference picture (seller in 6 of 6 pictures). Hamni himself loses the moustache in every picture with the thieves (3 of 3) and seen from the side, and hands go wrong (a third hand) |
 | 2026-12-28 | Make a film tonight from the trend pictures leave the streets (481K)? | no | numbers | WRONG: The tomato film has 15 views on YouTube after three days instead of 1,500 |
@@ -97,7 +98,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (121 conclusions)
+## What we know (122 conclusions)
 
 - **all-2d** (the owner said it, 2026-12-28): The owner wants every drawing on every channel in 2D (28-12). No new 3D film. Abu Farhan: the simple 2D look of f03. Hamni: warm 2D. Who Wins: flat balls, the 3D race of 6-1 is out of the plan. Channel 1: flat icons; a new floor only in 2D. A finished 3D film may go out only when its 2D version is not ready.. Proof: the owner, 28-12: make all drawings in 2D, it is better
 - **pay-ai-label** (official, 2026-12-28): A drawn film that is clearly not real needs no AI label. A realistic scene, or a real person who seems to say something, needs it. The label costs neither viewers nor money. An AI figure that gives advice on health, money, law or politics as an expert earns nothing.. Proof: support.google.com/youtube/answer/14328491 and 1311392, read 28-12-2026
@@ -107,6 +108,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **farhan-street-camera** (the owner said it, 2027-01-01): Abu Farhan = Umm Naeem as a man, and what the owner laughs at is HER WAY OF TALKING (owner, 31-12 night). My first reading (the nosy one at the gate) was wrong. The lines that viewers quote with a time are southern dialect of Amara plus a comparison of a person with a thing of the house, thrown out in all seriousness (a face like frozen fish, a robe like corrugated iron), and she speaks of herself as your aunt. For him: southern melody, own new comparisons, speaks of himself as your uncle. Never her sentences, no toilet jokes (viewers complain).. Proof: owner; comments with times under 2 films of 4.9M and 4.4M views
 - **hamni-straight-face** (seen, not measured, 2027-01-01): Why Iraqis love the two comedians the owner wants Hamni to be like (36 min talk, 1.47M views, 61K likes): the guest is completely serious and sure of himself, answers a normal question with simple word-for-word logic, the punch is one short last sentence, and the host who asks is the one who breaks down laughing. The most liked comments praise simplicity over pretending, and that the guest beats the host. For Hamni: an interview, he never laughs, never knows that he is funny, a host asks. Take only this way of joking: never their names, faces, voices or sentences.. Proof: 4 clips and 2 talks heard by the watcher (weak model, words not exact), 58 top comments read, 31-12
 - **iraqis-page** (seen, not measured, 2027-01-01): senses/iraqis.md = what fits Iraqi viewers, with proof and how sure, and five questions before every joke. Most important: they repeat a SENTENCE and a way of talking, not a story; they must know somebody like this; the person stays serious; the family can watch.. Proof: our comments and counts, Arab Barometer, DataReportal as quoted, small studies; searched 31-12
+- **street-first** (the owner said it, 2027-01-01): The Bologna film failed: far from the Iraqi street (owner). Same words as about the look of Abu Farhan on 31-12: twice the same fault. Every film for Iraqis happens in a place an Iraqi stands in every day (minibus, tea stall, barber, university gate, shop, front door), people wear what is worn there, and speak as there. No television studio, no suit, no office. Before voice and drawing the owner gets the joke in two lines WITH place and people named.. Proof: owner 1-1 and 31-12
 - **altabiq-land** (measured, 2026-12-25): About 7 of 10 views of channel 1 came from outside Iraq, and they watch less (Iraq 85%, Algeria 63%). Iraqi voice, but words that all Arabs know. Proof: small numbers of 24-12
 - **floor-watch** (measured, 2026-12-27): Floor 9 with 47 s was watched 24.6 s (52%), floor 8 with 82 s 29.4 s (36%). Proof: Instagram 27-12, first hours
 - **iq-absurd** (measured, 2026-12-28): One absurd picture is the strongest kind of joke: 9 of 22 films that made people laugh, 1 of 10 cold ones. Films that make people laugh have x1.47 views. Proof: 18,309 Iraqi comments

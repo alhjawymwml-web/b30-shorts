@@ -22,6 +22,7 @@ People are not one kind. These are tendencies that show in numbers, comments, su
 3. Is it funny with closed eyes (voice only)?
 4. Does the person stay serious?
 5. Can one watch it with the mother beside one?
+6. Does it happen in a place where an Iraqi stood this week, in the clothes worn there? (Added 1-1: the Bologna film passed the five and failed here: studio, suit, foreign faces.)
 
 ## Our own failures seen with this page
 The boiler: a story about a thing, no sentence to repeat, nobody one knows (2 is missing). Umm Naeem read as "the nosy one": we looked at the story, and it was the way of talking (3).
