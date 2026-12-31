@@ -1,6 +1,6 @@
 # What the owner asked for (loaded in every session, made by senses/asks.py)
 
-82 asks since 2026-12-25: 35 done with proof, 28 still owed, 16 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
+83 asks since 2026-12-25: 35 done with proof, 29 still owed, 16 standing rules, 1 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
 - **2027-01-01** `a061` فيديو للقاء عزت الشابندر ومها الدوري: نفس كلامهم بالضبط بس مرسوم 2D، لأن العراقيين يرجعون يشوفونه ويتونسون عليه | now: انرسم من جديد 31-12 بعد مشاهدين اثنين (6.5 و6)، وانصلحت ملاحظاتهم. ينزل 1-1 الساعة 14:17 بعد ما يندز للمالك
@@ -31,6 +31,7 @@
 - **2027-01-11** `a039` أداة تزيد المتابعين | now: تحسب وتقترح، بس المتابعين ما زادوا: 14 و9 وصفر
 - **2027-01-11** `a058` يتعلم من الغلط قبل ما المالك يلگاه | now: المالك لگه 10 من 14 غلط قبلنا. الهدف صفر
 - **2027-01-31** `a057` تعديل السستم حتى تنجح الشركة: أهداف وبداية قوية ودروس | now: الأهداف: 5,000 و3,000 و3,000 مشاهدة و100 متابع. هسه 1,190 و1,498 وصفر
+- **2027-01-31** `a083` بمرور الوقت نصير استوديو متكامل: يدير القنوات، يربح منهن، وياخذ إعلانات من البيجات | now: written down
 
 ## Standing rules (every day, no end)
 - جاوب بالعراقي وباختصار، والمالك يشتغل من التلفون بس: ماكو لصق أكواد ولا أدوات مدفوعة ولا قوائم شغل عليه
