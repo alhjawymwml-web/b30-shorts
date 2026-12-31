@@ -126,6 +126,11 @@ def put(at, a, v=1.0):
     i = max(0, int(at * SR)); a = a[: max(0, N - i)]; fx[i:i + len(a)] += a * v
 
 
+def clip(f):  # a recorded sound of our own: the name of a wav beside this file, e.g. "laugh-host"
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(os.path.dirname(os.path.abspath(__file__)), f + ".wav"), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    a = np.frombuffer(r, np.float32).astype(float); return a / max(1e-6, np.abs(a).max())
+
+
 kinds = dict(bell=bell, whistle=whistle, pop=pop, boing=boing, thud=thud, kick=kick, cheer=cheer, flutter=flutter, ta=ta, wah=wah, cricket=cricket, ring=ring, rev=rev, flash=flash, off=off, on=on, kettle=kettle, zap=zap, glint=glint, rattle=rattle, wind=wind, hum=hum)
 field = {"hook", "hurt", "stamp", "six", "wall"}
 if not ep.get("music", True):  # a quiet room
@@ -141,7 +146,7 @@ for l, s in zip(ep["lines"], S):
         put(s["t"], 0.05 * sum(np.sin(2 * np.pi * f * x) for f in (220, 261.6, 329.6)) * np.minimum(1, x * 3) * np.minimum(1, (s["len"] - x) * 3))
     for k, w, v in l.get("fx", []):
         if isinstance(w, str) and w[0] == "w": w = [q["t"] for q in W if s["t"] - 0.01 <= q["t"] < s["t"] + s["len"]][int(w[1:].split("+")[0])] - s["t"] + float((w + "+0").split("+")[1])  # "w3" = together with the fourth word, "w3+0.4" = a little later
-        put(s["t"] + (s.get("mark", 0) if w == "m" else s["end"] + float(w[1:]) if isinstance(w, str) else w), kinds[k](), v)
+        put(s["t"] + (s.get("mark", 0) if w == "m" else s["end"] + float(w[1:]) if isinstance(w, str) else w), (kinds[k] if k in kinds else lambda: clip(k))(), v)
 env = low(np.abs(voice), 5000); mixd = voice * 1.6 + fx * (1 - 0.4 * np.clip(env / 0.05, 0, 1)); mixd = np.tanh(mixd * 1.1); mixd *= 0.95 / np.abs(mixd).max()
 with wave.open(f"{out}/raw.wav", "wb") as f:
     f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((mixd * 32767).astype("<i2").tobytes())

@@ -1,0 +1,37 @@
+{
+ "id": "v16",
+ "fps": 24,
+ "title": "laugh of the host",
+ "voices": {
+  "g": [
+   "Orus",
+   ""
+  ]
+ },
+ "acts": {
+  "g": "He is an invented Iraqi television host of about 38 who can no longer keep his face straight. He only laughs, a real uncontrolled human laugh; he never reads letters aloud."
+ },
+ "lines": [
+  {
+   "scene": "a0",
+   "who": "g",
+   "say": "هههههههههه!",
+   "after": 1.2,
+   "act": "tries to hold it in, then bursts out laughing loudly, a real helpless belly laugh for about two seconds, NO words, only laughter"
+  },
+  {
+   "scene": "a1",
+   "who": "g",
+   "say": "پففف... هاهاهاهاها!",
+   "after": 1.2,
+   "act": "snorts first, then breaks down laughing, breathless, a real laugh, NO words"
+  },
+  {
+   "scene": "a2",
+   "who": "g",
+   "say": "هاهاهاها... آخ... هههههه!",
+   "after": 1.2,
+   "act": "laughs until the tears come, gasps for air in the middle, laughs on, NO words"
+  }
+ ]
+}
