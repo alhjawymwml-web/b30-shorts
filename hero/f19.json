@@ -1,0 +1,134 @@
+{
+ "id": "f19",
+ "fps": 24,
+ "real": 1,
+ "music": false,
+ "room": 0.2,
+ "title": "الراتب شاف أمريكا وما شاف بيتنا 😂 #العراق #راتب #رواتب #تحشيش #ابو_فرحان #shorts",
+ "idea": "Wish of the owner 2-1 (a094): the oil money comes home from America by plane and the house waits for the salary on the roof. The salary, a small dinar with sunglasses and a suitcase, comes down; the man of the generator, of the internet and of the shop hold signs with the father's name and take it away. The salary saw America and did not see our house.",
+ "base": "Real acting, natural, never like reading. Southern Iraqi Arabic, the rural dialect of Amara and Maysan province, not Baghdad: long singing vowels, the melody goes up and falls at the end of each sentence. The letter kaf in 'chinna' is said ch, qaf is said g.",
+ "voices": {
+  "f": [
+   "Charon",
+   ""
+  ],
+  "m": [
+   "Gacrux",
+   ""
+  ],
+  "s": [
+   "Puck",
+   ""
+  ]
+ },
+ "acts": {
+  "f": "Abu Farhan, 42, a popular father from Amara, dead serious, waits on the roof of his house with binoculars.",
+  "m": "Umm Farhan, about 45, a mother from Amara, warm, sharp, misses nothing.",
+  "s": "Farhan, 17, lazy cool voice of a teenager."
+ },
+ "lines": [
+  {
+   "scene": "spot",
+   "who": "f",
+   "say": "إجت! إجت الطيارة! محد يرمش!",
+   "act": "screams with joy from the roof at the first second, like a man who sees rain after ten years; the last two words are a strict order to the family",
+   "after": 0.15,
+   "vol": 1,
+   "fx": [
+    [
+     "wind",
+     0,
+     0.5
+    ]
+   ],
+   "tight": 0.2
+  },
+  {
+   "scene": "who",
+   "who": "s",
+   "say": "بويه منو جاي؟ خطّار؟",
+   "act": "bored, sleepy teenager, does not care",
+   "after": 0.2,
+   "vol": 0,
+   "fx": [],
+   "tight": 0.3
+  },
+  {
+   "scene": "salary",
+   "who": "f",
+   "say": "لا بويه.. الراتب! طلع من البصرة نفط، راح لأمريكا، وهسه راجع.",
+   "act": "whispers the first words like a holy secret, proud on 'the salary', then tells the journey like a father whose son comes back from abroad",
+   "after": 0.2,
+   "vol": 0,
+   "fx": [],
+   "tight": 0.35
+  },
+  {
+   "scene": "mum",
+   "who": "m",
+   "say": "هالگد سافر؟! وآني من تزوجتك ما وديتني للكوت!",
+   "act": "shocked, then a sharp old complaint, fast, jealous of the salary",
+   "after": 1.9,
+   "vol": 1,
+   "fx": [
+    [
+     "hum",
+     "e+0.1",
+     0.5
+    ],
+    [
+     "pop",
+     "e+0.9",
+     0.6
+    ]
+   ],
+   "tight": 0.3
+  },
+  {
+   "scene": "hug",
+   "who": "f",
+   "say": "هلااا بالغالي! تعال بحضني!",
+   "act": "shouts with open arms, almost crying from love, the welcome very long",
+   "after": 2.6,
+   "vol": 1,
+   "fx": [
+    [
+     "whistle",
+     "e+0.1",
+     0.35
+    ],
+    [
+     "thud",
+     "e+0.55",
+     1.0
+    ],
+    [
+     "rev",
+     "e+1.2",
+     0.5
+    ]
+   ],
+   "tight": 0.3
+  },
+  {
+   "scene": "end",
+   "who": "f",
+   "say": "الراتب شاف أمريكا.. وما شاف بيتنا.",
+   "act": "quiet, dry, broken; a pause in the middle; not crying, the saddest joke of his life",
+   "after": 2.4,
+   "vol": 0,
+   "fx": [
+    [
+     "cricket",
+     "e+0.35",
+     0.35
+    ]
+   ],
+   "tight": 0.7
+  }
+ ],
+ "end": [
+  "راتبك شكد يبقى يمك؟",
+  "اكتبها بالتعليقات"
+ ]
+}
