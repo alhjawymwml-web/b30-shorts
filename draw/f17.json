@@ -26,18 +26,19 @@
    "at": "pen",
    "set": "match",
    "push": 0.06,
-   "own": "draw/home.js"
+   "own": "draw/home.js",
+   "cap": 1575
   },
   {
    "n": 3,
-   "at": "pen:للعراق+0.35",
+   "at": "pen:للعراق",
    "set": "jump",
    "push": 0.05,
    "own": "draw/home.js"
   },
   {
    "n": 4,
-   "at": "pen:بالدقيقة",
+   "at": "last",
    "set": "ball",
    "push": 0.08,
    "own": "draw/home.js",

@@ -1,7 +1,7 @@
 """Google's live models as actors: every line is acted in its own small scene instead of being read.   python3 voices/live.py hero/f15.json OUTDIR TAKES
 Take 1 = the first model for all lines, take 2 = the second, and so on. Words and "act" of the episode stay as they are (voices/talk.py reads the same file). A line is asked again when the words that came back are not the words of the script.
-A ball story: python3 voices/live.py drama/d10.json OUTDIR act -> one file for every ball with the name and the release tag that drama/build.py looks for (tags.txt), so the daily limit of the reading models is not needed for them either.
-Each take is one file with 0.8 s of silence between the lines, so studio/make.py uses it like any other take. Does not touch the daily limit of the reading models. Needs websockets, numpy; key = GitHub secret GEMINI_API_KEY."""
+A ball story: python3 voices/live.py drama/d10.json OUTDIR act -> one file for every ball with the name and the release tag that drama/build.py looks for (tags.txt), so the daily limit of the reading models is not needed for them either. One more word, "in,pc" = only these balls.
+Each take is one file with 0.8 s of silence between the lines, so studio/make.py uses it like any other take. Does not touch the daily limit of the reading models, but has its own: three lines at a time are fine, nine at once were refused (1-1). Needs websockets, numpy; key = GitHub secret GEMINI_API_KEY."""
 import asyncio, base64, difflib, hashlib, json, os, re, sys, wave
 from pathlib import Path
 import numpy as np
@@ -78,7 +78,8 @@ async def ball(ep, who, out, model):
         b = ep["lines"][k - 1] if k else None; best = None
         cue = (f"Just before you, another ball said: «{b['say']}». " if b and b["who"] != who else "You start. " if not k else "You go on. ") + (l["act"] + ". " if l.get("act") else "") + f"Your line: «{l['say']}»"
         for t in range(6):
-            try: a, said = await asyncio.wait_for(act(model, voice, role, cue), 400)
+            ask, m = (cue, model) if t < 2 else (f"Say this out loud now, in your voice and with feeling, only this: «{l['say']}»", model if t < 3 else MODELS[t % 2 + 1])  # 1-1: "Mild." and "WHAT?!" came back without a sound six times
+            try: a, said = await asyncio.wait_for(act(m, voice, role, ask), 400)
             except Exception as x: print("FAIL", name, k, type(x).__name__, str(x)[:160].replace(KEY, "***"), flush=True); await asyncio.sleep(20 + 15 * t if "quota" in str(x) else 4); continue
             a = trim(a); n = len(flat(l["say"])); fit = difflib.SequenceMatcher(None, flat(l["say"]), flat(said), autojunk=False).ratio() if said else 0.5; s = len(a) / SR
             q = fit - 0.25 * max(0, s - 0.13 * n - 1.4); print("LINE", name, k, round(s, 2), "s fit", round(fit, 2), "|", said.strip()[:80], flush=True)
@@ -94,10 +95,10 @@ async def ball(ep, who, out, model):
     print("BALL", name, voice, len(say), "lines", flush=True)
 
 
-async def balls(f, out, model=MODELS[0]):
+async def balls(f, out, only="", model=MODELS[0]):
     ep = json.load(open(f, encoding="utf-8")); out.mkdir(parents=True, exist_ok=True)
     for who in ep["voices"]:
-        if any(l["who"] == who for l in ep["lines"]): await ball(ep, who, out, model)
+        if any(l["who"] == who for l in ep["lines"]) and (not only or who in only.split(",")): await ball(ep, who, out, model)
 
 
-if __name__ == "__main__": asyncio.run(balls(sys.argv[1], Path(sys.argv[2])) if sys.argv[3] == "act" else main(sys.argv[1], Path(sys.argv[2]), int(sys.argv[3])))
+if __name__ == "__main__": asyncio.run(balls(sys.argv[1], Path(sys.argv[2]), *sys.argv[4:5]) if sys.argv[3] == "act" else main(sys.argv[1], Path(sys.argv[2]), int(sys.argv[3])))

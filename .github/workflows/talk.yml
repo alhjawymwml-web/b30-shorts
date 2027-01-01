@@ -22,12 +22,12 @@ jobs:
           done
           grep -v "^test " voices/talk.txt | grep json | while read -r F N OLD; do  # F = one film, or several with the same two voices: a.json,b.json
             rm -rf t; mkdir t; echo "== $F"
-            if [ -n "$OLD" ]; then gh release download "${OLD%%/*}" -p "${OLD##*/}" -O t/old.wav < /dev/null; fi
+            if [ "$N" != act ] && [ -n "$OLD" ]; then gh release download "${OLD%%/*}" -p "${OLD##*/}" -O t/old.wav < /dev/null; fi
             if [ "$N" = act ]; then  # a ball story, every ball acted line by line: its files go where drama/build.py looks for them
-              .venv/bin/python voices/live.py $F t act < /dev/null || true; touch t/tags.txt
+              .venv/bin/python voices/live.py $F t act $OLD < /dev/null || true; touch t/tags.txt
               while read -r TAG W; do put "$TAG" "t/$W" --prerelease --title "$TAG" --notes "Voice only, acted by a Google live model. Not posted."; done < t/tags.txt; continue
             fi
-            case $N in live*) .venv/bin/python voices/live.py $F t ${N#live} < /dev/null || true;; *) .venv/bin/python voices/talk.py $F t $N < /dev/null || true;; esac  # "live3" = three takes by Google's live models, they act and have no daily limit
+            case $N in live*) .venv/bin/python voices/live.py $F t ${N#live} < /dev/null || true;; *) .venv/bin/python voices/talk.py $F t $N < /dev/null || true;; esac  # "live3" = three takes by Google's live models, they act; three lines at a time, more at once are refused
             for E in ${F//,/ }; do
               I=$(basename $E .json); rm -rf one; mkdir one; case $F in *,*) mv t/$I-take*.wav one/ 2>/dev/null || true;; *) mv t/*.wav one/ 2>/dev/null || true;; esac
               ls one/*.wav > /dev/null 2>&1 || continue
