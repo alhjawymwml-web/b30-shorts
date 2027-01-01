@@ -183,21 +183,44 @@ def commit():
 
 
 def late(st):
-    """Films that Buffer refused for YouTube go out through Zernio, one in a run, as soon as the channel is connected there."""
+    """Films that a platform did not get on their day ("missed") go out later, one film in a run: YouTube through Zernio, the others through Buffer."""
     hour = time.strftime("%Y-%m-%d %H", time.gmtime(time.time() + 3 * 3600))  # "from" in a missed film: not before this hour in Baghdad
-    m = next((x for x in st.get("missed", []) if "youtube" in x["services"] and x.get("from", "") <= hour), None)
-    acc = m and zernio.account(st["youtube"], st.get("handle", ""))
-    if not acc:
+    m = next((x for x in st.get("missed", []) if x.get("from", "") <= hour and set(x["services"]) & set(SERVICES)), None)
+    if not m:
         return
-    link = zernio.post(acc, m["tag"], video(m["tag"]))
-    m["services"].remove("youtube")
+    v, links = video(m["tag"]), {}
+    for s in [s for s in m["services"] if s in SERVICES]:
+        try:
+            if s == "youtube":
+                acc = zernio.account(st["youtube"], st.get("handle", ""))
+                if acc:
+                    links[s] = {"id": "zernio", "status": "sent", "link": zernio.post(acc, m["tag"], v)}
+                continue
+            good, bad = channels(st["youtube"])
+            if s not in good:
+                raise Stop(bad.get(s))
+            p = find(good[s], v) or create(good[s], v)
+            for _ in range(POLL_TIMES):
+                p = look(p["id"])
+                if p["status"] not in BUSY:
+                    break
+                time.sleep(POLL_SECONDS)
+            if p["status"] not in DONE:
+                raise Stop(str((p.get("error") or {}).get("message") or p["status"]))
+            links[s] = {"id": p["id"], "status": p["status"], "link": p.get("externalLink")}
+        except (zernio.Zernio, OSError, Stop, Unknown) as e:
+            print("::warning::LATE_NOT_OK", m["tag"], s, e)
+    if not links:
+        return
+    m["services"] = [s for s in m["services"] if s not in links]
     st["missed"] = [x for x in st["missed"] if x["services"]]
     for x in [st.get("current") or {}] + st.get("log", []):
         if x.get("tag") == m["tag"]:
-            x["done"]["youtube"] = {"id": "zernio", "status": "sent", "link": link}
+            x["done"].update(links)
     save(STATE, st)
     commit()
-    print("LATE_OK", m["tag"], "youtube:", link)
+    for s, l in links.items():
+        print("LATE_OK", m["tag"], s + ":", l["link"])
 
 
 def daily(now=time.time):

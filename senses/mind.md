@@ -1,4 +1,4 @@
-# How the manager thinks, 2027-01-01
+# How the manager thinks, 2027-01-02
 
 Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every decision (`mind.py about WORD`), write the decision down before the result is known.
 
@@ -39,12 +39,11 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 ## Look today
 
-- nothing
+- ww-drama: Who Wins?: go on with short stories of countries? We chose: stories. Expected: middle of the first five over 5,000 at 48 h
+- talkshow-2d: The owner wants the famous talk show of Ghalib al-Shabandar and Maha al-Douri in 2D with their own words. How? We chose: our own voices, their exact words in the real order with the minute on a sign, faces drawn by our own code, 5 moments of 25 seconds. Expected: over 5,000 views at 48 hours, more comments than f03 and f04
 
 ## Still running
 
-- 2027-01-02 ww-drama: stories. Expected: middle of the first five over 5,000 at 48 h
-- 2027-01-02 talkshow-2d: our own voices, their exact words in the real order with the minute on a sign, faces drawn by our own code, 5 moments of 25 seconds. Expected: over 5,000 views at 48 hours, more comments than f03 and f04
 - 2027-01-03 hamni-early: from 30-12: h01 30-12, h02 31-12, h03 1-1, h04 5-1, h05 6-1 (nothing funny on 2, 3 and 4-1); daily from 9-1. Expected: the middle of the first three is twice the last six films of the channel at 48 h
 - 2027-01-04 films-not-tools: results of our own audience: finish and publish more films, no new tool until 4-1 except to mend something broken. Expected: by 4-1 at least six new drawn films (Hamni or أبو فرحان) are finished with sound and at least 20 of our films are measured
 - 2027-01-04 poem-same-day: 1-1 at 21:00, seven hours after round 1. Expected: over 1,900 on Instagram at 48 h, and round 1 is not lower than the poem because of it
@@ -198,7 +197,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **ai-label** (seen, not measured, 2026-12-25): Instagram and TikTok get the AI label, YouTube does not need it for a cartoon. Proof: 25-12
 - **buffer-comment** (measured, 2026-12-28): A first comment through Buffer needs a paid plan; through Zernio it is free (Who Wins?); channel 1 by the YouTube API until 5-1. Proof: tests 27 and 28-12
 - **buffer-no-youtube** (measured, 2027-01-01): Since about 29-12-2026 the free Buffer refuses automatic posts to YouTube; Instagram and TikTok still work. It says it wants to bring it back, without a date. YouTube of أبو فرحان goes through the second and last free place of Zernio (b30/zernio.py) once connected; refused films wait under missed in state.json and then go out alone. Channel 1: by hand through the Zapier connection until 5-1, then a new way is needed. Proof: error in run 53104656967 on 1-1-2027; status.buffer.com by web search
-- **farhan-fourth-account** (measured, 2027-01-01): The Facebook page of أبو فرحان has no free automatic place now: Buffer is full with three channels, and the last free place of Zernio is needed for YouTube (1-1). Before it: the plan was Facebook through Zernio. Proof: buffer-no-youtube, 1-1-2027; Zernio showed 1 YouTube account in use
+- **farhan-fourth-account** (measured, 2027-01-02): The Facebook page of أبو فرحان can take the place of YouTube in the Buffer account of أبو فرحان, because YouTube goes through Zernio now (2-1). Not tried yet. Proof: TikTok connected and tested with a draft 2-1; Buffer takes 3 channels; poem reached YouTube through Zernio 2-1
 - **one-post** (measured, 2026-12-27): More posts a day do not go with more views (82 channels). One good film a day on each channel. Proof: radar; big channels may just post less
 - **timer-late** (measured, 2026-12-28): GitHub timers can start 5 to 6 hours late: three early timers wait for the real minute, nothing new goes out before noon, nothing is posted twice. Proof: 25 to 28-12
 - **no-question-about-names** (seen, not measured, 2026-12-28): Never ask Iraqis for strange names: a name shows sect and region, the comments would mock them. Ask for the nickname at home instead.. Proof: stranger 28-12
