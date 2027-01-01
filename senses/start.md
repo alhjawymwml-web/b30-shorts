@@ -33,7 +33,7 @@ Everything 2D. أبو فرحان: forty, moustache, dishdasha, voice Charon, act
 
 ## State now
 - Ready: f14 round 1 (1-1 14:17), d04 (1-1 16:07), f11 poem (1-1 21:00: set its date to 1-1 after round 1 is out, `mode=daily`, `gap=5`), s01 and l01 (2-1), s02 (4-1).
-- Made on 1-1, sent to the owner, wait for his word (posts written in the queues' `texts`): f16-5 «مبيّن عايش» 8-1, h10-23 «نفر ونمشي» 9-1 (channel 1), f17-6 «ضربة جزاء» 10-1 before 16:30, f18-3 «خل تشتغل» 12-1. At his yes: into `queue` and `dates`.
+- Made on 1-1, sent to the owner, wait for his word (posts written in the queues' `texts`): f16-5 «مبيّن عايش» 8-1, h10-23 «نفر ونمشي» 9-1 (channel 1), f17-7 «ضربة جزاء» 10-1 before 16:30, f18-3 «خل تشتغل» 12-1. At his yes: into `queue` and `dates`.
 - Who Wins? has all voices: d10 3-1, d09 4-1, d08 6-1, d11 breakfast 8-1, d05 10-1, d12 islands 13-1; long l02 9-1 (needs `"ok": true` in race/long.json after its test was looked at).
 - f15 «حلقت أباطي» (joke and end chosen by the owner): `farhan-f15-9`, approved by him 1-1, in the queue for 5-1 14:17. If the poem does not go out today its day to fall back on is 6-1.
 - Numbers of channel 1 through Zapier end 5-1. Name change 9-1. Reckoning with the owner 10-1: at least one film over 1,000 views, else the idea of that channel changes.
