@@ -1,0 +1,96 @@
+{
+ "id": "h10",
+ "board": {
+  "askY": [
+   430,
+   560
+  ]
+ },
+ "title": "نفر ونمشي! 😂 #حمني #العراق #تحشيش #كارتون_عراقي #shorts",
+ "idea": "Joke 3 of the week (p09), first drawn Hamni: a minibus that waits for one last passenger. Hamni asks his neighbour: have you been waiting long? I got in as a student. His beard reaches the floor. The last passenger comes, all cheer: is this the one to Bab al-Sharji? No. Sorry. The beard stands up: I get off, I have reached my pension. The driver: two more and we go!",
+ "size": [
+  576,
+  1024
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "at": "shout",
+   "set": "shout",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1720
+  },
+  {
+   "n": 2,
+   "at": "ask",
+   "set": "ask",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1690
+  },
+  {
+   "n": 3,
+   "at": "beard",
+   "set": "beard",
+   "push": 0.0,
+   "own": "draw/home.js",
+   "cap": 1690
+  },
+  {
+   "n": 4,
+   "at": "come",
+   "set": "joy",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1720
+  },
+  {
+   "n": 5,
+   "at": "wrong",
+   "set": "guest",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1690
+  },
+  {
+   "n": 6,
+   "at": "no",
+   "set": "no",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1420
+  },
+  {
+   "n": 7,
+   "at": "sorry",
+   "set": "frozen",
+   "push": 0.03,
+   "own": "draw/home.js",
+   "cap": 1690
+  },
+  {
+   "n": 8,
+   "at": "retire",
+   "set": "leave",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1690
+  },
+  {
+   "n": 9,
+   "at": "two",
+   "set": "again",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1720
+  },
+  {
+   "n": 10,
+   "at": "two>+0.25",
+   "set": "hamni",
+   "push": 0.07,
+   "own": "draw/home.js"
+  }
+ ]
+}

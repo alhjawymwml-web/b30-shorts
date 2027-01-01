@@ -16,7 +16,16 @@ BALL = ("You are a voice actor in a very funny English cartoon with talking coun
 flat = lambda s: re.sub(r"[^ء-يa-z]", "", re.sub("[أإآ]", "ا", s.lower().replace("گ", "ق").replace("چ", "ج").replace("ة", "ه").replace("ى", "ي")))
 
 
-async def act(model, voice, role, cue):
+DOOR = asyncio.Semaphore(3)  # 1-1: nine lines at once -> "You exceeded your current quota", and a film was lost; three at a time, and after such an answer a pause
+
+
+async def act(*q):
+    async with DOOR: a, said = await play(*q)
+    if not len(a): raise ValueError("no sound came")
+    return a, said
+
+
+async def play(model, voice, role, cue):
     import websockets
     pcm, said = b"", ""
     async with websockets.connect(URL, max_size=None, open_timeout=30) as s:
@@ -35,12 +44,12 @@ def trim(a):
     return a[max(0, on[0] - 1200):on[-1] + 2400] if len(on) else a[:0]
 
 
-async def line(ep, k, model, tries=3):
+async def line(ep, k, model, tries=6):
     l = ep["lines"][k]; best = None; before = ep["lines"][k - 1] if k else None
     cue = (f"Before you, {ep['acts'][before['who']].split(',')[0]} has said: «{before['say']}». " if before and before["who"] != l["who"] else "") + f"Now you: {l['act']}. Your line: «{l['say']}»"
     for t in range(tries):
-        try: a, said = await asyncio.wait_for(act(model, ep["voices"][l["who"]][0], ROLE.format(who=ep["acts"][l["who"]], base=ep.get("base", "")), cue), 70)
-        except Exception as x: print("FAIL", model, k, type(x).__name__, str(x)[:160].replace(KEY, "***"), flush=True); await asyncio.sleep(4); continue
+        try: a, said = await asyncio.wait_for(act(model, ep["voices"][l["who"]][0], ROLE.format(who=ep["acts"][l["who"]], base=ep.get("base", "")), cue), 400)
+        except Exception as x: print("FAIL", model, k, type(x).__name__, str(x)[:160].replace(KEY, "***"), flush=True); await asyncio.sleep(20 + 15 * t if "quota" in str(x) else 4); continue
         a = trim(a); n = len(flat(l["say"])); fit = difflib.SequenceMatcher(None, flat(l["say"]), flat(said), autojunk=False).ratio() if said else 0.5; s = len(a) / SR
         q = fit - 0.25 * max(0, s - 0.16 * n - 1.2); print("LINE", model, k, l["who"], round(s, 2), "s fit", round(fit, 2), "|", said.strip()[:90], flush=True)
         if len(a) and (best is None or q > best[0]): best = (q, a)
@@ -68,9 +77,9 @@ async def ball(ep, who, out, model):
     async def one(k, l):
         b = ep["lines"][k - 1] if k else None; best = None
         cue = (f"Just before you, another ball said: «{b['say']}». " if b and b["who"] != who else "You start. " if not k else "You go on. ") + (l["act"] + ". " if l.get("act") else "") + f"Your line: «{l['say']}»"
-        for t in range(4):
-            try: a, said = await asyncio.wait_for(act(model, voice, role, cue), 60)
-            except Exception as x: print("FAIL", name, k, type(x).__name__, str(x)[:160].replace(KEY, "***"), flush=True); await asyncio.sleep(4); continue
+        for t in range(6):
+            try: a, said = await asyncio.wait_for(act(model, voice, role, cue), 400)
+            except Exception as x: print("FAIL", name, k, type(x).__name__, str(x)[:160].replace(KEY, "***"), flush=True); await asyncio.sleep(20 + 15 * t if "quota" in str(x) else 4); continue
             a = trim(a); n = len(flat(l["say"])); fit = difflib.SequenceMatcher(None, flat(l["say"]), flat(said), autojunk=False).ratio() if said else 0.5; s = len(a) / SR
             q = fit - 0.25 * max(0, s - 0.13 * n - 1.4); print("LINE", name, k, round(s, 2), "s fit", round(fit, 2), "|", said.strip()[:80], flush=True)
             if len(a) and (best is None or q > best[0]): best = (q, a)
