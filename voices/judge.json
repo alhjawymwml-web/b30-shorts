@@ -1,0 +1,62 @@
+{
+ "clips": {
+  "tts-now-1": [
+   "talk-f15-24/f15-take1.wav"
+  ],
+  "tts-now-2": [
+   "talk-f15-24/f15-take2.wav"
+  ],
+  "live25-latest": [
+   "lab-1/live-gemini-2.5-flash-native-audio-latest-s.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-latest-s2.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-latest-m.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-latest-s3.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-latest-f.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-latest-s4.wav"
+  ],
+  "live25-sep": [
+   "lab-1/live-gemini-2.5-flash-native-audio-preview-09-2025-s.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-preview-09-2025-s2.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-preview-09-2025-m.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-preview-09-2025-s3.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-preview-09-2025-f.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-preview-09-2025-s4.wav"
+  ],
+  "live25-dec": [
+   "lab-1/live-gemini-2.5-flash-native-audio-preview-12-2025-s.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-preview-12-2025-s2.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-preview-12-2025-m.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-preview-12-2025-s3.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-preview-12-2025-f.wav",
+   "lab-1/live-gemini-2.5-flash-native-audio-preview-12-2025-s4.wav"
+  ],
+  "live31": [
+   "lab-1/live-gemini-3.1-flash-live-preview-s.wav",
+   "lab-1/live-gemini-3.1-flash-live-preview-s2.wav",
+   "lab-1/live-gemini-3.1-flash-live-preview-m.wav",
+   "lab-1/live-gemini-3.1-flash-live-preview-s3.wav",
+   "lab-1/live-gemini-3.1-flash-live-preview-f.wav",
+   "lab-1/live-gemini-3.1-flash-live-preview-s4.wav"
+  ],
+  "live38": [
+   "lab-1/live-gemini-3.8-live-s.wav",
+   "lab-1/live-gemini-3.8-live-s2.wav",
+   "lab-1/live-gemini-3.8-live-m.wav",
+   "lab-1/live-gemini-3.8-live-s3.wav",
+   "lab-1/live-gemini-3.8-live-f.wav",
+   "lab-1/live-gemini-3.8-live-s4.wav"
+  ],
+  "live4": [
+   "lab-1/live-gemini-4-live-s.wav",
+   "lab-1/live-gemini-4-live-s2.wav",
+   "lab-1/live-gemini-4-live-m.wav",
+   "lab-1/live-gemini-4-live-s3.wav",
+   "lab-1/live-gemini-4-live-f.wav",
+   "lab-1/live-gemini-4-live-s4.wav"
+  ]
+ },
+ "video": [
+  "https://www.youtube.com/watch?v=mjqCohSN5ek",
+  "https://www.youtube.com/watch?v=1QUxUfZnjIE"
+ ]
+}

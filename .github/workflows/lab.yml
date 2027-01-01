@@ -1,4 +1,4 @@
-# Which voice models does our free Google key really reach, and how do they act our lines? voices/lab.txt on the work branch starts it. Samples = pre-release lab-N. Posts nothing, costs nothing (the key has no billing).
+# The voice lab: which voice models does our free Google key really reach, how do they act our lines, and which recording sounds most Iraqi? voices/lab.txt on the work branch starts it. Samples = pre-release lab-N. Posts nothing, costs nothing (the key has no billing).
 name: lab
 on:
   push:
@@ -13,6 +13,12 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: |
+          read -r W F < voices/lab.txt  # "models" = which models does the key reach and how do they act; "judge voices/judge.json" = blind ranking of recordings
+          if [ "$W" = judge ]; then
+            which ffmpeg > /dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; }
+            for t in $(python3 -c "import json,sys;print(*{f.split('/')[0] for c in json.load(open(sys.argv[1]))['clips'].values() for f in c})" $F); do gh release download $t -D old/$t < /dev/null; done
+            python3 voices/judge.py $F old; exit 0
+          fi
           python3 -m venv .venv; .venv/bin/pip install -q websockets
           .venv/bin/python voices/lab.py out || true; ls -la out
           if ls out/* > /dev/null 2>&1; then gh release create "lab-${{ github.run_number }}" out/* --prerelease --title "Voice lab" --notes "Test only. Not posted."; fi
