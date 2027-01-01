@@ -2,7 +2,7 @@
  "id": "f15",
  "board": {},
  "title": "راح للحلاق ورجع بنفس الشعر 😂 #العراق #تحشيش #كارتون_عراقي #ابو_فرحان #shorts",
- "idea": "The owner's own joke (1-1): the son comes back from the barber, his mother: what did he cut, your hair is the same. He: I shaved my armpits. Added by us: the order at the barber as a start, and the father who says only the blessing one says after a shave.",
+ "idea": "The owner's own joke (1-1): the son comes back from the barber, his mother: what did he cut, your hair is the same. He: I shaved my armpits. Second end, chosen by the owner 1-1: the father: and the second one? A bush with a bird: the money was not enough. Planted early: the barber tickles him under the sheet.",
  "size": [
   576,
   1024
@@ -18,43 +18,63 @@
   },
   {
    "n": 2,
-   "at": "chair>+0.1",
-   "set": "work",
+   "at": "work",
+   "set": "tickle",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1700
+  },
+  {
+   "n": 3,
+   "at": "work>+0.1",
+   "set": "later",
    "push": 0.04,
    "own": "draw/home.js"
   },
   {
-   "n": 3,
+   "n": 4,
    "at": "home",
    "set": "door",
+   "bare": 1,
    "push": 0.05,
    "own": "draw/home.js"
   },
   {
-   "n": 4,
+   "n": 5,
    "at": "pits",
    "set": "pits",
+   "bare": 1,
    "push": 0.08,
    "own": "draw/home.js",
    "cap": 1740
   },
   {
-   "n": 5,
-   "at": "pits>+0.35",
+   "n": 6,
+   "at": "pits>+0.25",
    "set": "door",
+   "bare": 1,
    "stay": 1,
    "froze": 1,
-   "push": 0.14,
+   "push": 0.08,
    "own": "draw/home.js"
   },
   {
-   "n": 6,
+   "n": 7,
    "at": "dad",
    "set": "tea",
-   "sip": 1.5,
+   "ask": "والثاني",
+   "sip": 99,
    "push": 0.1,
    "own": "draw/home.js",
    "cap": 1700
+  },
+  {
+   "n": 8,
+   "at": "dad>+0.15",
+   "set": "bush",
+   "push": 0.06,
+   "own": "draw/home.js",
+   "cap": 1740
   }
  ]
 }

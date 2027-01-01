@@ -1,0 +1,21 @@
+# Which voice models does our free Google key really reach, and how do they act our lines? voices/lab.txt on the work branch starts it. Samples = pre-release lab-N. Posts nothing, costs nothing (the key has no billing).
+name: lab
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [voices/lab.txt]
+permissions:
+  contents: write
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          python3 -m venv .venv; .venv/bin/pip install -q websockets
+          .venv/bin/python voices/lab.py out || true; ls -la out
+          if ls out/* > /dev/null 2>&1; then gh release create "lab-${{ github.run_number }}" out/* --prerelease --title "Voice lab" --notes "Test only. Not posted."; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
