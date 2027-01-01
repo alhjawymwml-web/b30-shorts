@@ -264,6 +264,6 @@
   {"scene": "z9", "who": "uk", "cam": "c", "f": {"uk": "sad", "ai": "calm"}, "mood": "heart", "say": "Can I... stay with YOU?", "after": 1.0},
   {"scene": "z10", "who": "ai", "cam": "two", "f": {"ai": "shock", "uk": "sad"}, "mood": "rise", "say": "Nobody has ever said that to me.", "after": 1.6},
   {"scene": "e1", "who": "fr", "say": "AHA! I found them! The FIVE!", "at": "five", "cam": "w", "f": {"fr": "happy"}, "mood": "sneak", "fx": [["shutter", "e", 0.9]], "before": 0.4, "after": 0.3},
-  {"scene": "e2", "who": "fv", "say": "We thought it was about LUNCH.", "cam": "w", "f": {"fv": "flat"}, "mood": "stop", "fx": [["cricket", "e", 0.5], ["bleat", "e+0.6", 0.7]], "after": 10.0, "endcard": ["REAL: 1,813 votes to 5, and the policemen sent home.", "REAL: the landing without one shot. And .ai.", "JOKE: the goat, the spoon and the letter shop.", "Not everybody was happy about it. But nobody was hurt."]}
+  {"scene": "e2", "who": "fv", "say": "We thought it was about LUNCH.", "cam": "w", "f": {"fv": "flat"}, "mood": "island", "fx": [["cricket", "e", 0.5], ["bleat", "e+0.6", 0.7]], "after": 10.0, "endcard": ["REAL: 1,813 votes to 5, and the policemen sent home.", "REAL: the landing without one shot. And .ai.", "JOKE: the goat, the spoon and the letter shop.", "Not everybody was happy about it. But nobody was hurt."]}
  ]
 }

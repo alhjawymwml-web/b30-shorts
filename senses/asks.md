@@ -1,6 +1,6 @@
 # What the owner asked for (loaded in every session, made by senses/asks.py)
 
-93 asks since 2026-12-25: 38 done with proof, 34 still owed, 17 standing rules, 2 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
+93 asks since 2026-12-25: 39 done with proof, 33 still owed, 17 standing rules, 2 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
 - **2027-01-01** `a061` فيديو للقاء عزت الشابندر ومها الدوري: نفس كلامهم بالضبط بس مرسوم 2D، لأن العراقيين يرجعون يشوفونه ويتونسون عليه | now: الجولة الأولى «غالب ضد مها» تنزل 1-1 الساعة 14:17، والمالك شافها ووافق
@@ -9,7 +9,6 @@
 - **2027-01-01** `a067` سوي شخصية أبو فرحان قريبة على أبو نعال | now: الروح بس (شعبي، يحچي وجع الناس)، بدون اسمه ولا صوته ولا جمله. أول فيلم بهالروح هو الشعر، 1-1
 - **2027-01-01** `a070` فيلم الشعر 3 من 10 بعين المالك: ماكو هوك قوي بالبداية، والرد لازم يكون نفس الشعر اللي رد بي الشاعر على الزيدي (يكدر يدزه) | now: انعاد: بداية أقوى وشعر الشاعر نفسه. ينزل 1-1 الساعة 21:00
 - **2027-01-01** `a076` اللقاء من جديد: بداية مثل تقديم المصارعين (غالب الشابندر VS مها الدوري)، بس اللقطات المضحكة والقوية، وعدة أجزاء، مو فيديو ممل | now: الجولة الأولى تنزل 1-1 الساعة 14:17. الجولة الثانية بس إذا صعدت الأولى
-- **2027-01-01** `a093` ابقى اشتغل ساعة كاملة لتطوير القنوات (كلها، مو قناة وحدة) | now: بدت الساعة 1-1 الفجر: الأفلام الأربعة الجاية (مبيّن عايش، نفر ونمشي، ضربة جزاء، خل تشتغل) وأصوات Who Wins?
 - **2027-01-02** `a009` قصص غموض 2D قصيرة من تأليفنا: القصة الأولى «لا تفتح الباب» | now: جاهزة وبالطابور
 - **2027-01-02** `a073` گول شنو ناقصك من أدوات: تقلل صرف التوكنز، تسهل الشغل، تتذكر كلشي، حتى ما نبقى بنفس الدائرة يومية وتصير شركة واستوديو ناجح | now: صفحة وحدة تنقرا بكل محادثة (senses/start.md)، الذوق (senses/taste.md)، والعدّاد (senses/ninety.py). باقي 2-1: محادثة قصيرة للمتابعة يفتحها المدير وحده
 - **2027-01-02** `a074` دز رابط الذوق اللي يريده: يوميات كارتونية (بيت أبو حمودي). نتعلم منه الروح والمستوى بدون نسخ: شخصيات بسيطة، عائلة وحارة، قصة | now: الذوق انكتب بـ senses/taste.md. العائلة والبيت مرسومات، وأول فيلم بيهن «حلقت أباطي» ينتظر كلمته
