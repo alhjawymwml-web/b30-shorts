@@ -20,6 +20,7 @@ Read before a joke is written or a picture is chosen. His words are the measure,
 | What | His words | So |
 |---|---|---|
 | The boiler film | "فاشل"، "القصة ما تضحّك" | A story about a thing is no joke |
+| Joke «معلم زايد»: the school wants a curtain, heating oil, a desk, and a spare teacher (1-1) | "ما عجبتني النكته مال معلم زايد" | A list of what is missing is a complaint, no joke. Of the seven he named only this one |
 | The Bologna film (studio, suit, foreign faces) | "بعيد عن الشارع العراقي" | Only places where an Iraqi stood this week |
 | "The system is down" (حمني 2) | taken out | An office sketch without a surprise |
 | First poem film | "3 من 10 ... ماكو hook قوي" | Shock in second 0; the real words, not invented ones |
