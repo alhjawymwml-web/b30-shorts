@@ -4,8 +4,8 @@
  "real": 1,
  "music": false,
  "room": 0.2,
- "title": "ضربة جزاء للعراق والموبايل 1% 😂 #العراق #منتخب_العراق #تحشيش #ابو_فرحان #shorts",
- "idea": "Joke 6 of the week (p04): no electricity, the whole family around a phone in a blanket with one percent: a penalty for Iraq in the last minute. Call the generator man! With what shall I call him? All look at the phone, it dies. In the dark all neighbours roar at once: for us or against us?",
+ "title": "ضربة جزاء والموبايل 1% 😂 #العراق #منتخب_العراق #تحشيش #ابو_فرحان #shorts",
+ "idea": "Joke 6 of the week (p04), new order after the cold viewer (1-1): no electricity, the whole family around a phone with one percent. A penalty in the last minute! Call the generator man! With what shall I call him? The commentator begins to say whose penalty it is, and the phone dies inside the word. In the dark the whole street shouts: for us or against us? Before, the film had already said that it is ours, so the last line made no sense.",
  "base": "Real acting, natural, never like reading. Southern Iraqi Arabic, the rural dialect of Amara and Maysan province, not Baghdad: long singing vowels, the melody goes up and falls at the end of each sentence. The letter kaf in 'chinna' is said ch, qaf is said g.",
  "voices": {
   "s": [
@@ -61,27 +61,31 @@
   {
    "scene": "pen",
    "who": "v",
-   "say": "ضربة جزاء للعراق!",
-   "act": "roars it into the microphone like a radio commentator, fast, the last word Iraq long and proud, two seconds in all",
-   "after": 0.1,
+   "say": "ضربة جزاء!",
+   "act": "screams it into the microphone like a radio commentator who cannot believe it, the second word long, one second in all",
+   "after": 0.12,
    "vol": 1,
    "fx": [
     [
+     "whistle",
+     0.0,
+     0.5
+    ],
+    [
      "cheer",
-     0.1,
+     0.2,
      0.35
     ]
    ],
    "phone": 1,
-   "tight": 0.2,
-   "beat": 2.7
+   "tight": 0.2
   },
   {
    "scene": "last",
    "who": "v",
    "say": "بالدقيقة الأخيرة!",
    "act": "roars on without a breath, even higher, he cannot believe it, fast, one and a half seconds",
-   "after": 0.15,
+   "after": 0.2,
    "vol": 1,
    "fx": [
     [
@@ -114,30 +118,43 @@
    "who": "f",
    "say": "چا بشنو أخابره؟",
    "act": "dead calm and slow, a long tired chaaa: and with what shall I call him?",
-   "after": 3.1,
+   "after": 0.45,
    "vol": 0,
+   "fx": []
+  },
+  {
+   "scene": "whom",
+   "who": "v",
+   "say": "ضربة جزاء للعراق!",
+   "show": "ضربة جزاء لـ...",
+   "stop": "w2+0.16",
+   "act": "out of breath, full of tension he repeats it slowly and announces for whom it is: the last word long",
+   "after": 2.0,
+   "vol": 1,
    "fx": [
     [
      "kick",
-     "e+0.45",
+     0.05,
      0.7
     ],
     [
      "kick",
-     "e+0.9",
+     0.55,
      0.7
     ],
     [
      "off",
-     "e+1.25",
+     "e+0.0",
      1.2
     ],
     [
      "cheer",
-     "e+1.75",
-     1.1
+     "e+0.55",
+     1.2
     ]
-   ]
+   ],
+   "phone": 1,
+   "tight": 0.2
   },
   {
    "scene": "dark",

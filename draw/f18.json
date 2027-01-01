@@ -64,7 +64,7 @@
   },
   {
    "n": 7,
-   "at": "wasta>+0.3",
+   "at": "wasta:تتوسطلك",
    "set": "boss",
    "push": 0.05,
    "own": "draw/home.js"

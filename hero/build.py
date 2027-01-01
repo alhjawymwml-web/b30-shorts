@@ -1,7 +1,7 @@
 """Voices, sounds, times and mouth of a comedy episode: python3 hero/build.py hero/h01.json OUTDIR [--fake]   (run it from the root of the repository)
 Each person has one Gemini file, made by voices/gemini.py ("voice N h01"), or the whole talk is one file: "take": "TAG/FILE" (voices/talk.py, a feeling for every line). --fake uses a tone in place of the voices.
 "show" = the caption, word for word as many words as "say" ("say" of a poem carries vowel signs and long vowels for the voice; nobody wants to read them). "beat": 3.1 = this line lasts so many seconds (stretched by a fifth at most, the pitch stays): the half lines of a poem need the same length. "hall": 0.2 = the echo of a hall. "tempo" of an episode: 1 = as recorded (a poem), else 1.05.
-"group": 3 = words of one caption (else 4). "vol" in a line = louder or quieter than the talk in dB, so that a shout is louder than a whisper."""
+"stop": "w2+0.14" = cut off inside the third word. "group": 3 = words of one caption (else 4). "vol" in a line = louder or quieter than the talk in dB, so that a shout is louder than a whisper."""
 import json, os, re, subprocess, sys, wave
 import numpy as np
 
@@ -60,6 +60,8 @@ for l in ep["lines"]:
     if l.get("beat") and "--fake" not in sys.argv:
         q = min(1.2, max(0.82, len(a) / SR / l["beat"])); b = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"atempo={q:.4f}", "-f", "f32le", "-"], input=a.astype(np.float32).tobytes(), check=True, capture_output=True).stdout
         k = len(a); a = np.frombuffer(b, dtype=np.float32).astype(float); k = len(a) / k; ws = [[w, s * k, d * k] for w, s, d in ws]; print("BEAT", l["scene"], "was", round(len(a) / SR / k, 2), "now", round(len(a) / SR, 2))
+    if l.get("stop"):  # "w2+0.14" = the sound is cut off inside the third word: a phone that dies while somebody speaks
+        q = l["stop"][1:].split("+"); n = int((ws[int(q[0])][1] + float(q[1])) * SR); a = a[:n]; ws = [[w, s, min(d, n / SR - s)] for w, s, d in ws]; print("STOP", l["scene"], "at", round(n / SR, 2))
     dur = len(a) / SR; gap = l.get("after", 0.1)
     if len(ws) > 1 and max(s for _, s, _ in ws) - min(s for _, s, _ in ws) < 0.12:  # the ear did not find the words (a shout): shared out by their letters, else the caption comes too late
         q = [len(w) + 1 + 3 * (w[-1] in "!؟.") for w, _, _ in ws]; b = np.r_[0, np.cumsum(q)] / sum(q) * dur; ws = [[w, float(b[i]), float(b[i + 1] - b[i]) * 0.9] for i, (w, _, _) in enumerate(ws)]; print("SHARED", l["scene"])

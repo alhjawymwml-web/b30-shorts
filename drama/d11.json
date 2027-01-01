@@ -1,0 +1,317 @@
+{
+ "id": "d11",
+ "fps": 60,
+ "intro": "France looks at the breakfast of the whole world and laughs at every plate. Then somebody asks what France eats.",
+ "true": "beans on toast is a real British classic, and in Japan many people love natto, beans that are fermented until they pull long strings. In the Turkish city of Van one breakfast can have dozens of little plates. And in France the first meal of the day is called the little lunch: often a coffee and some bread. Cartoon satire between friends.",
+ "plot": "New shape: a judge who loses his own contest. Nobody takes anything back, nobody says sorry. The insult of second 0 comes back word for word at the end and runs into the first picture.",
+ "ask": "Your country's breakfast in ONE word.",
+ "hashtags": "#countryballs #breakfast #food #france #uk #japan #turkey #usa #whowins #shorts",
+ "tags": [
+  "countryballs",
+  "country balls",
+  "countryball animation",
+  "breakfast around the world",
+  "france",
+  "uk",
+  "japan",
+  "turkey",
+  "usa",
+  "beans on toast",
+  "natto",
+  "who wins",
+  "shorts"
+ ],
+ "source": "https://en.wikipedia.org/wiki/Breakfast_by_country",
+ "tempo": 1.12,
+ "gold": [
+  "THIS",
+  "BEANS",
+  "ROTTEN",
+  "TOY",
+  "FORTY",
+  "PLATES",
+  "ZERO",
+  "COFFEE",
+  "WINDOW",
+  "BREAKFAST"
+ ],
+ "voices": {
+  "fr": [
+   "Zubenelgenubi",
+   "Say like a very proud, very dramatic French chef with a thick French accent, disgusted by everything:"
+  ],
+  "uk": [
+   "Algieba",
+   "Say like a posh, calm English gentleman who is proud of something silly, dry humour:"
+  ],
+  "jp": [
+   "Iapetus",
+   "Say like a polite, quiet, dead serious Japanese man with a light Japanese accent, short words:"
+  ],
+  "us": [
+   "Puck",
+   "Say like a loud, happy American guy who is proud of his food like a child:"
+  ],
+  "tr": [
+   "Fenrir",
+   "Say like a loud, big-hearted Turkish uncle with a Turkish accent, generous and warm:"
+  ]
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "fr",
+   "say": "You eat THIS?! For BREAKFAST?!",
+   "after": 0.2,
+   "mood": "fun",
+   "act": "You lift the lid from a plate in front of England and scream, completely disgusted",
+   "fx": [
+    [
+     "clank",
+     0,
+     0.9
+    ],
+    [
+     "hit",
+     0.02,
+     1
+    ],
+    [
+     "boom",
+     "w:breakfast",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "beans",
+   "who": "uk",
+   "say": "Beans. On bread.",
+   "after": 0.35,
+   "mood": "stop",
+   "act": "Perfectly calm and proud, as if it were the finest food in the world",
+   "fx": [
+    [
+     "tink",
+     0,
+     0.7
+    ],
+    [
+     "cricket",
+     "e+0.05",
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "zero",
+   "who": "fr",
+   "say": "ZERO points!",
+   "after": 0.25,
+   "mood": "fun",
+   "act": "You shout the verdict like a cruel judge on television",
+   "fx": [
+    [
+     "thud",
+     "w:zero",
+     1
+    ],
+    [
+     "hit",
+     "w:points",
+     0.7
+    ]
+   ]
+  },
+  {
+   "scene": "rotten",
+   "who": "jp",
+   "say": "MY beans are ROTTEN.",
+   "after": 0.95,
+   "mood": "stop",
+   "act": "Very polite and quietly proud, you think this is better",
+   "fx": [
+    [
+     "squish",
+     0.0,
+     0.8
+    ],
+    [
+     "pull",
+     "e+0.05",
+     0.9
+    ],
+    [
+     "boing",
+     "e+0.45",
+     1
+    ]
+   ]
+  },
+  {
+   "scene": "toy",
+   "who": "us",
+   "say": "Mine has a TOY in it!",
+   "after": 0.5,
+   "mood": "fun",
+   "act": "Wildly happy like a child at Christmas, you shake a big box",
+   "fx": [
+    [
+     "corn",
+     0,
+     0.9
+    ],
+    [
+     "pop",
+     "w:toy",
+     1
+    ],
+    [
+     "star",
+     "w:toy",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "forty",
+   "who": "tr",
+   "say": "Small breakfast. Only FORTY plates!",
+   "after": 0.95,
+   "mood": "dhol",
+   "act": "Modest at first, then the plates rain down and you are overjoyed",
+   "fx": [
+    [
+     "clank",
+     "w:forty",
+     0.9
+    ],
+    [
+     "clank",
+     "e+0.1",
+     1
+    ],
+    [
+     "clank",
+     "e+0.35",
+     0.9
+    ],
+    [
+     "boom",
+     "e+0.55",
+     1
+    ]
+   ]
+  },
+  {
+   "scene": "ask",
+   "who": "uk",
+   "say": "And what do YOU eat, France?",
+   "after": 0.4,
+   "mood": "stop",
+   "act": "Very polite, with a hidden knife in the voice, slow",
+   "fx": [
+    [
+     "scratch",
+     0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "coffee",
+   "who": "fr",
+   "say": "One coffee.",
+   "after": 0.6,
+   "mood": "valse",
+   "act": "Suddenly quiet, deep and melancholic, like the hero of an old black and white film",
+   "fx": [
+    [
+     "sip",
+     "e+0.08",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "window",
+   "who": "fr",
+   "say": "And I look out of ze window.",
+   "after": 1.1,
+   "act": "Even quieter, full of beautiful sadness, slow, a long sigh",
+   "fx": [
+    [
+     "thunder",
+     0.1,
+     0.25
+    ]
+   ]
+  },
+  {
+   "scene": "all",
+   "who": "us",
+   "say": "ZERO points!",
+   "after": 0.5,
+   "mood": "fun",
+   "act": "You shout it, laughing, the whole world shouts with you",
+   "fx": [
+    [
+     "thud",
+     "w:zero",
+     1
+    ],
+    [
+     "clank",
+     "e+0.1",
+     1
+    ]
+   ]
+  },
+  {
+   "scene": "night",
+   "who": "fr",
+   "say": "Mmm... beans.",
+   "after": 0.55,
+   "before": 0.5,
+   "mood": "sneak",
+   "act": "Secretly, at night, with the mouth full, in love with the taste, almost a whisper",
+   "fx": [
+    [
+     "chomp",
+     -0.45,
+     0.9
+    ],
+    [
+     "chomp",
+     "w:beans",
+     0.6
+    ],
+    [
+     "tick",
+     "e+0.3",
+     1
+    ]
+   ]
+  },
+  {
+   "scene": "caught",
+   "who": "uk",
+   "say": "You eat THIS?!",
+   "after": 0.75,
+   "mood": "stop",
+   "act": "You switch on the light and have caught him; you repeat his own words with delight",
+   "fx": [
+    [
+     "ding",
+     0,
+     0.8
+    ],
+    [
+     "hit",
+     "w:this",
+     0.8
+    ]
+   ]
+  }
+ ]
+}
