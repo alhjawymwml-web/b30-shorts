@@ -5,7 +5,7 @@
  "music": false,
  "room": 0.2,
  "title": "الراتب شاف أمريكا وما شاف بيتنا 😂 #العراق #راتب #رواتب #تحشيش #ابو_فرحان #shorts",
- "idea": "Wish of the owner 2-1 (a094): the oil money comes home from America by plane and the house waits for the salary on the roof. The salary, a small dinar with sunglasses and a suitcase, comes down; the man of the generator, of the internet and of the shop hold signs with the father's name and take it away. The salary saw America and did not see our house.",
+ "idea": "Wish of the owner 2-1 (a094), opening by the owner: the father runs out and screams it came, the son runs after him: who came? The salary! They all run to the airport. It left Basra as oil and comes back from America as a salary with sunglasses. The men of the generator, the internet and the shop are faster. The salary saw America and did not see our house.",
  "base": "Real acting, natural, never like reading. Southern Iraqi Arabic, the rural dialect of Amara and Maysan province, not Baghdad: long singing vowels, the melody goes up and falls at the end of each sentence. The letter kaf in 'chinna' is said ch, qaf is said g.",
  "voices": {
   "f": [
@@ -22,46 +22,119 @@
   ]
  },
  "acts": {
-  "f": "Abu Farhan, 42, a popular father from Amara, dead serious, waits on the roof of his house with binoculars.",
+  "f": "Abu Farhan, 42, a popular father from Amara, mad with joy because his salary lands at the airport.",
   "m": "Umm Farhan, about 45, a mother from Amara, warm, sharp, misses nothing.",
-  "s": "Farhan, 17, lazy cool voice of a teenager."
+  "s": "Farhan, 17, a teenager, runs behind his father."
  },
  "lines": [
   {
    "scene": "spot",
    "who": "f",
-   "say": "إجت! إجت الطيارة! محد يرمش!",
-   "act": "screams with joy from the roof at the first second, like a man who sees rain after ten years; the last two words are a strict order to the family",
-   "after": 0.15,
+   "say": "إجه! إجه! إجه!",
+   "act": "runs out of his house and screams with wild joy and longing, like a man whose son came back after ten years; louder and higher each time, out of breath, the last one very long",
+   "after": 0.1,
+   "vol": 2,
+   "fx": [
+    [
+     "kick",
+     0,
+     0.9
+    ],
+    [
+     "thud",
+     0.05,
+     1.0
+    ]
+   ],
+   "tight": 0.15
+  },
+  {
+   "scene": "who",
+   "who": "s",
+   "say": "بويه! ياهو الإجه؟!",
+   "act": "runs behind his father and shouts after him, out of breath, confused, loud",
+   "after": 0.1,
    "vol": 1,
    "fx": [
     [
-     "wind",
+     "kick",
      0,
+     0.5
+    ],
+    [
+     "kick",
+     0.3,
+     0.5
+    ],
+    [
+     "kick",
+     0.6,
      0.5
     ]
    ],
    "tight": 0.2
   },
   {
-   "scene": "who",
-   "who": "s",
-   "say": "بويه منو جاي؟ خطّار؟",
-   "act": "bored, sleepy teenager, does not care",
-   "after": 0.2,
-   "vol": 0,
-   "fx": [],
-   "tight": 0.3
-  },
-  {
    "scene": "salary",
    "who": "f",
-   "say": "لا بويه.. الراتب! طلع من البصرة نفط، راح لأمريكا، وهسه راجع.",
-   "act": "whispers the first words like a holy secret, proud on 'the salary', then tells the journey like a father whose son comes back from abroad",
+   "say": "الراتب بويه! الراتب!",
+   "act": "shouts back while running, bursting with happiness, almost crying from joy; the second word very long and even higher",
+   "after": 2.3,
+   "vol": 2,
+   "fx": [
+    [
+     "glint",
+     0,
+     0.4
+    ],
+    [
+     "rev",
+     "e+0.05",
+     0.5
+    ],
+    [
+     "kick",
+     "e+0.2",
+     0.6
+    ],
+    [
+     "kick",
+     "e+0.45",
+     0.6
+    ],
+    [
+     "kick",
+     "e+0.7",
+     0.6
+    ],
+    [
+     "kick",
+     "e+0.95",
+     0.6
+    ],
+    [
+     "kick",
+     "e+1.2",
+     0.6
+    ]
+   ],
+   "tight": 0.2
+  },
+  {
+   "scene": "trip",
+   "who": "f",
+   "say": "طلع من البصرة نفط.. ورجع من أمريكا راتب!",
+   "act": "explains fast and very proud, like a father whose son comes back from abroad with a degree",
    "after": 0.2,
-   "vol": 0,
-   "fx": [],
-   "tight": 0.18
+   "vol": 1,
+   "fx": [
+    [
+     "whistle",
+     0.1,
+     0.25
+    ]
+   ],
+   "tight": 0.25
   },
   {
    "scene": "mum",
