@@ -1,2 +1,1 @@
-f16 talk-f16-26/f16-take1.wav farhan-f16-5 code
-h10 talk-h10-28/h10-take1.wav hamni-h10-23 code
+f17 talk-f17-31/f17-take1.wav farhan-f17-6 code
