@@ -16,6 +16,7 @@ BALL = ("You are a voice actor in a very funny English cartoon with talking coun
 flat = lambda s: re.sub(r"[^ء-يa-z]", "", re.sub("[أإآ]", "ا", s.lower().replace("گ", "ق").replace("چ", "ج").replace("ة", "ه").replace("ى", "ي")))
 
 
+SHORT = lambda n: 0.045 * n + 0.15  # seconds: shorter than this, n letters cannot have been said (1-1: "Here. COOKIES." came back in 0.47 s, the end was cut)
 DOOR = asyncio.Semaphore(3)  # 1-1: nine lines at once -> "You exceeded your current quota", and a film was lost; three at a time, and after such an answer a pause
 
 
@@ -51,7 +52,7 @@ async def line(ep, k, model, tries=6):
         try: a, said = await asyncio.wait_for(act(model, ep["voices"][l["who"]][0], ROLE.format(who=ep["acts"][l["who"]], base=ep.get("base", "")), cue), 400)
         except Exception as x: print("FAIL", model, k, type(x).__name__, str(x)[:160].replace(KEY, "***"), flush=True); await asyncio.sleep(20 + 15 * t if "quota" in str(x) else 4); continue
         a = trim(a); n = len(flat(l["say"])); fit = difflib.SequenceMatcher(None, flat(l["say"]), flat(said), autojunk=False).ratio() if said else 0.5; s = len(a) / SR
-        q = fit - 0.25 * max(0, s - 0.16 * n - 1.2); print("LINE", model, k, l["who"], round(s, 2), "s fit", round(fit, 2), "|", said.strip()[:90], flush=True)
+        q = fit - 0.25 * max(0, s - 0.16 * n - 1.2) - 0.5 * (s < SHORT(n)); print("LINE", model, k, l["who"], round(s, 2), "s fit", round(fit, 2), "|", said.strip()[:90], flush=True)
         if len(a) and (best is None or q > best[0]): best = (q, a)
         if q > 0.93: break
     return best[1] if best else None
@@ -82,10 +83,10 @@ async def ball(ep, who, out, model):
             try: a, said = await asyncio.wait_for(act(m, voice, role, ask), 400)
             except Exception as x: print("FAIL", name, k, type(x).__name__, str(x)[:160].replace(KEY, "***"), flush=True); await asyncio.sleep(20 + 15 * t if "quota" in str(x) else 4); continue
             a = trim(a); n = len(flat(l["say"])); fit = difflib.SequenceMatcher(None, flat(l["say"]), flat(said), autojunk=False).ratio() if said else 0.5; s = len(a) / SR
-            q = fit - 0.25 * max(0, s - 0.13 * n - 1.4); print("LINE", name, k, round(s, 2), "s fit", round(fit, 2), "|", said.strip()[:80], flush=True)
+            q = fit - 0.25 * max(0, s - 0.13 * n - 1.4) - 0.5 * (s < SHORT(n)); print("LINE", name, k, round(s, 2), "s fit", round(fit, 2), "|", said.strip()[:80], flush=True)
             if len(a) and (best is None or q > best[0]): best = (q, a)
             if q > 0.95: break
-        return best[1] if best else None
+        return best[1] if best and best[0] > 0.45 else None  # 1-1: Mexico said "¿Qué?" in place of "WHAT?!"
 
     for a in await asyncio.gather(*[one(k, l) for k, l in L]):
         if a is None: return print("NO_TAKE", name, flush=True)
