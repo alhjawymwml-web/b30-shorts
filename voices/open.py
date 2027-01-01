@@ -1,5 +1,5 @@
 """Trial of free speech models that run on GitHub's own machines, without a key and without a daily limit.   python3 voices/open.py ENGINE voices/open.json OUTDIR
-ENGINE: voxcpm (openbmb/VoxCPM2, Apache-2.0) | zonos (Zyphra/ZONOS3-Mini, Apache-2.0). Voices are designed from words or are the model's own voices: never copied from a person."""
+ENGINE: habibi (SWivid/Habibi-TTS, Iraqi, Apache-2.0) | voxcpm (openbmb/VoxCPM2, Apache-2.0) | zonos (Zyphra/ZONOS3-Mini, Apache-2.0). Voices are designed from words or are the model's own voices: never copied from a person."""
 import json, sys, time
 from pathlib import Path
 
@@ -12,6 +12,17 @@ if eng == "voxcpm":
     def say(p, l, ref):
         if ref is None: return m.generate(text=f"({p['design']}){l['say']}", cfg_value=2.0, inference_timesteps=10)
         return m.generate(text=f"({l['act']}){l['say']}", reference_wav_path=str(ref), cfg_value=2.0, inference_timesteps=10)
+elif eng == "habibi":  # SWivid/Habibi-TTS, the Iraqi model (Apache-2.0), trained on people of Iraq; it continues a voice of ours ("ref" = a recording of our own Google voice, never of a person)
+    from importlib.resources import files
+    from cached_path import cached_path
+    from f5_tts.infer.utils_infer import load_model, load_vocoder, preprocess_ref_audio_text
+    from habibi_tts.infer.utils_infer import infer_process
+    from hydra.utils import get_class
+    from omegaconf import OmegaConf
+    g = OmegaConf.load(str(files("f5_tts").joinpath("configs/F5TTS_v1_Base.yaml"))).model; H = "hf://SWivid/Habibi-TTS/Specialized/IRQ/"; vf = str(cached_path(H + "vocab.txt")); V = set(Path(vf).read_text(encoding="utf-8").split("\n")); print("LETTERS", {c: c in V for c in "چگپژؤةى"}, flush=True)
+    m = load_model(get_class("f5_tts.model." + g.backbone), g.arch, str(cached_path(H + "model_100000.safetensors")), mel_spec_type=g.mel_spec.mel_spec_type, vocab_file=vf, device="cpu"); voc = load_vocoder(vocoder_name=g.mel_spec.mel_spec_type, device="cpu"); sr = 24000
+    def say(p, l, ref):
+        r, t = preprocess_ref_audio_text(p["ref"], p["text"]); return infer_process(r, t, l["say"], m, voc, mel_spec_type=g.mel_spec.mel_spec_type, nfe_step=32, device="cpu", dialect_id=None)[0]
 else:
     from huggingface_hub import hf_hub_download
     from safetensors.torch import load_file
