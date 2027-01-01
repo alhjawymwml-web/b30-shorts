@@ -168,7 +168,7 @@
    "who": "ph",
    "say": "High tide... or LOW tide?",
    "act": "raises one eyebrow, slow and sweet, a pause in the middle, she has won with one question",
-   "after": 0.75,
+   "after": 0.6,
    "mood": "sneak",
    "fx": [
     [
@@ -213,7 +213,7 @@
    "who": "uk",
    "say": "I used to have... ALL of them.",
    "act": "looks into the distance, soft and sad, a long sigh, he misses the old days",
-   "after": 0.7,
+   "after": 0.5,
    "mood": "valse",
    "fx": [
     [
@@ -238,7 +238,7 @@
    "who": "se",
    "say": "Two hundred sixty-seven THOUSAND.",
    "act": "says it as if he told the time, calm, flat, no pride at all",
-   "after": 0.6,
+   "after": 0.5,
    "mood": "stop",
    "fx": [
     [
@@ -263,7 +263,7 @@
    "who": "se",
    "say": "Some assembly required.",
    "act": "flat and polite like the last sentence of an advert",
-   "after": 0.8,
+   "after": 0.68,
    "mood": "sneak",
    "fx": [
     [
@@ -288,7 +288,7 @@
    "who": "mn",
    "say": "I have ONE.",
    "act": "tiny, shy and very proud, whispers almost, smiles",
-   "after": 0.7,
+   "after": 0.6,
    "mood": "heart",
    "fx": [
     [

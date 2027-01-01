@@ -30,13 +30,24 @@ def lines(who):  # every line of one ball: its words with their times, and its s
     tag = f"voice-{name}-" + hashlib.sha256((WANT + voice + how + "\n\n".join(say)).encode()).hexdigest()[:8]
     if not f.exists() or (out / f"{name}.tag").read_text() != tag: urllib.request.urlretrieve(f"{REPO}{tag}/voice-{name}.wav", f); (out / f"{name}.tag").write_text(tag)
     ws = [(i, w) for i, l in enumerate(say) for w in l.split() if key(w)]; b = pcm(f, 16000, 0, "apad=pad_dur=0.6").tobytes()
-    def align(words):
-        d = Decoder(samprate=16000, bestpath=False, loglevel="ERROR"); [d.add_word(w, p, True) for w, p in SPELL.items() if d.lookup_word(w) is None]; bad = [w for w in words if d.lookup_word(w) is None]
+    d = Decoder(samprate=16000, bestpath=False, loglevel="FATAL"); [d.add_word(w, p, True) for w, p in SPELL.items() if d.lookup_word(w) is None]
+    def align(words, b=b):
+        bad = [w for w in words if d.lookup_word(w) is None]
         if bad: raise SystemExit(f"Words the aligner does not know: {bad}")
         d.set_align_text(" ".join(words)); d.start_utt(); d.process_raw(b, full_utt=True); d.end_utt(); g = [s for s in d.seg() or [] if not s.word.startswith(("<", "["))]
         return (d.hyp().score, [(s.start_frame / 100, (s.end_frame + 1) / 100) for s in g]) if len(g) == len(words) else (-1e18, [])
-    mine, pre = [key(w) for _, w in ws], [key(w) for w in re.findall(r"[A-Za-z']+", how)]; tries = [align(mine)] + ([align(pre + mine)] if pre else [])
-    k = max(range(len(tries)), key=lambda i: tries[i][0]); t = tries[k][1][len(pre) * k:]; print(f"  {who}: {len(t)} words{', the directions are read aloud and cut' if k else ''}", end="")
+    raw = np.frombuffer(b, dtype="<i2"); z = np.flatnonzero(np.diff(np.r_[0, raw == 0, 0])).reshape(-1, 2); z = [(p, q) for p, q in z if q - p > 8000 and p and q < len(raw)]
+    if len(say) > 1 and len(z) == len(say) - 1:  # acted voices: between two lines stands true silence, so every line is timed alone (1-1: 317 words at once found none and took 18 minutes)
+        t, edge, guess = [], [0, *[(p + q) // 2 for p, q in z], len(raw)], []
+        for i in range(len(say)):
+            y = raw[edge[i]:edge[i + 1]]; w = [key(v) for j, v in ws if j == i]; g = align(w, np.r_[y, np.zeros(9600, "<i2")].astype("<i2").tobytes())[1]
+            if not g:  # not found: the words are spread over the sounding part by their length
+                on = np.flatnonzero(np.abs(y.astype(int)) > 0.05 * np.abs(y.astype(int)).max()) / 16000; n = np.cumsum([0] + [2 + len(v) for v in w]) / sum(2 + len(v) for v in w); g = [(on[0] + (on[-1] - on[0]) * p, on[0] + (on[-1] - on[0]) * q) for p, q in zip(n, n[1:])]; guess.append(say[i])
+            t += [(edge[i] / 16000 + p, edge[i] / 16000 + q) for p, q in g]
+        print(f"  {who}: {len(t)} words in {len(say)} lines{', not heard exactly: ' + ' | '.join(guess) if guess else ''}", end="")
+    else:
+        mine, pre = [key(w) for _, w in ws], [key(w) for w in re.findall(r"[A-Za-z']+", how)]; tries = [align(mine)] + ([align(pre + mine)] if pre else [])
+        k = max(range(len(tries)), key=lambda i: tries[i][0]); t = tries[k][1][len(pre) * k:]; print(f"  {who}: {len(t)} words{', the directions are read aloud and cut' if k else ''}", end="")
     if len(t) != len(ws): raise SystemExit(f"{name}: {len(t)} words found, {len(ws)} written")
     t = [(p / TEMPO, q / TEMPO) for p, q in t]; a = pcm(f, SR, 0, f"atempo={TEMPO}").astype(float) / 32768; res = []
     for i in range(len(say)):
