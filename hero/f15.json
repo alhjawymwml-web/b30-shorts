@@ -89,7 +89,8 @@
      "e+0.15",
      0.5
     ]
-   ]
+   ],
+   "tight": 0.25
   },
   {
    "scene": "home",
@@ -98,7 +99,8 @@
    "act": "a village mother from Amara in the marshes, thick southern accent, starts with a very long singing 'chaaa' (ch as in the English word cheese, never a j), her voice climbs in shock on the word mhalliq, then falls laughing-angry on nafsa; big and alive, like calling over the roofs",
    "after": 0.35,
    "vol": 0,
-   "fx": []
+   "fx": [],
+   "tight": 0.3
   },
   {
    "scene": "pits",
@@ -143,7 +145,8 @@
      "e+0.55",
      0.5
     ]
-   ]
+   ],
+   "tight": 0.6
   },
   {
    "scene": "bush",
