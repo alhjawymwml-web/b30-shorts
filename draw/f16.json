@@ -1,0 +1,80 @@
+{
+ "id": "f16",
+ "board": {
+  "askY": [
+   330,
+   460
+  ]
+ },
+ "title": "أبوي عايش.. بس مو مختوم 😂 #العراق #تحشيش #كارتون_عراقي #ابو_فرحان #shorts",
+ "idea": "Joke 1 of the week (p05): at the window of an office Abu Farhan must bring a paper that his father is alive; the father stands there. He looks alive, but he is not stamped. The clerk stamps his forehead: valid until 31-3. And if something happens before? The owner of the matter must come in person. New tag: the grandfather, silent until then: fine, I will come myself.",
+ "size": [
+  576,
+  1024
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "at": "slam",
+   "set": "slam",
+   "push": 0.04,
+   "own": "draw/home.js",
+   "cap": 1700
+  },
+  {
+   "n": 2,
+   "at": "here",
+   "set": "here",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1690
+  },
+  {
+   "n": 3,
+   "at": "look",
+   "set": "look",
+   "push": 0.03,
+   "own": "draw/home.js",
+   "cap": 1690
+  },
+  {
+   "n": 4,
+   "at": "stamp",
+   "set": "stamp",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1700
+  },
+  {
+   "n": 5,
+   "at": "ask",
+   "set": "ask",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1690
+  },
+  {
+   "n": 6,
+   "at": "owner",
+   "set": "owner",
+   "push": 0.04,
+   "own": "draw/home.js",
+   "cap": 1690
+  },
+  {
+   "n": 7,
+   "at": "grand",
+   "set": "grand",
+   "push": 0.06,
+   "own": "draw/home.js",
+   "cap": 1690
+  },
+  {
+   "n": 8,
+   "at": "grand>+0.55",
+   "set": "line",
+   "push": 0.05,
+   "own": "draw/home.js"
+  }
+ ]
+}

@@ -3,6 +3,7 @@
 const { createCanvas, loadImage } = require("@napi-rs/canvas"), fs = require("fs"), { spawn } = require("child_process"), [EP, N, TM, OUT] = process.argv.slice(2), { who, kit } = require("./house.js");
 const e = JSON.parse(fs.readFileSync(EP)), s = e.shots.find((q) => q.n === +N), tm = JSON.parse(fs.readFileSync(TM)), F = 24, W = 1080, H = 1920, INK = "#15110f", TAU = Math.PI * 2, a = Math.round(s.from * F), n = Math.round(s.to * F) - a;
 const c = createCanvas(W, H), x = c.getContext("2d"); x.lineJoin = x.lineCap = "round"; const { P, E } = kit(x);
+Object.assign(who, require("./people.js"));  // the people of the street
 const mouthOf = (T, w) => { const q = tm.scenes.findLast((z) => z.t <= T + 0.001); return q && q.who === w ? tm.mouth[Math.round(T * F)] || 0 : 0; }, ease = (p) => { p = Math.max(0, Math.min(1, p)); return p * p * (3 - 2 * p); };
 const person = (w, X, Y, z, t, o) => { x.save(); x.translate(X, Y); x.scale(z, z * (1 + 0.006 * Math.sin(t * 2.6))); who[w](x, { blink: (t + X * 0.01) % 2.9 < 0.12, ...o }); x.restore(); };
 const cam = (z, X, Y) => { x.translate(X, Y); x.scale(z, z); x.translate(-X, -Y); }, rect = (X, Y, w, h, f, lw = 8) => { x.beginPath(); x.rect(X, Y, w, h); x.fillStyle = f; x.fill(); if (lw) { x.lineWidth = lw; x.strokeStyle = INK; x.stroke(); } };
@@ -107,6 +108,8 @@ Object.assign(SET, {
     if (v > 0) bird(282, 1600 - 250 * (1 - Math.exp(-v * 12) * Math.cos(v * 20)), 1.25, t); if (g) jungle(...B, t, 1);
     star(898, 1370, 92 * tw); star(984, 1500, 44 / tw); },
 });
+// scenes that belong to one film only stand in draw/ID.js: module.exports = (k) => ({ set(t, T) {...} }), k = the helpers of this file
+const MINE = `${__dirname}/${e.id}.js`; if (fs.existsSync(MINE)) Object.assign(SET, require(MINE)({ x, P, E, s, e, tm, n, F, W, H, INK, TAU, who, kit, person, mouthOf, ease, lerp, cam, rect, burst, at, star, label, bricks, puff, curl, tea, tiles, cast, smile, drop, SET }));
 function draw(i) { const t = i / F, T = s.from + t; x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = "#000"; x.fillRect(0, 0, W, H); cam(1 + (s.push ?? 0.06) * ease(i / n) + 0.05 * Math.exp(-t * 9), 540, 900); SET[s.set](t, T); }
 (async () => {
   if (process.env.FONT) require("@napi-rs/canvas").GlobalFonts.registerFromPath(process.env.FONT, "S");
