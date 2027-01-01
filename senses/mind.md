@@ -6,7 +6,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 - opinion: 0 of 11
 - test: 5.5 of 8
-- numbers: 3 of 7
+- numbers: 4 of 8
 - owner: 0 of 2
 
 (15 of these were filled in on 28-12 from memory, and mistakes are remembered better: only the later ones are a fair count.)
@@ -26,6 +26,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **Shorter holds better in percent, yet views and followers did not follow. Length alone lifts nothing.** (2026-12-27, floor-short)
 - **Neither format carries channel 1. A new figure and a new kind of film is right; do not make more of either.** (2026-12-27, floor-facts)
 - **Films with the same two voices are recorded together, at most four short ones; a film whose shout must be strong is recorded alone or gets the full order for a shout** (2026-12-28, voice-more)
+- **A story on an argument people still talk about goes out at once, before the evergreen one; but 16 likes and 3 comments say it was watched, not loved.** (2026-12-28, photo-early)
 - **a hot subject needs a film finished the same night, or it is not taken** (2026-12-28, pupils-100-50)
 - **Get the figure and the joke settled before drawing a whole film.** (2026-12-28, f04-2d)
 - **ask the owner about the source (the real poem) before writing, not after nine renders** (2026-12-28, poem-first)
@@ -38,7 +39,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 ## Look today
 
-- photo-early: Post the group photo drama (d07) on 30-12 instead of 3-1? We chose: 30-12, Peru moves to 3-1. Expected: more than the middle of the last five Who Wins? films at 48 h
+- nothing
 
 ## Still running
 
@@ -83,6 +84,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-28 | The owner wants Abu Farhan to answer the prime minister in verse. When does it go out, and what kind of answer? | 30-12, three couplets in the same metre and rhyme (tomatoes, salary, generator), the last joke is that he really loses his voice; the film of the marks moves to 1-1, the five minutes to 8-1 | numbers | WRONG: not posted on 30-12: built nine times, the owner gave 3 of 10 for the version we thought ready |
 | 2026-12-28 | The film of 29-12 is 3D and the owner wants 2D: how, with the same recording and one day left? | our own code draws the guest (draw/guest.js), the model only Abu Farhan; two lines are left out | owner | WRONG: The film never went out: the owner changed the joke (no anger) and the figure, and then three days were lost |
 | 2026-12-28 | Which hot topic of 28-12 becomes the next film of Abu Farhan? | pupils, on 30-12 at 14:17; the dollar film moves to 1-1, the electricity film to 5-1 | numbers | WRONG: never posted: the drawing was mended again and again and 30-12 passed |
+| 2026-12-28 | Post the group photo drama (d07) on 30-12 instead of 3-1? | 30-12, Peru moves to 3-1 | numbers | right: d07 had 2,339 views at 43 h; the middle of Who Wins? films is 1,256 |
 | 2026-12-28 | How do we get more free voices and finish films faster? | several films with the same two voices in one Google recording; the open models are tried now for the English channel first | numbers | right: 28-12: four Hamni films in one recording, 2 takes = 2 requests in place of 8; all lines of h01, h02, h03, h05 cut at the right place, films hamni-h01-1, h02-2, h03-2, h05-1 made from them. Same day: 8 films recorded instead of 3 or 4 |
 | 2026-12-28 | First 2D film of أبو فرحان: tomatoes | tomatoes | numbers | WRONG: middle 11 views at 48 h (1 films), hoped for 5,000 |
 | 2026-12-27 | Channel 1: floor stories or facts? | floors | opinion | WRONG: Views on 31-12: floors 1,782 and 1,294, facts 1,992, 1,500, 1,212 and 923. No format of channel 1 leaves the 900 to 2,000 band; floors brought 7 followers from 2 films, facts 8 from 4 |
