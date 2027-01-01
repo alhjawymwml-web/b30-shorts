@@ -1,7 +1,8 @@
 """Google's live models as actors: every line is acted in its own small scene instead of being read.   python3 voices/live.py hero/f15.json OUTDIR TAKES
 Take 1 = the first model for all lines, take 2 = the second, and so on. Words and "act" of the episode stay as they are (voices/talk.py reads the same file). A line is asked again when the words that came back are not the words of the script.
+A ball story: python3 voices/live.py drama/d10.json OUTDIR act -> one file for every ball with the name and the release tag that drama/build.py looks for (tags.txt), so the daily limit of the reading models is not needed for them either.
 Each take is one file with 0.8 s of silence between the lines, so studio/make.py uses it like any other take. Does not touch the daily limit of the reading models. Needs websockets, numpy; key = GitHub secret GEMINI_API_KEY."""
-import asyncio, base64, difflib, json, os, re, sys, wave
+import asyncio, base64, difflib, hashlib, json, os, re, sys, wave
 from pathlib import Path
 import numpy as np
 
@@ -10,7 +11,9 @@ KEY = (os.environ.get("GEMINI_API_KEY") or "").strip() or sys.exit("no key"); SR
 URL = "wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent?key=" + KEY
 ROLE = ("You are a voice actor in an Iraqi cartoon and you only act, you never talk to the person who writes to you. Your role: {who} You speak Iraqi Arabic exactly as it is spoken at home in Iraq, never Egyptian, never Gulf, never standard Arabic: the letter چ is ch as in cheese, گ is a hard g, ق as Iraqis say it. {base}"
         "Each message gives you the situation and, between « and », your line. Act the line once, word for word, with real feeling and the natural melody of an Iraqi talking to family. Nothing before it, nothing after it.")
-flat = lambda s: re.sub(r"[^ء-ي]", "", re.sub("[أإآ]", "ا", s.replace("گ", "ق").replace("چ", "ج").replace("ة", "ه").replace("ى", "ي")))
+BALL = ("You are a voice actor in a very funny English cartoon with talking country balls for people all over the world. You only act, you never talk to the person who writes to you. Your role and way of speaking: {how} Keep this voice and accent in every line. "
+        "Each message gives you the situation and, between « and », your line. Act it once, word for word, with big clear feeling and good timing. Nothing before it, nothing after it, no other sound.")
+flat = lambda s: re.sub(r"[^ء-يa-z]", "", re.sub("[أإآ]", "ا", s.lower().replace("گ", "ق").replace("چ", "ج").replace("ة", "ه").replace("ى", "ي")))
 
 
 async def act(model, voice, role, cue):
@@ -58,4 +61,34 @@ async def main(f, out, takes):
     if not done: sys.exit("NO_TAKE")
 
 
-if __name__ == "__main__": asyncio.run(main(sys.argv[1], Path(sys.argv[2]), int(sys.argv[3])))
+async def ball(ep, who, out, model):
+    voice, how = ep["voices"][who][:2]; L = [(k, l) for k, l in enumerate(ep["lines"]) if l["who"] == who]; say = [l["say"] for _, l in L]; name = ep["id"] + who
+    role = BALL.format(how=re.sub(r"\s*(Read only the lines|Lines:).*$", "", how, flags=re.S).strip().rstrip(":") + "."); W = []
+
+    async def one(k, l):
+        b = ep["lines"][k - 1] if k else None; best = None
+        cue = (f"Just before you, another ball said: «{b['say']}». " if b and b["who"] != who else "You start. " if not k else "You go on. ") + (l["act"] + ". " if l.get("act") else "") + f"Your line: «{l['say']}»"
+        for t in range(4):
+            try: a, said = await asyncio.wait_for(act(model, voice, role, cue), 60)
+            except Exception as x: print("FAIL", name, k, type(x).__name__, str(x)[:160].replace(KEY, "***"), flush=True); await asyncio.sleep(4); continue
+            a = trim(a); n = len(flat(l["say"])); fit = difflib.SequenceMatcher(None, flat(l["say"]), flat(said), autojunk=False).ratio() if said else 0.5; s = len(a) / SR
+            q = fit - 0.25 * max(0, s - 0.13 * n - 1.4); print("LINE", name, k, round(s, 2), "s fit", round(fit, 2), "|", said.strip()[:80], flush=True)
+            if len(a) and (best is None or q > best[0]): best = (q, a)
+            if q > 0.95: break
+        return best[1] if best else None
+
+    for a in await asyncio.gather(*[one(k, l) for k, l in L]):
+        if a is None: return print("NO_TAKE", name, flush=True)
+        r = 20 * np.log10(np.sqrt(np.mean(a[np.abs(a) > 0.02] ** 2)) + 1e-9); W += [np.clip(a * 10 ** ((-18 - r) / 20), -0.97, 0.97), np.zeros(int(0.9 * SR))]
+    with wave.open(str(out / f"voice-{name}.wav"), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.concatenate(W[:-1]) * 32767).astype(np.int16).tobytes())
+    with open(out / "tags.txt", "a") as f: f.write(f"voice-{name}-" + hashlib.sha256(("gemini-3.8-flash-tts" + voice + how + "\n\n".join(say)).encode()).hexdigest()[:8] + f" voice-{name}.wav\n")  # the same tag as drama/build.py
+    print("BALL", name, voice, len(say), "lines", flush=True)
+
+
+async def balls(f, out, model=MODELS[0]):
+    ep = json.load(open(f, encoding="utf-8")); out.mkdir(parents=True, exist_ok=True)
+    for who in ep["voices"]:
+        if any(l["who"] == who for l in ep["lines"]): await ball(ep, who, out, model)
+
+
+if __name__ == "__main__": asyncio.run(balls(sys.argv[1], Path(sys.argv[2])) if sys.argv[3] == "act" else main(sys.argv[1], Path(sys.argv[2]), int(sys.argv[3])))

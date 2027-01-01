@@ -1,0 +1,143 @@
+{
+ "id": "f17",
+ "fps": 24,
+ "real": 1,
+ "music": false,
+ "room": 0.2,
+ "title": "ضربة جزاء للعراق والموبايل 1% 😂 #العراق #منتخب_العراق #تحشيش #ابو_فرحان #shorts",
+ "idea": "Joke 6 of the week (p04): no electricity, the whole family around a phone in a blanket with one percent: a penalty for Iraq in the last minute. Call the generator man! With what shall I call him? All look at the phone, it dies. In the dark all neighbours roar at once: for us or against us?",
+ "base": "Real acting, natural, never like reading. Southern Iraqi Arabic, the rural dialect of Amara and Maysan province, not Baghdad: long singing vowels, the melody goes up and falls at the end of each sentence. The letter kaf in 'chinna' is said ch, qaf is said g.",
+ "voices": {
+  "s": [
+   "Puck",
+   ""
+  ],
+  "v": [
+   "Fenrir",
+   ""
+  ],
+  "m": [
+   "Gacrux",
+   ""
+  ],
+  "f": [
+   "Charon",
+   ""
+  ]
+ },
+ "acts": {
+  "s": "Farhan, 17, a football mad teenager.",
+  "v": "a football commentator on Iraqi television, hoarse with excitement, at the top of his voice.",
+  "m": "Umm Farhan, about 45, a mother from Amara, gives orders to everybody.",
+  "f": "Abu Farhan, 42, a popular father from Amara, dead serious, tired."
+ },
+ "lines": [
+  {
+   "scene": "dont",
+   "who": "s",
+   "say": "لا يطفي! لا يطفي!",
+   "act": "screams at the dying phone as at a patient, panic, his voice breaks, very fast",
+   "after": 0.15,
+   "vol": 2,
+   "fx": [
+    [
+     "kick",
+     0.0,
+     0.9
+    ],
+    [
+     "kick",
+     0.42,
+     0.9
+    ],
+    [
+     "kick",
+     0.84,
+     0.9
+    ]
+   ],
+   "tight": 0.15
+  },
+  {
+   "scene": "pen",
+   "who": "v",
+   "say": "ضربة جزاء للعراق! بالدقيقة الأخيرة!",
+   "act": "roars it into the microphone, fast, the word Iraq very long",
+   "after": 0.15,
+   "vol": 1,
+   "fx": [
+    [
+     "cheer",
+     0.1,
+     0.35
+    ]
+   ],
+   "phone": 1,
+   "tight": 0.2
+  },
+  {
+   "scene": "gen",
+   "who": "m",
+   "say": "خابروا أبو المولدة!",
+   "act": "shouts the order like a general who has just found the solution",
+   "after": 0.35,
+   "vol": 1,
+   "fx": [
+    [
+     "boing",
+     "e+0.02",
+     0.25
+    ]
+   ]
+  },
+  {
+   "scene": "what",
+   "who": "f",
+   "say": "چا بشنو أخابره؟",
+   "act": "dead calm and slow, a long tired chaaa: and with what shall I call him?",
+   "after": 3.1,
+   "vol": 0,
+   "fx": [
+    [
+     "kick",
+     "e+0.45",
+     0.7
+    ],
+    [
+     "kick",
+     "e+0.9",
+     0.7
+    ],
+    [
+     "off",
+     "e+1.25",
+     1.2
+    ],
+    [
+     "cheer",
+     "e+1.75",
+     1.1
+    ]
+   ]
+  },
+  {
+   "scene": "dark",
+   "who": "m",
+   "say": "إلنا لو علينا؟!",
+   "act": "out of the dark, full of tension, louder on the last word: was it for us or against us?",
+   "after": 2.3,
+   "vol": 1,
+   "fx": [
+    [
+     "cricket",
+     "e+0.3",
+     0.35
+    ]
+   ]
+  }
+ ],
+ "end": [
+  "اليوم إلنا لو علينا؟",
+  "اكتب توقعك"
+ ]
+}

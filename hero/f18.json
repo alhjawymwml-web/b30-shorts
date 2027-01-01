@@ -1,0 +1,107 @@
+{
+ "id": "f18",
+ "fps": 24,
+ "real": 1,
+ "music": false,
+ "room": 0.2,
+ "title": "شهادتي لگت شغل گبلي 😂 #العراق #خريجين #تحشيش #ابو_فرحان #shorts",
+ "idea": "Joke 2 of the week (p02): the mother fans the charcoal with his certificate. Mother, no, that is my certificate! Let it work: since you graduated both of you sit at home. A skewer of kebab on it: and that is its daily wage. And me? Talk to it, maybe it puts in a word for you.",
+ "base": "Real acting, natural, never like reading. Southern Iraqi Arabic, the rural dialect of Amara and Maysan province, not Baghdad: long singing vowels, the melody goes up and falls at the end of each sentence. The letter kaf in 'chinna' is said ch, qaf is said g.",
+ "voices": {
+  "s": [
+   "Puck",
+   ""
+  ],
+  "m": [
+   "Gacrux",
+   ""
+  ]
+ },
+ "acts": {
+  "s": "Farhan, 23, a graduate without work, still at home.",
+  "m": "Umm Farhan, about 45, a mother from Amara, warm, sharp, busy, completely serious."
+ },
+ "lines": [
+  {
+   "scene": "fan",
+   "who": "s",
+   "say": "يمّه لااا! هاي شهادتي!",
+   "act": "runs in and screams in horror, the laaa very long, his voice breaks on the last word",
+   "after": 0.2,
+   "vol": 2,
+   "fx": [
+    [
+     "flutter",
+     0.0,
+     0.5
+    ]
+   ],
+   "tight": 0.2
+  },
+  {
+   "scene": "work",
+   "who": "m",
+   "say": "چا خل تشتغل يمّه! من يوم تخرجتوا.. إنتو الثنين گاعدين بالبيت!",
+   "act": "does not stop fanning and does not look up; a long singing chaaa, teasing and warm; the second part like a complaint to the neighbours",
+   "after": 0.35,
+   "vol": 0,
+   "fx": [
+    [
+     "flutter",
+     0.3,
+     0.35
+    ],
+    [
+     "flutter",
+     1.9,
+     0.35
+    ]
+   ],
+   "tight": 0.3
+  },
+  {
+   "scene": "pay",
+   "who": "m",
+   "say": "وهاي يوميتها.",
+   "act": "lays a skewer of kebab on the paper, dry and generous like a boss who pays the wage of the day",
+   "after": 0.5,
+   "vol": 0,
+   "fx": [
+    [
+     "pop",
+     0.05,
+     0.6
+    ]
+   ]
+  },
+  {
+   "scene": "me",
+   "who": "s",
+   "say": "وآني يمّه؟",
+   "act": "small, hurt, a little hope",
+   "after": 0.45,
+   "vol": 0,
+   "fx": []
+  },
+  {
+   "scene": "wasta",
+   "who": "m",
+   "say": "إنت احچي وياها.. بلكي تتوسطلك.",
+   "act": "kind and completely serious advice, lowers her voice like a secret: you talk to it, maybe it puts in a word for you",
+   "after": 2.5,
+   "vol": 0,
+   "fx": [
+    [
+     "glint",
+     "e+0.35",
+     0.4
+    ]
+   ],
+   "tight": 0.45
+  }
+ ],
+ "end": [
+  "شهادتك شنو تشتغل هسه؟",
+  "اكتبها بالتعليقات"
+ ]
+}

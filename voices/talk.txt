@@ -1,1 +1,7 @@
-hero/f15.json live3
+hero/f16.json live2
+hero/f17.json live2
+hero/f18.json live2
+hero/h10.json live2
+drama/d10.json act
+drama/d09.json act
+drama/d08.json act

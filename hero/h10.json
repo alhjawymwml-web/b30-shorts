@@ -1,0 +1,170 @@
+{
+ "id": "h10",
+ "fps": 24,
+ "real": 1,
+ "music": false,
+ "room": 0.2,
+ "title": "نفر ونمشي! 😂 #حمني #العراق #تحشيش #كارتون_عراقي #shorts",
+ "idea": "Joke 3 of the week (p09), first drawn Hamni: a minibus that waits for one last passenger. Hamni asks his neighbour: have you been waiting long? I got in as a student. His beard reaches the floor. The last passenger comes, all cheer: is this the one to Bab al-Sharji? No. Sorry. The beard stands up: I get off, I have reached my pension. The driver: two more and we go!",
+ "base": "Real acting, natural, never like reading. Iraqi Arabic of Baghdad, as in the big garage of Nahda. ",
+ "voices": {
+  "d": [
+   "Fenrir",
+   ""
+  ],
+  "h": [
+   "Zubenelgenubi",
+   ""
+  ],
+  "b": [
+   "Enceladus",
+   ""
+  ],
+  "n": [
+   "Achird",
+   ""
+  ]
+ },
+ "acts": {
+  "d": "the driver, about 45, of a minibus in the crowded garage of Baghdad, hoarse smoker's voice, shouts to the whole garage.",
+  "h": "Hamni, 24, a young man from Baghdad, dry, slow, relaxed, never loud, nothing surprises him any more.",
+  "b": "an old passenger, about 65, dusty hoarse voice, dead serious.",
+  "n": "a man of 35 in a hurry, friendly and polite."
+ },
+ "lines": [
+  {
+   "scene": "shout",
+   "who": "d",
+   "say": "نفر ونمشي! نفر ونمشي!",
+   "act": "shouts it for the thousandth time to the whole garage, singing, full power",
+   "after": 0.15,
+   "vol": 1,
+   "fx": [
+    [
+     "rattle",
+     0.0,
+     0.5
+    ]
+   ],
+   "tight": 0.2
+  },
+  {
+   "scene": "ask",
+   "who": "h",
+   "say": "صارلك هواي؟",
+   "act": "asks the man beside him politely, dry and relaxed",
+   "after": 0.3,
+   "vol": 0,
+   "fx": []
+  },
+  {
+   "scene": "beard",
+   "who": "b",
+   "say": "آني صعدت طالب.",
+   "act": "slow, dusty, dead serious, no self pity",
+   "after": 0.75,
+   "vol": 0,
+   "fx": [
+    [
+     "glint",
+     "e+0.1",
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "come",
+   "who": "b",
+   "say": "إجه النفر! إجه!",
+   "act": "cries out for joy with tears in his voice, like a shipwrecked man who sees a ship",
+   "after": 0.25,
+   "vol": 2,
+   "fx": [
+    [
+     "cheer",
+     0.0,
+     1.0
+    ],
+    [
+     "ta",
+     0.1,
+     0.6
+    ]
+   ],
+   "crowd": 1
+  },
+  {
+   "scene": "wrong",
+   "who": "n",
+   "say": "خويه، هاي باب الشرجي؟",
+   "act": "puts his head in at the door, friendly, in a hurry",
+   "after": 0.4,
+   "vol": 0,
+   "fx": []
+  },
+  {
+   "scene": "no",
+   "who": "d",
+   "say": "لا.",
+   "act": "one short dry word, all the joy is gone",
+   "after": 0.35,
+   "vol": 0,
+   "fx": []
+  },
+  {
+   "scene": "sorry",
+   "who": "n",
+   "say": "العفو.",
+   "act": "polite, already on his way out",
+   "after": 1.35,
+   "vol": 0,
+   "fx": [
+    [
+     "cricket",
+     "e+0.1",
+     0.4
+    ],
+    [
+     "wind",
+     "e+0.0",
+     0.5
+    ]
+   ]
+  },
+  {
+   "scene": "retire",
+   "who": "b",
+   "say": "نازل خويه.. طلعت تقاعد.",
+   "act": "stands up slowly with a tired groan, a little proud",
+   "after": 0.35,
+   "vol": 0,
+   "fx": [
+    [
+     "rattle",
+     0.0,
+     0.2
+    ]
+   ],
+   "tight": 0.45
+  },
+  {
+   "scene": "two",
+   "who": "d",
+   "say": "نفرين ونمشي!",
+   "act": "again full power and singing, as if nothing had happened",
+   "after": 2.4,
+   "vol": 1,
+   "fx": [
+    [
+     "rattle",
+     "e+0.1",
+     0.4
+    ]
+   ]
+  }
+ ],
+ "end": [
+  "شگد أطول انتظار إلك بالكراج؟",
+  "اكتبها بالتعليقات"
+ ]
+}

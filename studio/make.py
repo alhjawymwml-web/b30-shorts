@@ -36,7 +36,7 @@ def plan(o):
 
 said = {k for f in plan(json.loads(Path("senses/plan.json").read_text(encoding="utf-8"))) for k, v in (f.get("checked") or {}).items() if v}  # 1-1: two films in a row went to the owner with these questions unanswered, and both were weak at the start
 if need := [k for k in ("first", "pull", "point", "end") if k not in said]: sys.exit(f"NOT BUILT: {ep} has no answer to {need}: python3 senses/board.py say {ep} ...")
-felt = ep[0] == "h"  # hNN = a puppet film of حمني: stick/hamni/hNN.json holds words and stage, stick/hamni/film.py moves the puppets
+felt = ep[0] == "h" and not Path(f"draw/{ep}.json").exists()  # a Hamni film with draw/hNN.json is drawn by our own code like those of the house (hero/hNN.json has its words); hNN = a puppet film of حمني: stick/hamni/hNN.json holds words and stage, stick/hamni/film.py moves the puppets
 H = json.loads(Path(f"stick/hamni/{ep}.json" if felt else f"hero/{ep}.json").read_text(encoding="utf-8")); D = {"shots": []} if felt else json.loads(Path(f"draw/{ep}.json").read_text(encoding="utf-8"))
 if "/" in talk: H["take"] = talk  # one named take
 elif talk != "-": L = json.loads(Path(fetch(talk + "/listen.json", 0)).read_text(encoding="utf-8")); H["take"] = f"{talk}/{L['best']}"; made["score"] = max(x["score"] for x in L["takes"])

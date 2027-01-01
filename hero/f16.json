@@ -1,0 +1,156 @@
+{
+ "id": "f16",
+ "fps": 24,
+ "real": 1,
+ "music": false,
+ "room": 0.2,
+ "title": "أبوي عايش.. بس مو مختوم 😂 #العراق #تحشيش #كارتون_عراقي #ابو_فرحان #shorts",
+ "idea": "Joke 1 of the week (p05): at the window of an office Abu Farhan must bring a paper that his father is alive; the father stands there. He looks alive, but he is not stamped. The clerk stamps his forehead: valid until 31-3. And if something happens before? The owner of the matter must come in person. New tag: the grandfather, silent until then: fine, I will come myself.",
+ "base": "Real acting, natural, never like reading. ",
+ "voices": {
+  "c": [
+   "Schedar",
+   ""
+  ],
+  "f": [
+   "Charon",
+   ""
+  ],
+  "g": [
+   "Enceladus",
+   ""
+  ]
+ },
+ "acts": {
+  "c": "the clerk, about 50, sits behind the small window of a government office in Baghdad, bored to death, flat and nasal, never surprised, says absurd things as if they were the law.",
+  "f": "Abu Farhan, 42, a popular father from Amara who has been waiting since dawn. Southern Iraqi Arabic, the rural dialect of Amara and Maysan province, not Baghdad: long singing vowels, the melody goes up and falls at the end of each sentence. The letter kaf in 'chinna' is said ch, qaf is said g.",
+  "g": "the grandfather, 80, a gentle old man from Amara with a thin, slow, warm voice, very polite. Southern Iraqi Arabic, the rural dialect of Amara and Maysan province, not Baghdad: long singing vowels, the melody goes up and falls at the end of each sentence. The letter kaf in 'chinna' is said ch, qaf is said g."
+ },
+ "lines": [
+  {
+   "scene": "slam",
+   "who": "c",
+   "say": "روح جيب كتاب إن أبوك عايش!",
+   "act": "he has just slammed his stamp on the desk and shouts it through the window, quick, annoyed, for the hundredth time today",
+   "after": 0.15,
+   "vol": 1,
+   "fx": [
+    [
+     "thud",
+     0.0,
+     1.3
+    ],
+    [
+     "kick",
+     0.0,
+     0.9
+    ]
+   ],
+   "tight": 0.2
+  },
+  {
+   "scene": "here",
+   "who": "f",
+   "say": "چا هذا أبوي! واگف گدامك!",
+   "act": "he cannot believe his ears, hands in the air, half laughing, half angry, a long chaaa at the start, loud on the last word",
+   "after": 0.3,
+   "vol": 1,
+   "fx": [
+    [
+     "boing",
+     0.0,
+     0.3
+    ]
+   ],
+   "tight": 0.25
+  },
+  {
+   "scene": "look",
+   "who": "c",
+   "say": "والله.. مبيّن عايش.. بس مو مختوم.",
+   "act": "he looks the old man slowly up and down like a used car; after wallah one second of serious checking, then he has to admit it, then dry and final: but he is not stamped",
+   "after": 0.25,
+   "vol": 0,
+   "fx": [
+    [
+     "whistle",
+     0.25,
+     0.25
+    ]
+   ],
+   "tight": 0.55
+  },
+  {
+   "scene": "stamp",
+   "who": "c",
+   "say": "عايش! نافذ لغاية واحد وثلاثين ثلاثة.",
+   "act": "he stamps with all his strength on the first word, loud, then he reads the rest very fast in one tone like a machine",
+   "after": 0.55,
+   "vol": 1,
+   "fx": [
+    [
+     "thud",
+     0.0,
+     1.5
+    ],
+    [
+     "kick",
+     0.0,
+     1.0
+    ],
+    [
+     "rattle",
+     0.1,
+     0.4
+    ]
+   ],
+   "show": "عايش! نافذ لغاية 31 - 3.",
+   "tight": 0.3
+  },
+  {
+   "scene": "ask",
+   "who": "f",
+   "say": "وإذا صارله شي قبلها.. بعيد الشر؟",
+   "act": "leans in, worried, low voice: and if something happens to him before that day; the last two words very quick and soft",
+   "after": 0.45,
+   "vol": 0,
+   "fx": [],
+   "tight": 0.4
+  },
+  {
+   "scene": "owner",
+   "who": "c",
+   "say": "لازم يحضر صاحب العلاقة.",
+   "act": "does not even look up from his papers, flat, dry, final",
+   "after": 0.95,
+   "vol": 0,
+   "fx": [
+    [
+     "cricket",
+     "e+0.15",
+     0.35
+    ]
+   ]
+  },
+  {
+   "scene": "grand",
+   "who": "g",
+   "say": "صار.. أجي بنفسي.",
+   "act": "nods politely and calmly, as if he accepts a normal appointment",
+   "after": 2.3,
+   "vol": 0,
+   "fx": [
+    [
+     "glint",
+     "e+0.25",
+     0.4
+    ]
+   ],
+   "tight": 0.5
+  }
+ ],
+ "end": [
+  "شنو أغرب ورقة طلبوها منك؟",
+  "اكتبها بالتعليقات"
+ ]
+}
