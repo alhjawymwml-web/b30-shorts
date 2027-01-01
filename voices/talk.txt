@@ -1,2 +1,1 @@
-hero/f17.json live1
-drama/d11.json act
+drama/d12.json act

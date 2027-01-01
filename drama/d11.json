@@ -22,7 +22,7 @@
   "shorts"
  ],
  "source": "https://en.wikipedia.org/wiki/Breakfast_by_country",
- "tempo": 1.12,
+ "tempo": 1.2,
  "gold": [
   "THIS",
   "BEANS",
@@ -87,7 +87,7 @@
    "scene": "beans",
    "who": "uk",
    "say": "Beans. On bread.",
-   "after": 0.35,
+   "after": 0.2,
    "mood": "stop",
    "act": "Perfectly calm and proud, as if it were the finest food in the world",
    "fx": [
@@ -127,7 +127,7 @@
    "scene": "rotten",
    "who": "jp",
    "say": "MY beans are ROTTEN.",
-   "after": 0.95,
+   "after": 0.72,
    "mood": "stop",
    "act": "Very polite and quietly proud, you think this is better",
    "fx": [
@@ -177,7 +177,7 @@
    "scene": "forty",
    "who": "tr",
    "say": "Small breakfast. Only FORTY plates!",
-   "after": 0.95,
+   "after": 0.78,
    "mood": "dhol",
    "act": "Modest at first, then the plates rain down and you are overjoyed",
    "fx": [
@@ -207,7 +207,7 @@
    "scene": "ask",
    "who": "uk",
    "say": "And what do YOU eat, France?",
-   "after": 0.4,
+   "after": 0.25,
    "mood": "stop",
    "act": "Very polite, with a hidden knife in the voice, slow",
    "fx": [
@@ -222,7 +222,7 @@
    "scene": "coffee",
    "who": "fr",
    "say": "One coffee.",
-   "after": 0.6,
+   "after": 0.4,
    "mood": "valse",
    "act": "Suddenly quiet, deep and melancholic, like the hero of an old black and white film",
    "fx": [
@@ -237,7 +237,7 @@
    "scene": "window",
    "who": "fr",
    "say": "And I look out of ze window.",
-   "after": 1.1,
+   "after": 0.6,
    "act": "Even quieter, full of beautiful sadness, slow, a long sigh",
    "fx": [
     [
@@ -251,7 +251,7 @@
    "scene": "all",
    "who": "us",
    "say": "ZERO points!",
-   "after": 0.5,
+   "after": 0.42,
    "mood": "fun",
    "act": "You shout it, laughing, the whole world shouts with you",
    "fx": [

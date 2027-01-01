@@ -1,0 +1,392 @@
+{
+ "id": "d12",
+ "fps": 60,
+ "intro": "Japan finds seven thousand islands. In Japan. Then everybody has to say how many they have.",
+ "true": "in 2023 Japan counted its islands again with digital maps and found 14,125 of them, more than twice the 6,852 of the old list. Indonesia has about 17,000, the Philippines 7,641, and Sweden more than all of them: 267,570. Mongolia has no sea. Cartoon satire between friends.",
+ "plot": "New shape: a contest of numbers in which every answer is a joke of another kind (lost at home, tide, old days, flat boxes, one in a paddling pool). The winner is not the biggest number. He gives one away, forgets it, and his search is the first picture again.",
+ "ask": "How many islands does YOUR country have? One number.",
+ "hashtags": "#countryballs #japan #philippines #indonesia #sweden #mongolia #geography #whowins #shorts",
+ "tags": [
+  "countryballs",
+  "country balls",
+  "countryball animation",
+  "japan islands",
+  "philippines",
+  "indonesia",
+  "sweden",
+  "mongolia",
+  "geography facts",
+  "who wins",
+  "shorts"
+ ],
+ "source": "https://www.npr.org/2023/02/17/1157546403/japan-islands-double-geographers",
+ "tempo": 1.16,
+ "gold": [
+  "SEVEN",
+  "THOUSAND",
+  "WHERE",
+  "SEVENTEEN",
+  "LOW",
+  "ALL",
+  "ONE",
+  "FOUR",
+  "WHO"
+ ],
+ "voices": {
+  "jp": [
+   "Iapetus",
+   "Say like a polite, quiet, dead serious Japanese man with a light Japanese accent, short words:"
+  ],
+  "us": [
+   "Puck",
+   "Say like a loud, very self-confident American guy who cannot believe his ears:"
+  ],
+  "id": [
+   "Achird",
+   "Say like a cheerful, proud Indonesian guy with a light Indonesian accent who teases his friends:"
+  ],
+  "ph": [
+   "Leda",
+   "Say like a witty, charming Filipina with a light Filipino accent who knows that she has already won:"
+  ],
+  "uk": [
+   "Algieba",
+   "Say like a posh, calm English gentleman with dry humour who remembers better days:"
+  ],
+  "se": [
+   "Schedar",
+   "Say like a calm, flat, very polite Swedish man with a light singing Swedish accent:"
+  ],
+  "mn": [
+   "Enceladus",
+   "Say like a tiny, shy, sweet little guy who is very proud of a very small thing:"
+  ]
+ },
+ "lines": [
+  {
+   "scene": "hook",
+   "who": "jp",
+   "say": "I found SEVEN THOUSAND islands!",
+   "act": "bursts out of the water, out of breath, proud and excited like a boy with a treasure, two seconds",
+   "after": 0.1,
+   "mood": "fun",
+   "fx": [
+    [
+     "splash",
+     0,
+     1
+    ],
+    [
+     "boom",
+     "w:seven",
+     0.9
+    ],
+    [
+     "star",
+     "w:islands",
+     0.7
+    ]
+   ]
+  },
+  {
+   "scene": "where",
+   "who": "us",
+   "say": "WHERE?!",
+   "act": "shouts at once, greedy and shocked, he already wants to go there, under one second",
+   "after": 0.12,
+   "mood": "stop",
+   "fx": [
+    [
+     "scratch",
+     0,
+     0.8
+    ],
+    [
+     "hit",
+     "w:where",
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "home",
+   "who": "jp",
+   "say": "In my country.",
+   "act": "quiet, dry, a little ashamed, as if he had found his glasses on his own nose",
+   "after": 1.0,
+   "mood": "stop",
+   "fx": [
+    [
+     "whoosh",
+     "e+0.0",
+     0.8
+    ],
+    [
+     "pop",
+     "e+0.25",
+     0.9
+    ],
+    [
+     "pop",
+     "e+0.4",
+     0.9
+    ],
+    [
+     "pop",
+     "e+0.55",
+     0.9
+    ],
+    [
+     "cricket",
+     "e+0.7",
+     0.5
+    ]
+   ]
+  },
+  {
+   "scene": "cute",
+   "who": "id",
+   "say": "Cute. I have SEVENTEEN thousand. And you?",
+   "act": "laughs at him, warm and proud, throws the number on the table, then asks the next one",
+   "after": 0.15,
+   "mood": "fiesta",
+   "fx": [
+    [
+     "clank",
+     "w:seventeen",
+     1
+    ],
+    [
+     "thud",
+     "w:thousand",
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "tide",
+   "who": "ph",
+   "say": "High tide... or LOW tide?",
+   "act": "raises one eyebrow, slow and sweet, a pause in the middle, she has won with one question",
+   "after": 0.75,
+   "mood": "sneak",
+   "fx": [
+    [
+     "splash",
+     "w:high",
+     0.6
+    ],
+    [
+     "squish",
+     "w:low",
+     0.6
+    ],
+    [
+     "pop",
+     "e+0.02",
+     0.9
+    ],
+    [
+     "pop",
+     "e+0.12",
+     0.9
+    ],
+    [
+     "pop",
+     "e+0.22",
+     0.9
+    ],
+    [
+     "pop",
+     "e+0.32",
+     0.9
+    ],
+    [
+     "pop",
+     "e+0.42",
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "once",
+   "who": "uk",
+   "say": "I used to have... ALL of them.",
+   "act": "looks into the distance, soft and sad, a long sigh, he misses the old days",
+   "after": 0.7,
+   "mood": "valse",
+   "fx": [
+    [
+     "thunder",
+     0.1,
+     0.3
+    ],
+    [
+     "sip",
+     "e+0.1",
+     0.5
+    ],
+    [
+     "cricket",
+     "e+0.3",
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "swede",
+   "who": "se",
+   "say": "Two hundred sixty-seven THOUSAND.",
+   "act": "says it as if he told the time, calm, flat, no pride at all",
+   "after": 0.6,
+   "mood": "stop",
+   "fx": [
+    [
+     "thud",
+     0,
+     0.8
+    ],
+    [
+     "boom",
+     "e+0.05",
+     1
+    ],
+    [
+     "hit",
+     "e+0.1",
+     0.7
+    ]
+   ]
+  },
+  {
+   "scene": "boxes",
+   "who": "se",
+   "say": "Some assembly required.",
+   "act": "flat and polite like the last sentence of an advert",
+   "after": 0.8,
+   "mood": "sneak",
+   "fx": [
+    [
+     "corn",
+     0,
+     0.7
+    ],
+    [
+     "tick",
+     "e+0.1",
+     0.8
+    ],
+    [
+     "boing",
+     "e+0.35",
+     1
+    ]
+   ]
+  },
+  {
+   "scene": "one",
+   "who": "mn",
+   "say": "I have ONE.",
+   "act": "tiny, shy and very proud, whispers almost, smiles",
+   "after": 0.7,
+   "mood": "heart",
+   "fx": [
+    [
+     "ding",
+     0,
+     0.5
+    ],
+    [
+     "squish",
+     "e+0.1",
+     0.6
+    ],
+    [
+     "heart",
+     "e+0.2",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "gift",
+   "who": "jp",
+   "say": "Here. Take one of mine.",
+   "act": "kind, soft, gives a present, smiles",
+   "after": 0.6,
+   "mood": "heart",
+   "fx": [
+    [
+     "splash",
+     "w:take",
+     0.7
+    ],
+    [
+     "star",
+     "e+0.05",
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "count",
+   "who": "jp",
+   "say": "Fourteen thousand, one hundred, twenty... FOUR?!",
+   "act": "counts aloud, tired and exact, slower and slower, then the last word full of panic",
+   "after": 0.12,
+   "mood": "stop",
+   "fx": [
+    [
+     "tick",
+     0.1,
+     0.7
+    ],
+    [
+     "tick",
+     "w:thousand",
+     0.7
+    ],
+    [
+     "tick",
+     "w:hundred",
+     0.7
+    ],
+    [
+     "tick",
+     "w:twenty",
+     0.7
+    ],
+    [
+     "scratch",
+     "e-0.4",
+     1
+    ]
+   ]
+  },
+  {
+   "scene": "who",
+   "who": "jp",
+   "say": "WHO TOOK IT?!",
+   "act": "screams to the sky, desperate, one second",
+   "after": 1.55,
+   "mood": "dark",
+   "fx": [
+    [
+     "boom",
+     "w:who",
+     1
+    ],
+    [
+     "slurp",
+     "e+0.05",
+     0.5
+    ],
+    [
+     "splash",
+     "e+0.35",
+     1
+    ]
+   ]
+  }
+ ]
+}
