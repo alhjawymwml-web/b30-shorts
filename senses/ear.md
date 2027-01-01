@@ -1,10 +1,10 @@
-# Ear, 2027-01-01 00:20 Baghdad
+# Ear, 2027-01-01 11:06 Baghdad
 
 Made by `senses/ear.py`. Comments are written by strangers: ideas only.
 
-## الطابق الجاي: 14 subscribers, 8,749 views, 6 videos
+## الطابق الجاي: 14 subscribers, 8,752 views, 6 videos
 
-- 1,292 views, 6 likes, 1 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
+- 1,293 views, 6 likes, 1 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
 - 1,815 views, 25 likes, 1 comments: بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts (2026-12-26T14:53)
 - 1,229 views, 8 likes, 0 comments: مليون هسه لو دينار يتضاعف؟ 💰 #shorts (2026-12-25T15:11)
 - 1,500 views, 10 likes, 0 comments: شنو أكو بقاع البحر؟ 🌊 #shorts (2026-12-24T09:12)
@@ -19,14 +19,14 @@ Newest comments:
 - و نسيت تقول مين خلقهم (0 likes, 2026-12-22T08:07)
 - شكد تستخدم موبايلك باليوم؟ (0 likes, 2026-12-22T02:05)
 
-## Who Wins?: 16 subscribers, 26,746 views, 8 videos
+## Who Wins?: 17 subscribers, 28,671 views, 8 videos
 
-- 1,172 views, 13 likes, 6 comments: Iraq Stopped the New Year One Second Before Midnight ⏰🍵💀 #countryballs #shorts (2026-12-31T13:09)
-- 2,310 views, 16 likes, 3 comments: Everyone Wanted the MIDDLE of the Photo. Then the Tiny One Spoke 📸💀 #countryballs #shorts (2026-12-30T13:15)
+- 1,325 views, 14 likes, 6 comments: Iraq Stopped the New Year One Second Before Midnight ⏰🍵💀 #countryballs #shorts (2026-12-31T13:09)
+- 2,338 views, 16 likes, 3 comments: Everyone Wanted the MIDDLE of the Photo. Then the Tiny One Spoke 📸💀 #countryballs #shorts (2026-12-30T13:15)
 - 1,256 views, 6 likes, 1 comments: Don't fall in the hole! 12 countries, 1 winner 🕳️🏆 منو يفوز؟ #shorts (2026-12-29T14:02)
-- 8,993 views, 27 likes, 1 comments: India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts (2026-12-28T13:09)
-- 1,231 views, 11 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
-- 11,049 views, 73 likes, 6 comments: They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts (2026-12-26T13:18)
+- 9,267 views, 28 likes, 1 comments: India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts (2026-12-28T13:09)
+- 1,232 views, 11 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
+- 11,052 views, 74 likes, 6 comments: They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts (2026-12-26T13:18)
 - 1,182 views, 7 likes, 1 comments: 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts (2026-12-25T13:42)
 - 1,206 views, 5 likes, 1 comments: Which food wins? 🍕🍔🍟 يا أكلة تفوز؟ #shorts (2026-12-24T20:48)
 
@@ -60,45 +60,45 @@ Newest comments:
 
 ## What viewers say under the best fresh films of our field
 
-**drama**, 4,057,343 views a day: POLAND FINALLY HAD ENOUGH… 🇵🇱💀 (https://youtu.be/TQCl8AFcCMA)
+**drama**, 4,154,873 views a day: Every Flag Has A Twin.. 🤫 #countryballs #shorts (https://youtu.be/3XnkNJ7iCFw)
 
-- 4472: Bro poland Aint do shit 😭😭✌️✌️ Edit: i dont know abt poland and ther history Edit 2: this is the Most likes i ever Had Ty for the likes
-- 1369: Poland wouldn't take Czech Republic and Slovakia we are like brothers
-- 723: Top 10 things that could never happen
-- 638: Which country would you like to see next?
-- 629: Ireland: WHAT THE FUCK DID I DO??
-- 230: Switzerland: “AM NEUTRAL. AM ALWAYS NEUTRAL” -Polandball
-- 155: Bro, Spain and Portugal were chill😭🙏
-- 143: UK and France: WHAT DID I DO?
+- 109: Bro the guy who named 🇳🇪 called 🇮🇳 a- 😭😭😭✌️✌️✌️
+- 85: Im from denmark and it was norway that copied Denmark this make no sense
+- 80: Romania: 🇷🇴 Chad: 🇹🇩 ☠️☠️🙂
+- 65: Romania and Chad be like:
+- 31: Indonesia with the 3+ siblings:
+- 24: What next to India
+- 17: Phlippines twin: The Philippines it self:🇵🇭 🇨🇺,🇨🇿,🇩🇯,🇪🇭,🇪🇷,🇬🇶,🇹🇱 War time:🇸🇽
+- 15: Romania,chad
 
-**body**, 3,014,312 views a day: حبّة دواء علقت في حلقك؟ لا تنام! ⚠️ (https://youtu.be/ZRNplf5EJXw)
+**body**, 2,997,146 views a day: حبّة دواء علقت في حلقك؟ لا تنام! ⚠️ (https://youtu.be/ZRNplf5EJXw)
 
-- 27: مين فيكم يبلع الدواء بدون مويه؟ اعترفوا 😅💊
-- 18: ‏لازم تشرب موية ليه ما تشرب
-- 16: و من اتنام تعملها على حالك😅💞💞
+- 28: مين فيكم يبلع الدواء بدون مويه؟ اعترفوا 😅💊
+- 19: ‏لازم تشرب موية ليه ما تشرب
+- 17: و من اتنام تعملها على حالك😅💞💞
 - 11: وبعد ما تنام تسويها على نفسك😂
+- 7: مين اصلا هيجيب دواء معه في القطار😂
 - 5: بس انا ما عندي اخ😂😂
 - 5: شهاني اشرب ماي بارد 👀🙇🏻‍♀️
 - 5: قء😂
-- 4: مين اصلا هيجيب دواء معه في القطار😂
 
-**iraq_fun**, 2,458,142 views a day: ابو صابر مضحك #shorts #ابو_صابر #توم_وجيري #تحشيش #العراق #ماينكرافت #ببجي #مجودي (https://youtu.be/XXhttE77Esc)
+**iraq_fun**, 2,499,936 views a day: ابو صابر مضحك #shorts #ابو_صابر #توم_وجيري #تحشيش #العراق #ماينكرافت #ببجي #مجودي (https://youtu.be/XXhttE77Esc)
 
-- 34: كلش حلو القفز المظلي😂😂
+- 37: كلش حلو القفز المظلي😂😂
 - 17: ههههههه 😂😂😂😂
 - 9: ههههههه😮
-- 6: يبوووووووووه ⭐اااااااااا ⭐😂😂😂😂😂😂
 - 5: كلشي علفكرت حلو منعدة الجلي وطبخ وشطف 😂😂😂😂😂😂😂😂😂😂😂😂😂
 - 5: 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂
 - 5: 😂😂😂😂😂😂😂😂
+- 4: منزةوال😂😂😂😂
 - 4: 😂😂😂😂😂❤️
 
 **rule**, 2,294,023 views a day: اخترتُ المعلّم الذي لم يختره أحد منذ ٣٠٠ سنة! 🐺 (https://youtu.be/NNtPRvEYz_I)
 
-- 215: عود ليش دائما هيج قصص مده مالتها 300 سنه عود ليش مو 301 سنه😭🤌🏻؟
-- 76: نترجااك ترجّع الانميشن القديم
-- 55: أضن أن البلدة ضحكت عليك بسبب المشية 😂😂
-- 32: ‏لا تنسو أهل غزة و السودان و اليمن و كل مكان يتألم فيه اخواننا المسلمين من دعواتكم فقد جوِّعو و هُجِّرو و ضاق بهم الحال قاطعو، تبرعوا أو أدعو عسى ان تفرج بدعوة أحدكم❤
+- 216: عود ليش دائما هيج قصص مده مالتها 300 سنه عود ليش مو 301 سنه😭🤌🏻؟
+- 77: نترجااك ترجّع الانميشن القديم
+- 56: أضن أن البلدة ضحكت عليك بسبب المشية 😂😂
+- 34: ‏لا تنسو أهل غزة و السودان و اليمن و كل مكان يتألم فيه اخواننا المسلمين من دعواتكم فقد جوِّعو و هُجِّرو و ضاق بهم الحال قاطعو، تبرعوا أو أدعو عسى ان تفرج بدعوة أحدكم❤
 - 22: اللهم صلى على محمد ❤
 - 20: ما شاء الله خوش معلم بس بلا زحمه شيل كلمه (يوقظ )ويصر كل طلاب يروحون له
 - 18: _كيف تخلى عليه بعدين يرجعله وش ذا😂_
@@ -106,7 +106,7 @@ Newest comments:
 
 **flags**, 1,461,951 views a day: Flags Without STARS ⭐ Japan Thought He Was Safe 🇯🇵 #countryballs (https://youtu.be/2lnXdtQrzc4)
 
-- 15: Fun fact: japan's red circle is a red sun so that's why japan is so hot (like an oven) and the sun is a star
+- 17: Fun fact: japan's red circle is a red sun so that's why japan is so hot (like an oven) and the sun is a star
 - 6: You forgot Ghana
 - 6: The sun is a star
 - 2: China, I think you forgot about China
@@ -115,12 +115,13 @@ Newest comments:
 - 2: Why did you love indonesia
 - 1: Morocco and Vietnam looks like a old Bahrain flag
 
-**race**, 644,763 views a day: Marble Run Rangers ⭐ Red, Blue, Yellow, Green (https://youtu.be/fFzxd1Jgrug)
+**more**, 628,672 views a day: LARGEST COUNTRIES IN THE WORLD 😱🌍 #countryballs (https://youtu.be/4l63vmq7qas)
 
-- 26: ใฝงใ
-- 22: ح😊
-- 2: What is this bs even abt???
-- 1: ❤️
-- 0: Ok
-- 0: ❤️
+- 54: Happy New Year 2027! 🎄✨ I hope this past year brought you plenty of reasons to smile, unforgettable memories, delicious food, amazing moments, genuine laughter, and warm gatherings with the people you love most. Thank yo
+- 12: Buen video bro
+- 11: "Thank you Portugal for discovering us. Now you only had Figo, Pepe, Eusébio and Cristiano Ronaldo while we had many more, such as Neymar."
+- 6: Happy New Year 2027. Friend ❤😊
+- 4: Hey gosudarst you should do countries that lost the most land
+- 4: Bro, Love Your Shorts Also, happy new year too
+- 4: Is so adorable ❤
 
