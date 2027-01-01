@@ -81,6 +81,10 @@ for l, s in zip([l for l in ep["lines"] if not l.get("cut")], S):  # the echo of
     if l.get("hall"):
         i, j = int(s["t"] * SR), int((s["t"] + s["end"]) * SR); d = np.arange(int(1.3 * SR)) / SR; q = R.standard_normal(len(d)) * np.exp(-d * 5.2) * np.minimum(1, d * 60); m = 1 << int(np.ceil(np.log2(j - i + len(q)))); w = np.fft.irfft(np.fft.rfft(voice[i:j], m) * np.fft.rfft(q, m), m)[: min(N - i, j - i + len(q))]
         w *= l["hall"] * np.sqrt(np.mean(voice[i:j] ** 2)) / max(1e-9, np.sqrt(np.mean(w ** 2))); fx[i:i + len(w)] += w
+if ep.get("room"):  # "room": 0.25 = the voices stand in a place, not in a studio: the first echoes of a wall and a tail of a fifth of a second, a quarter as loud as the voice; the mouth does not move by it
+    d = np.arange(int(0.4 * SR)) / SR; q = R.standard_normal(len(d)) * np.exp(-d * 24) * (d > 0.012); q *= 1 / np.sqrt(np.sum(q ** 2))
+    for ms, v in ((9, 0.6), (17, 0.45), (26, 0.35), (41, 0.2)): q[int(ms / 1000 * SR)] += v
+    m = 1 << int(np.ceil(np.log2(N + len(q)))); w = np.fft.irfft(np.fft.rfft(voice, m) * np.fft.rfft(q, m), m)[:N]; w = np.convolve(w, np.ones(5) / 5, "same"); fx += w * ep["room"] * np.sqrt(np.mean(voice ** 2)) / max(1e-9, np.sqrt(np.mean(w ** 2)))
 h = SR / FPS; rms = np.array([np.sqrt(np.mean(voice[int(k * h):int((k + 1) * h)] ** 2)) for k in range(int(N / h))]); m = np.clip((rms - 0.025) / 0.19, 0, 1) ** 0.75
 json.dump({"total": round(t, 3), "scenes": S, "words": W, "mouth": [round(float(v), 2) for v in m]}, open(f"{out}/t.json", "w"), ensure_ascii=False)
 
