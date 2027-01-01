@@ -7,44 +7,44 @@
   ]
  },
  "title": "الراتب شاف أمريكا وما شاف بيتنا 😂 #العراق #راتب #رواتب #تحشيش #ابو_فرحان #shorts",
- "idea": "Wish of the owner 2-1 (a094): the oil money comes home from America by plane and the house waits for the salary on the roof. The salary, a small dinar with sunglasses and a suitcase, comes down; the man of the generator, of the internet and of the shop hold signs with the father's name and take it away. The salary saw America and did not see our house.",
+ "idea": "Wish of the owner 2-1 (a094), opening by the owner: the father runs out and screams it came, the son runs after him: who came? The salary! They all run to the airport. It left Basra as oil and comes back from America as a salary with sunglasses. The men of the generator, the internet and the shop are faster. The salary saw America and did not see our house.",
  "size": [
   576,
   1024
  ],
  "shots": [
   {
-   "n": 1,
    "at": "spot",
-   "set": "spot",
+   "set": "burst",
    "own": "draw/home.js",
+   "push": 0.02,
    "cap": 1560,
-   "push": 0.05
+   "n": 1
   },
   {
-   "n": 2,
-   "at": "spot:محد",
-   "set": "family",
-   "own": "draw/home.js",
-   "push": 0.04
-  },
-  {
-   "n": 3,
    "at": "who",
-   "set": "bored",
+   "set": "chase",
    "own": "draw/home.js",
-   "push": 0.04
+   "push": 0.03,
+   "n": 2
   },
   {
-   "n": 4,
    "at": "salary",
-   "set": "holy",
+   "set": "salary",
    "own": "draw/home.js",
-   "push": 0.06
+   "push": 0.05,
+   "n": 3
+  },
+  {
+   "at": "salary>+0.05",
+   "set": "rush",
+   "own": "draw/home.js",
+   "push": 0.03,
+   "n": 4
   },
   {
    "n": 5,
-   "at": "salary:طلع",
+   "at": "trip",
    "set": "trip",
    "own": "draw/home.js",
    "push": 0.03,
