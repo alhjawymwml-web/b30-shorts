@@ -145,8 +145,10 @@ def find(c, v):
 
 def test():
     st, q = load(STATE), load(QUEUE)
-    zernio.account(st["youtube"], st.get("handle", ""))
+    free = zernio.account(st["youtube"], st.get("handle", ""))
     good, bad = channels(st["youtube"])
+    if free:
+        good.pop("youtube", None), bad.pop("youtube", None)  # YouTube goes through Zernio; Buffer need not know the channel
     v = video((q["queue"] or q["posted"])[0])
     for s, c in good.items():
         try:
@@ -162,7 +164,7 @@ def test():
             bad[s] = str(e)
     if bad:
         raise Stop("TEST_FAILED " + " | ".join(f"{s}: {m}" for s, m in bad.items()))
-    print("TEST_OK all three channels work. Nothing was posted.")
+    print("TEST_OK all channels work. Nothing was posted.")
 
 
 def commit():
