@@ -37,7 +37,7 @@ Everything 2D. أبو فرحان: forty, moustache, dishdasha, voice Charon, act
 - Who Wins? has all voices: d10 3-1, d09 4-1, d08 6-1, d11 breakfast 8-1, d05 10-1, d12 islands 13-1; long l02 9-1 (tested, looked at, ok).
 - f15 «حلقت أباطي» (joke and end chosen by the owner): `farhan-f15-9`, approved by him 1-1, in the queue for 5-1 14:17. If the poem does not go out today its day to fall back on is 6-1.
 - Numbers of channel 1 through Zapier end 5-1. Name change 9-1. Reckoning with the owner 10-1: at least one film over 1,000 views, else the idea of that channel changes.
-- **YouTube (1-1):** the free Buffer refuses YouTube now. أبو فرحان: the owner connects it at Zernio (asked 1-1); then run farhan-post `mode=daily`: one waiting film (`missed` in farhan/state.json) goes out per run. Channel 1: on its day, after b30 posted TikTok and Instagram, upload by hand with Zapier `youtube_upload_video` (until 5-1), then clear `missed` in b30/state.json and put the link in its log. From 9-1 a new way is needed.
+- **YouTube:** the free Buffer refuses YouTube since 29-12. أبو فرحان goes there through Zernio by itself (connected 2-1, both free places are full now); round 1 goes to YouTube on 6-1 after 14:00 by itself (`missed` with `from` in farhan/state.json). Channel 1: on its day, after b30 posted TikTok and Instagram, upload by hand with Zapier `youtube_upload_video` (until 5-1), then clear `missed` in b30/state.json and put the link in its log. From 9-1 a new way is needed.
 - He opens TikTok and Facebook for أبو فرحان; at his «تم» check Buffer and add it to `services` in `farhan/state.json`.
 
 ## Only once (due 2-1, `ninety.py` asks for it)
