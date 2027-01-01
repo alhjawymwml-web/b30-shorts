@@ -61,7 +61,7 @@
    "after": 0.2,
    "vol": 0,
    "fx": [],
-   "tight": 0.35
+   "tight": 0.18
   },
   {
    "scene": "mum",
@@ -89,7 +89,7 @@
    "who": "f",
    "say": "هلااا بالغالي! تعال بحضني!",
    "act": "shouts with open arms, almost crying from love, the welcome very long",
-   "after": 2.6,
+   "after": 3.5,
    "vol": 1,
    "fx": [
     [
@@ -99,12 +99,22 @@
     ],
     [
      "thud",
-     "e+0.55",
+     "e+0.15",
+     1.0
+    ],
+    [
+     "thud",
+     "e+0.43",
+     1.0
+    ],
+    [
+     "thud",
+     "e+0.71",
      1.0
     ],
     [
      "rev",
-     "e+1.2",
+     "e+2.05",
      0.5
     ]
    ],
@@ -115,13 +125,23 @@
    "who": "f",
    "say": "الراتب شاف أمريكا.. وما شاف بيتنا.",
    "act": "quiet, dry, broken; a pause in the middle; not crying, the saddest joke of his life",
-   "after": 2.4,
+   "after": 2.7,
    "vol": 0,
    "fx": [
     [
      "cricket",
      "e+0.35",
      0.35
+    ],
+    [
+     "flutter",
+     "e+1.05",
+     0.6
+    ],
+    [
+     "boing",
+     "e+1.15",
+     0.25
     ]
    ],
    "tight": 0.7

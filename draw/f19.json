@@ -94,7 +94,7 @@
   },
   {
    "n": 12,
-   "at": "hug>+1.3",
+   "at": "hug>+2.05",
    "set": "gone",
    "own": "draw/home.js",
    "push": 0.03
