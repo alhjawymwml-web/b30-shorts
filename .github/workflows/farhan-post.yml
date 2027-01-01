@@ -55,6 +55,7 @@ jobs:
       - run: python3 b30/post.py "$MODE"
         env:
           GH_TOKEN: ${{ github.token }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY_FARHAN }}
           STATE: farhan/state.json
           QUEUE: farhan/queue.json

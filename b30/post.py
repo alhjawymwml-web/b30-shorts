@@ -8,6 +8,8 @@ Every problem ends with exit code 1, so GitHub marks the run as failed and sends
 """
 import json, os, subprocess, sys, time, urllib.error, urllib.request
 
+import zernio
+
 API = "https://api.buffer.com"
 REPO = os.environ.get("GITHUB_REPOSITORY", "alhjawymwml-web/b30-shorts")
 SERVICES = ["youtube", "tiktok", "instagram"]
@@ -17,6 +19,7 @@ WAIT_HOURS = int(os.environ.get("GAP") or 16)      # at most one video in this t
 GIVE_UP_HOURS = 20   # after this, a platform that keeps failing is left out and the next video may go
 POLL_SECONDS, POLL_TIMES = 20, 30
 AI_LINE = "الصوت مولّد بالذكاء الاصطناعي."
+CLOSED = "not available on the Free plan"   # Buffer since 29-12-2026 for YouTube: such a film is kept under "missed" and goes out by b30/zernio.py once the channel is connected there
 DONE, BUSY = {"sent"}, {"scheduled", "sending"}
 
 
@@ -142,6 +145,7 @@ def find(c, v):
 
 def test():
     st, q = load(STATE), load(QUEUE)
+    zernio.account(st["youtube"], st.get("handle", ""))
     good, bad = channels(st["youtube"])
     v = video((q["queue"] or q["posted"])[0])
     for s, c in good.items():
@@ -178,8 +182,30 @@ def commit():
     raise Stop("PUSH_FAILED: queue.json was not saved")
 
 
+def late(st):
+    """Films that Buffer refused for YouTube go out through Zernio, one in a run, as soon as the channel is connected there."""
+    m = next((x for x in st.get("missed", []) if "youtube" in x["services"]), None)
+    acc = m and zernio.account(st["youtube"], st.get("handle", ""))
+    if not acc:
+        return
+    link = zernio.post(acc, m["tag"], video(m["tag"]))
+    m["services"].remove("youtube")
+    st["missed"] = [x for x in st["missed"] if x["services"]]
+    for x in [st.get("current") or {}] + st.get("log", []):
+        if x.get("tag") == m["tag"]:
+            x["done"]["youtube"] = {"id": "zernio", "status": "sent", "link": link}
+    save(STATE, st)
+    commit()
+    print("LATE_OK", m["tag"], "youtube:", link)
+
+
 def daily(now=time.time):
     st, q = load(STATE), load(QUEUE)
+    if st["enabled"]:
+        try:
+            late(st)
+        except (zernio.Zernio, OSError, Stop) as e:
+            print("::warning::LATE_NOT_OK", e)
     if not st["enabled"]:
         print("OFF: b30/state.json has enabled false, so Zapier still does the posting")
         return
@@ -223,8 +249,22 @@ def daily(now=time.time):
     wait = {}
     for s in SERVICES:
         old = cur["done"].get(s, {})
-        if old.get("status") in DONE or s not in good:
+        if old.get("status") in DONE or (s not in good and s != "youtube"):
             continue
+        if s == "youtube":
+            try:
+                acc = zernio.account(st["youtube"], st.get("handle", ""))
+                if acc:
+                    cur["done"][s] = {"id": "zernio", "status": "sent", "link": zernio.post(acc, cur["tag"], v)}
+                    print("youtube: sent", cur["done"][s]["link"])
+                    save(STATE, st)
+                    bad.pop(s, None)
+                    continue
+            except zernio.Zernio as e:  # it may have been made there, so Buffer must not try as well
+                bad[s] = str(e)
+                continue
+            if s not in good:
+                continue
         try:
             p = find(good[s], v)
             if not p:
@@ -263,6 +303,13 @@ def daily(now=time.time):
         finish(st, q, cur["tag"], int(now()))
         commit()
         print("POSTED", cur["tag"], "| left in queue:", len(q["queue"]))
+        return
+    left = [s for s in SERVICES if cur["done"].get(s, {}).get("status") not in DONE]
+    if left == ["youtube"] and CLOSED in bad.get("youtube", ""):
+        st.setdefault("missed", []).append({"tag": cur["tag"], "services": left})
+        finish(st, q, cur["tag"], cur["since"])
+        commit()
+        print("::warning::KEPT_FOR_YOUTUBE", cur["tag"], "is out everywhere else. Buffer's free plan refuses YouTube; it goes out when the channel is connected at Zernio")
         return
     save(STATE, st)
     commit()
