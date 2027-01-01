@@ -331,34 +331,29 @@
   {
    "scene": "count",
    "who": "jp",
-   "say": "Fourteen thousand, one hundred, twenty... FOUR?!",
-   "act": "counts aloud, tired and exact, slower and slower, then the last word full of panic",
-   "after": 0.12,
+   "say": "Wait... one is MISSING!",
+   "act": "stops counting in the middle, a small worried voice, then the last word full of panic",
+   "after": 0.1,
    "mood": "stop",
    "fx": [
     [
      "tick",
-     0.1,
+     0.05,
      0.7
     ],
     [
      "tick",
-     "w:thousand",
+     0.25,
      0.7
     ],
     [
      "tick",
-     "w:hundred",
-     0.7
-    ],
-    [
-     "tick",
-     "w:twenty",
+     0.45,
      0.7
     ],
     [
      "scratch",
-     "e-0.4",
+     "w:missing",
      1
     ]
    ]
@@ -388,5 +383,10 @@
     ]
    ]
   }
- ]
+ ],
+ "spell": {
+  "filipina": "F IH L AH P IY N AH",
+  "filipino": "F IH L AH P IY N OW",
+  "sixtyseven": "S IH K S T IY S EH V AH N"
+ }
 }

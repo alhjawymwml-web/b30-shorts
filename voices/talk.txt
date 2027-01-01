@@ -1,1 +1,1 @@
-drama/d12.json act
+drama/d12.json act jp
