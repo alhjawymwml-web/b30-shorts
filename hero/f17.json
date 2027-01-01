@@ -73,7 +73,8 @@
     ]
    ],
    "phone": 1,
-   "tight": 0.2
+   "tight": 0.2,
+   "beat": 2.7
   },
   {
    "scene": "last",
@@ -90,7 +91,8 @@
     ]
    ],
    "phone": 1,
-   "tight": 0.2
+   "tight": 0.2,
+   "beat": 1.75
   },
   {
    "scene": "gen",

@@ -1,3 +1,3 @@
-drama/d10.json act in,pc
-drama/d09.json act nl
-hero/f17.json live1
+drama/d10.json act mx
+drama/d08.json act dk
+drama/l02.json act
