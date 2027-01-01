@@ -22,7 +22,7 @@ Plan and what is late: `python3 senses/board.py` (long: `| head -20`).
 6. Before it is sent, look at the whole film as a stranger and tell him honestly its weakest thing. A weak film is not sent: made anew or cancelled, the day stays empty.
 7. Black comedy, fun and bitter life together, one real pain with a number, for one group of people (`senses/plan90.md`). Every Thursday: seven jokes with numbers, he picks; what worked, what failed, why.
 8. `senses/board.py say ID '{"checked":{...}}'`: without first, pull, point, end `studio/make.py` builds nothing.
-Everything 2D. أبو فرحان: forty, moustache, dishdasha, voice Charon, acted (see the machine), with the southern `base` of `hero/f15.json`, says «عمك», `draw/house.js` (family), `draw/home.js` (scenes). Hamni waits until أبو فرحان has one film that works; then serious guest, no studio.
+Everything 2D. أبو فرحان: forty, moustache, dishdasha, voice Charon, acted (see the machine), with the southern `base` of `hero/f15.json`, says «عمك», `draw/house.js` (family), `draw/home.js` (scenes). **Hamni is made new** (owner, 2-1): all planned films of channel 1 are cancelled, new drawing in the style of أبو فرحان (`draw/hamni4.js`, four looks, he chooses), nature mixed from أبو نمر, أبو خنجر, أبو حمره, الميرزا: never their names, faces, sentences.
 
 ## The machine
 - words `hero/fNN.json` + shots `draw/fNN.json` -> voices: `voices/talk.txt` "hero/fNN.json live1" (Google's live models ACT each line; the owner chose this voice blind on 1-1; free at any hour; write `acts` for every person and a situation in every `act`) -> release talk-fNN-RUN (listen.json) -> film: `studio/make.txt` "fNN talk-fNN-RUN/fNN-takeK.wav farhan-fNN-NEWNUMBER code" -> release. Each starts by a push. Try the pictures first: `STILLS=0.5 node draw/home.js ...`.
@@ -32,8 +32,8 @@ Everything 2D. أبو فرحان: forty, moustache, dishdasha, voice Charon, act
 - Never: payment, keys in files, flags with holy text (Iraq = plain ball), match footage, photo or copied voice of a real person, swearing, sect, party, war, death.
 
 ## State now
-- Ready: f14 round 1 (1-1 14:17), d04 (1-1 16:07), f11 poem (1-1 21:00: set its date to 1-1 after round 1 is out, `mode=daily`, `gap=5`), s01 and l01 (2-1), s02 (4-1).
-- Made on 1-1, sent to the owner, wait for his word (posts written in the queues' `texts`): f16-5 «مبيّن عايش» 8-1, h10-23 «نفر ونمشي» 9-1 (channel 1), f17-7 «ضربة جزاء» 10-1 before 16:30, f18-3 «خل تشتغل» 12-1. At his yes: into `queue` and `dates`.
+- Ready: l01 (2-1 18:37). Channel 1 has nothing planned until the new Hamni is there.
+- Made on 1-1, sent to the owner, wait for his word (posts written in the queues' `texts`): f16-5 «مبيّن عايش» 8-1, f17-7 «ضربة جزاء» 10-1 before 16:30, f18-3 «خل تشتغل» 12-1. At his yes: into `queue` and `dates`. h10 «نفر ونمشي» waits for the new drawing.
 - Who Wins? has all voices: d10 3-1, d09 4-1, d08 6-1, d11 breakfast 8-1, d05 10-1, d12 islands 13-1; long l02 9-1 (tested, looked at, ok).
 - f19 «الراتب شاف أمريكا» (opening by the owner, he said "باجر" 2-1, over the quiet days): `farhan-f19-4` posts 2-1 at 21:00 (`hours` in farhan/queue.json holds it until then).
 - f15 «حلقت أباطي» (joke and end chosen by the owner): `farhan-f15-9`, approved by him 1-1, in the queue for 5-1 14:17.
