@@ -1,0 +1,21 @@
+# From which country do our voices sound? An open classifier hears the takes of releases (voices/accent.py). The model runs without any key. Posts nothing.
+name: accent  # voices/accent.txt on the work branch: first line = how many clips of real people per country measure the tool itself (0 = none), then one release a line: "talk-f15-24"
+on:
+  push:
+    branches: [claude/wonderful-pascal-u19bq2]
+    paths: [voices/accent.txt]
+permissions:
+  contents: read
+jobs:
+  accent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - run: sed 1d voices/accent.txt | while read -r t _; do mkdir -p old/$t; gh release download "$t" -p "*.wav" -p "*.mp3" -D old/$t < /dev/null || echo "nothing in $t"; done; find old -type f | wc -l
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          (which ffmpeg > /dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; }) &
+          python3 -m venv .venv; .venv/bin/pip install -q torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu; .venv/bin/pip install -q transformers datasets soundfile numpy; wait
+          .venv/bin/python voices/accent.py old $(head -1 voices/accent.txt)
