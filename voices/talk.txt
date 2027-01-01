@@ -1,1 +1,2 @@
 hero/f15.json 3
+# f15 with the second armpit, 1-1

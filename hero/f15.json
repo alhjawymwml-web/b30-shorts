@@ -4,7 +4,7 @@
  "real": 1,
  "music": false,
  "title": "راح للحلاق ورجع بنفس الشعر 😂 #العراق #تحشيش #كارتون_عراقي #ابو_فرحان #shorts",
- "idea": "The owner's own joke (1-1): the son comes back from the barber, his mother: what did he cut, your hair is the same. He: I shaved my armpits. Added by us: the order at the barber as a start, and the father who says only the blessing one says after a shave.",
+ "idea": "The owner's own joke (1-1): the son comes back from the barber, his mother: what did he cut, your hair is the same. He: I shaved my armpits. Second end, chosen by the owner 1-1: the father: and the second one? A bush with a bird: the money was not enough. Planted early: the barber tickles him under the sheet.",
  "base": "Southern Iraqi Arabic, the rural dialect of Amara and Maysan province, not Baghdad: long singing vowels, the melody goes up and falls at the end of each sentence, quick and full of breath, as an old-style village storyteller in an Iraqi TV comedy. The letter kaf in 'chinna' is said ch, qaf is said g. Real acting, natural, never like reading. ",
  "voices": {
   "f": [
@@ -26,8 +26,8 @@
   "s": "Farhan, 17, lazy cool voice of a teenager."
  },
  "end": [
-  "منو من ربعك هيچ؟",
-  "دزله الفيديو"
+  "منو أكثر واحد مشعّر بربعك؟",
+  "دزه إله"
  ],
  "lines": [
   {
@@ -35,7 +35,7 @@
    "who": "s",
    "say": "حجي! سويني عريس!",
    "act": "shouts it at once, full of energy and excitement, like a man on his wedding day, very fast, loud",
-   "after": 2.3,
+   "after": 0.2,
    "vol": 1,
    "fx": [
     [
@@ -45,57 +45,57 @@
     ],
     [
      "snip",
-     "e+0.1",
+     "e-0.3",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "work",
+   "who": "s",
+   "say": "ههههه.. حجي لا تدغدغني!",
+   "act": "the barber tickles him under the arms: he bursts out in helpless high giggles, the words are squeezed out between the laughs, out of breath, very quick",
+   "after": 0.85,
+   "vol": 1,
+   "fx": [
+    [
+     "snip",
+     0.1,
      0.8
     ],
     [
-     "pop",
-     "e+0.1",
-     0.5
+     "snip",
+     0.45,
+     0.8
     ],
     [
      "snip",
-     "e+0.45",
+     0.8,
      0.8
     ],
     [
      "wind",
-     "e+0.45",
-     0.7
-    ],
-    [
-     "snip",
-     "e+0.85",
-     0.8
+     "e-0.2",
+     0.6
     ],
     [
      "pop",
-     "e+0.85",
+     "e+0.05",
      0.5
     ],
     [
-     "snip",
-     "e+1.05",
-     0.8
-    ],
-    [
      "flutter",
-     "e+1.25",
-     0.6
-    ],
-    [
-     "glint",
-     "e+1.7",
-     0.6
+     "e+0.15",
+     0.5
     ]
    ]
   },
   {
    "scene": "home",
    "who": "m",
-   "say": "جا شنو محلّق؟ شو شعرك باقي نفسه!",
-   "act": "a village mother from Amara in the marshes, thick southern accent, starts with a very long singing 'jaaa', her voice climbs in shock on the word mhalliq, then falls laughing-angry on nafsa; big and alive, like calling over the roofs",
-   "after": 0.45,
+   "say": "چا شنو محلّق؟ شو شعرك باقي نفسه!",
+   "act": "a village mother from Amara in the marshes, thick southern accent, starts with a very long singing 'chaaa' (ch as in the English word cheese, never a j), her voice climbs in shock on the word mhalliq, then falls laughing-angry on nafsa; big and alive, like calling over the roofs",
+   "after": 0.35,
    "vol": 0,
    "fx": []
   },
@@ -104,28 +104,63 @@
    "who": "s",
    "say": "حلقت أباطي.",
    "act": "quiet, cool, completely serious, as if it was the most normal thing in the world",
-   "after": 1.5,
+   "after": 0.95,
    "vol": 0,
    "fx": [
     [
+     "glint",
+     "e-0.1",
+     0.5
+    ],
+    [
      "cricket",
-     "e+0.15",
-     0.45
+     "e+0.25",
+     0.4
     ]
    ]
   },
   {
    "scene": "dad",
    "who": "f",
-   "say": "نعيماً بويه.",
-   "act": "deep, slow, solemn like a sheikh who gives his blessing, absolutely no irony, no smile in the voice, the word boya long and warm",
-   "after": 2.2,
+   "say": "نعيماً بويه.. والثاني؟",
+   "act": "the first two words deep, slow, solemn like a sheikh who gives his blessing, no irony at all, the word boya long and warm; then half a second of silence; then one short dry question, suspicious, the voice goes up at the end: wil-thaani?",
+   "after": 1.05,
    "vol": 0,
    "fx": [
     [
-     "pop",
-     "e+0.35",
+     "wind",
+     "e+0.2",
      0.4
+    ],
+    [
+     "pop",
+     "e+0.5",
+     1.0
+    ],
+    [
+     "flutter",
+     "e+0.55",
+     0.5
+    ]
+   ]
+  },
+  {
+   "scene": "bush",
+   "who": "s",
+   "say": "ما كفّت الفلوس.",
+   "act": "bored, flat, completely serious, as if that explained everything",
+   "after": 2.1,
+   "vol": 0,
+   "fx": [
+    [
+     "tweet",
+     "e+0.3",
+     0.6
+    ],
+    [
+     "tweet",
+     "e+1.25",
+     0.5
     ]
    ]
   }

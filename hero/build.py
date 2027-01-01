@@ -103,6 +103,8 @@ def wah():
     return a
 def snip(): x = tt(0.2); return 0.35 * low(noise(x), 7000) * (np.exp(-x * 90) + (x > 0.09) * np.exp(-np.maximum(0, x - 0.09) * 60)) + 0.05 * tone(x, 5200) * np.exp(-x * 40)  # scissors
 def cricket(): x = tt(1.6); return 0.09 * tone(x, 4300) * (np.sin(x * 190) > 0) * ((x * 1.9) % 1 < 0.35)
+def tweet():  # a small bird, three quick falling calls
+    x = tt(0.5); q = x % 0.16; return 0.16 * tone(x, 4700 - 7500 * q) * np.sin(np.pi * np.minimum(1, q / 0.11)) ** 2 * (q < 0.11) * (x < 0.46)
 def ring(): x = tt(0.5); return 0.12 * (tone(x, 880) + tone(x, 1109)) * (np.sin(x * 130) > 0) * np.minimum(1, (0.5 - x) * 9)
 def rev(): x = tt(0.45); return low(noise(x), 6) * 0.7 * (x / 0.45) ** 2
 def flash(): x = tt(0.35); return noise(x) * 0.5 * np.exp(-x * 90) + 0.05 * tone(x, 3000 + 5000 * x) * np.exp(-x * 8)
@@ -132,7 +134,7 @@ def clip(f):  # a recorded sound of our own: the name of a wav beside this file,
     a = np.frombuffer(r, np.float32).astype(float); return a / max(1e-6, np.abs(a).max())
 
 
-kinds = dict(bell=bell, whistle=whistle, pop=pop, boing=boing, thud=thud, kick=kick, cheer=cheer, flutter=flutter, ta=ta, wah=wah, cricket=cricket, snip=snip, ring=ring, rev=rev, flash=flash, off=off, on=on, kettle=kettle, zap=zap, glint=glint, rattle=rattle, wind=wind, hum=hum)
+kinds = dict(tweet=tweet, bell=bell, whistle=whistle, pop=pop, boing=boing, thud=thud, kick=kick, cheer=cheer, flutter=flutter, ta=ta, wah=wah, cricket=cricket, snip=snip, ring=ring, rev=rev, flash=flash, off=off, on=on, kettle=kettle, zap=zap, glint=glint, rattle=rattle, wind=wind, hum=hum)
 field = {"hook", "hurt", "stamp", "six", "wall"}
 if not ep.get("music", True):  # a quiet room
     fx += low(noise(np.arange(N)), 200) * 0.10
