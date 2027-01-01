@@ -1,58 +1,58 @@
-# Eye, 2027-01-01 11:06 Baghdad
+# Eye, 2027-01-01 19:36 Baghdad
 
 Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.
 
 ## Searched today in Iraq (Google)
 
-- خبر (100+): العالم يستقبل 2027 باحتفالات واسعة وآمال بالسلام
-- حركة النجباء (500+): الزيدي يرحب بإعلان 4 فصائل مسلحة التزامها بحصر السلاح بيد الدولة
-- احتفالات رأس السنة 2027 (100+): أسعار تذاكر حفل هيفاء وهبي برأس السنة 2027 بعد التعديل
-- عاصفة رعدية (2000+): طقس العراق.. أمطار متوسطة وانخفاض في درجات الحرارة
-- ⚠ شمخاني ايران (500+): الخطة 110.. أسرار استعداد إيران لما بعد خامنئي وشبهات تجسس تلاحق شمخاني
-- new year's day (5000+): New Year's Day 2027: What's open and closed among major retailers, grocery stores and restaurants
-- عيد رأس السنة (10000+): استعداد لاستقبال احتفالات رأس السنة الميلادية.. تكثيف أعمال النظافة والتجميل ورفع الإشغالات بمحيط الكنائس بالشرقية
-- دعاء السنة الجديدة (200+): دعاء استقبال العام الجديد 2027 .. أدعية لطلب الرزق والمغفرة وتحقيق الأمنيات
-- ٢٠٢٧ (100+): إقبال واسع.. الحسين وخان الخليلي وشارع المعز في قلب احتفالات رأس السنة 2027 (صور)
-- قران (200+): رحلة غيرت مجرى التاريخ.. دار الكتب والوثائق تحتفى بذكرى الإسراء والمعراج
+- al-nassr vs al-hilal (500+): Today's match schedule and broadcast channels: Al Nassr and Al Hilal in the Riyadh derby, and Al Ahly face Suez Petrojet
+- النصر ضد الهلال (5000+): من البريميرليج.. إعصار إنجليزي يهدد رونالدو في ديربي الرياض
+- الأهلي ضد السويس بتروجيت (500+): بث مباشر لمباراة الأهلي ضد بتروجيت في كأس مصر
+- ⚠ القبة الحديدية (200+): بسبب مسيرات إيران.. إسرائيل تحدث دفاعاتها الجوية
+- شيخ (200+): تركي آل الشيخ يقترب من شراء ديربي كاونتي
+- نيوم ضد الأهلي (2000+): غيابات مفاجئة تربك حسابات الأهلي قبل مواجهة نيوم كووورة
+- رغد صدام حسين (100+): ساعات صدام الأخيرة.. لأول مرة أحد منفذي الإعدام يكشف أسرار ليلة التنفيذ
+- كهرباء (2000+): 12 عطاءً تتنافس على مناقصة توريد 300 ألف عداد مياه ذكي
+- game (200+): Weather Updates
+- ⚠ بي بي سي (100+): إيران تعقد اجتماعاً في طهران مع خمس دول لبحث "التهديدات"
 
 ## Searched today in Saudi Arabia
 
-- إدوارد ميندي (100+): غيابات مفاجئة تربك حسابات الأهلي قبل مواجهة نيوم كووورة
-- التأمينات الاجتماعية (100+): شامل البدل الإضافي.. إيداع معاشات التأمينات الاجتماعية لشهر يناير 2027 اليوم
-- التامينات (100+)
-- bbl (200+): Brisbane Heat v Hobart Hurricanes: match preview
-- عبد الرزاق حمد الله (2000+): فيديو.. المغربي حمد الله يتربع على عرش هدافي الدوري السعودي
-- ⚠ وزارة التعليم (500+): وزير التعليم: سلامة الطلبة ومنسوبي المؤسسات التعليمية أولوية قصوى
-- ⚠ علي الزيدي (100+): عام / دولة رئيس وزراء جمهورية العراق يؤدي مناسك العمرة
-- pelicans vs lakers (200+): Luka Doncic and Austin Reaves power Lakers past Pelicans with Walker Kessler out
-- عاصفة رعدية (2000+): بيئي / حالة الطقس المتوقعة اليوم في المملكة
-- സര്ക്കാര് (200+): ‘ആന്റണി സര്‍ക്കാര്‍ ഭൂമി നല്‍കിയത് സിപിഎം ഓഫിസിനല്ല; വിദ്യാർഥികൾക്കുള്ള മുറികളിൽ താമസിച്ചത് ബേബിയും ബാലനും പി.കെ.ശ്രീമതിയും’
+- آبولا (200+)
+- حديقة الغزالي (100+): تطوير وتأهيل حديقة الغزالي شمال مكة لتعزيز جودة الحياة
+- نادي الاهلي (100+): الأهلي يوبخ مدربه بوسيتش ويتوعد باتخاذ إجراءات بحقه
+- سعر الذهب اليوم عيار 21 (500+): سعر الذهب في مصر يعود لتسجيل الخسائر والفجوة السعرية تنخفض
+- al-nassr vs al-hilal (10000+): Al-Nassr Hosts Al-Hilal in Crucial Saudi Pro League Clash in Race for Top Spot
+- صحيفة سبق الإلكترونية (500+): «يا خالة» تحسم 3 أيام من راتب موظف صحي بتبوك
+- bristol city vs west ham (200+): Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live
+- مباريات اليوم (5000+): جدول مباريات اليوم الجمعة 1 يناير 2027 .. القنوات الناقلة والمعلقين
+- ⚠ وزير المالية (500+): وزير المالية السعودي يعتمد خطة الاقتراض لعام 2027 بقيمة 67.5 مليار دولار
+- al ahly vs suez petrojet (2000+): Egypt Cup: Al Ahly and Petrojet Goalless at Half-Time
 
 ## Searched today in Egypt
 
-- تعليم إعدادي (100+)
-- 1 يناير (100+): سعر الجنيه الذهب اليوم فى مصر الجمعة 1 يناير 2027 يسجل 44720 جنيها
-- إنستاباي (1000+): رسوم التحويل عبر إنستاباى 2027 والحد الأقصى للمعاملات اليومية والشهرية
-- اصالة نصري (1000+): أصالة تفجر مفاجأة وتعتذر رسمياً: رغم أنني لم أقترف ذنباً
-- محمد سيحا (500+): محمد سيحا يعتذر لجماهير المصري: «حقكم عليا.. ومفيش مبرر للغلط اللي حصل مني»
-- قانون التأمين (100+): قانون التأمينات والمعاشات يحدد اختصاصاته في تطوير مهارات العاملين ومواكبة التطورات العالمية
-- بتروتريد (100+): «بتروتريد» تستخدم تقنيات المحاكاة والذكاء الاصطناعي لتدريب العاملين على مكافحة الحرائق
-- علم الأرصاد الجوية (500+): أجواء شتوية وانخفاض بالحرارة.. تفاصيل حالة الطقس أول أيام 2027
-- البنك الأهلي المصري (2000+): بعائد 37.5% يُصرف مقدمًا.. تفاصيل شهادة بنك الإمارات دبي الوطني الثلاثية
-- غاز (500+): أوروبا تطوي صفحة الغاز الروسي المسال مع دخول حظر الواردات غدا
+- مباريات اليوم في مصر (100+): مواعيد مباريات اليوم.. ديربي النصر والهلال والأهلي مع السويس بتروجيت
+- محمد عوض تاج الدين (100+): مستشار السيسي يحسم الجدل: لا متحور جديد لكورونا في مصر
+- al-nassr vs al-hilal (2000+): Today's match schedule and broadcast channels: Al Nassr and Al Hilal in the Riyadh derby, and Al Ahly face Suez Petrojet
+- النصر ضد الهلال (5000+): العالمي مهدد بالعقوبة.. تأخر وصول بعثة النصر قبل كلاسيكو الهلال
+- ملك زاهر (500+): قبل زفافهما بأيام.. ملك أحمد زاهر تعلن انفصالها عن شريف الليثي
+- بريستول سيتي ضد وست هام (200+): Bristol City v West Ham United: Championship stats & head-to-head
+- اون سبورت بث مباشر (200+): حكام مباريات غد الثلاثاء فى الدورى المصرى الممتاز
+- avengers doomsday (200+): Avengers: Doomsday
+- تردد اون سبورت (500+): استمتع بالدوري المصري.. تردد قناة أون سبورت 2027 وطريقة تنزيله في دقائق
+- ياسمين عز (100+): ياسمين عز تستقبل 2027 بوصايا للزوجات: «مفيش بسبوسة من غير بوسة.. وكبري عقلك»
 
 ## Searched today in the USA
 
-- new home (200+): A new home for Rim Country seniors is almost ready
-- california new years countdown live (10000+): How to watch San Francisco New Year’s Eve fireworks on KRON4
-- margot robbie (200+): Margot Robbie and Sydney Sweeney’s (Very) R-Rated Tarantino Hit Officially Has a New Streaming Home
-- marcin rozalski (100+): Nie żyje Marcin "Różal" Różalski. Miał 48 lat
-- blade (100+): Marvel's Blade Reboot Could Solve Two of the MCU's Biggest Problems With One X-Men Character
-- ryan gosling (500+): Connor Storrie Is Going Evil Mode in Ryan Gosling’s Ghost Rider
-- elle fanning (200+): Elle Fanning announces engagement to Gus Wenner
-- star wars starfighter (200+): Everything We Know About STAR WARS: STARFIGHTER
-- willem dafoe (500+): Conan O’Brien Apologizes to Willem Dafoe for Making Up a Celebrity Feud Between Them During His Live Shows
-- lindsay lohan (200+): Kit Harington & Lindsay Lohan Lead First Look at New 8-Part Streaming Thriller Based on Hit Novel
+- jordan faison (200+): NFL Draft 2027 Scouting Report for Notre Dame WR Jordan Faison
+- falsificación (200+)
+- ⚠ arthur sales (200+): Mamelodi Sundowns striker Arthur Sales dies aged 24 after head injury in training
+- ⚠ pechanga band land bill vetoed (200+): Key Republicans condemn Trump’s latest vetoes, eye overrides
+- derrick ansley (200+): Auburn expected to hire Derrick Ansley as safeties coach
+- jaxson dart girlfriend marissa ayers (200+): Jaxson Dart Spent ‘2 Hours’ Helping Girlfriend Marissa Ayers Perfect Her Runway Walk (Exclusive)
+- john nolan (200+): 'The Rookie': Nathan Fillion Reveals Pete Davidson Return & More
+- dar e nijaat last episode (200+): Dar-e-Nijaat film gets worldwide release dates as hit Pakistani drama ends
+- notre dame schedule (500+): How every CFP quarterfinal was won and what comes next
+- magic johnson (500+): 'Forever grateful' Warriors plan to retire Draymond Green's No. 23 jersey
 
 ## Most read, English Wikipedia
 
@@ -79,29 +79,29 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 
 ## Sport, Iraq
 
-- موعد مباراة الأهلي ومنتخب السويس بتروجت اليوم بالكأس والقناة الناقلة - اليوم السابع
+- 14 غيابًا يضرب الأهلى أمام منتخب السويس بتروجت بكأس مصر - اليوم السابع
 - موعد مباراة النصر والهلال في الدوري السعودي والقنوات الناقلة - اليوم السابع
-- ملخص وهدف مباراة الزمالك ضد الشرقية إنبي في كأس مصر - annahar.com
-- كأس مصر.. بيراميدز 1-0 البنك الأهلي.. هدف التقدم - يلاكورة
+- ريال مدريد يحسم سباق التعاقد مع جوهرة مانشستر يونايتد - سكاي نيوز عربية
+- "إنذار شيكو بانزا وهدف الدباغ".. لجنة الحكام تكشف موقفها من حالات الجولتين 12 و13 - FilGoal
 - تشكيل منتخب الشباب - محمد هيثم يقود الهجوم أمام السودان وديا.. وصفوت بديل - FilGoal
-- الأهلي المصري يزيح الستار عن أولى صفقاته الشتوية - Kooora
-- رسميا.. ريال مدريد يضم "موهبة مانشستر يونايتد" - يلاكورة
-- 92 عاما من الانتظار و13 دقيقة من الحسرة.. لحظات لا تنسى لمنتخب مصر في 2026 - يلاكورة
-- إيقافات وغرامات.. قرارات قوية من اتحاد السلة بعد أحداث مباراة الأهلي وسبورتنج للسيدات - يلاكورة
-- جماهير توتنهام تختار عمر مرموش أفضل لاعب في مباراة برايتون - اليوم السابع
+- ⚠ مصدر ليلا كورة: حازم إمام يبلغ الزمالك برفضه الاستمرار في قطاع الناشئين بسبب بدر حامد - يلاكورة
+- بعد تأكد غيابه أمام مانشستر سيتي.. من يُعوَّض عمر مرموش في هجوم توتنهام؟ - يلاكورة
+- أحد أسباب الهزائم.. لعنة الكرات الثابتة تطارد الزمالك (تحليل رقمي) - يلاكورة
+- بالفيديو.. معتمد جمال يكشف سر خروج الزمالك من كأس مصر - Kooora
+- ⚠ صنداونز يعلن وفاة لاعبه البرازيلي أرثر ساليس - FilGoal
 
 ## Science, world
 
+- CERN Physicists See Possible Sign of Long-Sought Quantum Leap - Sci.News
 - Travel through cosmic time with the best astronomy images of 2026 - Space
-- ⚠ Party at the Artemis launch pad photo of the day for Dec. 31, 2026 - Space
 - All the eclipses, supermoons, meteor showers and planets to spot in 2027 - CNN
+- ⚠ Party at the Artemis launch pad photo of the day for Dec. 31, 2026 - Space
+- What’s Up: January 2027 Skywatching Tips from NASA - NASA Science (.gov)
 - The Y Chromosome May Be Slowly Vanishing. Is a New Sex Gene The Future of Men? - ScienceAlert
+- It’s the End of the World as We Know It, Again - The New York Times
 - Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force - Phys.org
-- How life could survive Mars' harsh conditions - Phys.org
-- Counting Down to 2027: One - NASA Science (.gov)
-- The first stunning visuals from NASA's Roman Space Telescope - Boing Boing
-- Mysterious Objects Spotted by JWST Could Be 'Black Hole Stars' - ScienceAlert
-- ⚠ Michigan expert says tiny 'snow fleas' make natural antifreeze and recycle dead plants - Yahoo
+- Scientists Just Found a Key Missing Step in Destroying 'Forever Chemicals' - ScienceAlert
+- On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus - Space
 
 ## Public holidays of the next 7 days
 

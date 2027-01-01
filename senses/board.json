@@ -1,5 +1,5 @@
 {
- "made": "2027-01-01 11:11",
+ "made": "2027-01-01 19:40",
  "films": [
   {
    "id": "f11",
@@ -69,10 +69,10 @@
     true
    ],
    "n": 6,
-   "posted": false,
+   "posted": true,
    "at": "14:17",
    "due": null,
-   "mark": "ready"
+   "mark": "posted"
   },
   {
    "id": "d04",
@@ -105,10 +105,10 @@
     true
    ],
    "n": 6,
-   "posted": false,
+   "posted": true,
    "at": "16:07",
    "due": null,
-   "mark": "ready"
+   "mark": "posted"
   },
   {
    "id": "story-s01-74",
@@ -618,7 +618,7 @@
  "voice": [],
  "keep": {
   "whowins": {
-   "have": 2,
+   "have": 1,
    "want": 4
   },
   "altabiq": {
@@ -626,17 +626,11 @@
    "want": 7
   },
   "abufarhan": {
-   "have": 3,
+   "have": 2,
    "want": 3
   }
  },
- "odd": [
-  {
-   "date": "2027-01-01",
-   "plan": "شد عين النوارس: أبو فرحان يرد شعر على الزيدي (طلب المالك)",
-   "queue": "farhan-f14-2"
-  }
- ],
+ "odd": [],
  "staff": {
   "المدير": [
    47,
@@ -697,10 +691,10 @@
    "whowins": {
     "subs": 17,
     "subs_goal": 100,
-    "middle": 1322,
+    "middle": 1352,
     "goal": 5000,
     "best": 11052,
-    "films": 8
+    "films": 9
    },
    "altabiq": {
     "subs": 14,
@@ -743,8 +737,8 @@
     "id": "wUtaLCEbSUM",
     "c": "whowins",
     "t": "India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts",
-    "views": 9267,
-    "times": 7.6,
+    "views": 9399,
+    "times": 7.7,
     "answered": true
    }
   ],
@@ -752,6 +746,10 @@
    {
     "id": "a4FvPPJ2M8o",
     "t": "Don't fall in the hole! 12 countries, 1 winner 🕳️🏆 منو يفوز؟ #shorts"
+   },
+   {
+    "id": "suzkmspBFZ4",
+    "t": "Everyone Wanted the MIDDLE of the Photo. Then the Tiny One Spoke 📸💀 #countryballs #shorts"
    }
   ],
   "made7": 42
