@@ -1,0 +1,33 @@
+# Makes the link with which the owner connects a YouTube channel to our Zernio account (they approve it in their own browser).
+# The log is public, so the link is printed only encrypted, for the certificate that the starter gives.
+name: connect
+on:
+  workflow_dispatch:
+    inputs:
+      cert: {description: "certificate (PEM, base64, one line) whose key only the starter has", required: true}
+permissions:
+  contents: read
+jobs:
+  link:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          KEY: ${{ secrets.ZERNIO_API_KEY }}
+          CERT: ${{ inputs.cert }}
+        run: |
+          python3 - <<'P'
+          import base64, json, os, subprocess, urllib.error, urllib.request
+          def get(p):
+              q = urllib.request.Request("https://zernio.com/api/v1" + p, headers={"Authorization": "Bearer " + os.environ["KEY"], "User-Agent": "b30-shorts"})
+              try: return json.load(urllib.request.urlopen(q, timeout=60))
+              except urllib.error.HTTPError as e: raise SystemExit(f"HTTP {e.code} at {p.split('?')[0]}")
+          acc = get("/accounts?platform=youtube")["accounts"]
+          pro = acc[0].get("profileId") if acc else get("/profiles")["profiles"][0]["_id"]
+          pro = pro.get("_id") if isinstance(pro, dict) else pro
+          url = get("/connect/youtube?profileId=" + pro).get("authUrl")
+          print("YouTube accounts now:", len(acc), "| link made:", bool(url))
+          open("c.pem", "wb").write(base64.b64decode(os.environ["CERT"]))
+          out = subprocess.run(["openssl", "cms", "-encrypt", "-aes256", "-binary", "-outform", "DER", "c.pem"], input=url.encode(), capture_output=True, check=True).stdout
+          print("SEALED", base64.b64encode(out).decode())
+          P
