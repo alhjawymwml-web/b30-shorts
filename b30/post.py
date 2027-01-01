@@ -252,6 +252,9 @@ def daily(now=time.time):
     if not cur and q.get("dates", {}).get(first, "") > time.strftime("%Y-%m-%d", time.gmtime(now() + 3 * 3600)):
         print(f"NOT_TODAY: {first} is planned for {q['dates'][first]}")
         return
+    if not cur and day == when.get(first) and time.gmtime(now() + 3 * 3600).tm_hour < q.get("hours", {}).get(first, 0):  # "hours": {tag: 21} = on its day, but not before this hour in Baghdad
+        print(f"NOT_YET: {first} waits for {q['hours'][first]}:00")
+        return
     if not cur:
         if now() - q.get("last", 0) < WAIT_HOURS * 3600:
             print("ALREADY_POSTED: a video was posted less than", WAIT_HOURS, "hours ago")

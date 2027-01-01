@@ -47,6 +47,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-03 hamni-early: from 30-12: h01 30-12, h02 31-12, h03 1-1, h04 5-1, h05 6-1 (nothing funny on 2, 3 and 4-1); daily from 9-1. Expected: the middle of the first three is twice the last six films of the channel at 48 h
 - 2027-01-04 films-not-tools: results of our own audience: finish and publish more films, no new tool until 4-1 except to mend something broken. Expected: by 4-1 at least six new drawn films (Hamni or أبو فرحان) are finished with sound and at least 20 of our films are measured
 - 2027-01-04 poem-same-day: 1-1 at 21:00, seven hours after round 1. Expected: over 1,900 on Instagram at 48 h, and round 1 is not lower than the poem because of it
+- 2027-01-04 salary-on-quiet-day: 2-1 21:00. Expected: over 1,277 views on Instagram in 5 hours, and no comment that blames us for the day
 - 2027-01-05 mexico-vs-india: Mexico vs India: who eats hotter, on 3-1. Expected: over 5,000 views at 48 h and more comments than India
 - 2027-01-08 hamni-12s: about 12 s. Expected: watched over 70% of its length
 - 2027-01-09 hamni-2d: 2D, at least two weeks. Expected: middle of his first three films at least double the last six films of the channel
