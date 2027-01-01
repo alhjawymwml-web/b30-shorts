@@ -26,13 +26,15 @@ Everything 2D. أبو فرحان: forty, moustache, dishdasha, voice Charon, act
 
 ## The machine
 - words `hero/fNN.json` + shots `draw/fNN.json` -> voices: `voices/talk.txt` "hero/fNN.json live1" (Google's live models ACT each line; the owner chose this voice blind on 1-1; free at any hour; write `acts` for every person and a situation in every `act`) -> release talk-fNN-RUN (listen.json) -> film: `studio/make.txt` "fNN talk-fNN-RUN/fNN-takeK.wav farhan-fNN-NEWNUMBER code" -> release. Each starts by a push. Try the pictures first: `STILLS=0.5 node draw/home.js ...`.
-- Ball dramas `drama/dNN.js/json`, voices by root `run.txt` "voice N dNN" (N one higher each time).
-- Save: `bash .github/save.sh "message"`. The reading voices (ball dramas, and "hero/fNN.json 3" if the live ones are closed) start again about 11:00.
+- Ball dramas `drama/dNN.js/json`: voices ACTED too, `voices/talk.txt` "drama/dNN.json act" (long films "drama/lNN.json act"; "act jp,us" = only these balls), then a test: race.yml `mode=test` `day=DATE` -> release race-DATE. Never push talk.txt while a talk run is going.
+- Captions never lower than 1580 of 1920, never over the title; the finished film is looked at whole (24 pictures) and by the agent `stranger` before the owner sees it.
+- Save: `bash .github/save.sh "message"`. The reading voices ("hero/fNN.json 3", root `run.txt` "voice N dNN") are only the way back if the live ones are closed; they start again about 11:00.
 - Never: payment, keys in files, flags with holy text (Iraq = plain ball), match footage, photo or copied voice of a real person, swearing, sect, party, war, death.
 
 ## State now
 - Ready: f14 round 1 (1-1 14:17), d04 (1-1 16:07), f11 poem (1-1 21:00: set its date to 1-1 after round 1 is out, `mode=daily`, `gap=5`), s01 and l01 (2-1), s02 (4-1).
-- Voice missing: d10 (3-1), d09 (4-1), d08 (6-1). `voice 84 d10` after 11:00.
+- Made on 1-1, sent to the owner, wait for his word (posts written in the queues' `texts`): f16-5 «مبيّن عايش» 8-1, h10-23 «نفر ونمشي» 9-1 (channel 1), f17-6 «ضربة جزاء» 10-1 before 16:30, f18-3 «خل تشتغل» 12-1. At his yes: into `queue` and `dates`.
+- Who Wins? has all voices: d10 3-1, d09 4-1, d08 6-1, d11 breakfast 8-1, d05 10-1, d12 islands 13-1; long l02 9-1 (needs `"ok": true` in race/long.json after its test was looked at).
 - f15 «حلقت أباطي» (joke and end chosen by the owner): `farhan-f15-9`, approved by him 1-1, in the queue for 5-1 14:17. If the poem does not go out today its day to fall back on is 6-1.
 - Numbers of channel 1 through Zapier end 5-1. Name change 9-1. Reckoning with the owner 10-1: at least one film over 1,000 views, else the idea of that channel changes.
 - He opens TikTok and Facebook for أبو فرحان; at his «تم» check Buffer and add it to `services` in `farhan/state.json`.
