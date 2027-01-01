@@ -22,18 +22,18 @@ Plan and what is late: `python3 senses/board.py` (long: `| head -20`).
 6. Before it is sent, look at the whole film as a stranger and tell him honestly its weakest thing. A weak film is not sent: made anew or cancelled, the day stays empty.
 7. Black comedy, fun and bitter life together, one real pain with a number, for one group of people (`senses/plan90.md`). Every Thursday: seven jokes with numbers, he picks; what worked, what failed, why.
 8. `senses/board.py say ID '{"checked":{...}}'`: without first, pull, point, end `studio/make.py` builds nothing.
-Everything 2D. أبو فرحان: forty, moustache, dishdasha, voice Charon with the southern `base` of `hero/f15.json`, says «عمك», `draw/house.js` (family), `draw/home.js` (scenes). Hamni waits until أبو فرحان has one film that works; then serious guest, no studio.
+Everything 2D. أبو فرحان: forty, moustache, dishdasha, voice Charon, acted (see the machine), with the southern `base` of `hero/f15.json`, says «عمك», `draw/house.js` (family), `draw/home.js` (scenes). Hamni waits until أبو فرحان has one film that works; then serious guest, no studio.
 
 ## The machine
-- words `hero/fNN.json` + shots `draw/fNN.json` -> voices: `voices/talk.txt` "hero/fNN.json 2" -> release talk-fNN-RUN (listen.json) -> film: `studio/make.txt` "fNN talk-fNN-RUN/fNN-takeK.wav farhan-fNN-NEWNUMBER code" -> release. Each starts by a push. Try the pictures first: `STILLS=0.5 node draw/home.js ...`.
+- words `hero/fNN.json` + shots `draw/fNN.json` -> voices: `voices/talk.txt` "hero/fNN.json live1" (Google's live models ACT each line; the owner chose this voice blind on 1-1; free at any hour; write `acts` for every person and a situation in every `act`) -> release talk-fNN-RUN (listen.json) -> film: `studio/make.txt` "fNN talk-fNN-RUN/fNN-takeK.wav farhan-fNN-NEWNUMBER code" -> release. Each starts by a push. Try the pictures first: `STILLS=0.5 node draw/home.js ...`.
 - Ball dramas `drama/dNN.js/json`, voices by root `run.txt` "voice N dNN" (N one higher each time).
-- Save: `bash .github/save.sh "message"`. Free Google voices start again about 11:00.
+- Save: `bash .github/save.sh "message"`. The reading voices (ball dramas, and "hero/fNN.json 3" if the live ones are closed) start again about 11:00.
 - Never: payment, keys in files, flags with holy text (Iraq = plain ball), match footage, photo or copied voice of a real person, swearing, sect, party, war, death.
 
 ## State now
 - Ready: f14 round 1 (1-1 14:17), d04 (1-1 16:07), f11 poem (1-1 21:00: set its date to 1-1 after round 1 is out, `mode=daily`, `gap=5`), s01 and l01 (2-1), s02 (4-1).
 - Voice missing: d10 (3-1), d09 (4-1), d08 (6-1). `voice 84 d10` after 11:00.
-- f15 «حلقت أباطي» (joke of the owner), 5-1 14:17: `farhan-f15-3` (new start, lighter hair) sent to him 1-1 about 02:30; queue with text and date 2027-01-05 only after his yes.
+- f15 «حلقت أباطي» (joke and end chosen by the owner): `farhan-f15-9`, approved by him 1-1, in the queue for 5-1 14:17. If the poem does not go out today its day to fall back on is 6-1.
 - Numbers of channel 1 through Zapier end 5-1. Name change 9-1. Reckoning with the owner 10-1: at least one film over 1,000 views, else the idea of that channel changes.
 - He opens TikTok and Facebook for أبو فرحان; at his «تم» check Buffer and add it to `services` in `farhan/state.json`.
 

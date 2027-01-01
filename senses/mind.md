@@ -5,7 +5,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 ## Which way of deciding is right how often
 
 - opinion: 0 of 11
-- test: 4.5 of 7
+- test: 5.5 of 8
 - numbers: 3 of 7
 - owner: 0 of 2
 
@@ -34,6 +34,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **A reference keeps face and clothes; small dark parts and hands must still be checked and are quicker to draw by code (drawn/lip.py) than to order again** (2026-12-28, reference-for-side-people)
 - **Draw several looks first, then a film.** (2026-12-28, farhan-look-40)
 - **a joke chosen on paper can die in the picture: suit, tie, teal studio, American cartoon face. The place, clothes, face and manner must be Iraqi before anything is built** (2027-01-01, bologna-joke-2)
+- **Let the character act its line in its situation, one line at a time; do not let a model read a text. He chose the livelier mother and the flatter son: funny lines travel far (16 to 18 half tones), serious lines stay flat (6 to 8).** (2027-01-01, voice-actor)
 
 ## Look today
 
@@ -43,7 +44,6 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 - 2027-01-02 ww-drama: stories. Expected: middle of the first five over 5,000 at 48 h
 - 2027-01-02 talkshow-2d: our own voices, their exact words in the real order with the minute on a sign, faces drawn by our own code, 5 moments of 25 seconds. Expected: over 5,000 views at 48 hours, more comments than f03 and f04
-- 2027-01-02 voice-actor: live models as actors, shown to the owner beside the old voice in the same film. Expected: the owner picks the new voice for the barber film
 - 2027-01-03 hamni-early: from 30-12: h01 30-12, h02 31-12, h03 1-1, h04 5-1, h05 6-1 (nothing funny on 2, 3 and 4-1); daily from 9-1. Expected: the middle of the first three is twice the last six films of the channel at 48 h
 - 2027-01-04 films-not-tools: results of our own audience: finish and publish more films, no new tool until 4-1 except to mend something broken. Expected: by 4-1 at least six new drawn films (Hamni or أبو فرحان) are finished with sound and at least 20 of our films are measured
 - 2027-01-04 poem-same-day: 1-1 at 21:00, seven hours after round 1. Expected: over 1,900 on Instagram at 48 h, and round 1 is not lower than the poem because of it
@@ -74,6 +74,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 | Day | Question | Choice | How | Result |
 |---|---|---|---|---|
+| 2027-01-01 | How do our films get voices as right as the Iraqi films made in Google Flow? | live models as actors, shown to the owner beside the old voice in the same film | test | right: The owner heard both versions of the barber film without knowing which was which and chose number 1, the acted voice (gemini-2.5-flash-native-audio-latest), 1-1 about 03:33. |
 | 2027-01-01 | Which joke about the end of the Bologna system? | 2 understanding | owner | WRONG: owner, 1-1: the film failed, far from the Iraqi street. Never posted. |
 | 2026-12-28 | How does the forty-year-old Abu Farhan look? | green striped polo shirt, stubble | test | WRONG: The polo shirt look was dropped; on 28-12 the owner asked for the spirit of a poor simple man, four looks were drawn and number 3 (sky blue dishdasha, checked scarf) is used |
 | 2026-12-28 | Do side people keep their face when their first picture is given as reference? | one reference picture | test | partly right: Seller, friend, sister and clerk keep their face with a reference picture (seller in 6 of 6 pictures). Hamni himself loses the moustache in every picture with the thieves (3 of 3) and seen from the side, and hands go wrong (a third hand) |
@@ -102,7 +103,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 | 2026-12-27 | How detailed is أبو فرحان drawn? | semi-realistic with many lines | opinion | WRONG: the owner: make it simpler |
 | 2026-12-24 | Who Wins?: which kind of film every day? | ball races and games | opinion | WRONG: two games stopped at about 1,200 views each |
 
-## What we know (133 conclusions)
+## What we know (134 conclusions)
 
 - **all-2d** (the owner said it, 2026-12-28): The owner wants every drawing on every channel in 2D (28-12). No new 3D film. Abu Farhan: the simple 2D look of f03. Hamni: warm 2D. Who Wins: flat balls, the 3D race of 6-1 is out of the plan. Channel 1: flat icons; a new floor only in 2D. A finished 3D film may go out only when its 2D version is not ready.. Proof: the owner, 28-12: make all drawings in 2D, it is better
 - **pay-ai-label** (official, 2026-12-28): A drawn film that is clearly not real needs no AI label. A realistic scene, or a real person who seems to say something, needs it. The label costs neither viewers nor money. An AI figure that gives advice on health, money, law or politics as an expert earns nothing.. Proof: support.google.com/youtube/answer/14328491 and 1311392, read 28-12-2026
@@ -211,6 +212,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **tomato-wave** (measured, 2026-12-27): A price wave runs for days, not weeks: 779K in 3 days for 15 s of tomatoes; news films 5K to 90K; a common joke by small channels under 100. Proof: YouTube 27-12
 - **trend-rule** (seen, not measured, 2026-12-27): A trend = the same everyday thing with 5 or more Iraqi channels and one film over 200K in 4 days. Then it goes before the planned film, within a day, with a twist only our person can do. Proof: rule of the manager, 27-12
 - **accent-tool-useless** (measured, 2027-01-01): An open dialect classifier (NAMAA nadi26-adi20-whisper-small, 20 countries) cannot judge how Iraqi a voice is: of 25 clips of real Iraqis it called only 3 Iraqi, so what it says about our voices means nothing. Removed again. Gemini's small models give every recording 9 or 10 for Iraqi, also no help. The owner's ear decides, from two versions of the same film.. Proof: GitHub run 53061468921, and the blind ranking 53060900317 (three small models, three different orders)
+- **acted-voice-chosen** (the owner said it, 2027-01-01): From 1-1-2027 the voices of أبو فرحان and حمني are acted by Google live models: voices/talk.txt "hero/fNN.json live1" (take 1 = gemini-2.5-flash-native-audio-latest, the one the owner chose blind against the old reading voice; live3 adds two other actors). Free, about 1.5 minutes a film, no daily limit met yet. The reading models ("hero/fNN.json 3") are only the way back when the live ones are closed.. Proof: owner chose version 1 of 2 of the barber film on 1-1; farhan-f15-9 acted, farhan-f15-8 read
 - **live-models-act** (measured, 2027-01-01): Google's live speech models (gemini-2.5 native audio, 3.1 live, 3.8 live, 4 live) answer our free key and act a line word for word from a described situation: 30 lines in four minutes, without touching the daily limit of the reading models.. Proof: GitHub run 53060226892, release lab-1
 - **voices-with-the-picture** (seen, not measured, 2027-01-01): The Iraqi animal films with Abu Sarbahan (5.5M, 2.0M, 955K views) are made in Google Flow with the video model Gemini Omni: the voice is born together with the picture in one scene of 10 seconds, from a prompt that says Iraqi dialect; nobody reads a text. Free account: 50 credits a day, 360p costs 1 credit a second, 720p 3 credits, up to 10 seconds a clip, Iraq is on the list of countries, 17:00 to 20:00 Baghdad it can be closed for free users. It needs a person with a Google account in a browser; by our key the video models answer 429 (no free quota).. Proof: two Iraqi tutorials (youtube fBrszF7XRGo, VBTIrKBNSMg), support.google.com/flow/answer/16526234 and 16353544, our test release lab-1
 - **how-to-ask-for-a-shout** (measured, 2026-12-28): A shout must be ordered in full: A HUGE EXPLOSION OF RAGE, screams as loud as a human can, voice breaks, hoarse, high pitched, every vowel dragged out; and the letters themselves drawn long with three marks. Then Fenrir reaches 244 to 342 Hz (al-Zaidi film). With only explodes at once, loud he stays at 112 to 137 Hz, that is his calm voice (school film, both takes).. Proof: talk-f04-8 against talk-f08-9, measured with seconds, dB and Hz, 28-12. Same day the school film again with the full order: three takes at 296, 332 and 342 Hz in place of 112 and 137

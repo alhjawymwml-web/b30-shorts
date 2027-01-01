@@ -192,6 +192,9 @@ def daily(now=time.time):
         st.setdefault("missed", []).append({"tag": cur["tag"], "services": left})
         finish(st, q, cur["tag"], cur["since"])
         cur = None
+    day, when = time.strftime("%Y-%m-%d", time.gmtime(now() + 3 * 3600)), q.get("dates", {})
+    if q["queue"] and when.get(q["queue"][0], "") > day and (due := [t for t in q["queue"] if when.get(t) == day]):  # the first one is for a later day: a film behind it whose day is today goes before it
+        q["queue"].remove(due[0]); q["queue"].insert(0, due[0])
     first = (q["queue"] or [""])[0]
     if not cur and os.environ.get("GITHUB_EVENT_NAME") == "schedule" and time.gmtime(now() + 3 * 3600).tm_hour < 12:
         print("LATE_TIMER: a timer from yesterday started after midnight in Baghdad. Today's timer comes later")
