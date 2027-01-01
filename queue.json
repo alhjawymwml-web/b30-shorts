@@ -1,8 +1,5 @@
 {
- "queue": [
-  "story-s01-74",
-  "story-s02-2m"
- ],
+ "queue": [],
  "posted": [
   "cosmos-test8",
   "ocean-test10",
@@ -77,8 +74,5 @@
   "flash-15-76",
   "flash-16-76"
  ],
- "dates": {
-  "story-s01-74": "2027-01-02",
-  "story-s02-2m": "2027-01-04"
- }
+ "dates": {}
 }
