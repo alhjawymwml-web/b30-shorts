@@ -184,7 +184,8 @@ def commit():
 
 def late(st):
     """Films that Buffer refused for YouTube go out through Zernio, one in a run, as soon as the channel is connected there."""
-    m = next((x for x in st.get("missed", []) if "youtube" in x["services"]), None)
+    hour = time.strftime("%Y-%m-%d %H", time.gmtime(time.time() + 3 * 3600))  # "from" in a missed film: not before this hour in Baghdad
+    m = next((x for x in st.get("missed", []) if "youtube" in x["services"] and x.get("from", "") <= hour), None)
     acc = m and zernio.account(st["youtube"], st.get("handle", ""))
     if not acc:
         return
