@@ -1,4 +1,4 @@
-# Profiles, 2027-01-01 19:41 Baghdad
+# Profiles, 2027-01-02 00:49 Baghdad
 
 Made by `senses/face.py`: what a stranger sees, against `senses/accounts.json`.
 
@@ -11,7 +11,7 @@ Made by `senses/face.py`: what a stranger sees, against `senses/accounts.json`.
 - picture at 48 pixels: contrast 0.16, colour 0.63, stands out 1.04, detail 0.118
 - can change it: owner (this account is not connected)
 
-## youtube @abufarhan.t: 0 followers, 2 to change
+## youtube @abufarhan.t: 1 followers, 2 to change
 - no search words
 - no country
 - picture at 48 pixels: contrast 0.24, colour 0.53, stands out 0.55, detail 0.186
