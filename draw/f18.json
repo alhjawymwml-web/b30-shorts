@@ -1,0 +1,72 @@
+{
+ "id": "f18",
+ "board": {
+  "askY": [
+   560,
+   690
+  ]
+ },
+ "title": "شهادتي لگت شغل گبلي 😂 #العراق #خريجين #تحشيش #ابو_فرحان #shorts",
+ "idea": "Joke 2 of the week (p02): the mother fans the charcoal with his certificate. Mother, no, that is my certificate! Let it work: since you graduated both of you sit at home. A skewer of kebab on it: and that is its daily wage. And me? Talk to it, maybe it puts in a word for you.",
+ "size": [
+  576,
+  1024
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "at": "fan",
+   "set": "fan",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1720
+  },
+  {
+   "n": 2,
+   "at": "work",
+   "set": "mum",
+   "push": 0.04,
+   "own": "draw/home.js",
+   "cap": 1700
+  },
+  {
+   "n": 3,
+   "at": "work:من",
+   "set": "two",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1720
+  },
+  {
+   "n": 4,
+   "at": "pay",
+   "set": "wage",
+   "push": 0.04,
+   "own": "draw/home.js",
+   "cap": 1560
+  },
+  {
+   "n": 5,
+   "at": "me",
+   "set": "me",
+   "push": 0.07,
+   "own": "draw/home.js",
+   "cap": 1690
+  },
+  {
+   "n": 6,
+   "at": "wasta",
+   "set": "secret",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1690
+  },
+  {
+   "n": 7,
+   "at": "wasta>+0.3",
+   "set": "boss",
+   "push": 0.05,
+   "own": "draw/home.js"
+  }
+ ]
+}

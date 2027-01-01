@@ -1,0 +1,71 @@
+{
+ "id": "f17",
+ "board": {
+  "askY": [
+   1330,
+   1470
+  ]
+ },
+ "title": "ضربة جزاء للعراق والموبايل 1% 😂 #العراق #منتخب_العراق #تحشيش #ابو_فرحان #shorts",
+ "idea": "Joke 6 of the week (p04): no electricity, the whole family around a phone in a blanket with one percent: a penalty for Iraq in the last minute. Call the generator man! With what shall I call him? All look at the phone, it dies. In the dark all neighbours roar at once: for us or against us?",
+ "size": [
+  576,
+  1024
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "at": "dont",
+   "set": "patient",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1720
+  },
+  {
+   "n": 2,
+   "at": "pen",
+   "set": "match",
+   "push": 0.06,
+   "own": "draw/home.js",
+   "cap": 1600
+  },
+  {
+   "n": 3,
+   "at": "gen",
+   "set": "general",
+   "push": 0.06,
+   "own": "draw/home.js",
+   "cap": 1700
+  },
+  {
+   "n": 4,
+   "at": "what",
+   "set": "dad",
+   "push": 0.05,
+   "own": "draw/home.js",
+   "cap": 1700
+  },
+  {
+   "n": 5,
+   "at": "what>+0.28",
+   "set": "allsee",
+   "push": 0.1,
+   "own": "draw/home.js"
+  },
+  {
+   "n": 6,
+   "at": "what>+1.27",
+   "set": "black",
+   "push": 0.0,
+   "own": "draw/home.js"
+  },
+  {
+   "n": 7,
+   "at": "dark",
+   "set": "whose",
+   "push": 0.04,
+   "own": "draw/home.js",
+   "cap": 1330
+  }
+ ]
+}
