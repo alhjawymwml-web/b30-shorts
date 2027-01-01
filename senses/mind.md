@@ -67,6 +67,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-11 lessons-ask: lessons as questions that block a film until answered, and a count of who found each fault first. Expected: by 11-1 the owner finds at most 1 fault a week before us and no known lesson is broken again
 - 2027-01-11 asks-base: a base of every ask with day and proof, loaded by CLAUDE.md in every session. Expected: until 11-1 the owner reminds us of nothing that he had already asked, and no open ask passes its day in silence
 - 2027-01-11 farhan-spirit: take only the spirit, own man of 42, own sentence «عوفها عليّ، أني أحچي وياهم!». Expected: the owner picks one of four looks; the first film with the sentence gets comments that repeat it
+- 2027-01-11 hamni-first-joke: the fan in January. Expected: the owner takes it; over 1,000 views in two days on Instagram
 - 2027-01-14 two-lines-first: the joke in two lines to the owner before any voice or drawing. Expected: of the next four films of Abu Farhan and Hamni at least three finished ones get a yes at the first showing
 - 2027-01-15 tag-dahik: #ضحك in place of #كارتون, and added to Hamni. Expected: a small help at best: the film decides, not the tag
 - 2027-01-25 tries-10: at about 10 of each kind, earlier only when the difference is more than luck. Expected: by 25-1 at least one of the five open tries has a clear answer
