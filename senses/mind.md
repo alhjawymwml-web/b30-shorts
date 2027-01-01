@@ -5,7 +5,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 ## Which way of deciding is right how often
 
 - opinion: 1 of 12
-- test: 5.5 of 8
+- test: 5.5 of 9
 - numbers: 4 of 8
 - owner: 0 of 2
 
@@ -37,6 +37,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **a joke chosen on paper can die in the picture: suit, tie, teal studio, American cartoon face. The place, clothes, face and manner must be Iraqi before anything is built** (2027-01-01, bologna-joke-2)
 - **Let the character act its line in its situation, one line at a time; do not let a model read a text. He chose the livelier mother and the flatter son: funny lines travel far (16 to 18 half tones), serious lines stay flat (6 to 8).** (2027-01-01, voice-actor)
 - **A look shown beside three others in one picture is decided in one message** (2027-01-02, hamni-look-2)
+- **The cold viewer gave 7 of 10 and the owner refused: the simulated viewer does not measure what Iraqis find funny. The ideas that worked came from the owner (poem, barber, salary). Jokes start from his topic** (2027-01-02, hamni-first-joke)
 
 ## Look today
 
@@ -67,7 +68,6 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-11 lessons-ask: lessons as questions that block a film until answered, and a count of who found each fault first. Expected: by 11-1 the owner finds at most 1 fault a week before us and no known lesson is broken again
 - 2027-01-11 asks-base: a base of every ask with day and proof, loaded by CLAUDE.md in every session. Expected: until 11-1 the owner reminds us of nothing that he had already asked, and no open ask passes its day in silence
 - 2027-01-11 farhan-spirit: take only the spirit, own man of 42, own sentence «عوفها عليّ، أني أحچي وياهم!». Expected: the owner picks one of four looks; the first film with the sentence gets comments that repeat it
-- 2027-01-11 hamni-first-joke: the fan in January. Expected: the owner takes it; over 1,000 views in two days on Instagram
 - 2027-01-14 two-lines-first: the joke in two lines to the owner before any voice or drawing. Expected: of the next four films of Abu Farhan and Hamni at least three finished ones get a yes at the first showing
 - 2027-01-15 tag-dahik: #ضحك in place of #كارتون, and added to Hamni. Expected: a small help at best: the film decides, not the tag
 - 2027-01-25 tries-10: at about 10 of each kind, earlier only when the difference is more than luck. Expected: by 25-1 at least one of the five open tries has a clear answer
@@ -78,6 +78,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 | Day | Question | Choice | How | Result |
 |---|---|---|---|---|
+| 2027-01-02 | First film of the new Hamni | the fan in January | test | WRONG: the owner refused it at once: your writing fails, I give you the topics |
 | 2027-01-02 | Which of the four new looks for Hamni | propose 2, the owner chooses | opinion | right: the owner picked 2, the man in the undershirt with the straw fan |
 | 2027-01-01 | How do our films get voices as right as the Iraqi films made in Google Flow? | live models as actors, shown to the owner beside the old voice in the same film | test | right: The owner heard both versions of the barber film without knowing which was which and chose number 1, the acted voice (gemini-2.5-flash-native-audio-latest), 1-1 about 03:33. |
 | 2027-01-01 | Which joke about the end of the Bologna system? | 2 understanding | owner | WRONG: owner, 1-1: the film failed, far from the Iraqi street. Never posted. |

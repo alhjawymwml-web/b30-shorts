@@ -1,6 +1,6 @@
 # What the owner asked for (loaded in every session, made by senses/asks.py)
 
-96 asks since 2026-12-25: 47 done with proof, 26 still owed, 17 standing rules, 4 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
+97 asks since 2026-12-25: 47 done with proof, 26 still owed, 18 standing rules, 4 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
 - **2027-01-01** `a065` قناة أبو فرحان: عوف شغلة «أني مو عصبي»، وخلي أبو فرحان أربعيني مو شايب | now: الشكل الأربعيني بالأفلام كلها وجملة «أني مو عصبي» انشالت. باقي وصف قناة اليوتيوب بعده بي الجملة
@@ -48,3 +48,4 @@
 - المهم أفلام قوية وتصعد مو هواي: رسم وشخصيات وصوت وسيناريو مضبوطين، وعبرة ونتيجة تخلي المشاهد يتفاعل
 - الفيلم اللي ما يقنع المشاهد الغريب ينشال وما ينزل (سألني عن «السستم واگع» وگال هواي حلقات ما اقتنع بيهن)
 - كل فيلم عراقي يجمع الكوميديا السوداء والفكاهة والواقع المرير، وبعيد عن السطحية: ندرس الواقع ونتعمق بالفرد العراقي
+- المواضيع والنكات ينطيها المالك (تأليف المدير فاشل). المدير ياخذ الموضوع مثل ما هو، ويشتغل على الرسم والصوت والترتيب، وما يبدي بفكرة من عنده
