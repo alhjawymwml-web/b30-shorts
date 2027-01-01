@@ -1,2 +1,1 @@
-hero/f19.json live1
-# second opening, by the owner 2-1
+hero/f19.json live3

@@ -30,8 +30,8 @@
   {
    "scene": "spot",
    "who": "f",
-   "say": "إجه! إجه! إجه!",
-   "act": "runs out of his house and screams with wild joy and longing, like a man whose son came back after ten years; louder and higher each time, out of breath, the last one very long",
+   "say": "يا ناس إجه! إجه! إجه!",
+   "act": "bursts out of his house and shouts the good news to the whole street with a laugh of joy in the voice: people, he is here! Clear words, high pitch, each 'ija' higher and longer than the one before, happy tears; never short and choppy, it must not sound like a sneeze",
    "after": 0.1,
    "vol": 2,
    "fx": [
@@ -72,13 +72,14 @@
      0.5
     ]
    ],
-   "tight": 0.2
+   "tight": 0.2,
+   "old": "talk-f19-35/f19-take1.wav#1"
   },
   {
    "scene": "salary",
    "who": "f",
-   "say": "الراتب بويه! الراتب!",
-   "act": "shouts back while running, bursting with happiness, almost crying from joy; the second word very long and even higher",
+   "say": "الراتب بويه! الراااتب!",
+   "act": "A HUGE SHOUT OF JOY while running, laughing with happiness, very high pitched; 'the salary, son!' and then the word again, much higher and longer, like a man who won the lottery",
    "after": 2.3,
    "vol": 2,
    "fx": [
@@ -134,7 +135,8 @@
      0.25
     ]
    ],
-   "tight": 0.25
+   "tight": 0.25,
+   "old": "talk-f19-35/f19-take1.wav#3"
   },
   {
    "scene": "mum",
@@ -155,7 +157,8 @@
      0.6
     ]
    ],
-   "tight": 0.3
+   "tight": 0.3,
+   "old": "talk-f19-35/f19-take1.wav#4"
   },
   {
    "scene": "hug",
@@ -191,7 +194,8 @@
      0.5
     ]
    ],
-   "tight": 0.3
+   "tight": 0.3,
+   "old": "talk-f19-34/f19-take1.wav#4"
   },
   {
    "scene": "end",
@@ -217,11 +221,13 @@
      0.25
     ]
    ],
-   "tight": 0.7
+   "tight": 0.7,
+   "old": "talk-f19-34/f19-take1.wav#5"
   }
  ],
  "end": [
   "راتبك شكد يبقى يمك؟",
   "اكتبها بالتعليقات"
- ]
+ ],
+ "same": 1
 }

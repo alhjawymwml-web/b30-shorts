@@ -2,7 +2,7 @@
 Take 1 = the first model for all lines, take 2 = the second, and so on. Words and "act" of the episode stay as they are (voices/talk.py reads the same file). A line is asked again when the words that came back are not the words of the script.
 A ball story: python3 voices/live.py drama/d10.json OUTDIR act -> one file for every ball with the name and the release tag that drama/build.py looks for (tags.txt), so the daily limit of the reading models is not needed for them either. One more word, "in,pc" = only these balls.
 Each take is one file with 0.8 s of silence between the lines, so studio/make.py uses it like any other take. Does not touch the daily limit of the reading models, but has its own: three lines at a time are fine, nine at once were refused (1-1). Needs websockets, numpy; key = GitHub secret GEMINI_API_KEY."""
-import asyncio, base64, difflib, hashlib, json, os, re, sys, wave
+import subprocess, asyncio, base64, difflib, hashlib, json, os, re, sys, wave
 from pathlib import Path
 import numpy as np
 
@@ -58,13 +58,23 @@ async def line(ep, k, model, tries=6):
     return best[1] if best else None
 
 
+def kept(old, d="old"):
+    """A line that was good before: "old": "talk-f19-34/f19-take1.wav#4" = piece 4 (from 0) of that take. The pieces are parted by 0.8 s of exact silence."""
+    name, _, k = old.partition("#"); tag, _, file = name.partition("/"); p = Path(d) / tag / file
+    if not p.exists(): p.parent.mkdir(parents=True, exist_ok=True); subprocess.run(["gh", "release", "download", tag, "-p", file, "-O", str(p)], check=True, stdin=subprocess.DEVNULL)
+    with wave.open(str(p)) as w: assert w.getframerate() == SR; a = np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768
+    on = np.flatnonzero(a); gap = np.flatnonzero(np.diff(on) > 0.7 * SR); return a[on[np.r_[0, gap + 1][int(k)]]:on[np.r_[gap, len(on) - 1][int(k)]] + 1]
+
+
 async def main(f, out, takes):
     ep = json.load(open(f, encoding="utf-8")); out.mkdir(parents=True, exist_ok=True); done = 0
-    for m in MODELS[:takes]:
-        L = await asyncio.gather(*[line(ep, k, m) for k in range(len(ep["lines"]))]); miss = [k for k, a in enumerate(L) if a is None]
+    async def one(k, m): return kept(ep["lines"][k]["old"]) if ep["lines"][k].get("old") else await line(ep, k, m)
+    for m in ([MODELS[0]] * takes if ep.get("same") else MODELS[:takes]):  # "same" = every take by the first actor
+        L = await asyncio.gather(*[one(k, m) for k in range(len(ep["lines"]))]); miss = [k for k, a in enumerate(L) if a is None]
         if miss: print("NO_TAKE", m, "lines", miss, flush=True); continue
         T = []; done += 1
-        for a in L:  # a shout may be louder than a whisper, but three times less than the models make it
+        for a, l in zip(L, ep["lines"]):  # a shout may be louder than a whisper, but three times less than the models make it
+            if l.get("old"): T += [a, np.zeros(int(0.8 * SR))]; continue  # it has its loudness already
             r = 20 * np.log10(np.sqrt(np.mean(a[np.abs(a) > 0.02] ** 2)) + 1e-9); T += [np.clip(a * 10 ** ((-17 + 0.35 * (r + 17) - r) / 20), -0.97, 0.97), np.zeros(int(0.8 * SR))]
         with wave.open(str(out / f"{ep['id']}-take{done}.wav"), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.concatenate(T[:-1]) * 32767).astype(np.int16).tobytes())
         print("TAKE", f"{ep['id']}-take{done}.wav", m, round(sum(len(a) for a in T) / SR, 1), "s", flush=True)
