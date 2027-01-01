@@ -31,21 +31,14 @@
   },
   {
    "n": 3,
-   "at": "pen:للعراق",
+   "at": "last",
    "set": "jump",
    "push": 0.05,
-   "own": "draw/home.js"
-  },
-  {
-   "n": 4,
-   "at": "last",
-   "set": "ball",
-   "push": 0.08,
    "own": "draw/home.js",
    "cap": 1560
   },
   {
-   "n": 5,
+   "n": 4,
    "at": "gen",
    "set": "general",
    "push": 0.06,
@@ -53,28 +46,29 @@
    "cap": 1530
   },
   {
-   "n": 6,
+   "n": 5,
    "at": "what",
    "set": "dad",
    "push": 0.05,
    "own": "draw/home.js"
   },
   {
-   "n": 7,
-   "at": "what>+0.28",
-   "set": "allsee",
+   "n": 6,
+   "at": "whom",
+   "set": "ball",
    "push": 0.1,
-   "own": "draw/home.js"
+   "own": "draw/home.js",
+   "cap": 1560
   },
   {
-   "n": 8,
-   "at": "what>+1.27",
+   "n": 7,
+   "at": "whom>+0.02",
    "set": "black",
    "push": 0.0,
    "own": "draw/home.js"
   },
   {
-   "n": 9,
+   "n": 8,
    "at": "dark",
    "set": "whose",
    "push": 0.04,
