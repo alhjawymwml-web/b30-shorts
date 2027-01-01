@@ -24,7 +24,8 @@ const man = (x, p0, o) => { const p = o.dish ? { ...p0, top: o.dish } : p0;
     else { P("M0 -420 L0 -180", null, 5); for (const y of [-380, -320, -260]) E(0, y, 5, 5, INK, 0); P("M44 -372 L98 -372 L98 -306 L44 -306 Z", null, 5); if (p.pens) P("M58 -400 L62 -372 M76 -402 L76 -372 M90 -398 L88 -372", null, 7); }
     if (p.tie) P("M-14 -430 L14 -430 L10 -402 L20 -300 L0 -276 L-20 -300 L-10 -402 Z", "#2a5fae", 6);
   }
-  arm(o.arm2 || [-112 * b, -404, -196 * b, -300, -126 * b, -226], p.top, sk, 52, 27);
+  const front = () => arm(o.arm || [112 * b, -404, 196 * b, -300, 126 * b, -226], p.top, sk, 52, 27);
+  arm(o.arm2 || [-112 * b, -404, -196 * b, -300, -126 * b, -226], p.top, sk, 52, 27); if (o.behind) front();  // "behind" = the front arm hangs behind a long beard
   if (p.towel) P("M-74 -466 C-96 -400 -96 -330 -84 -270 L-44 -270 C-52 -340 -46 -400 -24 -436 L24 -436 C46 -400 52 -340 44 -270 L84 -270 C96 -330 96 -400 74 -466 Z", "#fff", 7);
   P("M-44 -474 L44 -474 L38 -424 Q0 -404 -38 -424 Z", sk);
   if (p.kind === "jacket") P("M-58 -452 L-46 -486 L0 -462 L46 -486 L58 -452 Q0 -410 -58 -452 Z", p.top, 7);
@@ -48,7 +49,7 @@ const man = (x, p0, o) => { const p = o.dish ? { ...p0, top: o.dish } : p0;
   if (p.mous === "thick") P("M4 -522 C-32 -538 -70 -514 -78 -484 C-50 -496 -30 -494 4 -498 C40 -494 62 -496 88 -484 C80 -514 42 -538 4 -522 Z", mc, 5);
   if (p.mous === "thin") P("M4 -516 C-20 -526 -48 -514 -56 -500 C-36 -506 -16 -504 4 -506 C26 -504 46 -506 64 -500 C56 -514 28 -526 4 -516 Z", mc, 4);
   x.restore();
-  arm(o.arm || [112 * b, -404, 196 * b, -300, 126 * b, -226], p.top, sk, 52, 27);
+  if (!o.behind) front();
   if (p.bag) { P("M-96 -440 L60 -240", null, 12); P("M40 -262 L170 -262 L170 -150 L40 -150 Z", "#7a4f2b", 7); }
 };
 module.exports = Object.fromEntries(Object.entries(CAST).map(([n, p]) => [n, (x, o) => man(x, p, o)]));

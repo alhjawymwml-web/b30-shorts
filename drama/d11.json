@@ -278,7 +278,7 @@
    "fx": [
     [
      "chomp",
-     -0.45,
+     0.05,
      0.9
     ],
     [
@@ -297,7 +297,7 @@
    "scene": "caught",
    "who": "uk",
    "say": "You eat THIS?!",
-   "after": 0.75,
+   "after": 1.6,
    "mood": "stop",
    "act": "You switch on the light and have caught him; you repeat his own words with delight",
    "fx": [
