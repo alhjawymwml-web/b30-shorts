@@ -51,6 +51,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-08 hamni-12s: about 12 s. Expected: watched over 70% of its length
 - 2027-01-09 hamni-2d: 2D, at least two weeks. Expected: middle of his first three films at least double the last six films of the channel
 - 2027-01-09 long-first: the long film. Expected: 2,000 views after 7 days, 35% watched
+- 2027-01-09 salary-plane: the plane and the salary, 7-1. Expected: more than 1,277 views on Instagram in the first 5 hours (round 1)
 - 2027-01-10 one-a-day: one. Expected: followers grow each week
 - 2027-01-10 one-round: one round of mending, then post on its day, real viewers decide. Expected: 3 films of the third channel posted by 8-1, each with one round, at least one over 1000 views
 - 2027-01-10 farhan-by-platform: judge by Instagram and TikTok first, YouTube after 5 films. Expected: round 1 and the boiler story over 1,900 on Instagram at 48 h; YouTube over 500 on at least one of the first 5
