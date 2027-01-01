@@ -2,8 +2,8 @@
  "id": "h10",
  "board": {
   "askY": [
-   430,
-   560
+   300,
+   430
   ]
  },
  "title": "نفر ونمشي! 😂 #حمني #العراق #تحشيش #كارتون_عراقي #shorts",
@@ -18,40 +18,35 @@
    "at": "shout",
    "set": "shout",
    "push": 0.05,
-   "own": "draw/home.js",
-   "cap": 1720
+   "own": "draw/home.js"
   },
   {
    "n": 2,
    "at": "ask",
    "set": "ask",
    "push": 0.05,
-   "own": "draw/home.js",
-   "cap": 1690
+   "own": "draw/home.js"
   },
   {
    "n": 3,
    "at": "beard",
    "set": "beard",
    "push": 0.0,
-   "own": "draw/home.js",
-   "cap": 1690
+   "own": "draw/home.js"
   },
   {
    "n": 4,
    "at": "come",
    "set": "joy",
    "push": 0.05,
-   "own": "draw/home.js",
-   "cap": 1720
+   "own": "draw/home.js"
   },
   {
    "n": 5,
    "at": "wrong",
    "set": "guest",
    "push": 0.05,
-   "own": "draw/home.js",
-   "cap": 1690
+   "own": "draw/home.js"
   },
   {
    "n": 6,
@@ -66,24 +61,21 @@
    "at": "sorry",
    "set": "frozen",
    "push": 0.03,
-   "own": "draw/home.js",
-   "cap": 1690
+   "own": "draw/home.js"
   },
   {
    "n": 8,
    "at": "retire",
    "set": "leave",
    "push": 0.05,
-   "own": "draw/home.js",
-   "cap": 1690
+   "own": "draw/home.js"
   },
   {
    "n": 9,
    "at": "two",
    "set": "again",
    "push": 0.05,
-   "own": "draw/home.js",
-   "cap": 1720
+   "own": "draw/home.js"
   },
   {
    "n": 10,

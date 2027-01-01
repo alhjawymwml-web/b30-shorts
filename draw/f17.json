@@ -19,48 +19,61 @@
    "set": "patient",
    "push": 0.05,
    "own": "draw/home.js",
-   "cap": 1720
+   "lift": 150
   },
   {
    "n": 2,
    "at": "pen",
    "set": "match",
    "push": 0.06,
-   "own": "draw/home.js",
-   "cap": 1600
+   "own": "draw/home.js"
   },
   {
    "n": 3,
+   "at": "pen:للعراق+0.35",
+   "set": "jump",
+   "push": 0.05,
+   "own": "draw/home.js"
+  },
+  {
+   "n": 4,
+   "at": "pen:بالدقيقة",
+   "set": "ball",
+   "push": 0.08,
+   "own": "draw/home.js",
+   "cap": 1560
+  },
+  {
+   "n": 5,
    "at": "gen",
    "set": "general",
    "push": 0.06,
    "own": "draw/home.js",
-   "cap": 1700
+   "cap": 1530
   },
   {
-   "n": 4,
+   "n": 6,
    "at": "what",
    "set": "dad",
    "push": 0.05,
-   "own": "draw/home.js",
-   "cap": 1700
+   "own": "draw/home.js"
   },
   {
-   "n": 5,
+   "n": 7,
    "at": "what>+0.28",
    "set": "allsee",
    "push": 0.1,
    "own": "draw/home.js"
   },
   {
-   "n": 6,
+   "n": 8,
    "at": "what>+1.27",
    "set": "black",
    "push": 0.0,
    "own": "draw/home.js"
   },
   {
-   "n": 7,
+   "n": 9,
    "at": "dark",
    "set": "whose",
    "push": 0.04,

@@ -2,8 +2,8 @@
  "id": "f18",
  "board": {
   "askY": [
-   560,
-   690
+   300,
+   430
   ]
  },
  "title": "شهادتي لگت شغل گبلي 😂 #العراق #خريجين #تحشيش #ابو_فرحان #shorts",
@@ -19,7 +19,8 @@
    "set": "fan",
    "push": 0.05,
    "own": "draw/home.js",
-   "cap": 1720
+   "lift": 170,
+   "cap": 1510
   },
   {
    "n": 2,
@@ -27,7 +28,8 @@
    "set": "mum",
    "push": 0.04,
    "own": "draw/home.js",
-   "cap": 1700
+   "lift": 150,
+   "cap": 1530
   },
   {
    "n": 3,
@@ -35,15 +37,14 @@
    "set": "two",
    "push": 0.05,
    "own": "draw/home.js",
-   "cap": 1720
+   "cap": 1500
   },
   {
    "n": 4,
    "at": "pay",
    "set": "wage",
    "push": 0.04,
-   "own": "draw/home.js",
-   "cap": 1560
+   "own": "draw/home.js"
   },
   {
    "n": 5,
@@ -51,7 +52,7 @@
    "set": "me",
    "push": 0.07,
    "own": "draw/home.js",
-   "cap": 1690
+   "cap": 1530
   },
   {
    "n": 6,
@@ -59,7 +60,7 @@
    "set": "secret",
    "push": 0.05,
    "own": "draw/home.js",
-   "cap": 1690
+   "cap": 1545
   },
   {
    "n": 7,

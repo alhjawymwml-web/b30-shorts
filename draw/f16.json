@@ -19,23 +19,22 @@
    "set": "slam",
    "push": 0.04,
    "own": "draw/home.js",
-   "cap": 1700
+   "lift": 180,
+   "cap": 1540
   },
   {
    "n": 2,
    "at": "here",
    "set": "here",
    "push": 0.05,
-   "own": "draw/home.js",
-   "cap": 1690
+   "own": "draw/home.js"
   },
   {
    "n": 3,
    "at": "look",
    "set": "look",
    "push": 0.03,
-   "own": "draw/home.js",
-   "cap": 1690
+   "own": "draw/home.js"
   },
   {
    "n": 4,
@@ -43,15 +42,14 @@
    "set": "stamp",
    "push": 0.05,
    "own": "draw/home.js",
-   "cap": 1700
+   "lift": 130
   },
   {
    "n": 5,
    "at": "ask",
    "set": "ask",
    "push": 0.05,
-   "own": "draw/home.js",
-   "cap": 1690
+   "own": "draw/home.js"
   },
   {
    "n": 6,
@@ -59,15 +57,15 @@
    "set": "owner",
    "push": 0.04,
    "own": "draw/home.js",
-   "cap": 1690
+   "lift": 180,
+   "cap": 1500
   },
   {
    "n": 7,
    "at": "grand",
    "set": "grand",
    "push": 0.06,
-   "own": "draw/home.js",
-   "cap": 1690
+   "own": "draw/home.js"
   },
   {
    "n": 8,

@@ -13,7 +13,7 @@ const CAST = {
   rider: { kind: "shirt", top: "#4aa35b", legs: "#2d3550", hair: "flat", hc: "#2a1d16", slim: 0.9, bag: 1 },
 };
 const man = (x, p0, o) => { const p = o.dish ? { ...p0, top: o.dish } : p0;
-  const { P, E, arm, eyes, mouth } = kit(x), sk = p.sk || SK, hc = p.hc || "#1d1715", mc = p.mc || "#1d1715", b = p.slim || 1;
+  const { P, E, arm, eyes, mouth } = kit(x), sk = p.sk || SK, hc = p.hc || "#1d1715", mc = o.grow > 0.5 ? "#ecebe6" : p.mc || "#1d1715", b = p.slim || 1, bd = o.grow ? 0.5 * o.grow : p.beard;  // "grow" 0..1 = he waits so long that a white beard comes
   if (p.kind === "dish") {
     for (const k of [-1, 1]) { P(`M${k * 44 - 24} -40 L${k * 44 - 24} 6 L${k * 44 + 24} 6 L${k * 44 + 24} -40 Z`, sk); P(`M${k * 50 - 44} 22 C${k * 50 - 44} -10 ${k * 50 + 44} -10 ${k * 50 + 44} 22 Z`, "#6b4423"); }
     P(`M${-92 * b} -452 C${-150 * b} -420 ${-166 * b} -250 ${-146 * b} -26 L${146 * b} -26 C${166 * b} -250 ${150 * b} -420 ${92 * b} -452 Z`, p.top); P("M0 -440 L0 -330", null, 6); for (const y of [-408, -372]) E(14, y, 5, 5, INK, 0);
@@ -42,11 +42,10 @@ const man = (x, p0, o) => { const p = o.dish ? { ...p0, top: o.dish } : p0;
   for (const k of [-1, 1]) { x.beginPath(); x.moveTo(4 + k * 14, -632 + (o.brow || 0) * -k); x.lineTo(4 + k * 68, -638 + (o.brow || 0) * k); x.lineWidth = p.old ? 13 : 15; x.strokeStyle = mc; x.stroke(); }
   if (p.old) P("M-62 -556 Q-48 -546 -36 -552 M70 -556 Q56 -546 44 -552 M-78 -520 Q-66 -508 -70 -494 M84 -520 Q72 -508 76 -494", null, 4);
   if (p.specs) { for (const k of [-1, 1]) { x.beginPath(); x.ellipse(4 + k * 38, -574, 33, 27, 0, 0, TAU); x.fillStyle = "rgba(210,235,255,.28)"; x.fill(); x.lineWidth = 7; x.strokeStyle = INK; x.stroke(); } P("M-98 -578 L-68 -576 M78 -576 L106 -578", null, 7); }
-  if (p.beard) { const L = 470 * p.beard, w = 92 + 20 * p.beard, d = 10 * Math.sin((o.t || 0) * 2.2); P(`M-100 -548 C-112 -470 ${-w} ${-430 + L * 0.2} ${-w * 0.8 + d} ${-440 + L * 0.7} C${-w * 0.5 + d} ${-440 + L} ${-20 + d} ${-400 + L} ${d * 1.4} ${-452 + L * 1.02 + 30} C${22 + d} ${-400 + L} ${w * 0.5 + d} ${-440 + L} ${w * 0.8 + d} ${-440 + L * 0.7} C${w} ${-430 + L * 0.2} 112 -470 100 -548 C70 -500 -70 -500 -100 -548 Z`, mc); if (L > 150) for (const a of [-40, 0, 40]) P(`M${a} -440 Q${a + d} ${-440 + L * 0.4} ${a * 0.8 + d} ${-440 + L * 0.78}`, null, 4); }
+  if (bd) { const L = 470 * bd, w = 92 + 20 * bd, d = 10 * Math.sin((o.t || 0) * 2.2); P(`M-100 -548 C-112 -470 ${-w} ${-430 + L * 0.2} ${-w * 0.8 + d} ${-440 + L * 0.7} C${-w * 0.5 + d} ${-440 + L} ${-20 + d} ${-400 + L} ${d * 1.4} ${-452 + L * 1.02 + 30} C${22 + d} ${-400 + L} ${w * 0.5 + d} ${-440 + L} ${w * 0.8 + d} ${-440 + L * 0.7} C${w} ${-430 + L * 0.2} 112 -470 100 -548 C70 -500 -70 -500 -100 -548 Z`, o.grow ? "#ecebe6" : mc); if (L > 150) for (const a of [-40, 0, 40]) P(`M${a} -440 Q${a + d} ${-440 + L * 0.4} ${a * 0.8 + d} ${-440 + L * 0.78}`, null, 4); }
   P("M0 -572 C-18 -542 -16 -530 8 -528 C30 -528 34 -542 20 -550", sk, 6);
   mouth(4, -484, 30, o.talk ?? 0);
   if (p.mous === "thick") P("M4 -522 C-32 -538 -70 -514 -78 -484 C-50 -496 -30 -494 4 -498 C40 -494 62 -496 88 -484 C80 -514 42 -538 4 -522 Z", mc, 5);
-  if (o.grow) { const g = 120 * o.grow; P(`M-96 -540 C-96 -470 -70 ${-436 + g * 0.3} 0 ${-440 + g} C70 ${-436 + g * 0.3} 96 -470 104 -540 C70 -490 60 -470 40 -462 Q4 -440 -36 -462 C-60 -470 -70 -490 -96 -540 Z`, "#ecebe6", 6); mouth(4, -484, 30, o.talk ?? 0); }  // the first white beard
   if (p.mous === "thin") P("M4 -516 C-20 -526 -48 -514 -56 -500 C-36 -506 -16 -504 4 -506 C26 -504 46 -506 64 -500 C56 -514 28 -526 4 -516 Z", mc, 4);
   x.restore();
   arm(o.arm || [112 * b, -404, 196 * b, -300, 126 * b, -226], p.top, sk, 52, 27);

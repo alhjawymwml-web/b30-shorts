@@ -110,7 +110,7 @@ Object.assign(SET, {
 });
 // scenes that belong to one film only stand in draw/ID.js: module.exports = (k) => ({ set(t, T) {...} }), k = the helpers of this file
 const MINE = `${__dirname}/${e.id}.js`; if (fs.existsSync(MINE)) Object.assign(SET, require(MINE)({ x, P, E, s, e, tm, n, F, W, H, INK, TAU, who, kit, person, mouthOf, ease, lerp, cam, rect, burst, at, star, label, bricks, puff, curl, tea, tiles, cast, smile, drop, SET }));
-function draw(i) { const t = i / F, T = s.from + t; x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = "#000"; x.fillRect(0, 0, W, H); cam(1 + (s.push ?? 0.06) * ease(i / n) + 0.05 * Math.exp(-t * 9), 540, 900); SET[s.set](t, T); }
+function draw(i) { const t = i / F, T = s.from + t; x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = "#000"; x.fillRect(0, 0, W, H); x.translate(0, -(s.lift || 0));  /* "lift": the whole picture goes up, so that the words stand under the mouth and over the title of the phone app */ cam(1 + (s.push ?? 0.06) * ease(i / n) + 0.05 * Math.exp(-t * 9), 540, 900); SET[s.set](t, T); }
 (async () => {
   if (process.env.FONT) require("@napi-rs/canvas").GlobalFonts.registerFromPath(process.env.FONT, "S");
   if (process.env.STILLS) { for (const t of process.env.STILLS.split(",")) { draw(Math.min(n - 1, Math.round(+t * F))); fs.writeFileSync(`${OUT}-${t}.jpg`, c.toBuffer("image/jpeg", 90)); } return; }
