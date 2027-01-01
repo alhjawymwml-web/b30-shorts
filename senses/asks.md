@@ -1,6 +1,6 @@
 # What the owner asked for (loaded in every session, made by senses/asks.py)
 
-91 asks since 2026-12-25: 37 done with proof, 33 still owed, 17 standing rules, 2 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
+92 asks since 2026-12-25: 37 done with proof, 34 still owed, 17 standing rules, 2 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
 - **2027-01-01** `a061` فيديو للقاء عزت الشابندر ومها الدوري: نفس كلامهم بالضبط بس مرسوم 2D، لأن العراقيين يرجعون يشوفونه ويتونسون عليه | now: الجولة الأولى «غالب ضد مها» تنزل 1-1 الساعة 14:17، والمالك شافها ووافق
@@ -16,6 +16,7 @@
 - **2027-01-04** `a010` القصة الثانية (المصعد وگف بالسابع)، گال عجبتني | now: چانت ضايعة بآخر الطابور وما راح تنزل قبل تبديل الاسم. هسه عدها يوم
 - **2027-01-04** `a028` تحكم كامل بالقنوات: قراءة أرقام وتعليقات كل القنوات بدون اشتراك ينتهي | now: الأرقام مال القناة الأولى تنتهي 5-1 ويا تجربة Zapier. البديل بعده ما انعمل
 - **2027-01-04** `a047` أداة تتعلم الرسم والتحريك والإنتاج | now: تركّب الفيلم بزر واحد، بس عينها ضعيفة: 9 من 18 صح
+- **2027-01-04** `a092` فيلم الحلاق «حلقت أباطي»: اختار «أ. بدل النهاية»: الأب «نعيماً بويه.. والثاني؟»، والولد يرفع إيده الثانية وتطلع كفشة بيها عصفور «ما كفّت الفلوس». ندزله النسخة قبل ما تنزل | now: الرسم جاهز. باقي الصوت والتركيب وينرسل إله
 - **2027-01-05** `a044` حمني شخصية مرسومة 2D، بمواضيع الشارع والجامعات والسياسة وبجرأة | now: الأفلام القديمة لحمني توگفت. أول فيلم جديد «نفر ونمشي» يوم 9-1
 - **2027-01-05** `a081` طبع أبو فرحان: مثل أم نعيم بس رجّال | now: طريقة الحچي جنوبية بلسان البيت، بصوت رقم 3. أول فيلم: «حلقت أباطي»، ينتظر كلمته
 - **2027-01-08** `a054` الشركة تطور نفسها: كشاف، اختيار، فيلم، مشاهد غريب، نشر، أرقام | now: الطريقة صارت أسبوعية: كشاف الواقع، الكاتب، المشاهد الغريب، والمالك يختار. أول فيلم بيها «مبيّن عايش» 8-1 («المية والخمسين» تأجل)

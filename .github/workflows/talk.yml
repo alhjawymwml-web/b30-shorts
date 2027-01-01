@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: |
-          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; python3 -m venv .venv; .venv/bin/pip install -q numpy
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; python3 -m venv .venv; .venv/bin/pip install -q numpy websockets
           mkdir -p keep
           grep "^test " voices/talk.txt | while read -r _ L; do  # is a joined recording cut at the right places? "test ep1.json TAG/FILE ep2.json TAG/FILE"
             A=(); for x in $L; do case $x in *.json) A+=($x);; *) mkdir -p old/${x%%/*}; gh release download "${x%%/*}" -p "${x##*/}" -O old/$x --clobber < /dev/null; A+=(old/$x);; esac; done
@@ -22,7 +22,7 @@ jobs:
           grep -v "^test " voices/talk.txt | grep json | while read -r F N OLD; do  # F = one film, or several with the same two voices: a.json,b.json
             rm -rf t; mkdir t; echo "== $F"
             if [ -n "$OLD" ]; then gh release download "${OLD%%/*}" -p "${OLD##*/}" -O t/old.wav < /dev/null; fi
-            .venv/bin/python voices/talk.py $F t $N < /dev/null || true
+            case $N in live*) .venv/bin/python voices/live.py $F t ${N#live} < /dev/null || true;; *) .venv/bin/python voices/talk.py $F t $N < /dev/null || true;; esac  # "live3" = three takes by Google's live models, they act and have no daily limit
             for E in ${F//,/ }; do
               I=$(basename $E .json); rm -rf one; mkdir one; case $F in *,*) mv t/$I-take*.wav one/ 2>/dev/null;; *) mv t/*.wav one/ 2>/dev/null;; esac
               ls one/*.wav > /dev/null 2>&1 || continue
