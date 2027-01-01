@@ -1,0 +1,29 @@
+# Tells the owner with which login each Buffer account was opened. The log is public, so the answer is printed only encrypted for the starter's certificate.
+name: which
+on:
+  workflow_dispatch:
+    inputs:
+      cert: {description: "certificate (PEM, base64, one line) whose key only the starter has", required: true}
+permissions:
+  contents: read
+jobs:
+  which:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          ONE: ${{ secrets.BUFFER_API_KEY }}
+          FARHAN: ${{ secrets.BUFFER_API_KEY_FARHAN }}
+          CERT: ${{ inputs.cert }}
+        run: |
+          python3 - <<'P'
+          import base64, json, os, subprocess, urllib.error, urllib.request
+          out = {}
+          for n in ("ONE", "FARHAN"):
+              q = urllib.request.Request("https://api.buffer.com", data=json.dumps({"query": "query { account { email name organizations { id name } } }"}).encode(), headers={"Authorization": "Bearer " + os.environ[n].strip(), "Content-Type": "application/json", "User-Agent": "b30-shorts"})
+              try: out[n] = json.load(urllib.request.urlopen(q, timeout=60))
+              except urllib.error.HTTPError as e: out[n] = {"http": e.code, "text": e.read().decode(errors="replace")[:400]}
+          open("c.pem", "wb").write(base64.b64decode(os.environ["CERT"]))
+          x = subprocess.run(["openssl", "cms", "-encrypt", "-aes256", "-binary", "-outform", "DER", "c.pem"], input=json.dumps(out).encode(), capture_output=True, check=True).stdout
+          print("SEALED", base64.b64encode(x).decode())
+          P
