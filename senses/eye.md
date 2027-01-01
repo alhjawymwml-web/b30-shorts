@@ -1,58 +1,58 @@
-# Eye, 2027-01-01 19:36 Baghdad
+# Eye, 2027-01-02 00:40 Baghdad
 
 Made by `senses/eye.py`. Titles are written by others: ideas only, check every fact. ⚠ = politics, faith, crime, death or illness: keep away.
 
 ## Searched today in Iraq (Google)
 
-- al-nassr vs al-hilal (500+): Today's match schedule and broadcast channels: Al Nassr and Al Hilal in the Riyadh derby, and Al Ahly face Suez Petrojet
-- النصر ضد الهلال (5000+): من البريميرليج.. إعصار إنجليزي يهدد رونالدو في ديربي الرياض
-- الأهلي ضد السويس بتروجيت (500+): بث مباشر لمباراة الأهلي ضد بتروجيت في كأس مصر
-- ⚠ القبة الحديدية (200+): بسبب مسيرات إيران.. إسرائيل تحدث دفاعاتها الجوية
-- شيخ (200+): تركي آل الشيخ يقترب من شراء ديربي كاونتي
-- نيوم ضد الأهلي (2000+): غيابات مفاجئة تربك حسابات الأهلي قبل مواجهة نيوم كووورة
-- رغد صدام حسين (100+): ساعات صدام الأخيرة.. لأول مرة أحد منفذي الإعدام يكشف أسرار ليلة التنفيذ
-- كهرباء (2000+): 12 عطاءً تتنافس على مناقصة توريد 300 ألف عداد مياه ذكي
-- game (200+): Weather Updates
-- ⚠ بي بي سي (100+): إيران تعقد اجتماعاً في طهران مع خمس دول لبحث "التهديدات"
+- leeds vs everton (200+): Leeds vs Everton LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream
+- ⚠ احتفالات راس السنه (100+): ذكريات لا تُنسى عن ليلة رأس السنة الجديدة لرئيس قسم الجراحة.
+- ليدز ضد إيفرتون (2000+): توقعات مباراة ليدز وإيفرتون: نقطة ساخنة في سباق الصدارة
+- al-nassr vs al hilal sfc standings (2000+): Cristiano Ronaldo subbed off as Al Nassr's title hopes hit by Al Hilal defeat
+- ⚠ الصين (200+): رئيس تايوان يرفض تصريحات ترامب ويؤكد "متانة" العلاقات مع واشنطن
+- رجوة الحسين (100+): الملكة رانيا بالأزرق مع حفيدتيها في 2027.. ورجوة تطلّ بالعنّابي والماس
+- ثلج (100+): انهيارات ثلجية تطمر قريتين في كشمير الهندية.. والسلطات تكثّف عمليات الإنقاذ
+- بيشمركة (1000+): لأول مرة.. البيشمركة تشارك في استعراض للجيش العراقي
+- ⚠ جسر الجادرية (200+): الداخلية تكشف تفاصيل حادثة جسر الجادرية: سائق مخمور دهس ضابطاً ومنتسباً مرورياً
+- بريستول سيتي ضد وست هام (100+): التشكيلة المتوقعة بريستول سيتي ضد وست هام: أخبار الفريق والإصابات دوري الدرجة الأولى الإنجليزي
 
 ## Searched today in Saudi Arabia
 
-- آبولا (200+)
-- حديقة الغزالي (100+): تطوير وتأهيل حديقة الغزالي شمال مكة لتعزيز جودة الحياة
-- نادي الاهلي (100+): الأهلي يوبخ مدربه بوسيتش ويتوعد باتخاذ إجراءات بحقه
-- سعر الذهب اليوم عيار 21 (500+): سعر الذهب في مصر يعود لتسجيل الخسائر والفجوة السعرية تنخفض
-- al-nassr vs al-hilal (10000+): Al-Nassr Hosts Al-Hilal in Crucial Saudi Pro League Clash in Race for Top Spot
-- صحيفة سبق الإلكترونية (500+): «يا خالة» تحسم 3 أيام من راتب موظف صحي بتبوك
-- bristol city vs west ham (200+): Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live
-- مباريات اليوم (5000+): جدول مباريات اليوم الجمعة 1 يناير 2027 .. القنوات الناقلة والمعلقين
-- ⚠ وزير المالية (500+): وزير المالية السعودي يعتمد خطة الاقتراض لعام 2027 بقيمة 67.5 مليار دولار
-- al ahly vs suez petrojet (2000+): Egypt Cup: Al Ahly and Petrojet Goalless at Half-Time
+- ⚠ قواعد تكريم الشهداء والمصابين ام القرى (500+): 1.5 مليون ريال لأسرة الشهيد ومبلغ شهري لوالديه وزوجته.. «أم القرى» تنشر قواعد تكريم الشهداء والمصابين والأسرى
+- dar e nijaat (200+): Dar-e-Nijaat finale arrives with cinema launch and novel plan
+- burnley f.c. vs sheffield united standings (200+): Match Summary
+- ليدز ضد إيفرتون (2000+): توقعات مباراة ليدز وإيفرتون: نقطة ساخنة في سباق الصدارة
+- leeds vs everton (2000+): Premier League: Leeds flying as Calvert-Lewin adds third against Everton
+- how is new year's day celebrated (100+): Can you cut your hair on New Year's Day? Yes: the haircut taboo also belongs to Lunar New Year
+- نفق (500+): ضبط 3 فتيات بعد مشاجرة مع سيدة ونجلتها داخل عربة مترو الأنفاق
+- ⚠ عبد الفتاح السيسي (200+): القيادة تهنئ رئيس مجلس السيادة الانتقالي في جمهورية السودان بذكرى استقلال بلاده
+- روبن نيفيز (200+): نتيجة مباراة فريقي النصر و الهلال في بطولة الدوري السعودي للمحترفين - الأسبوع 17
+- salman khan (100+): Did Salman Khan just confirm his relationship status? Actor shares cosy picture with mystery woman, fuelli
 
 ## Searched today in Egypt
 
-- مباريات اليوم في مصر (100+): مواعيد مباريات اليوم.. ديربي النصر والهلال والأهلي مع السويس بتروجيت
-- محمد عوض تاج الدين (100+): مستشار السيسي يحسم الجدل: لا متحور جديد لكورونا في مصر
-- al-nassr vs al-hilal (2000+): Today's match schedule and broadcast channels: Al Nassr and Al Hilal in the Riyadh derby, and Al Ahly face Suez Petrojet
-- النصر ضد الهلال (5000+): العالمي مهدد بالعقوبة.. تأخر وصول بعثة النصر قبل كلاسيكو الهلال
-- ملك زاهر (500+): قبل زفافهما بأيام.. ملك أحمد زاهر تعلن انفصالها عن شريف الليثي
-- بريستول سيتي ضد وست هام (200+): Bristol City v West Ham United: Championship stats & head-to-head
-- اون سبورت بث مباشر (200+): حكام مباريات غد الثلاثاء فى الدورى المصرى الممتاز
-- avengers doomsday (200+): Avengers: Doomsday
-- تردد اون سبورت (500+): استمتع بالدوري المصري.. تردد قناة أون سبورت 2027 وطريقة تنزيله في دقائق
-- ياسمين عز (100+): ياسمين عز تستقبل 2027 بوصايا للزوجات: «مفيش بسبوسة من غير بوسة.. وكبري عقلك»
+- ربع النهائي (200+): بعد تأهل الأهلي.. مواجهات نارية في ربع نهائي كأس مصر
+- ⚠ طهران (200+): رسائل تحذير من واشنطن إلى آيزنكوت قبل هجوم محتمل على إيران
+- نادي الفيحاء (100+): الاتفاق يهزم الفيحاء 2-1 في الدمام بثنائية لارسون وديمبيلي رغم هدف ساكالا القاتل
+- ليدز ضد إيفرتون (5000+): ليدز يستقبل إيفرتون في أول مباريات 2027 بالبريميرليج
+- leeds vs everton (2000+): Premier League: Leeds flying as Calvert-Lewin adds third against Everton
+- المجلس القومي للأجور (200+): تطبيق زيادة المرتبات 2027 اليوم .. تفاصيل رفع الحد الأدنى للأجور إلى 8500 جنيه
+- الاحتفال برأس السنه (100+): هيفاء وهبي تشعل أجواء حفل رأس السنة في العاصمة الجديدة وسط تفاعل الجمهور
+- بيرنلي ضد شيفيلد يونايتد (200+): التشكيلة الرسمية بيرنلي 4-2 شيفيلد يونايتد: أخبار الفريق والإصابات دوري الدرجة الأولى الإنجليزي
+- ⚠ رئيس (1000+): رئيس الوزراء يهنئ الشعب المصري بمناسبة العام الميلادي الجديد
+- avengers doomsday movie (200+): Box Office 2026: MCU Racks up $4.4B With 'Doomsday', 'Spider-Man'
 
 ## Searched today in the USA
 
-- jordan faison (200+): NFL Draft 2027 Scouting Report for Notre Dame WR Jordan Faison
-- falsificación (200+)
-- ⚠ arthur sales (200+): Mamelodi Sundowns striker Arthur Sales dies aged 24 after head injury in training
-- ⚠ pechanga band land bill vetoed (200+): Key Republicans condemn Trump’s latest vetoes, eye overrides
-- derrick ansley (200+): Auburn expected to hire Derrick Ansley as safeties coach
-- jaxson dart girlfriend marissa ayers (200+): Jaxson Dart Spent ‘2 Hours’ Helping Girlfriend Marissa Ayers Perfect Her Runway Walk (Exclusive)
-- john nolan (200+): 'The Rookie': Nathan Fillion Reveals Pete Davidson Return & More
-- dar e nijaat last episode (200+): Dar-e-Nijaat film gets worldwide release dates as hit Pakistani drama ends
-- notre dame schedule (500+): How every CFP quarterfinal was won and what comes next
-- magic johnson (500+): 'Forever grateful' Warriors plan to retire Draymond Green's No. 23 jersey
+- byu coach (1000+): The coaching ties run deep between rivals Utah and BYU
+- chris cole (500+): Georgia football star Chris Cole claims family connection with Bob Marley
+- aew (500+): MJF vs. Takeshita & More Added to New Year’s Smash
+- walker lyons (2000+): Connor Wood’s One-Word Comment On Rylee Arnold’s Tinder Post Has ‘DWTS’ Fans Talking
+- tiger bachmeier (2000+): 'I Get Mad': Kalani Sitake’s QB Reveals What Frustrates Him About BYU’s Offensive Approach Ahead of Georgia Clash
+- fubo (2000+): IPTV Provider for Sports: Fubo's 3 Plans and What Each Adds
+- bear bachmeier parents (500+): 'I Get Mad': Kalani Sitake’s QB Reveals What Frustrates Him About BYU’s Offensive Approach Ahead of Georgia Clash
+- bridge (500+): Foster Park pedestrian bridge collapses
+- glenn schumann (500+): Roundtable: Analyzing, grading Glenn Schumann’s inaugural FSU coaching staff
+- murray state basketball (200+): Drake vs Murray State Prediction, Picks & Odds 01 Jan 2027
 
 ## Most read, English Wikipedia
 
@@ -79,29 +79,29 @@ Made by `senses/eye.py`. Titles are written by others: ideas only, check every f
 
 ## Sport, Iraq
 
-- 14 غيابًا يضرب الأهلى أمام منتخب السويس بتروجت بكأس مصر - اليوم السابع
-- موعد مباراة النصر والهلال في الدوري السعودي والقنوات الناقلة - اليوم السابع
+- "ركلة جزاء الأهلي غريبة".. أحمد عبد الرؤوف يتحدث عقب الخروج من كأس مصر - يلاكورة
+- شاهد مجانًا.. بث مباشر مباراة النصر والهلال الآن في ديربي الدوري السعودي 2027 - 365Scores
+- كأس مصر سيدات - الأهلي ومسار يتأهلان إلى نصف النهائي.. وزد يتفوق بركلات الترجيح - FilGoal
+- ⚠ ماميلودي صنداونز يعلن وفاة مهاجمه آرثر ساليس - beIN SPORTS
+- ⚠ خلافات داخل الزمالك بسبب بدر حامد.. حازم إمام يلوح بالاستقالة و3 أعضاء يهددون بالتصعيد - صدى البلد
+- "يرفض التسويات".. في الجول يكشف كيف يفكر الأهلي في ملف رضا سليم - FilGoal
 - ريال مدريد يحسم سباق التعاقد مع جوهرة مانشستر يونايتد - سكاي نيوز عربية
-- "إنذار شيكو بانزا وهدف الدباغ".. لجنة الحكام تكشف موقفها من حالات الجولتين 12 و13 - FilGoal
+- بعد تأهل الأهلي.. 4 مواجهات نارية في ربع نهائي كأس مصر - المصري اليوم
+- فليك يعلن عودة لامين يامال ويكشف موقف ثنائي برشلونة قبل مواجهة إسبانيول - يلاكورة
 - تشكيل منتخب الشباب - محمد هيثم يقود الهجوم أمام السودان وديا.. وصفوت بديل - FilGoal
-- ⚠ مصدر ليلا كورة: حازم إمام يبلغ الزمالك برفضه الاستمرار في قطاع الناشئين بسبب بدر حامد - يلاكورة
-- بعد تأكد غيابه أمام مانشستر سيتي.. من يُعوَّض عمر مرموش في هجوم توتنهام؟ - يلاكورة
-- أحد أسباب الهزائم.. لعنة الكرات الثابتة تطارد الزمالك (تحليل رقمي) - يلاكورة
-- بالفيديو.. معتمد جمال يكشف سر خروج الزمالك من كأس مصر - Kooora
-- ⚠ صنداونز يعلن وفاة لاعبه البرازيلي أرثر ساليس - FilGoal
 
 ## Science, world
 
-- CERN Physicists See Possible Sign of Long-Sought Quantum Leap - Sci.News
+- Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027 - Space
+- Early farmers in Spain baked stone to make blades 7,400 years ago - Phys.org
 - Travel through cosmic time with the best astronomy images of 2026 - Space
-- All the eclipses, supermoons, meteor showers and planets to spot in 2027 - CNN
-- ⚠ Party at the Artemis launch pad photo of the day for Dec. 31, 2026 - Space
-- What’s Up: January 2027 Skywatching Tips from NASA - NASA Science (.gov)
+- A Supermoon, A Meteor Shower And A Bright Venus: January’s Night Sky - Forbes
 - The Y Chromosome May Be Slowly Vanishing. Is a New Sex Gene The Future of Men? - ScienceAlert
-- It’s the End of the World as We Know It, Again - The New York Times
 - Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force - Phys.org
+- ⚠ Party at the Artemis launch pad photo of the day for Dec. 31, 2026 - Space
+- New Wave Theory Links Light, Relativity and the Direction of Time - Yahoo
+- APOD - 2027 January 1: An Atlas of the Southern Summer Sky - NASA Science (.gov)
 - Scientists Just Found a Key Missing Step in Destroying 'Forever Chemicals' - ScienceAlert
-- On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus - Space
 
 ## Public holidays of the next 7 days
 
