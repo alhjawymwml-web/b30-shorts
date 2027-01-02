@@ -1,6 +1,6 @@
 # What the owner asked for (loaded in every session, made by senses/asks.py)
 
-97 asks since 2026-12-25: 47 done with proof, 26 still owed, 18 standing rules, 4 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
+98 asks since 2026-12-25: 47 done with proof, 27 still owed, 18 standing rules, 4 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
 - **2027-01-01** `a065` قناة أبو فرحان: عوف شغلة «أني مو عصبي»، وخلي أبو فرحان أربعيني مو شايب | now: الشكل الأربعيني بالأفلام كلها وجملة «أني مو عصبي» انشالت. باقي وصف قناة اليوتيوب بعده بي الجملة
@@ -19,6 +19,7 @@
 - **2027-01-09** `a080` شخصية حمني تصير مثل أبو خنجر ومثل أبو نمر | now: أول فيلم بهالروح «نفر ونمشي» يوم 9-1، المالك شاف نكتته وما رفضها
 - **2027-01-09** `a096` حمني ينرسم من جديد، وتنبني إله شخصية مثل أبو فرحان | now: written down
 - **2027-01-10** `a071` نبقى يومية نعدل ونصحح وما نوصل لنتيجة: وگف دوامة التعديل، تعديل مرة وحدة وينزل بموعده والجمهور يحكم بالأرقام | now: قاعدة: تصليح مرة وحدة وينزل بيومه. الحساب 10-1: فيلم واحد على الأقل فوگ الألف
+- **2027-01-10** `a098` نسوي حساب مثل khaam.hq (نفس الشي مرتين، رخيص وقوي، والفرق چم كلمة)؟ | now: رأي المدير: مو حساب رابع هسه، فيلم تجربة واحد أول. ينتظر كلمته
 - **2027-01-11** `a036` أداة تغير الرسم والمحتوى والقصص للأحسن | now: 11 سؤال من أغلاطنا قبل كل فيلم. تنجح إذا الأخطاء المكررة تنزل للصفر
 - **2027-01-11** `a037` أداة تعرف إذا الفيلم ينجح ويا الجمهور العراقي | now: موجودة بس ضعيفة: 5.5 من 14 صح. ما نعتمد عليها لحد ما تصير أحسن
 - **2027-01-11** `a039` أداة تزيد المتابعين | now: تحسب وتقترح، بس المتابعين ما زادوا: 14 و9 وصفر
