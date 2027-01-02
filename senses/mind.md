@@ -4,7 +4,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 ## Which way of deciding is right how often
 
-- opinion: 1 of 12
+- opinion: 1.5 of 13
 - test: 5.5 of 9
 - numbers: 4 of 8
 - owner: 0 of 2
@@ -38,6 +38,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - **Let the character act its line in its situation, one line at a time; do not let a model read a text. He chose the livelier mother and the flatter son: funny lines travel far (16 to 18 half tones), serious lines stay flat (6 to 8).** (2027-01-01, voice-actor)
 - **A look shown beside three others in one picture is decided in one message** (2027-01-02, hamni-look-2)
 - **The cold viewer gave 7 of 10 and the owner refused: the simulated viewer does not measure what Iraqis find funny. The ideas that worked came from the owner (poem, barber, salary). Jokes start from his topic** (2027-01-02, hamni-first-joke)
+- **Say the reason once; the day is his** (2027-01-02, salary-held-for-war)
 
 ## Look today
 
@@ -51,7 +52,6 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-04 poem-same-day: 1-1 at 21:00, seven hours after round 1. Expected: over 1,900 on Instagram at 48 h, and round 1 is not lower than the poem because of it
 - 2027-01-04 salary-on-quiet-day: 2-1 21:00. Expected: over 1,277 views on Instagram in 5 hours, and no comment that blames us for the day
 - 2027-01-05 mexico-vs-india: Mexico vs India: who eats hotter, on 3-1. Expected: over 5,000 views at 48 h and more comments than India
-- 2027-01-05 salary-held-for-war: hold f19; no film about the war itself; only what it does to daily life (prices, dollar, fuel), if the owner gives the topic. Expected: no angry comment about timing; f19 over 1,000 views when it goes out after the airspace opens
 - 2027-01-08 hamni-12s: about 12 s. Expected: watched over 70% of its length
 - 2027-01-09 hamni-2d: 2D, at least two weeks. Expected: middle of his first three films at least double the last six films of the channel
 - 2027-01-09 long-first: the long film. Expected: 2,000 views after 7 days, 35% watched
@@ -79,6 +79,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 
 | Day | Question | Choice | How | Result |
 |---|---|---|---|---|
+| 2027-01-02 | US and Israel strike Iran again, sites in Iraq hit, airspace closed. Does f19 go out tonight, and do we use the war? | hold f19; no film about the war itself; only what it does to daily life (prices, dollar, fuel), if the owner gives the topic | opinion | partly right: the manager held f19, the owner heard the reason and put it back on 2-1 at 21:00 |
 | 2027-01-02 | First film of the new Hamni | the fan in January | test | WRONG: the owner refused it at once: your writing fails, I give you the topics |
 | 2027-01-02 | Which of the four new looks for Hamni | propose 2, the owner chooses | opinion | right: the owner picked 2, the man in the undershirt with the straw fan |
 | 2027-01-01 | How do our films get voices as right as the Iraqi films made in Google Flow? | live models as actors, shown to the owner beside the old voice in the same film | test | right: The owner heard both versions of the barber film without knowing which was which and chose number 1, the acted voice (gemini-2.5-flash-native-audio-latest), 1-1 about 03:33. |
