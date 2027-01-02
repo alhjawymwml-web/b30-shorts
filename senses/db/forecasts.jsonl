@@ -11,6 +11,7 @@
 {"id":"speed qRE8I9VSLI8","tool":"growth forecast","d":"2026-12-28","say":1950,"age":31.8,"real":1738,"right":true}
 {"id":"speed qx4PrPbwSSU","tool":"growth forecast","d":"2026-12-28","say":3980,"age":7.9,"real":1289,"right":false}
 {"id":"speed suzkmspBFZ4","tool":"growth forecast","d":"2026-12-31","say":5671,"age":8.1,"real":2367,"right":false}
+{"id":"speed tHzc1DAmThs","tool":"growth forecast","d":"2027-01-02","say":2366,"age":10.4}
 {"id":"speed wUtaLCEbSUM","tool":"growth forecast","d":"2026-12-28","say":6413,"age":5.8,"real":7890,"right":true}
 {"id":"trend 2026-12-28 احد","tool":"trend stays 2 days","d":"2026-12-28","say":0.5,"real":true,"right":null}
 {"id":"trend 2026-12-28 اعتقال","tool":"trend stays 2 days","d":"2026-12-28","say":0.5,"real":false,"right":null}
@@ -187,12 +188,14 @@
 {"id":"trend 2027-01-01 مقالب","tool":"trend stays 2 days","d":"2027-01-01","say":0.41}
 {"id":"trend 2027-01-01 مولده","tool":"trend stays 2 days","d":"2027-01-01","say":0.44}
 {"id":"trend 2027-01-01 وطنيه","tool":"trend stays 2 days","d":"2027-01-01","say":0.41}
+{"id":"trend 2027-01-02 اجواء","tool":"trend stays 2 days","d":"2027-01-02","say":0.4}
 {"id":"trend 2027-01-02 احتفالات","tool":"trend stays 2 days","d":"2027-01-02","say":0.55}
 {"id":"trend 2027-01-02 اهميه","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}
 {"id":"trend 2027-01-02 بابا","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}
 {"id":"trend 2027-01-02 بيت","tool":"trend stays 2 days","d":"2027-01-02","say":0.55}
 {"id":"trend 2027-01-02 تركيا","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}
 {"id":"trend 2027-01-02 تريد","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}
+{"id":"trend 2027-01-02 جاب","tool":"trend stays 2 days","d":"2027-01-02","say":0.4}
 {"id":"trend 2027-01-02 جديده","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}
 {"id":"trend 2027-01-02 جزء","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}
 {"id":"trend 2027-01-02 جيش","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}
@@ -201,12 +204,20 @@
 {"id":"trend 2027-01-02 راس","tool":"trend stays 2 days","d":"2027-01-02","say":0.55}
 {"id":"trend 2027-01-02 زيدي","tool":"trend stays 2 days","d":"2027-01-02","say":0.55}
 {"id":"trend 2027-01-02 سال","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}
+{"id":"trend 2027-01-02 سعر","tool":"trend stays 2 days","d":"2027-01-02","say":0.55}
+{"id":"trend 2027-01-02 سياره","tool":"trend stays 2 days","d":"2027-01-02","say":0.4}
 {"id":"trend 2027-01-02 شارع","tool":"trend stays 2 days","d":"2027-01-02","say":0.55}
 {"id":"trend 2027-01-02 صابر","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}
+{"id":"trend 2027-01-02 صدام","tool":"trend stays 2 days","d":"2027-01-02","say":0.4}
 {"id":"trend 2027-01-02 عالم","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}
+{"id":"trend 2027-01-02 عربيه","tool":"trend stays 2 days","d":"2027-01-02","say":0.4}
+{"id":"trend 2027-01-02 عرس","tool":"trend stays 2 days","d":"2027-01-02","say":0.4}
 {"id":"trend 2027-01-02 عروس","tool":"trend stays 2 days","d":"2027-01-02","say":0.55}
 {"id":"trend 2027-01-02 عريس","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}
+{"id":"trend 2027-01-02 عمره","tool":"trend stays 2 days","d":"2027-01-02","say":0.4}
 {"id":"trend 2027-01-02 غريب","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}
+{"id":"trend 2027-01-02 كهرباء","tool":"trend stays 2 days","d":"2027-01-02","say":0.4}
+{"id":"trend 2027-01-02 كيكه","tool":"trend stays 2 days","d":"2027-01-02","say":0.4}
 {"id":"trend 2027-01-02 لحد","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}
 {"id":"trend 2027-01-02 مدارس","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}
 {"id":"trend 2027-01-02 مولده","tool":"trend stays 2 days","d":"2027-01-02","say":0.39}

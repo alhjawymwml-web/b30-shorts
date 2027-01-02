@@ -1,24 +1,40 @@
 {
- "made": "2027-01-02 00:47",
+ "made": "2027-01-02 10:49",
  "films": [
   {
-   "id": "story-s01-74",
-   "c": "altabiq",
+   "id": "f19",
+   "c": "abufarhan",
    "date": "2027-01-02",
-   "name": "قصة: لا تفتح الباب",
+   "name": "الراتب شاف أمريكا (a094)",
+   "files": 1,
+   "checked": {
+    "first": "0.0 s: the door flies open and the father screams with joy to the viewer: people, he is here! (opening by the owner, 2-1)",
+    "pull": "who came? The son asks it while he runs after him; the whole family runs to the airport; then: will he get to hug it? Three men with signs are faster",
+    "point": "our oil money travels to America and back, and the people who own it see it last and least",
+    "end": "he still holds his arms open in the evening: the salary saw America and did not see our house. Question: how long does your salary stay with you?",
+    "2d": "all drawn by our code",
+    "music": "no music in this film",
+    "flag": "no flag, no holy text; $ on the tail, the statue is a drawing",
+    "moral": "the last sentence: the salary saw America.. and did not see our house",
+    "money": "new situation (roof, plane, a banknote as a guest), another ending than f15 to f18",
+    "ours": "picture, sounds and words are ours; no real person; the fact (oil money in an account in New York, cash by plane) is from the news of 2026, and the film does not say that the plane delays salaries",
+    "face": "All mouths move with the words, happy brows at the start and hurt ones at the end; all pictures of farhan-f19-4 looked at",
+    "voice": "Acted Google voices, listener 2-1: no wrong words, Iraqi 9, first line 9 of 10, last line 10 of 10",
+    "stranger": "Cold viewer 2-1: 7 of 10, laugh at the Kut line, would send it to the family. His three remarks are mended in farhan-f19-3: big signs for 2 seconds, the salary stops before the house on the map, the cloth falls at the end"
+   },
    "done": [
     true,
     true,
     true,
     true,
-    true,
+    false,
     true
    ],
-   "n": 6,
+   "n": 4,
    "posted": false,
-   "at": "17:47",
-   "due": null,
-   "mark": "ready"
+   "at": "14:17",
+   "due": "2027-01-01",
+   "mark": "late"
   },
   {
    "id": "l01",
@@ -105,25 +121,6 @@
    "mark": "fine"
   },
   {
-   "id": "story-s02-2m",
-   "c": "altabiq",
-   "date": "2027-01-04",
-   "name": "قصة: المصعد وگف بالسابع (عجبت المالك)",
-   "done": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "n": 6,
-   "posted": false,
-   "at": "17:47",
-   "due": null,
-   "mark": "ready"
-  },
-  {
    "id": "f15",
    "c": "abufarhan",
    "date": "2027-01-05",
@@ -189,7 +186,7 @@
     true,
     true,
     false,
-    true
+    false
    ],
    "n": 4,
    "posted": false,
@@ -300,41 +297,6 @@
    "n": 4,
    "posted": false,
    "at": "16:07",
-   "due": "2027-01-07",
-   "mark": "fine"
-  },
-  {
-   "id": "h10",
-   "c": "altabiq",
-   "date": "2027-01-09",
-   "name": "حمني: نفر ونمشي (نكتة 3، p09)",
-   "files": 1,
-   "checked": {
-    "first": "0.0 s: a driver screams one passenger and we go, behind him in the open door two men with white beards to the floor, cobwebs, a spider, grass at the step",
-    "pull": "one passenger is missing: when will he come? He comes like an angel, all cry for joy, and he has the wrong bus; Hamni pays, he gets a white beard",
-    "point": "the minibus waits for one last passenger a whole life long",
-    "end": "the driver lifts two fingers: two passengers and we go; Hamni, same bored face, has a white beard. Question: how long was your longest wait in the garage?",
-    "2d": "all drawn by our code, the first drawn film of Hamni",
-    "music": "no music in this film",
-    "flag": "no flag, no holy text, no brand of a car",
-    "moral": "the last words: I get off, I have reached my pension; two passengers and we go",
-    "money": "new character (Hamni), new place (minibus), another ending than all films of Abu Farhan",
-    "ours": "picture, sounds and words are ours, no real person",
-    "face": "Hamni stays serious, wide eyes only when the passenger comes; old men weep with joy (24 pictures of hamni-h10-22 looked at).",
-    "voice": "Acted Google voices, listener: Iraqi 9, acting 7.",
-    "stranger": "Cold viewer 1-1: 7 of 10, the best of the four, laughed at «العفو». Mended: shorter silence, awake eyes, the fist leaves the face free, bigger «مرحلة أولى», question in Iraqi words."
-   },
-   "done": [
-    true,
-    false,
-    true,
-    true,
-    false,
-    false
-   ],
-   "n": 1,
-   "posted": false,
-   "at": "17:47",
    "due": "2027-01-07",
    "mark": "fine"
   },
@@ -513,7 +475,7 @@
    "want": 4
   },
   "altabiq": {
-   "have": 2,
+   "have": 0,
    "want": 7
   },
   "abufarhan": {
@@ -536,8 +498,8 @@
    14
   ],
   "الكشّاف": [
-   19.9,
-   39
+   41.8,
+   72
   ],
   "الرسام": [
    62,
@@ -556,7 +518,7 @@
    164
   ],
   "المنتج": [
-   52,
+   53,
    60
   ],
   "الناشر": [
@@ -582,9 +544,9 @@
    "whowins": {
     "subs": 17,
     "subs_goal": 100,
-    "middle": 1365,
+    "middle": 1375,
     "goal": 5000,
-    "best": 11052,
+    "best": 11059,
     "films": 9
    },
    "altabiq": {
@@ -598,9 +560,9 @@
    "abufarhan": {
     "subs": 1,
     "subs_goal": 100,
-    "middle": 30,
+    "middle": 500,
     "goal": 3000,
-    "best": 43,
+    "best": 985,
     "films": 2
    }
   },
@@ -620,7 +582,7 @@
     "id": "E2ICU0FCPsY",
     "c": "whowins",
     "t": "They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts",
-    "views": 11052,
+    "views": 11059,
     "times": 9.3,
     "answered": true
    },
@@ -628,7 +590,7 @@
     "id": "wUtaLCEbSUM",
     "c": "whowins",
     "t": "India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts",
-    "views": 9409,
+    "views": 9415,
     "times": 7.7,
     "answered": true
    }
@@ -643,7 +605,7 @@
     "t": "Everyone Wanted the MIDDLE of the Photo. Then the Tiny One Spoke 📸💀 #countryballs #shorts"
    }
   ],
-  "made7": 41
+  "made7": 42
  },
  "asks": [
   {
@@ -705,17 +667,21 @@
    "id": "a009",
    "day": "2026-12-25",
    "ask": "قصص غموض 2D قصيرة من تأليفنا: القصة الأولى «لا تفتح الباب»",
-   "state": "open",
+   "state": "no",
    "due": "2027-01-02",
-   "now": "جاهزة وبالطابور"
+   "now": "جاهزة وبالطابور",
+   "why": "المالك كنسل كل أفلام الطابق الجاي 2-1",
+   "closed": "2027-01-02"
   },
   {
    "id": "a010",
    "day": "2026-12-26",
    "ask": "القصة الثانية (المصعد وگف بالسابع)، گال عجبتني",
-   "state": "open",
+   "state": "no",
    "due": "2027-01-04",
-   "now": "چانت ضايعة بآخر الطابور وما راح تنزل قبل تبديل الاسم. هسه عدها يوم"
+   "now": "چانت ضايعة بآخر الطابور وما راح تنزل قبل تبديل الاسم. هسه عدها يوم",
+   "why": "المالك كنسل كل أفلام الطابق الجاي 2-1",
+   "closed": "2027-01-02"
   },
   {
    "id": "a011",
@@ -825,9 +791,21 @@
    "id": "a025",
    "day": "2026-12-26",
    "ask": "صفحة فيسبوك أبو فرحان تنربط بالنشر",
-   "state": "open",
+   "state": "done",
    "due": "2027-01-09",
-   "now": "يحتاج دخوله هو، فتنضاف ليوم تبديل اسم حمني حتى يسويهن مرة وحدة"
+   "now": "يحتاج دخوله هو، فتنضاف ليوم تبديل اسم حمني حتى يسويهن مرة وحدة",
+   "moved": [
+    [
+     "2027-01-09",
+     "الصفحة موجودة من 2-1. تنربط بمكان اليوتيوب بـ Buffer لأن اليوتيوب صار يمشي عن طريق Zernio"
+    ],
+    [
+     "2027-01-09",
+     "الصفحة: facebook.com/share/14zETc99szX . المالك يشيل اليوتيوب من Buffer مال أبو فرحان ويربط الفيسبوك بمكانه (اليوتيوب يمشي عن طريق Zernio، فحصت الكود وما يتأثر). بعدها: draft test، و facebook ينضاف لـ services بـ farhan/state.json"
+    ]
+   ],
+   "proof": "Buffer: channel facebook ابو فرحان, draft made and deleted, run 53212475475 (2-1)",
+   "closed": "2027-01-02"
   },
   {
    "id": "a026",
@@ -1359,15 +1337,21 @@
    "id": "a077",
    "day": "2026-12-31",
    "ask": "راح يسوي حساب تيك توك وفيسبوك لأبو فرحان: أجهزله الاسم والوصف والصورة والغلاف، وأربطهم بالنشر من يخلص",
-   "state": "open",
+   "state": "done",
    "due": "2027-01-09",
    "now": "الاسم والوصف والصورة والغلاف جاهزات. ينتظر كلمة «تم» منه حتى ينربطن",
    "moved": [
     [
      "2027-01-01",
      "الصورة والغلاف والكلام جاهزين واندزوا 31-12؛ من يخلص الحسابات: تيك توك بـBuffer، وفيسبوك بـZernio لأن Buffer المجاني 3 حسابات"
+    ],
+    [
+     "2027-01-09",
+     "تيك توك تم. المالك سوى صفحة الفيسبوك 2-1 وراح ينشر الشعر بيده. باقي ربطها بالنشر"
     ]
-   ]
+   ],
+   "proof": "تيك توك والفيسبوك مربوطين بالنشر 2-1، run 53212475475",
+   "closed": "2027-01-02"
   },
   {
    "id": "a078",
@@ -1412,7 +1396,7 @@
    "day": "2026-12-31",
    "ask": "شخصية حمني تصير مثل أبو خنجر ومثل أبو نمر",
    "state": "open",
-   "due": "2027-01-10",
+   "due": "2027-01-09",
    "now": "أول فيلم بهالروح «نفر ونمشي» يوم 9-1، المالك شاف نكتته وما رفضها",
    "moved": [
     [
@@ -1426,6 +1410,10 @@
     [
      "2027-01-05",
      "أول محاولة (بولونيا) فشلت: بعيدة عن الشارع. حمني ينتظر لحد ما ينجح فيلم أبو فرحان، وبعدها نكتة من الشارع بسطرين"
+    ],
+    [
+     "2027-01-10",
+     "صار أوسع: مزيج أبو نمر وأبو خنجر وأبو حمره والميرزا، بشخصية ثابتة مثل أبو فرحان"
     ]
    ]
   },
@@ -1576,6 +1564,104 @@
    "now": "بدت الساعة 1-1 الفجر: الأفلام الأربعة الجاية (مبيّن عايش، نفر ونمشي، ضربة جزاء، خل تشتغل) وأصوات Who Wins?",
    "proof": "1-1, 03:41 to 04:41: four Arabic films finished and sent (f16-5, h10-23, f17-7, f18-3), two new stories for Who Wins? (d11 8-1, d12 13-1), long film l02 timed and built; stranger looked at all",
    "closed": "2027-01-01"
+  },
+  {
+   "id": "a094",
+   "day": "2027-01-02",
+   "ask": "فيديو جديد، المدير يختار من فكرتين: الزيدي من راح للحج والناس تتلوكله، لو فلوس النفط تجي من أمريكا بطيارة والعراقيين ينتظرون الراتب",
+   "state": "open",
+   "due": "2027-01-02",
+   "now": "اختار المدير الثانية (الراتب والطيارة): الأولى بيها الحج وهذا دين. النكتة والبداية والنهاية راحت للمالك 2-1، ينتظر كلمته",
+   "moved": [
+    [
+     "2027-01-07",
+     "وافق على النص 2-1. ينزل 5-1 الساعة 21:00 (2 و3 و4-1 أيام حزن)"
+    ],
+    [
+     "2027-01-05",
+     "الفيلم خالص (farhan-f19-3) ودزيته إله 2-1، ينتظر كلمته. يريد موعد 5-1 الساعة 21:00"
+    ],
+    [
+     "2027-01-05",
+     "المالك اختار بداية أقوى 2-1: إجه إجه، ياهو الإجه، الراتب بويه، ويركضون للمطار. النسخة الجديدة دا تنعمل"
+    ],
+    [
+     "2027-01-05",
+     "الفيلم ببداية المالك خالص (farhan-f19-4) ودزيته إله 2-1، ينتظر كلمته. يريد موعد 5-1 الساعة 21:00"
+    ],
+    [
+     "2027-01-05",
+     "المالك گال «لا باجر»: محجوز 2-1 الساعة 21:00 على المنصات الثلاث (farhan-f19-4)"
+    ],
+    [
+     "2027-01-02",
+     "موگوف: الحرب رجعت 2-1 والأجواء مسدودة، والفيلم عائلة تركض فرحانة للمطار. ينزل من تهدأ وتفتح الأجواء، وبكلمة المالك"
+    ],
+    [
+     "2027-01-05",
+     "المالك قرر ينزل بموعده رغم الحرب: 2-1 الساعة 21:00 على الأربع منصات"
+    ]
+   ]
+  },
+  {
+   "id": "a095",
+   "day": "2027-01-02",
+   "ask": "كنسل كل أفلام الطابق الجاي ونشتغل بس على حمني",
+   "state": "done",
+   "due": "2027-01-02",
+   "now": "written down",
+   "proof": "queue.json فارغ، والقصتين رجعن للرف (senses/plan.json parked) 2-1",
+   "closed": "2027-01-02"
+  },
+  {
+   "id": "a096",
+   "day": "2027-01-02",
+   "ask": "حمني ينرسم من جديد، وتنبني إله شخصية مثل أبو فرحان",
+   "state": "open",
+   "due": "2027-01-09",
+   "now": "written down",
+   "moved": [
+    [
+     "2027-01-05",
+     "المالك اختار الشكل رقم 2 (أبو الفانيلة) 2-1. باقي: الشخصية مكتوبة، الصورة والغلاف، وأول نكتة بسطرين"
+    ],
+    [
+     "2027-01-05",
+     "الشكل مختار (2)، الصورة والغلاف جاهزات (brand/hamni-new-*.png)، أول نكتة راحت للمالك 2-1: المهفة بالشتا. الفيلم ينزل يوم تبديل الاسم 9-1"
+    ],
+    [
+     "2027-01-09",
+     "الشكل 2 والصورة والغلاف جاهزات. نكتة المدير انرفضت 2-1، أول فيلم ينتظر موضوع من المالك"
+    ]
+   ]
+  },
+  {
+   "id": "a097",
+   "day": "2027-01-02",
+   "ask": "المواضيع والنكات ينطيها المالك (تأليف المدير فاشل). المدير ياخذ الموضوع مثل ما هو، ويشتغل على الرسم والصوت والترتيب، وما يبدي بفكرة من عنده",
+   "state": "rule",
+   "due": "2027-01-02",
+   "now": "written down"
+  },
+  {
+   "id": "a098",
+   "day": "2027-01-02",
+   "ask": "نسوي حساب مثل khaam.hq (نفس الشي مرتين، رخيص وقوي، والفرق چم كلمة)؟",
+   "state": "no",
+   "due": "2027-01-10",
+   "now": "رأي المدير: مو حساب رابع هسه، فيلم تجربة واحد أول. ينتظر كلمته",
+   "why": "تبدل بطلب أوضح: حساب مستقل بمحادثة وحده (2-1)",
+   "closed": "2027-01-02"
+  },
+  {
+   "id": "a099",
+   "day": "2027-01-02",
+   "ask": "حساب رابع مستقل مثل reverse.eng1 و khaam.hq، بمحادثة جديدة وشغل خاص بيه",
+   "state": "no",
+   "due": "2027-01-04",
+   "now": "صفحة البداية house/start.md جاهزة والمحادثة تنفتح 2-1. ينتظر الموضوع الأول والاسم منه",
+   "why": "المالك 2-1: عوفه هسه يولي. house/start.md يبقى إذا رجعله",
+   "closed": "2027-01-02"
   }
  ]
 }

@@ -1,8 +1,8 @@
-# Ear, 2027-01-02 00:40 Baghdad
+# Ear, 2027-01-02 10:40 Baghdad
 
 Made by `senses/ear.py`. Comments are written by strangers: ideas only.
 
-## الطابق الجاي: 14 subscribers, 8,752 views, 6 videos
+## الطابق الجاي: 14 subscribers, 8,756 views, 6 videos
 
 - 1,294 views, 6 likes, 1 comments: بالطابق التاسع، ممنوع تگول شبعت! 🍲💔 بس شوفوا صحن بيبي #shorts (2026-12-27T14:47)
 - 1,815 views, 25 likes, 1 comments: بالطابق الثامن، كل واحد فوگ راسه رقم 💔 شنو معناه؟ #shorts (2026-12-26T14:53)
@@ -21,13 +21,13 @@ Newest comments:
 
 ## Who Wins?: 17 subscribers, 28,997 views, 9 videos
 
-- 1,156 views, 12 likes, 2 comments: What If China Took Back EVERYTHING It Made? 🧲💀 #countryballs #shorts (2027-01-01T13:08)
-- 1,365 views, 14 likes, 6 comments: Iraq Stopped the New Year One Second Before Midnight ⏰🍵💀 #countryballs #shorts (2026-12-31T13:09)
-- 2,426 views, 17 likes, 3 comments: Everyone Wanted the MIDDLE of the Photo. Then the Tiny One Spoke 📸💀 #countryballs #shorts (2026-12-30T13:15)
+- 1,247 views, 12 likes, 2 comments: What If China Took Back EVERYTHING It Made? 🧲💀 #countryballs #shorts (2027-01-01T13:08)
+- 1,375 views, 14 likes, 6 comments: Iraq Stopped the New Year One Second Before Midnight ⏰🍵💀 #countryballs #shorts (2026-12-31T13:09)
+- 2,443 views, 17 likes, 3 comments: Everyone Wanted the MIDDLE of the Photo. Then the Tiny One Spoke 📸💀 #countryballs #shorts (2026-12-30T13:15)
 - 1,253 views, 6 likes, 1 comments: Don't fall in the hole! 12 countries, 1 winner 🕳️🏆 منو يفوز؟ #shorts (2026-12-29T14:02)
-- 9,409 views, 28 likes, 1 comments: India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts (2026-12-28T13:09)
+- 9,415 views, 29 likes, 1 comments: India Took Back the ZERO. Now a Million Is Just 1 0️⃣💀 #countryballs #shorts (2026-12-28T13:09)
 - 1,236 views, 11 likes, 0 comments: They Said Ethiopia Gave Us Nothing. Then the Coffee Disappeared ☕🐐💀 #countryballs #shorts (2026-12-27T13:08)
-- 11,052 views, 73 likes, 6 comments: They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts (2026-12-26T13:18)
+- 11,059 views, 73 likes, 6 comments: They Said Mexico Has No Real Food. Big Mistake 🇲🇽🍅💀 #countryballs #shorts (2026-12-26T13:18)
 - 1,182 views, 7 likes, 1 comments: 12 countries, only 1 survives! 🌍🔥 منو يفوز؟ #shorts (2026-12-25T13:42)
 
 Newest comments:
@@ -51,9 +51,9 @@ Newest comments:
 - The first one (0 likes, 2026-12-26T19:58)
 - The first one (0 likes, 2026-12-26T19:58)
 
-## أبو فرحان: 1 subscribers, 15 views, 2 videos
+## أبو فرحان: 1 subscribers, 16 views, 2 videos
 
-- 24 views, 2 likes, 0 comments: شد عين الخيار يعيش دور الموز 🥒🍌 أبو فرحان يرد على الزيدي بشعر سيف الحلفي #العراق #شعر #shorts (2027-01-01T21:25)
+- 985 views, 6 likes, 0 comments: شد عين الخيار يعيش دور الموز 🥒🍌 أبو فرحان يرد على الزيدي بشعر سيف الحلفي #العراق #شعر #shorts (2027-01-01T21:25)
 - 16 views, 0 likes, 0 comments: أبو فرحان يبيع الطماطة بالمثقال 😂🍅 #العراق #تحشيش #ضحك #shorts (2026-12-28T11:17)
 
 Newest comments:
@@ -62,39 +62,38 @@ Newest comments:
 
 ## What viewers say under the best fresh films of our field
 
-**drama**, 9,608,110 views a day: THEY WOKE UP INDIA 💀 #countryballs (https://youtu.be/3_ULNIQz88I)
+**drama**, 9,092,548 views a day: THEY WOKE UP INDIA 💀 #countryballs (https://youtu.be/3_ULNIQz88I)
 
-- 2419: The amount of aura India holds
-- 2106: India do not give up !! We need you !!! Team India ( not forcing ) ..
-- 990: Watching this from India is the one who is gonna win
-- 544: It's my birthday today❤ (My birthday is 31 December and thank you all so much)
-- 177: India in prime btw ❤️‍🔥
-- 159: Hey pls use the correct map of india in starting
-- 75: India forever they always win never give up you guys got this. We love you India.❤
-- 61: India on another level 📈📈📈📈
+- 2681: The amount of aura India holds
+- 2283: India do not give up !! We need you !!! Team India ( not forcing ) ..
+- 994: Watching this from India is the one who is gonna win
+- 549: It's my birthday today❤ (My birthday is 31 December and thank you all so much)
+- 180: India in prime btw ❤️‍🔥
+- 165: Hey pls use the correct map of india in starting
+- 101: India defeating them with hanuman's gada is peak
+- 78: India's aura be like 🗿🗿
 
-**rule**, 3,819,055 views a day: كرفان وسط الصحراء نسويه بسهولة (https://youtu.be/aCiPgYjsuM0)
+**rule**, 3,735,670 views a day: كرفان وسط الصحراء نسويه بسهولة (https://youtu.be/aCiPgYjsuM0)
 
-- 159: الأفضل تشتري كرفان جاهز من مصنع 🏭الشمال 😊
-- 97: هذه بيت مو كرفان
-- 40: واذا سويت كل ذي لازم تقوي السياره لان مو معقول ٤ سلندر يشيل هذا
+- 201: الأفضل تشتري كرفان جاهز من مصنع 🏭الشمال 😊
+- 113: هذه بيت مو كرفان
+- 42: واذا سويت كل ذي لازم تقوي السياره لان مو معقول ٤ سلندر يشيل هذا
 - 29: عفيهه نزل عن الكرفان الموتروهم الكامل
-- 24: اشتر كرفان و خلصنا🙂
+- 27: اشتر كرفان و خلصنا🙂
 - 10: ✨عندك قماش مبروك صار عندك مصنع خياطة✨
-- 6: السقف المنبثق اسطووووري مع الغاز و الماء
-- 6: اكلك. انت. من. يا. بلد. الله عليك. رود❤
+- 6: كيف جاب الاغراض وهو في الصحراء
+- 6: العنوان : كرفان و سط صحراء نسويه بسهوله لحظه نركز شوي نسويه بسهوله نتأكد شوبي نسويه بسهوله سهوله ؟ اي سهول يا رجال ؟؟
 
-**body**, 2,420,214 views a day: حبّة دواء علقت في حلقك؟ لا تنام! ⚠️ (https://youtu.be/ZRNplf5EJXw)
+**body**, 2,599,983 views a day: شظية دخلت تحت ظفرك؟ لا تعصرها! 😖 (https://youtu.be/nPvboefTlbw)
 
-- 31: مين فيكم يبلع الدواء بدون مويه؟ اعترفوا 😅💊
-- 20: ‏لازم تشرب موية ليه ما تشرب
-- 19: و من اتنام تعملها على حالك😅💞💞
-- 11: وبعد ما تنام تسويها على نفسك😂
-- 8: مين اصلا هيجيب دواء معه في القطار😂
-- 5: بس انا ما عندي اخ😂😂
-- 5: شهاني اشرب ماي بارد 👀🙇🏻‍♀️
+- 22: شظية تحت ظفرك، مين يطلّعها لك؟ 1️⃣ أنا بنفسي 2️⃣ أمي (وإذا طرفها مو باين: على الدكتور 👨‍⚕️)
+- 5: أنا خالتي تطلع لي إياها ولما انجرح تساعدني الله يخليها لي ويطول بعمرها هي لسه صغيره احبها
+- 5: ابوي هو الي يطلعها❤❤😊
+- 5: اسرع حل دكتور عالسوشيال ميديا ما شاء الله❤❤😊
+- 2: اهااااا
+- 2: شكرا ❤عل معلومه❤
 
-**iraq_fun**, 1,829,020 views a day: ابو صابر مضحك #shorts #ابو_صابر #توم_وجيري #تحشيش #العراق #ماينكرافت #ببجي #مجودي (https://youtu.be/XXhttE77Esc)
+**iraq_fun**, 1,776,643 views a day: ابو صابر مضحك #shorts #ابو_صابر #تحشيش #العراق #ماينكرافت (https://youtu.be/XXhttE77Esc)
 
 - 48: كلش حلو القفز المظلي😂😂
 - 17: ههههههه 😂😂😂😂
@@ -103,25 +102,25 @@ Newest comments:
 - 5: 😂😂😂😂😂😂😂😂
 - 4: 😂😂😂😂😂😂😂 كلشي علفكرت حلو منعدة الجلي وطبخ وشطف. 😂😂😂😂
 - 4: ثول😂😂😂
-- 4: 😂😂😂😂😂❤️
+- 4: منزةوال😂😂😂😂
 
 **flags**, 1,461,951 views a day: Flags Without STARS ⭐ Japan Thought He Was Safe 🇯🇵 #countryballs (https://youtu.be/2lnXdtQrzc4)
 
 - 19: Fun fact: japan's red circle is a red sun so that's why japan is so hot (like an oven) and the sun is a star
 - 6: You forgot Ghana
-- 6: The sun is a star
 - 2: China, I think you forgot about China
 - 2: 🇸🇳 🇲🇲: We can explain? 🇲🇱 🇱🇹: No you can't
 - 2: Bro is form Indonesia
-- 2: Why did you love indonesia
 - 1: Morocco and Vietnam looks like a old Bahrain flag
+- 1: Can you please do Ethiopia ?? 🇪🇹
+- 1: You frogot Brazil
 
-**more**, 562,784 views a day: SMALLEST COUNTRIES IN THE WORLD 🤫🌍 #countryballs (https://youtu.be/PO8Ija6-Lsg)
+**more**, 557,867 views a day: SMALLEST COUNTRIES IN THE WORLD 🤫🌍 #countryballs (https://youtu.be/PO8Ija6-Lsg)
 
-- 54: This small countryballs is cute kawaii 🩷😊
 - 25: Me vibing the song:
 - 17: Is it all the smallest country in the world 🌎 and please heart my comment
-- 17: Where is San-Marino?:)
 - 5: Please add video short mauritania team vs moroco team😢
 - 3: Bro you forgot kugel mugel
+- 3: So cute this countri🩷😊
+- 3: You forgot nauru and tuvalu
 

@@ -455,6 +455,60 @@
 {"id":"farhan-f17-7/6","how":"own","ok":true}
 {"id":"farhan-f17-7/7","how":"own","ok":true}
 {"id":"farhan-f17-7/8","how":"own","ok":true}
+{"id":"farhan-f19-1/1","how":"own","ok":true}
+{"id":"farhan-f19-1/10","how":"own","ok":true}
+{"id":"farhan-f19-1/11","how":"own","ok":true}
+{"id":"farhan-f19-1/12","how":"own","ok":true}
+{"id":"farhan-f19-1/2","how":"own","ok":true}
+{"id":"farhan-f19-1/3","how":"own","ok":true}
+{"id":"farhan-f19-1/4","how":"own","ok":true}
+{"id":"farhan-f19-1/5","how":"own","ok":true}
+{"id":"farhan-f19-1/6","how":"own","ok":true}
+{"id":"farhan-f19-1/7","how":"own","ok":true}
+{"id":"farhan-f19-1/8","how":"own","ok":true}
+{"id":"farhan-f19-1/9","how":"own","ok":true}
+{"id":"farhan-f19-2/1","how":"own","ok":true}
+{"id":"farhan-f19-2/10","how":"own","ok":true}
+{"id":"farhan-f19-2/11","how":"own","ok":true}
+{"id":"farhan-f19-2/12","how":"own","ok":true}
+{"id":"farhan-f19-2/13","how":"own","ok":true}
+{"id":"farhan-f19-2/14","how":"own","ok":true}
+{"id":"farhan-f19-2/2","how":"own","ok":true}
+{"id":"farhan-f19-2/3","how":"own","ok":true}
+{"id":"farhan-f19-2/4","how":"own","ok":true}
+{"id":"farhan-f19-2/5","how":"own","ok":true}
+{"id":"farhan-f19-2/6","how":"own","ok":true}
+{"id":"farhan-f19-2/7","how":"own","ok":true}
+{"id":"farhan-f19-2/8","how":"own","ok":true}
+{"id":"farhan-f19-2/9","how":"own","ok":true}
+{"id":"farhan-f19-3/1","how":"own","ok":true}
+{"id":"farhan-f19-3/10","how":"own","ok":true}
+{"id":"farhan-f19-3/11","how":"own","ok":true}
+{"id":"farhan-f19-3/12","how":"own","ok":true}
+{"id":"farhan-f19-3/13","how":"own","ok":true}
+{"id":"farhan-f19-3/14","how":"own","ok":true}
+{"id":"farhan-f19-3/2","how":"own","ok":true}
+{"id":"farhan-f19-3/3","how":"own","ok":true}
+{"id":"farhan-f19-3/4","how":"own","ok":true}
+{"id":"farhan-f19-3/5","how":"own","ok":true}
+{"id":"farhan-f19-3/6","how":"own","ok":true}
+{"id":"farhan-f19-3/7","how":"own","ok":true}
+{"id":"farhan-f19-3/8","how":"own","ok":true}
+{"id":"farhan-f19-3/9","how":"own","ok":true}
+{"id":"farhan-f19-4/1","how":"own","ok":true}
+{"id":"farhan-f19-4/10","how":"own","ok":true}
+{"id":"farhan-f19-4/11","how":"own","ok":true}
+{"id":"farhan-f19-4/12","how":"own","ok":true}
+{"id":"farhan-f19-4/13","how":"own","ok":true}
+{"id":"farhan-f19-4/14","how":"own","ok":true}
+{"id":"farhan-f19-4/2","how":"own","ok":true}
+{"id":"farhan-f19-4/3","how":"own","ok":true}
+{"id":"farhan-f19-4/4","how":"own","ok":true}
+{"id":"farhan-f19-4/5","how":"own","ok":true}
+{"id":"farhan-f19-4/6","how":"own","ok":true}
+{"id":"farhan-f19-4/7","how":"own","ok":true}
+{"id":"farhan-f19-4/8","how":"own","ok":true}
+{"id":"farhan-f19-4/9","how":"own","ok":true}
 {"id":"make 1","d":"2026-12-27","film":"test-f03-code","gate":true,"secs":{"sound":82.8,"times":0.0,"faces":133.3,"moving":38.4,"join":10.3,"captions":32.1,"gate and sheet":3.9}}
 {"id":"make 10","d":"2026-12-28","film":"farhan-f04-2k","gate":true,"secs":{"sound":53.2,"times":0.0,"faces":0.0,"moving":31.1,"join":7.1,"captions":21.9,"gate and sheet":3.4}}
 {"id":"make 11","d":"2026-12-28","film":"hamni-h01-1","gate":false,"secs":{"sound":17.4,"faces":0.0,"moving":0.0,"puppets":43.2,"captions":15.8,"gate and sheet":1.9}}
@@ -518,7 +572,11 @@
 {"id":"make 64","d":"2027-01-01","film":"farhan-f16-5","gate":true,"secs":{"sound":23.3,"times":0.0,"faces":0.0,"moving":19.0,"join":6.5,"captions":19.0,"gate and sheet":2.6}}
 {"id":"make 65","d":"2027-01-01","film":"farhan-f17-6","gate":true,"secs":{"sound":21.8,"times":0.0,"faces":0.0,"moving":20.2,"join":6.3,"captions":16.4,"gate and sheet":2.4}}
 {"id":"make 66","d":"2027-01-01","film":"farhan-f17-7","gate":true,"secs":{"sound":19.1,"times":0.0,"faces":0.0,"moving":13.2,"join":4.5,"captions":11.3,"gate and sheet":2.0}}
+{"id":"make 67","d":"2027-01-01","film":"farhan-f19-1","gate":true,"secs":{"sound":23.6,"times":0.0,"faces":0.0,"moving":26.8,"join":9.5,"captions":23.5,"gate and sheet":3.3}}
+{"id":"make 68","d":"2027-01-01","film":"farhan-f19-2","gate":true,"secs":{"sound":26.1,"times":0.0,"faces":0.0,"moving":24.9,"join":7.3,"captions":24.5,"gate and sheet":2.9}}
+{"id":"make 69","d":"2027-01-01","film":"farhan-f19-3","gate":true,"secs":{"sound":27.0,"times":0.0,"faces":0.0,"moving":28.5,"join":8.7,"captions":26.0,"gate and sheet":3.3}}
 {"id":"make 7","d":"2026-12-28","film":"farhan-f04-2h","gate":true,"secs":{"sound":60.3,"times":0.0,"faces":0.0,"moving":21.9,"join":6.4,"captions":18.8,"gate and sheet":2.8}}
+{"id":"make 70","d":"2027-01-01","film":"farhan-f19-4","gate":true,"secs":{"sound":21.6,"times":0.0,"faces":0.0,"moving":28.7,"join":8.5,"captions":25.6,"gate and sheet":3.2}}
 {"id":"make 8","d":"2026-12-28","film":"farhan-f04-2i","gate":true,"secs":{"sound":61.1,"times":0.0,"faces":0.0,"moving":22.2,"join":6.5,"captions":19.2,"gate and sheet":2.9}}
 {"id":"make 9","d":"2026-12-28","film":"farhan-f04-2j","gate":true,"secs":{"sound":81.2,"times":0.0,"faces":0.0,"moving":49.4,"join":9.9,"captions":34.6,"gate and sheet":4.2}}
 {"id":"move-1/t1.mp4","run":1,"how":"model","len":3.45,"ok":true}

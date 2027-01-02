@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T21:49:10.646339+00:00",
+ "at": "2027-01-02T07:49:23.937783+00:00",
  "ours": [
   {
    "on": "youtube",
@@ -66,32 +66,34 @@
    "handle": "@abufarhan.t",
    "who": "owner (this account is not connected)",
    "todo": [
+    "text is another one -> «أبو فرحان يگول: «أني مو عصبي!» 😤 وبعدها ينفجر 😂 /  / حلقات كارتون قصيرة من البيت والمحل والشارع العراقي. /  / 💬 منو أبو فرحان ببيتكم؟ اكتب بالتعليقات / 🔔 اشترك، حتى تشوف شنو راح يعصبه باچر»",
     "no search words",
-    "no country"
+    "no country",
+    "picture is another one -> brand/farhan-avatar-2d.png"
    ],
    "seen": true,
    "name": "ابو فرحان",
    "followers": 1,
-   "bio": "أبو فرحان يگول: «أني مو عصبي!» 😤 وبعدها ينفجر 😂\n\nحلقات كارتون قصيرة من البيت والمحل والشارع العراقي.\n\n💬 منو أبو فرحان ببيتكم؟ اكتب بالتعليقات\n🔔 اشترك، حتى تشوف شنو راح يعصبه باچر",
+   "bio": "يوميات بيت عراقي بالكارتون 😂 أبو فرحان وعائلته.. نضحك حتى لا نبچي",
    "name_letters": 9,
    "emoji_in_name": false,
-   "bio_letters": 178,
-   "bio_asks_to_follow": true,
-   "bio_question": true,
-   "bio_says_when": false,
+   "bio_letters": 65,
+   "bio_asks_to_follow": false,
+   "bio_question": false,
+   "bio_says_when": true,
    "emoji_in_bio": true,
-   "first_line_letters": 47,
+   "first_line_letters": 65,
    "search_words": false,
    "banner": true,
    "country": false,
    "look": {
-    "light": 0.65,
-    "contrast": 0.24,
-    "colour": 0.53,
-    "stands_out": 0.55,
-    "detail": 0.186
+    "light": 0.67,
+    "contrast": 0.26,
+    "colour": 0.41,
+    "stands_out": 0.48,
+    "detail": 0.188
    },
-   "picture_match": 0.96
+   "picture_match": 0.62
   },
   {
    "on": "tiktok",

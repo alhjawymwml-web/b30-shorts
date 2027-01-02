@@ -1,4 +1,4 @@
-# Profiles, 2027-01-02 00:49 Baghdad
+# Profiles, 2027-01-02 10:49 Baghdad
 
 Made by `senses/face.py`: what a stranger sees, against `senses/accounts.json`.
 
@@ -11,10 +11,12 @@ Made by `senses/face.py`: what a stranger sees, against `senses/accounts.json`.
 - picture at 48 pixels: contrast 0.16, colour 0.63, stands out 1.04, detail 0.118
 - can change it: owner (this account is not connected)
 
-## youtube @abufarhan.t: 1 followers, 2 to change
+## youtube @abufarhan.t: 1 followers, 4 to change
+- text is another one -> «أبو فرحان يگول: «أني مو عصبي!» 😤 وبعدها ينفجر 😂 /  / حلقات كارتون قصيرة من البيت والمحل والشارع العراقي. /  / 💬 منو أبو فرحان ببيتكم؟ اكتب بالتعليقات / 🔔 اشترك، حتى تشوف شنو راح يعصبه باچر»
 - no search words
 - no country
-- picture at 48 pixels: contrast 0.24, colour 0.53, stands out 0.55, detail 0.186
+- picture is another one -> brand/farhan-avatar-2d.png
+- picture at 48 pixels: contrast 0.26, colour 0.41, stands out 0.48, detail 0.188
 - can change it: owner (this account is not connected)
 
 ## tiktok @b30sec: 8 followers, 3 to change
