@@ -1,10 +1,9 @@
 # What the owner asked for (loaded in every session, made by senses/asks.py)
 
-99 asks since 2026-12-25: 47 done with proof, 26 still owed, 18 standing rules, 6 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
+99 asks since 2026-12-25: 48 done with proof, 25 still owed, 18 standing rules, 6 decided against, 2 replaced by a later wish. He must never have to remind: read this before answering, write a new ask down in the same turn, look back into `senses/db/asks.jsonl` before saying that something is done.
 
 ## Still owed, nearest day first
 - **2027-01-01** `a065` قناة أبو فرحان: عوف شغلة «أني مو عصبي»، وخلي أبو فرحان أربعيني مو شايب | now: الشكل الأربعيني بالأفلام كلها وجملة «أني مو عصبي» انشالت. باقي وصف قناة اليوتيوب بعده بي الجملة
-- **2027-01-02** `a073` گول شنو ناقصك من أدوات: تقلل صرف التوكنز، تسهل الشغل، تتذكر كلشي، حتى ما نبقى بنفس الدائرة يومية وتصير شركة واستوديو ناجح | now: صفحة وحدة تنقرا بكل محادثة (senses/start.md)، الذوق (senses/taste.md)، والعدّاد (senses/ninety.py). باقي 2-1: محادثة قصيرة للمتابعة يفتحها المدير وحده
 - **2027-01-02** `a074` دز رابط الذوق اللي يريده: يوميات كارتونية (بيت أبو حمودي). نتعلم منه الروح والمستوى بدون نسخ: شخصيات بسيطة، عائلة وحارة، قصة | now: الذوق انكتب بـ senses/taste.md. العائلة والبيت مرسومات، وأول فيلم بيهن «حلقت أباطي» ينتظر كلمته
 - **2027-01-02** `a094` فيديو جديد، المدير يختار من فكرتين: الزيدي من راح للحج والناس تتلوكله، لو فلوس النفط تجي من أمريكا بطيارة والعراقيين ينتظرون الراتب | now: اختار المدير الثانية (الراتب والطيارة): الأولى بيها الحج وهذا دين. النكتة والبداية والنهاية راحت للمالك 2-1، ينتظر كلمته
 - **2027-01-04** `a028` تحكم كامل بالقنوات: قراءة أرقام وتعليقات كل القنوات بدون اشتراك ينتهي | now: الأرقام مال القناة الأولى تنتهي 5-1 ويا تجربة Zapier. البديل بعده ما انعمل
