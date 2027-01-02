@@ -24,4 +24,4 @@ We take the way of telling, never their pictures, characters, words or voice.
 - Save with `bash .github/save.sh "message"`.
 
 ## State
-- 2-1: conversation opened. Next: the owner chooses the first topic; then one picture to settle the look; then name and account.
+- 2-1: the owner dropped it the same hour ("عوفه هسه"). Nothing is made or posted; start again only when he asks.
