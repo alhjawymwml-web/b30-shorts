@@ -34,8 +34,8 @@ Everything 2D. أبو فرحان: forty, moustache, dishdasha, voice Charon, act
 ## State now
 - Ready: l01 (2-1 18:37). Channel 1 has nothing planned until the new Hamni is there.
 - Made on 1-1, sent to the owner, wait for his word (posts written in the queues' `texts`): f16-5 «مبيّن عايش» 8-1, f17-7 «ضربة جزاء» 10-1 before 16:30, f18-3 «خل تشتغل» 12-1. At his yes: into `queue` and `dates`. h10 «نفر ونمشي» waits for the new drawing.
-- Who Wins? has all voices: d10 3-1, d09 4-1, d08 6-1, d11 breakfast 8-1, d05 10-1, d12 islands 13-1; long l02 9-1 (tested, looked at, ok).
-- f19 «الراتب شاف أمريكا» (opening by the owner, he said "باجر" 2-1, over the quiet days): `farhan-f19-4` posts 2-1 at 21:00 (`hours` in farhan/queue.json holds it until then).
+- Who Wins? has all voices: d10 3-1, d09 4-1, d08 16-1 (a war comedy, moved because of the real one), d11 breakfast 8-1, d05 10-1, d12 islands 13-1; long l02 9-1 (tested, looked at, ok).
+- **War again since 2-1** (strikes on Iran, sites in Iraq hit, airspace closed): f19 `farhan-f19-4` is held, out of the queue; it goes back when the airspace is open and the owner says so. No film about the war.
 - f15 «حلقت أباطي» (joke and end chosen by the owner): `farhan-f15-9`, approved by him 1-1, in the queue for 5-1 14:17.
 - Numbers of channel 1 through Zapier end 5-1. Name change 9-1. Reckoning with the owner 10-1: at least one film over 1,000 views, else the idea of that channel changes.
 - **YouTube:** the free Buffer refuses YouTube since 29-12. أبو فرحان goes there through Zernio by itself (connected 2-1, both free places are full now); round 1 goes to YouTube on 6-1 after 14:00 by itself (`missed` with `from` in farhan/state.json). Channel 1: on its day, after b30 posted TikTok and Instagram, upload by hand with Zapier `youtube_upload_video` (until 5-1), then clear `missed` in b30/state.json and put the link in its log. From 9-1 a new way is needed.

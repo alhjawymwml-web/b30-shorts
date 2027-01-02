@@ -51,6 +51,7 @@ Made by `senses/mind.py` from `senses/db/decisions.jsonl`. Read it before every 
 - 2027-01-04 poem-same-day: 1-1 at 21:00, seven hours after round 1. Expected: over 1,900 on Instagram at 48 h, and round 1 is not lower than the poem because of it
 - 2027-01-04 salary-on-quiet-day: 2-1 21:00. Expected: over 1,277 views on Instagram in 5 hours, and no comment that blames us for the day
 - 2027-01-05 mexico-vs-india: Mexico vs India: who eats hotter, on 3-1. Expected: over 5,000 views at 48 h and more comments than India
+- 2027-01-05 salary-held-for-war: hold f19; no film about the war itself; only what it does to daily life (prices, dollar, fuel), if the owner gives the topic. Expected: no angry comment about timing; f19 over 1,000 views when it goes out after the airspace opens
 - 2027-01-08 hamni-12s: about 12 s. Expected: watched over 70% of its length
 - 2027-01-09 hamni-2d: 2D, at least two weeks. Expected: middle of his first three films at least double the last six films of the channel
 - 2027-01-09 long-first: the long film. Expected: 2,000 views after 7 days, 35% watched
