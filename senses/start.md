@@ -43,3 +43,4 @@ Everything 2D. أبو فرحان: forty, moustache, dishdasha, voice Charon, act
 
 ## Only once (due 2-1, `ninety.py` asks for it)
 The daily tasks still wake the old, long conversation: expensive. A new conversation needs nothing from the owner: `create_session` with `source_url` https://github.com/alhjawymwml-web/b30-shorts (tested 1-1: repository, saving, scheduled tasks, Zapier, vidIQ are there). Then list_triggers: every enabled task whose persistent_session_id is session_013DXcH85K1LxVuABDVNwcdX is made again for the new one (same time, short prompt: what this page does not say), then the old one is switched off (`enabled` false; deleting was blocked once). Leave "Morning brief" and "Heartbeat" alone. A task that opens a fresh conversation by itself has no repository: useless here. Then delete this part.
+- The daily look runs in its own short conversation since 2-1: `senses/watch.md`.
